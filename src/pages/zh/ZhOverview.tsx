@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { Blob } from "../../components/Mascot";
 import { ArrowDot, Bar, Card, LANG_COLOR, PillLink } from "../../components/ui";
@@ -45,6 +46,8 @@ export function zhProgress(
   return { ...p, done: Object.values(p).filter((x) => x >= 0.999).length };
 }
 
+type Tab = "pinyin" | number;
+
 export default function ZhOverview() {
   const cards = useCardMap();
   const flags = useLessonFlags();
@@ -65,6 +68,23 @@ export default function ZhOverview() {
         (c) => c.lang === "zh" && c.kind === "vocab" && c.reps > 0,
       ).length
     : 0;
+  const [picked, setPicked] = useState<Tab | null>(null);
+  const curLevel = zhLessons.find((l) => l.n === cur)?.level ?? ZH_LEVELS[0];
+  const tab: Tab =
+    picked ??
+    (flags && pinyinDone < PINYIN_LESSONS.length ? "pinyin" : curLevel);
+  const tabs: { id: Tab; name: string; note: string }[] = [
+    {
+      id: "pinyin",
+      name: "Phát âm",
+      note: `${PINYIN_LESSONS.length} bài`,
+    },
+    ...ZH_LEVELS.map((lv) => ({
+      id: lv,
+      name: `HSK ${lv}`,
+      note: `${zhLessons.filter((l) => l.level === lv).length} bài`,
+    })),
+  ];
   const totalChars = Object.keys(hanzi).length;
   const sameAsJa = Object.values(hanzi).filter((h) => h.jaSame).length;
   const diffJa = Object.values(hanzi).filter((h) => h.ja && !h.jaSame).length;
@@ -72,7 +92,7 @@ export default function ZhOverview() {
   return (
     <>
       <div className="flex flex-wrap gap-5">
-        <Card className="flex flex-[999_1_560px] flex-col gap-5 px-9 py-8">
+        <Card className="flex flex-[999_1_560px] flex-col gap-5 px-6 py-6 sm:px-9 sm:py-8">
           <div className="flex items-center gap-4">
             <Blob color={LANG_COLOR.zh} size={72} />
             <div className="flex flex-col">
@@ -95,6 +115,32 @@ export default function ZhOverview() {
             <b>{sameAsJa}</b> chữ viết giống hệt kanji tiếng Nhật và{" "}
             <b>{diffJa}</b> chữ có kanji tương ứng nhưng khác dạng (giản thể).
             Mỗi chữ đều có âm Hán Việt.
+          </div>
+          <div
+            className="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap"
+            role="tablist"
+            aria-label="Chọn giai đoạn"
+          >
+            {tabs.map((t) => (
+              <button
+                key={t.id}
+                role="tab"
+                aria-selected={tab === t.id}
+                onClick={() => setPicked(t.id)}
+                className={`flex flex-col items-start rounded-[18px] border-2 px-3 py-2.5 text-left sm:px-5 ${
+                  tab === t.id
+                    ? "border-ink bg-ink text-white"
+                    : "border-line bg-white hover:border-ink"
+                }`}
+              >
+                <span className="text-lg font-extrabold">{t.name}</span>
+                <span
+                  className={`text-xs font-semibold ${tab === t.id ? "text-[#ddd]" : "text-muted"}`}
+                >
+                  {t.note}
+                </span>
+              </button>
+            ))}
           </div>
         </Card>
         <Card className="flex flex-[1_1_300px] flex-col gap-4 !bg-mint px-7 py-7">
@@ -169,42 +215,44 @@ export default function ZhOverview() {
         ))}
       </div>
 
-      <Card className="flex flex-col gap-4 px-8 py-7">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div className="flex flex-col gap-1">
-            <span className="lbl">Giai đoạn 0 · Phát âm</span>
-            <span className="text-xl font-extrabold">
-              {pinyinDone}/{PINYIN_LESSONS.length} bài
-            </span>
+      {tab === "pinyin" && (
+        <Card className="flex flex-col gap-4 px-5 py-6 sm:px-8 sm:py-7">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div className="flex flex-col gap-1">
+              <span className="lbl">Giai đoạn 0 · Phát âm</span>
+              <span className="text-xl font-extrabold">
+                {pinyinDone}/{PINYIN_LESSONS.length} bài
+              </span>
+            </div>
+            <Link
+              to="/zh/pinyin"
+              className="inline-flex items-center gap-2 text-sm font-bold no-underline"
+            >
+              Mở phần phát âm <ArrowDot small />
+            </Link>
           </div>
-          <Link
-            to="/zh/pinyin"
-            className="inline-flex items-center gap-2 text-sm font-bold no-underline"
-          >
-            Mở phần phát âm <ArrowDot small />
-          </Link>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          {PINYIN_LESSONS.map((l) => {
-            const d = flags?.get(`zhp:${l.n}`)?.grammarDone;
-            return (
-              <Link
-                key={l.n}
-                to={`/zh/pinyin/${l.n}`}
-                className={`rounded-full border-2 px-4 py-2 text-sm font-bold no-underline ${d ? "border-transparent bg-mint" : "border-line bg-white hover:border-ink"}`}
-              >
-                {d ? "✓ " : ""}
-                {l.n}. {l.title}
-              </Link>
-            );
-          })}
-        </div>
-      </Card>
+          <div className="flex flex-wrap gap-2">
+            {PINYIN_LESSONS.map((l) => {
+              const d = flags?.get(`zhp:${l.n}`)?.grammarDone;
+              return (
+                <Link
+                  key={l.n}
+                  to={`/zh/pinyin/${l.n}`}
+                  className={`rounded-full border-2 px-4 py-2 text-sm font-bold no-underline ${d ? "border-transparent bg-mint" : "border-line bg-white hover:border-ink"}`}
+                >
+                  {d ? "✓ " : ""}
+                  {l.n}. {l.title}
+                </Link>
+              );
+            })}
+          </div>
+        </Card>
+      )}
 
-      {ZH_LEVELS.map((lv) => {
+      {ZH_LEVELS.filter((lv) => lv === tab).map((lv) => {
         const ws = zhWords.filter((w) => w.level === lv);
         return (
-          <Card key={lv} className="flex flex-col gap-5 px-8 py-7">
+          <Card key={lv} className="flex flex-col gap-5 px-5 py-6 sm:px-8 sm:py-7">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div className="flex flex-col gap-1">
                 <span className="lbl">
