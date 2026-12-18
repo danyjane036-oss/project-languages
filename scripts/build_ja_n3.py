@@ -40,7 +40,9 @@ TYPE_MAP = {
 }
 # Lỗi gõ trong sheet (giữ nguyên sheet gốc, chỉ sửa ở dữ liệu xuất ra)
 HV_FIX = {"横": "HOÀNH", "戻": "LỆ", "払": "PHẤT", "礼": "LỄ", "辞": "TỪ", "温": "ÔN", "灯": "ĐĂNG", "齢": "LINH",
-          "携": "HUỀ", "涙": "LỆ", "奥": "ÁO", "与": "DỮ", "頼": "LẠI", "抜": "BẠT", "盗": "ĐẠO"}
+          "携": "HUỀ", "涙": "LỆ", "奥": "ÁO", "与": "DỮ", "頼": "LẠI", "抜": "BẠT", "盗": "ĐẠO",
+          "挙": "CỬ", "狭": "HIỆP", "恵": "HUỆ", "恋": "LUYẾN", "挟": "HIỆP", "滞": "TRỆ", "寿": "THỌ", "悩": "NÃO",
+          "湿": "THẤP", "欧": "ÂU", "捜": "SƯU"}
 WORD_FIX = {("てきとな", "敵とな"): ("適当な", "てきとうな")}
 
 
@@ -173,6 +175,40 @@ def main():
             if w["word"] not in have:
                 k["words"].append(w)
                 have.add(w["word"])
+
+    # Kanji 700 (bản dịch Minato Dorimu, Elena gửi): chữ chưa có -> nhóm theo bài của sách
+    k700 = json.loads((HERE / "ja" / "n3" / "kanji-700.json").read_text(encoding="utf-8"))
+    hv700 = {r["word"]: r["hanviet"] for r in k700 if len(KANJI_RE.findall(r["word"])) == 1 and r["hanviet"]}
+    by_lesson = {}
+    for r in k700:
+        for c in KANJI_RE.findall(r["word"]):
+            if c != "々" and c not in kanji and c not in learned and c not in sum(by_lesson.values(), []):
+                by_lesson.setdefault(r["lesson"], []).append(c)
+    for les, chars in sorted(by_lesson.items()):
+        gid = f"n3-k700-{les}"
+        for c in chars:
+            if c not in overrides and c in hv700:
+                overrides[c] = hv700[c].split()[0]
+            add(c, gid, "", [])
+        groups.append({"id": gid, "level": "N3", "name": f"Kanji 700 · bài {les}", "kanji": chars})
+    # gắn từ Kanji 700 vào mọi chữ N3 có trong từ (không đánh dấu bổ sung)
+    for r in k700:
+        w = {"word": r["word"], "reading": r["reading"], "meaning": r["meaning"]}
+        for c in dict.fromkeys(KANJI_RE.findall(r["word"])):
+            if c in kanji and r["word"] not in {x["word"] for x in kanji[c]["words"]}:
+                kanji[c]["words"].append(w)
+
+    # từ Kanji 700 chỉ gồm chữ N5/N4 (đã có trên web) mà trang chữ đó chưa có -> để riêng, gộp khi đưa N3 lên web
+    old_k = json.loads((ROOT / "src" / "data" / "ja" / "kanji.json").read_text(encoding="utf-8"))
+    old_have = {w["word"] for v in old_k.values() for w in v["words"]}
+    old_words = {}
+    for r in k700:
+        cs = [c for c in dict.fromkeys(KANJI_RE.findall(r["word"])) if c != "々"]
+        if cs and not any(c in kanji for c in cs) and r["word"] not in old_have:
+            for c in cs:
+                if c in old_k:
+                    old_words.setdefault(c, []).append({"word": r["word"], "reading": r["reading"], "meaning": r["meaning"]})
+    (out / "kanji-n5n4-them-tu.json").write_text(json.dumps(old_words, ensure_ascii=False, indent=0), encoding="utf-8")
 
     # chữ N3 (theo JLPT N3 của kanji-data) mà Soumatome và N5/N4 chưa dạy -> nhóm bổ sung,
     # chữ hay gặp trước, 30 chữ một nhóm. Chữ chỉ có trong danh sách Phá Đảo nhưng thuộc N2/N1 thì bỏ.

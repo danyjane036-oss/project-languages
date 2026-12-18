@@ -1,0 +1,10802 @@
+[
+{
+"no": 1,
+"lesson": 1,
+"word": "中級",
+"reading": "ちゅうきゅう",
+"hanviet": "TRUNG CẤP",
+"meaning": "Trung cấp"
+},
+{
+"no": 2,
+"lesson": 1,
+"word": "上級",
+"reading": "じょうきゅう",
+"hanviet": "THƯỢNG CẤP",
+"meaning": "Thượng cấp"
+},
+{
+"no": 3,
+"lesson": 1,
+"word": "予習する",
+"reading": "よしゅう",
+"hanviet": "DỰ TẬP",
+"meaning": "Soạn bài, chuẩn bị bài trước"
+},
+{
+"no": 4,
+"lesson": 1,
+"word": "予定",
+"reading": "よてい",
+"hanviet": "DỰ ĐỊNH",
+"meaning": "Dự định, kế hoạch"
+},
+{
+"no": 5,
+"lesson": 1,
+"word": "定規",
+"reading": "じょうぎ",
+"hanviet": "ĐỊNH QUY",
+"meaning": "Thước kẻ"
+},
+{
+"no": 6,
+"lesson": 1,
+"word": "表",
+"reading": "おもて",
+"hanviet": "BIỂU",
+"meaning": "Mặt trước, mặt phải"
+},
+{
+"no": 7,
+"lesson": 1,
+"word": "発表する",
+"reading": "はっぴょうする",
+"hanviet": "PHÁT BIỂU",
+"meaning": "Phát biểu"
+},
+{
+"no": 8,
+"lesson": 1,
+"word": "表現",
+"reading": "ひょうげん",
+"hanviet": "BIỂU HIỆN",
+"meaning": "Biểu hiện, diễn tả"
+},
+{
+"no": 9,
+"lesson": 1,
+"word": "表す",
+"reading": "あらわす",
+"hanviet": "BIỂU",
+"meaning": "Bày tỏ, thể hiện ra"
+},
+{
+"no": 10,
+"lesson": 1,
+"word": "授業",
+"reading": "じゅぎょう",
+"hanviet": "THỤ NGHIỆP",
+"meaning": "Buổi học, bài giảng"
+},
+{
+"no": 11,
+"lesson": 1,
+"word": "教授",
+"reading": "きょうじゅ",
+"hanviet": "GIÁO THỤ",
+"meaning": "Giáo sư"
+},
+{
+"no": 12,
+"lesson": 1,
+"word": "宿題",
+"reading": "しゅくだい",
+"hanviet": "TÚC ĐỀ",
+"meaning": "Bài tập về nhà"
+},
+{
+"no": 13,
+"lesson": 1,
+"word": "宿",
+"reading": "やど",
+"hanviet": "TÚC",
+"meaning": "Chỗ trọ"
+},
+{
+"no": 14,
+"lesson": 1,
+"word": "復習する",
+"reading": "ふくしゅうする",
+"hanviet": "PHỤC TẬP",
+"meaning": "Ôn tập"
+},
+{
+"no": 15,
+"lesson": 1,
+"word": "回復する",
+"reading": "かいふく",
+"hanviet": "HỒI PHỤC",
+"meaning": "Hồi phục"
+},
+{
+"no": 16,
+"lesson": 1,
+"word": "辞書",
+"reading": "じしょ",
+"hanviet": "TỪ THƯ",
+"meaning": "Từ điển"
+},
+{
+"no": 17,
+"lesson": 1,
+"word": "辞める",
+"reading": "やめる",
+"hanviet": "TỪ",
+"meaning": "Nghỉ việc, bỏ việc"
+},
+{
+"no": 18,
+"lesson": 1,
+"word": "初級",
+"reading": "しょきゅう",
+"hanviet": "SƠ CẤP",
+"meaning": "Sơ cấp, mức độ cơ bản"
+},
+{
+"no": 19,
+"lesson": 1,
+"word": "初めて",
+"reading": "はじめて",
+"hanviet": "SƠ",
+"meaning": "Lần đầu tiên"
+},
+{
+"no": 20,
+"lesson": 1,
+"word": "第",
+"reading": "だい",
+"hanviet": "ĐỆ",
+"meaning": "Thứ"
+},
+{
+"no": 21,
+"lesson": 1,
+"word": "課",
+"reading": "か",
+"hanviet": "KHÓA",
+"meaning": "Bài (học), phòng ban"
+},
+{
+"no": 22,
+"lesson": 1,
+"word": "課程",
+"reading": "かてい",
+"hanviet": "KHÓA TRÌNH",
+"meaning": "Giáo trình giảng dạy, khóa học"
+},
+{
+"no": 23,
+"lesson": 1,
+"word": "練習する",
+"reading": "れんしゅうする",
+"hanviet": "LUYỆN TẬP",
+"meaning": "Luyện tập"
+},
+{
+"no": 24,
+"lesson": 1,
+"word": "科学",
+"reading": "かがく",
+"hanviet": "KHOA HỌC",
+"meaning": "Khoa học"
+},
+{
+"no": 25,
+"lesson": 1,
+"word": "教科書",
+"reading": "きょうかしょ",
+"hanviet": "GIÁO KHOA THƯ",
+"meaning": "Giáo trình, SGK"
+},
+{
+"no": 26,
+"lesson": 1,
+"word": "参加する",
+"reading": "さんかする",
+"hanviet": "THAM GIA",
+"meaning": "Tham gia"
+},
+{
+"no": 27,
+"lesson": 1,
+"word": "参考書",
+"reading": "さんこうしょ",
+"hanviet": "THAM KHẢO THƯ",
+"meaning": "Sách tham khảo"
+},
+{
+"no": 28,
+"lesson": 1,
+"word": "参る",
+"reading": "まいる",
+"hanviet": "THAM",
+"meaning": "Đến, đi (lịch sự)"
+},
+{
+"no": 29,
+"lesson": 1,
+"word": "忘れる",
+"reading": "わすれる",
+"hanviet": "VONG",
+"meaning": "Quên, lãng quên"
+},
+{
+"no": 30,
+"lesson": 1,
+"word": "忘れ物",
+"reading": "わすれもの",
+"hanviet": "VONG VẬT",
+"meaning": "Đồ vật bỏ quên"
+},
+{
+"no": 31,
+"lesson": 1,
+"word": "感覚",
+"reading": "かんかく",
+"hanviet": "CẢM GIÁC",
+"meaning": "Cảm giác"
+},
+{
+"no": 32,
+"lesson": 1,
+"word": "覚える",
+"reading": "おぼえる",
+"hanviet": "GIÁC",
+"meaning": "Nhớ"
+},
+{
+"no": 33,
+"lesson": 1,
+"word": "目が覚める",
+"reading": "めがさめる",
+"hanviet": "MỤC GIÁC",
+"meaning": "Thức giấc"
+},
+{
+"no": 34,
+"lesson": 1,
+"word": "目を覚ます",
+"reading": "めをさます",
+"hanviet": "MỤC GIÁC",
+"meaning": "Đánh thức"
+},
+{
+"no": 35,
+"lesson": 1,
+"word": "組織",
+"reading": "そしき",
+"hanviet": "TỔ CHỨC",
+"meaning": "Tổ chức"
+},
+{
+"no": 36,
+"lesson": 1,
+"word": "組",
+"reading": "くみ",
+"hanviet": "TỔ",
+"meaning": "Tổ (tổ 3), nhóm"
+},
+{
+"no": 37,
+"lesson": 1,
+"word": "組む",
+"reading": "くむ",
+"hanviet": "TỔ",
+"meaning": "Khoanh tay, lên lịch, lắp ghép"
+},
+{
+"no": 38,
+"lesson": 1,
+"word": "番組",
+"reading": "ばんぐみ",
+"hanviet": "PHIÊN TỔ",
+"meaning": "Kênh truyền hình, chương trình ti vi"
+},
+{
+"no": 39,
+"lesson": 1,
+"word": "組み立てる",
+"reading": "くみたてる",
+"hanviet": "TỔ LẬP",
+"meaning": "Lắp ghép"
+},
+{
+"no": 40,
+"lesson": 1,
+"word": "席",
+"reading": "せき",
+"hanviet": "TỊCH",
+"meaning": "Chỗ ngồi"
+},
+{
+"no": 41,
+"lesson": 1,
+"word": "出席する",
+"reading": "しゅっせきする",
+"hanviet": "XUẤT TỊCH",
+"meaning": "Đến dự, có mặt"
+},
+{
+"no": 42,
+"lesson": 1,
+"word": "欠ける",
+"reading": "かける",
+"hanviet": "KHIẾM",
+"meaning": "Thiếu"
+},
+{
+"no": 43,
+"lesson": 1,
+"word": "欠席する",
+"reading": "けっせき",
+"hanviet": "KHIẾM TỊCH",
+"meaning": "Vắng mặt"
+},
+{
+"no": 44,
+"lesson": 1,
+"word": "黒板",
+"reading": "こくばん",
+"hanviet": "HẮC BẢN",
+"meaning": "Bảng đen"
+},
+{
+"no": 45,
+"lesson": 1,
+"word": "板",
+"reading": "いた",
+"hanviet": "BẢN",
+"meaning": "Tấm ván"
+},
+{
+"no": 46,
+"lesson": 2,
+"word": "理解する",
+"reading": "りかい",
+"hanviet": "LÍ GIẢI",
+"meaning": "Hiểu, nắm được"
+},
+{
+"no": 47,
+"lesson": 2,
+"word": "解決する",
+"reading": "かいけつ",
+"hanviet": "GIẢI QUYẾT",
+"meaning": "Giải quyết"
+},
+{
+"no": 48,
+"lesson": 2,
+"word": "解ける",
+"reading": "とける",
+"hanviet": "GIẢI",
+"meaning": "Được giải quyết"
+},
+{
+"no": 49,
+"lesson": 2,
+"word": "解答",
+"reading": "かいとう",
+"hanviet": "GIẢI ĐÁP",
+"meaning": "Đáp án"
+},
+{
+"no": 50,
+"lesson": 2,
+"word": "解く",
+"reading": "とく",
+"hanviet": "GIẢI",
+"meaning": "Giải quyết"
+},
+{
+"no": 51,
+"lesson": 2,
+"word": "鉛筆",
+"reading": "えんぴつ",
+"hanviet": "DUYÊN BÚT",
+"meaning": "Bút chì"
+},
+{
+"no": 52,
+"lesson": 2,
+"word": "筆",
+"reading": "ふで",
+"hanviet": "BÚT",
+"meaning": "Bút lông"
+},
+{
+"no": 53,
+"lesson": 2,
+"word": "筆記試験",
+"reading": "ひっきしけん",
+"hanviet": "BÚT KÍ THÍ NGHIỆM",
+"meaning": "Thi viết, thi tự luận"
+},
+{
+"no": 54,
+"lesson": 2,
+"word": "違反する",
+"reading": "いはんする",
+"hanviet": "VI PHẢN",
+"meaning": "Vi phạm"
+},
+{
+"no": 55,
+"lesson": 2,
+"word": "違う",
+"reading": "ちがう",
+"hanviet": "VI",
+"meaning": "Nhầm, khác, sai"
+},
+{
+"no": 56,
+"lesson": 2,
+"word": "間違う",
+"reading": "まちがう",
+"hanviet": "GIAN VI",
+"meaning": "Lỗi, nhầm lẫn"
+},
+{
+"no": 57,
+"lesson": 2,
+"word": "消毒",
+"reading": "しょうどく",
+"hanviet": "TIÊU ĐỘC",
+"meaning": "Tiêu độc, khử trùng"
+},
+{
+"no": 58,
+"lesson": 2,
+"word": "消える",
+"reading": "きえる",
+"hanviet": "TIÊU",
+"meaning": "Biến mất"
+},
+{
+"no": 59,
+"lesson": 2,
+"word": "消極的な",
+"reading": "しょうきょくてき",
+"hanviet": "TIÊU CỰC ĐÍCH",
+"meaning": "Có tính tiêu cực"
+},
+{
+"no": 60,
+"lesson": 2,
+"word": "消す",
+"reading": "けす",
+"hanviet": "TIÊU",
+"meaning": "Xóa, tắt"
+},
+{
+"no": 61,
+"lesson": 2,
+"word": "消しゴム",
+"reading": "けしゴム",
+"hanviet": "TIÊU",
+"meaning": "Cái tẩy"
+},
+{
+"no": 62,
+"lesson": 2,
+"word": "目次",
+"reading": "もくじ",
+"hanviet": "MỤC THỨ",
+"meaning": "Mục lục"
+},
+{
+"no": 63,
+"lesson": 2,
+"word": "次第に",
+"reading": "しだいに",
+"hanviet": "THỨ ĐỆ",
+"meaning": "Dần dần"
+},
+{
+"no": 64,
+"lesson": 2,
+"word": "次ぐ",
+"reading": "つぐ",
+"hanviet": "THỨ",
+"meaning": "Đứng sau"
+},
+{
+"no": 65,
+"lesson": 2,
+"word": "次",
+"reading": "つぎ",
+"hanviet": "THỨ",
+"meaning": "Tiếp theo"
+},
+{
+"no": 66,
+"lesson": 2,
+"word": "下線",
+"reading": "かせん",
+"hanviet": "HẠ TUYẾN",
+"meaning": "Gạch chân"
+},
+{
+"no": 67,
+"lesson": 2,
+"word": "～線",
+"reading": "せん",
+"hanviet": "TUYẾN",
+"meaning": "Đường dây điện thoại, đường ray, dây dẫn"
+},
+{
+"no": 68,
+"lesson": 2,
+"word": "最初",
+"reading": "さいしょ",
+"hanviet": "TỐI SƠ",
+"meaning": "Đầu tiên"
+},
+{
+"no": 69,
+"lesson": 2,
+"word": "最も",
+"reading": "もっとも",
+"hanviet": "TỐI",
+"meaning": "Vô cùng"
+},
+{
+"no": 70,
+"lesson": 2,
+"word": "最近",
+"reading": "さいきん",
+"hanviet": "TỐI CẬN",
+"meaning": "Gần đây; mới đây"
+},
+{
+"no": 71,
+"lesson": 2,
+"word": "適切",
+"reading": "てきせつ",
+"hanviet": "THÍCH THIẾT",
+"meaning": "Thích hợp nhất"
+},
+{
+"no": 72,
+"lesson": 2,
+"word": "適当な",
+"reading": "てきとう",
+"hanviet": "THÍCH ĐƯƠNG",
+"meaning": "Tương thích, thích hợp"
+},
+{
+"no": 73,
+"lesson": 2,
+"word": "当てる",
+"reading": "あてる",
+"hanviet": "ĐƯƠNG",
+"meaning": "Bắn trúng, đánh trúng"
+},
+{
+"no": 74,
+"lesson": 2,
+"word": "本当",
+"reading": "ほんとう",
+"hanviet": "BẢN ĐƯƠNG",
+"meaning": "Thật sự"
+},
+{
+"no": 75,
+"lesson": 2,
+"word": "選挙",
+"reading": "せんきょ",
+"hanviet": "TUYỂN CỬ",
+"meaning": "Tuyển cử"
+},
+{
+"no": 76,
+"lesson": 2,
+"word": "選ぶ",
+"reading": "えらぶ",
+"hanviet": "TUYỂN",
+"meaning": "Chọn"
+},
+{
+"no": 77,
+"lesson": 2,
+"word": "例えば",
+"reading": "たとえば",
+"hanviet": "LỆ",
+"meaning": "Ví dụ"
+},
+{
+"no": 78,
+"lesson": 2,
+"word": "例",
+"reading": "れい",
+"hanviet": "LỆ",
+"meaning": "Ví dụ"
+},
+{
+"no": 79,
+"lesson": 2,
+"word": "形",
+"reading": "かたち",
+"hanviet": "HÌNH",
+"meaning": "Hình dáng, kiểu"
+},
+{
+"no": 80,
+"lesson": 2,
+"word": "形容詞",
+"reading": "けいようし",
+"hanviet": "HÌNH DUNG TỪ",
+"meaning": "Tính từ"
+},
+{
+"no": 81,
+"lesson": 2,
+"word": "人形",
+"reading": "にんぎょう",
+"hanviet": "NHÂN HÌNH",
+"meaning": "Búp bê"
+},
+{
+"no": 82,
+"lesson": 2,
+"word": "変化",
+"reading": "へんか",
+"hanviet": "BIẾN HÓA",
+"meaning": "Thay đổi, biến đổi"
+},
+{
+"no": 83,
+"lesson": 2,
+"word": "変える",
+"reading": "かえる",
+"hanviet": "BIẾN",
+"meaning": "Thay đổi"
+},
+{
+"no": 84,
+"lesson": 2,
+"word": "変な",
+"reading": "へんな",
+"hanviet": "BIẾN",
+"meaning": "Lạ"
+},
+{
+"no": 85,
+"lesson": 2,
+"word": "形式",
+"reading": "けいしき",
+"hanviet": "HÌNH THỨC",
+"meaning": "Hình thức"
+},
+{
+"no": 86,
+"lesson": 2,
+"word": "式",
+"reading": "しき",
+"hanviet": "THỨC",
+"meaning": "Lễ"
+},
+{
+"no": 87,
+"lesson": 2,
+"word": "直通",
+"reading": "ちょくつう",
+"hanviet": "TRỰC THÔNG",
+"meaning": "Đi thẳng, liên lạc thẳng đến"
+},
+{
+"no": 88,
+"lesson": 2,
+"word": "直す",
+"reading": "なおす",
+"hanviet": "TRỰC",
+"meaning": "Sửa"
+},
+{
+"no": 89,
+"lesson": 2,
+"word": "直る",
+"reading": "なおる",
+"hanviet": "TRỰC",
+"meaning": "Được sửa chữa"
+},
+{
+"no": 90,
+"lesson": 2,
+"word": "直角",
+"reading": "ちょっかく",
+"hanviet": "TRỰC GIÁC",
+"meaning": "Vuông góc"
+},
+{
+"no": 91,
+"lesson": 2,
+"word": "日記",
+"reading": "にっき",
+"hanviet": "NHẬT KÍ",
+"meaning": "Nhật kí"
+},
+{
+"no": 92,
+"lesson": 2,
+"word": "記入",
+"reading": "きにゅう",
+"hanviet": "KÍ NHẬP",
+"meaning": "Điền vào, viết vào"
+},
+{
+"no": 93,
+"lesson": 2,
+"word": "記号",
+"reading": "きごう",
+"hanviet": "KÍ HIỆU",
+"meaning": "Kí hiệu"
+},
+{
+"no": 94,
+"lesson": 2,
+"word": "机",
+"reading": "つくえ",
+"hanviet": "KỶ",
+"meaning": "Cái bàn"
+},
+{
+"no": 95,
+"lesson": 2,
+"word": "数",
+"reading": "すう",
+"hanviet": "SỐ",
+"meaning": "Số"
+},
+{
+"no": 96,
+"lesson": 2,
+"word": "数字",
+"reading": "すうじ",
+"hanviet": "SỐ TỰ",
+"meaning": "Chữ số, con số"
+},
+{
+"no": 97,
+"lesson": 2,
+"word": "数学",
+"reading": "すうがく",
+"hanviet": "SỐ HỌC",
+"meaning": "Toán học"
+},
+{
+"no": 98,
+"lesson": 2,
+"word": "数える",
+"reading": "かぞえる",
+"hanviet": "SỐ",
+"meaning": "Đếm"
+},
+{
+"no": 99,
+"lesson": 2,
+"word": "余計",
+"reading": "よけい",
+"hanviet": "DƯ KẾ",
+"meaning": "Thừa thãi, thong thả"
+},
+{
+"no": 100,
+"lesson": 2,
+"word": "余分",
+"reading": "よぶん",
+"hanviet": "DƯ PHÂN",
+"meaning": "Dư ra"
+},
+{
+"no": 101,
+"lesson": 2,
+"word": "余裕",
+"reading": "よゆう",
+"hanviet": "DƯ DỤ",
+"meaning": "Phần dư"
+},
+{
+"no": 102,
+"lesson": 2,
+"word": "余る",
+"reading": "あまる",
+"hanviet": "DƯ",
+"meaning": "Dư thừa"
+},
+{
+"no": 103,
+"lesson": 2,
+"word": "点",
+"reading": "てん",
+"hanviet": "ĐIỂM",
+"meaning": "Điểm"
+},
+{
+"no": 104,
+"lesson": 2,
+"word": "欠点",
+"reading": "けってん",
+"hanviet": "KHIẾM ĐIỂM",
+"meaning": "Khuyết điểm, điểm thiếu"
+},
+{
+"no": 105,
+"lesson": 2,
+"word": "点数",
+"reading": "てんすう",
+"hanviet": "ĐIỂM SỐ",
+"meaning": "Điểm số"
+},
+{
+"no": 106,
+"lesson": 2,
+"word": "点滅",
+"reading": "てんめつ",
+"hanviet": "ĐIỂM DIỆT",
+"meaning": "Nhấp nháy (đèn)"
+},
+{
+"no": 107,
+"lesson": 3,
+"word": "速い",
+"reading": "はやい",
+"hanviet": "TỐC",
+"meaning": "Nhanh, sớm"
+},
+{
+"no": 108,
+"lesson": 3,
+"word": "速度",
+"reading": "そくど",
+"hanviet": "TỐC ĐỘ",
+"meaning": "Tốc độ"
+},
+{
+"no": 109,
+"lesson": 3,
+"word": "高速",
+"reading": "こうそく",
+"hanviet": "CAO TỐC",
+"meaning": "Cao tốc, tốc độ cao"
+},
+{
+"no": 110,
+"lesson": 3,
+"word": "遅れる",
+"reading": "おくれる",
+"hanviet": "TRÌ",
+"meaning": "Muộn"
+},
+{
+"no": 111,
+"lesson": 3,
+"word": "遅刻",
+"reading": "ちこく",
+"hanviet": "TRÌ KHẮC",
+"meaning": "Đến muộn"
+},
+{
+"no": 112,
+"lesson": 3,
+"word": "遅い",
+"reading": "おそい",
+"hanviet": "TRÌ",
+"meaning": "Chậm"
+},
+{
+"no": 113,
+"lesson": 3,
+"word": "貿易",
+"reading": "ぼうえき",
+"hanviet": "MẬU DỊCH",
+"meaning": "Buôn bán, mậu dịch"
+},
+{
+"no": 114,
+"lesson": 3,
+"word": "安易",
+"reading": "あんい",
+"hanviet": "AN DỊCH",
+"meaning": "Dễ dàng"
+},
+{
+"no": 115,
+"lesson": 3,
+"word": "易しい",
+"reading": "やさしい",
+"hanviet": "DỊCH",
+"meaning": "Dễ"
+},
+{
+"no": 116,
+"lesson": 3,
+"word": "単語",
+"reading": "たんご",
+"hanviet": "ĐƠN NGỮ",
+"meaning": "Từ vựng"
+},
+{
+"no": 117,
+"lesson": 3,
+"word": "単数",
+"reading": "たんすう",
+"hanviet": "ĐƠN SỐ",
+"meaning": "Số đơn, số ít"
+},
+{
+"no": 118,
+"lesson": 3,
+"word": "簡単な",
+"reading": "かんたんな",
+"hanviet": "GIẢN ĐƠN",
+"meaning": "Đơn giản"
+},
+{
+"no": 119,
+"lesson": 3,
+"word": "困難な",
+"reading": "こんなんな",
+"hanviet": "KHỐN NAN",
+"meaning": "Khó khăn"
+},
+{
+"no": 120,
+"lesson": 3,
+"word": "難い",
+"reading": "かたい/にくい",
+"hanviet": "NAN",
+"meaning": "Khó"
+},
+{
+"no": 121,
+"lesson": 3,
+"word": "難しい",
+"reading": "むずかしい",
+"hanviet": "NAN",
+"meaning": "Khó khăn"
+},
+{
+"no": 122,
+"lesson": 3,
+"word": "細い",
+"reading": "ほそい",
+"hanviet": "TẾ",
+"meaning": "Gầy, mảnh mai"
+},
+{
+"no": 123,
+"lesson": 3,
+"word": "細かい",
+"reading": "こまかい",
+"hanviet": "TẾ",
+"meaning": "Nhỏ, chi tiết"
+},
+{
+"no": 124,
+"lesson": 3,
+"word": "太平洋",
+"reading": "たいへいよう",
+"hanviet": "THÁI BÌNH DƯƠNG",
+"meaning": "Thái Bình Dương"
+},
+{
+"no": 125,
+"lesson": 3,
+"word": "太い",
+"reading": "ふとい",
+"hanviet": "THÁI",
+"meaning": "Béo"
+},
+{
+"no": 126,
+"lesson": 3,
+"word": "太る",
+"reading": "ふとる",
+"hanviet": "THÁI",
+"meaning": "Béo lên"
+},
+{
+"no": 127,
+"lesson": 3,
+"word": "狭い",
+"reading": "せまい",
+"hanviet": "HIỆP",
+"meaning": "Hẹp"
+},
+{
+"no": 128,
+"lesson": 3,
+"word": "浅い",
+"reading": "あさい",
+"hanviet": "THIỂN",
+"meaning": "Nông cạn"
+},
+{
+"no": 129,
+"lesson": 3,
+"word": "深夜",
+"reading": "しんや",
+"hanviet": "THÂM DẠ",
+"meaning": "Đêm khuya"
+},
+{
+"no": 130,
+"lesson": 3,
+"word": "深い",
+"reading": "ふかい",
+"hanviet": "THÂM",
+"meaning": "Sâu"
+},
+{
+"no": 131,
+"lesson": 3,
+"word": "冷静な",
+"reading": "れいせいな",
+"hanviet": "LÃNH TĨNH",
+"meaning": "Bình tĩnh"
+},
+{
+"no": 132,
+"lesson": 3,
+"word": "静かな",
+"reading": "しずかな",
+"hanviet": "TĨNH",
+"meaning": "Yên tĩnh"
+},
+{
+"no": 133,
+"lesson": 3,
+"word": "涼しい",
+"reading": "すずしい",
+"hanviet": "LƯƠNG",
+"meaning": "Mát mẻ"
+},
+{
+"no": 134,
+"lesson": 3,
+"word": "温暖",
+"reading": "おんだん",
+"hanviet": "ÔN NOÃN",
+"meaning": "Ấm lên, ấm áp"
+},
+{
+"no": 135,
+"lesson": 3,
+"word": "暖かい",
+"reading": "あたたかい",
+"hanviet": "NOÃN",
+"meaning": "Ấm"
+},
+{
+"no": 136,
+"lesson": 3,
+"word": "暖房",
+"reading": "だんぼう",
+"hanviet": "NOÃN PHÒNG",
+"meaning": "Lò sưởi"
+},
+{
+"no": 137,
+"lesson": 3,
+"word": "冷房",
+"reading": "れいぼう",
+"hanviet": "LÃNH PHÒNG",
+"meaning": "Máy lạnh, phòng mát"
+},
+{
+"no": 138,
+"lesson": 3,
+"word": "冷たい",
+"reading": "つめたい",
+"hanviet": "LÃNH",
+"meaning": "Lạnh (cảm giác)"
+},
+{
+"no": 139,
+"lesson": 3,
+"word": "冷える",
+"reading": "(が)ひえる",
+"hanviet": "LÃNH",
+"meaning": "Lạnh đi"
+},
+{
+"no": 140,
+"lesson": 3,
+"word": "冷やす",
+"reading": "ひやす",
+"hanviet": "LÃNH",
+"meaning": "Làm lạnh"
+},
+{
+"no": 141,
+"lesson": 3,
+"word": "冷める",
+"reading": "(が)さめる",
+"hanviet": "LÃNH",
+"meaning": "Nguội đi"
+},
+{
+"no": 142,
+"lesson": 3,
+"word": "冷ます",
+"reading": "さます",
+"hanviet": "LÃNH",
+"meaning": "Làm nguội đi"
+},
+{
+"no": 143,
+"lesson": 3,
+"word": "温かい",
+"reading": "あたたかい",
+"hanviet": "ÔN",
+"meaning": "Ấm"
+},
+{
+"no": 144,
+"lesson": 3,
+"word": "温度",
+"reading": "おんど",
+"hanviet": "ÔN ĐỘ",
+"meaning": "Nhiệt độ"
+},
+{
+"no": 145,
+"lesson": 3,
+"word": "体温",
+"reading": "たいおん",
+"hanviet": "THỂ ÔN",
+"meaning": "Nhiệt độ cơ thể"
+},
+{
+"no": 146,
+"lesson": 3,
+"word": "気温",
+"reading": "きおん",
+"hanviet": "KHÍ ÔN",
+"meaning": "Nhiệt độ"
+},
+{
+"no": 147,
+"lesson": 3,
+"word": "熱",
+"reading": "ねつ",
+"hanviet": "NHIỆT",
+"meaning": "Sốt"
+},
+{
+"no": 148,
+"lesson": 3,
+"word": "熱い",
+"reading": "あつい",
+"hanviet": "NHIỆT",
+"meaning": "Nóng"
+},
+{
+"no": 149,
+"lesson": 3,
+"word": "困難な",
+"reading": "こんなんな",
+"hanviet": "KHỐN NAN",
+"meaning": "Khó khăn"
+},
+{
+"no": 150,
+"lesson": 3,
+"word": "困る",
+"reading": "こまる",
+"hanviet": "KHỐN",
+"meaning": "Khó khăn, rắc rối"
+},
+{
+"no": 151,
+"lesson": 3,
+"word": "地球",
+"reading": "ちきゅう",
+"hanviet": "ĐỊA CẦU",
+"meaning": "Trái đất"
+},
+{
+"no": 152,
+"lesson": 3,
+"word": "球",
+"reading": "たま",
+"hanviet": "CẦU",
+"meaning": "Quả bóng"
+},
+{
+"no": 153,
+"lesson": 3,
+"word": "変化する",
+"reading": "へんかする",
+"hanviet": "BIẾN HÓA",
+"meaning": "Biến đổi, biến hóa"
+},
+{
+"no": 154,
+"lesson": 3,
+"word": "化粧",
+"reading": "けしょう",
+"hanviet": "HÓA TRANG",
+"meaning": "Trang điểm"
+},
+{
+"no": 155,
+"lesson": 3,
+"word": "文化",
+"reading": "ぶんか",
+"hanviet": "VĂN HÓA",
+"meaning": "Văn hóa"
+},
+{
+"no": 156,
+"lesson": 4,
+"word": "乗馬",
+"reading": "じょうば",
+"hanviet": "THỪA MÃ",
+"meaning": "Cưỡi ngựa"
+},
+{
+"no": 157,
+"lesson": 4,
+"word": "馬",
+"reading": "うま",
+"hanviet": "MÃ",
+"meaning": "Ngựa"
+},
+{
+"no": 158,
+"lesson": 4,
+"word": "気象",
+"reading": "きしょう",
+"hanviet": "KHÍ TƯỢNG",
+"meaning": "Khí tượng"
+},
+{
+"no": 159,
+"lesson": 4,
+"word": "象",
+"reading": "ぞう",
+"hanviet": "TƯỢNG",
+"meaning": "Con voi"
+},
+{
+"no": 160,
+"lesson": 4,
+"word": "現象",
+"reading": "げんしょう",
+"hanviet": "HIỆN TƯỢNG",
+"meaning": "Hiện tượng"
+},
+{
+"no": 161,
+"lesson": 4,
+"word": "竹",
+"reading": "たけ",
+"hanviet": "TRÚC",
+"meaning": "Cây tre"
+},
+{
+"no": 162,
+"lesson": 4,
+"word": "糸",
+"reading": "いと",
+"hanviet": "MỊCH",
+"meaning": "Sợi chỉ"
+},
+{
+"no": 163,
+"lesson": 4,
+"word": "貝",
+"reading": "かい",
+"hanviet": "BỐI",
+"meaning": "Ngao, sò, hến, trai"
+},
+{
+"no": 164,
+"lesson": 4,
+"word": "羊毛",
+"reading": "ようもう",
+"hanviet": "DƯƠNG MAO",
+"meaning": "Lông cừu"
+},
+{
+"no": 165,
+"lesson": 4,
+"word": "毛",
+"reading": "け",
+"hanviet": "MAO",
+"meaning": "Lông, tóc"
+},
+{
+"no": 166,
+"lesson": 4,
+"word": "毛糸",
+"reading": "けいと",
+"hanviet": "MAO MỊCH",
+"meaning": "Sợi len"
+},
+{
+"no": 167,
+"lesson": 4,
+"word": "舟",
+"reading": "ふね",
+"hanviet": "CHU",
+"meaning": "Thuyền nhỏ"
+},
+{
+"no": 168,
+"lesson": 4,
+"word": "石油",
+"reading": "せきゆ",
+"hanviet": "THẠCH DU",
+"meaning": "Dầu mỏ"
+},
+{
+"no": 169,
+"lesson": 4,
+"word": "石けん",
+"reading": "せっけん",
+"hanviet": "THẠCH",
+"meaning": "Xà phòng"
+},
+{
+"no": 170,
+"lesson": 4,
+"word": "磁石",
+"reading": "じしゃく",
+"hanviet": "TỪ THẠCH",
+"meaning": "Nam châm"
+},
+{
+"no": 171,
+"lesson": 4,
+"word": "石",
+"reading": "いし",
+"hanviet": "THẠCH",
+"meaning": "Hòn đá"
+},
+{
+"no": 172,
+"lesson": 4,
+"word": "溶岩",
+"reading": "ようがん",
+"hanviet": "DONG NHAM",
+"meaning": "Dung nham"
+},
+{
+"no": 173,
+"lesson": 4,
+"word": "岩",
+"reading": "いわ",
+"hanviet": "NHAM",
+"meaning": "Bờ đá"
+},
+{
+"no": 174,
+"lesson": 4,
+"word": "畑",
+"reading": "はたけ",
+"hanviet": "VƯỜN",
+"meaning": "Ruộng, cánh đồng"
+},
+{
+"no": 175,
+"lesson": 4,
+"word": "経由",
+"reading": "けいゆ",
+"hanviet": "KINH DO",
+"meaning": "Thông qua, quá cảnh"
+},
+{
+"no": 176,
+"lesson": 4,
+"word": "理由",
+"reading": "りゆう",
+"hanviet": "LÍ DO",
+"meaning": "Lí do"
+},
+{
+"no": 177,
+"lesson": 4,
+"word": "自由",
+"reading": "じゆう",
+"hanviet": "TỰ DO",
+"meaning": "Tự do"
+},
+{
+"no": 178,
+"lesson": 4,
+"word": "石油",
+"reading": "せきゆ",
+"hanviet": "THẠCH DU",
+"meaning": "Dầu mỏ"
+},
+{
+"no": 179,
+"lesson": 4,
+"word": "油",
+"reading": "あぶら",
+"hanviet": "DU",
+"meaning": "Dầu ăn"
+},
+{
+"no": 180,
+"lesson": 4,
+"word": "官庁",
+"reading": "かんちょう",
+"hanviet": "QUAN SẢNH",
+"meaning": "Cơ quan chính quyền"
+},
+{
+"no": 181,
+"lesson": 4,
+"word": "警官",
+"reading": "けいかん",
+"hanviet": "CẢNH QUAN",
+"meaning": "Cảnh sát"
+},
+{
+"no": 182,
+"lesson": 4,
+"word": "管理",
+"reading": "かんり",
+"hanviet": "QUẢN LÍ",
+"meaning": "Quản lý"
+},
+{
+"no": 183,
+"lesson": 4,
+"word": "管",
+"reading": "くだ",
+"hanviet": "QUẢN",
+"meaning": "Ống"
+},
+{
+"no": 184,
+"lesson": 4,
+"word": "半島",
+"reading": "はんとう",
+"hanviet": "BÁN ĐẢO",
+"meaning": "Bán đảo"
+},
+{
+"no": 185,
+"lesson": 4,
+"word": "島",
+"reading": "しま",
+"hanviet": "ĐẢO",
+"meaning": "Hòn đảo"
+},
+{
+"no": 186,
+"lesson": 4,
+"word": "若い",
+"reading": "わかい",
+"hanviet": "NHƯỢC",
+"meaning": "Trẻ"
+},
+{
+"no": 187,
+"lesson": 4,
+"word": "苦労",
+"reading": "くろう",
+"hanviet": "KHỔ LAO",
+"meaning": "Gian khổ"
+},
+{
+"no": 188,
+"lesson": 4,
+"word": "苦い",
+"reading": "にがい",
+"hanviet": "KHỔ",
+"meaning": "Đắng"
+},
+{
+"no": 189,
+"lesson": 4,
+"word": "苦手な",
+"reading": "にがて",
+"hanviet": "KHỔ THỦ",
+"meaning": "Yếu kém"
+},
+{
+"no": 190,
+"lesson": 4,
+"word": "方向",
+"reading": "ほうこう",
+"hanviet": "PHƯƠNG HƯỚNG",
+"meaning": "Phương hướng"
+},
+{
+"no": 191,
+"lesson": 4,
+"word": "向く",
+"reading": "むく",
+"hanviet": "HƯỚNG",
+"meaning": "Hướng đến, hướng tới"
+},
+{
+"no": 192,
+"lesson": 4,
+"word": "向かう",
+"reading": "むかう",
+"hanviet": "HƯỚNG",
+"meaning": "Di chuyển tới vị trí"
+},
+{
+"no": 193,
+"lesson": 4,
+"word": "老人",
+"reading": "ろうじん",
+"hanviet": "LÃO NHÂN",
+"meaning": "Người già"
+},
+{
+"no": 194,
+"lesson": 4,
+"word": "像",
+"reading": "ぞう",
+"hanviet": "TƯỢNG",
+"meaning": "Bức tượng"
+},
+{
+"no": 195,
+"lesson": 4,
+"word": "想像する",
+"reading": "そうぞう",
+"hanviet": "TƯỞNG TƯỢNG",
+"meaning": "Tưởng tượng"
+},
+{
+"no": 196,
+"lesson": 4,
+"word": "仏像",
+"reading": "ぶつぞう",
+"hanviet": "PHẬT TƯỢNG",
+"meaning": "Tượng Phật"
+},
+{
+"no": 197,
+"lesson": 5,
+"word": "紹介する",
+"reading": "しょうかいする",
+"hanviet": "THIỆU GIỚI",
+"meaning": "Giới thiệu"
+},
+{
+"no": 198,
+"lesson": 5,
+"word": "留学する",
+"reading": "りゅうがくする",
+"hanviet": "LƯU HỌC",
+"meaning": "Du học"
+},
+{
+"no": 199,
+"lesson": 5,
+"word": "留守",
+"reading": "るす",
+"hanviet": "LƯU THỦ",
+"meaning": "Vắng nhà"
+},
+{
+"no": 200,
+"lesson": 5,
+"word": "留まる",
+"reading": "とまる/とどまる",
+"hanviet": "LƯU",
+"meaning": "(目に留まる: bắt mắt, thu hút), đọng, đóng lại"
+},
+{
+"no": 201,
+"lesson": 5,
+"word": "書留",
+"reading": "かきとめ",
+"hanviet": "THƯ LƯU",
+"meaning": "Thư bảo đảm"
+},
+{
+"no": 202,
+"lesson": 5,
+"word": "目的",
+"reading": "もくてき",
+"hanviet": "MỤC ĐÍCH",
+"meaning": "Mục đích"
+},
+{
+"no": 203,
+"lesson": 5,
+"word": "手術",
+"reading": "しゅじゅつ",
+"hanviet": "THỦ THUẬT",
+"meaning": "Phẫu thuật"
+},
+{
+"no": 204,
+"lesson": 5,
+"word": "美術館",
+"reading": "びじゅつかん",
+"hanviet": "MĨ THUẬT QUÁN",
+"meaning": "Bảo tàng mỹ thuật"
+},
+{
+"no": 205,
+"lesson": 5,
+"word": "技術",
+"reading": "ぎじゅつ",
+"hanviet": "KĨ THUẬT",
+"meaning": "Kĩ thuật, công nghệ"
+},
+{
+"no": 206,
+"lesson": 5,
+"word": "夫妻",
+"reading": "ふさい",
+"hanviet": "PHU THÊ",
+"meaning": "Vợ chồng"
+},
+{
+"no": 207,
+"lesson": 5,
+"word": "妻",
+"reading": "つま",
+"hanviet": "THÊ",
+"meaning": "Vợ (tôi)"
+},
+{
+"no": 208,
+"lesson": 5,
+"word": "供給する",
+"reading": "きょうきゅうする",
+"hanviet": "CUNG CẤP",
+"meaning": "Cung ứng, cung cấp"
+},
+{
+"no": 209,
+"lesson": 5,
+"word": "子供",
+"reading": "こども",
+"hanviet": "TỬ CUNG",
+"meaning": "Trẻ em, trẻ nhỏ"
+},
+{
+"no": 210,
+"lesson": 5,
+"word": "一緒に",
+"reading": "いっしょに",
+"hanviet": "NHẤT TỰ",
+"meaning": "Cùng nhau"
+},
+{
+"no": 211,
+"lesson": 5,
+"word": "登場",
+"reading": "とうじょう",
+"hanviet": "ĐĂNG TRÀNG",
+"meaning": "Đăng tải, ra mắt"
+},
+{
+"no": 212,
+"lesson": 5,
+"word": "登山",
+"reading": "とざん",
+"hanviet": "ĐĂNG SAN",
+"meaning": "Leo núi"
+},
+{
+"no": 213,
+"lesson": 5,
+"word": "登る",
+"reading": "のぼる",
+"hanviet": "ĐĂNG",
+"meaning": "Leo trèo"
+},
+{
+"no": 214,
+"lesson": 5,
+"word": "登録",
+"reading": "とうろく",
+"hanviet": "ĐĂNG LỤC",
+"meaning": "Đăng kí, ghi vào sổ sách"
+},
+{
+"no": 215,
+"lesson": 5,
+"word": "専門",
+"reading": "せんもん",
+"hanviet": "CHUYÊN MÔN",
+"meaning": "Chuyên môn"
+},
+{
+"no": 216,
+"lesson": 5,
+"word": "専攻",
+"reading": "せんこう",
+"hanviet": "CHUYÊN CÔNG",
+"meaning": "Chuyên ngành"
+},
+{
+"no": 217,
+"lesson": 5,
+"word": "卒業する",
+"reading": "そつぎょうする",
+"hanviet": "TỐT NGHIỆP",
+"meaning": "Tốt nghiệp"
+},
+{
+"no": 218,
+"lesson": 5,
+"word": "結果",
+"reading": "けっか",
+"hanviet": "KẾT QUẢ",
+"meaning": "Kết quả"
+},
+{
+"no": 219,
+"lesson": 5,
+"word": "結ぶ",
+"reading": "むすぶ",
+"hanviet": "KẾT",
+"meaning": "Kí kết, buộc nối"
+},
+{
+"no": 220,
+"lesson": 5,
+"word": "結婚",
+"reading": "けっこん",
+"hanviet": "KẾT HÔN",
+"meaning": "Kết hôn"
+},
+{
+"no": 221,
+"lesson": 5,
+"word": "夫人",
+"reading": "ふじん",
+"hanviet": "PHU NHÂN",
+"meaning": "Phu nhân"
+},
+{
+"no": 222,
+"lesson": 5,
+"word": "夫婦",
+"reading": "ふうふ",
+"hanviet": "PHU PHỤ",
+"meaning": "Vợ chồng"
+},
+{
+"no": 223,
+"lesson": 5,
+"word": "夫",
+"reading": "おっと",
+"hanviet": "PHU",
+"meaning": "Chồng"
+},
+{
+"no": 224,
+"lesson": 5,
+"word": "名刺",
+"reading": "めいし",
+"hanviet": "DANH THỨ",
+"meaning": "Danh thiếp"
+},
+{
+"no": 225,
+"lesson": 5,
+"word": "刺す",
+"reading": "さす",
+"hanviet": "THỨ",
+"meaning": "Đâm, chích, cắn"
+},
+{
+"no": 226,
+"lesson": 5,
+"word": "刺身",
+"reading": "さしみ",
+"hanviet": "THỨ THÂN",
+"meaning": "Sashimi"
+},
+{
+"no": 227,
+"lesson": 5,
+"word": "身長",
+"reading": "しんちょう",
+"hanviet": "THÂN TRƯỜNG",
+"meaning": "Chiều cao"
+},
+{
+"no": 228,
+"lesson": 5,
+"word": "全身",
+"reading": "ぜんしん",
+"hanviet": "TOÀN THÂN",
+"meaning": "Toàn thân"
+},
+{
+"no": 229,
+"lesson": 5,
+"word": "身分",
+"reading": "みぶん",
+"hanviet": "THÂN PHẬN",
+"meaning": "Địa vị"
+},
+{
+"no": 230,
+"lesson": 5,
+"word": "身",
+"reading": "み",
+"hanviet": "THÂN",
+"meaning": "Thân thể"
+},
+{
+"no": 231,
+"lesson": 5,
+"word": "独身の",
+"reading": "どくしん",
+"hanviet": "ĐỘC THÂN",
+"meaning": "Độc thân"
+},
+{
+"no": 232,
+"lesson": 5,
+"word": "独り言を言う",
+"reading": "ひとりごとをいう",
+"hanviet": "ĐỘC NGÔN",
+"meaning": "Nói nhảm một mình"
+},
+{
+"no": 233,
+"lesson": 5,
+"word": "独特",
+"reading": "どくとく",
+"hanviet": "ĐỘC ĐẶC",
+"meaning": "Độc đáo"
+},
+{
+"no": 234,
+"lesson": 5,
+"word": "柔道",
+"reading": "じゅうどう",
+"hanviet": "NHU ĐẠO",
+"meaning": "Võ Judo"
+},
+{
+"no": 235,
+"lesson": 5,
+"word": "柔らかい",
+"reading": "やわらかい",
+"hanviet": "NHU",
+"meaning": "Mềm"
+},
+{
+"no": 236,
+"lesson": 5,
+"word": "心配する",
+"reading": "しんぱいする",
+"hanviet": "TÂM PHỐI",
+"meaning": "Lo lắng"
+},
+{
+"no": 237,
+"lesson": 5,
+"word": "配達",
+"reading": "はいたつ",
+"hanviet": "PHỐI ĐẠT",
+"meaning": "Giao hàng"
+},
+{
+"no": 238,
+"lesson": 6,
+"word": "畳",
+"reading": "たたみ",
+"hanviet": "ĐIỆP",
+"meaning": "Chiếu"
+},
+{
+"no": 239,
+"lesson": 6,
+"word": "家具",
+"reading": "かぐ",
+"hanviet": "GIA CỤ",
+"meaning": "Đồ nội thất (bàn, ghế, tủ,...)"
+},
+{
+"no": 240,
+"lesson": 6,
+"word": "道具",
+"reading": "どうぐ",
+"hanviet": "ĐẠO CỤ",
+"meaning": "Dụng cụ, công cụ"
+},
+{
+"no": 241,
+"lesson": 6,
+"word": "雑誌",
+"reading": "ざっし",
+"hanviet": "TẠP CHÍ",
+"meaning": "Tạp chí"
+},
+{
+"no": 242,
+"lesson": 6,
+"word": "童話",
+"reading": "どうわ",
+"hanviet": "ĐỒNG THOẠI",
+"meaning": "Truyện thiếu nhi"
+},
+{
+"no": 243,
+"lesson": 6,
+"word": "児童",
+"reading": "じどう",
+"hanviet": "NHI ĐỒNG",
+"meaning": "Thiếu nhi"
+},
+{
+"no": 244,
+"lesson": 6,
+"word": "冊",
+"reading": "さつ",
+"hanviet": "SÁCH",
+"meaning": "Cuốn, quyển (đơn vị đếm sách)"
+},
+{
+"no": 245,
+"lesson": 6,
+"word": "壁",
+"reading": "かべ",
+"hanviet": "BÍCH",
+"meaning": "Bức tường"
+},
+{
+"no": 246,
+"lesson": 6,
+"word": "絵画",
+"reading": "かいが",
+"hanviet": "HỘI HỌA",
+"meaning": "Bức tranh"
+},
+{
+"no": 247,
+"lesson": 6,
+"word": "絵",
+"reading": "え",
+"hanviet": "HỘI",
+"meaning": "Tranh ảnh"
+},
+{
+"no": 248,
+"lesson": 6,
+"word": "隅",
+"reading": "すみ",
+"hanviet": "NGUNG",
+"meaning": "Góc lõm (角 - góc lồi)"
+},
+{
+"no": 249,
+"lesson": 6,
+"word": "箱",
+"reading": "はこ",
+"hanviet": "TƯƠNG",
+"meaning": "Cái hộp"
+},
+{
+"no": 250,
+"lesson": 6,
+"word": "ごみ箱",
+"reading": "ごみばこ",
+"hanviet": "TƯƠNG",
+"meaning": "Thùng đựng rác"
+},
+{
+"no": 251,
+"lesson": 6,
+"word": "起床",
+"reading": "きしょう",
+"hanviet": "KHỞI SÀNG",
+"meaning": "Rời giường, thức dậy"
+},
+{
+"no": 252,
+"lesson": 6,
+"word": "床の間",
+"reading": "とこのま",
+"hanviet": "SÀNG GIAN",
+"meaning": "Tủ âm tường"
+},
+{
+"no": 253,
+"lesson": 6,
+"word": "床",
+"reading": "ゆか",
+"hanviet": "SÀNG",
+"meaning": "Sàn nhà"
+},
+{
+"no": 254,
+"lesson": 6,
+"word": "床屋",
+"reading": "とこや",
+"hanviet": "SÀNG ỐC",
+"meaning": "Tiệm cắt tóc"
+},
+{
+"no": 255,
+"lesson": 6,
+"word": "戸棚",
+"reading": "とだな",
+"hanviet": "HỘ BẰNG",
+"meaning": "Tủ bát"
+},
+{
+"no": 256,
+"lesson": 6,
+"word": "雨戸",
+"reading": "あまど",
+"hanviet": "VŨ HỘ",
+"meaning": "Cửa chắn mưa"
+},
+{
+"no": 257,
+"lesson": 6,
+"word": "金庫",
+"reading": "きんこ",
+"hanviet": "KIM KHỐ",
+"meaning": "Két sắt"
+},
+{
+"no": 258,
+"lesson": 6,
+"word": "車庫",
+"reading": "しゃこ",
+"hanviet": "XA KHỐ",
+"meaning": "Nhà xe"
+},
+{
+"no": 259,
+"lesson": 6,
+"word": "冷蔵庫",
+"reading": "れいぞうこ",
+"hanviet": "LÃNH TÀNG KHỐ",
+"meaning": "Tủ lạnh"
+},
+{
+"no": 260,
+"lesson": 6,
+"word": "食器",
+"reading": "しょっき",
+"hanviet": "THỰC KHÍ",
+"meaning": "Bát chén, dụng cụ ăn"
+},
+{
+"no": 261,
+"lesson": 6,
+"word": "器具",
+"reading": "きぐ",
+"hanviet": "KHÍ CỤ",
+"meaning": "Thiết bị"
+},
+{
+"no": 262,
+"lesson": 6,
+"word": "牛乳",
+"reading": "ぎゅうにゅう",
+"hanviet": "NGƯU NHŨ",
+"meaning": "Sữa bò"
+},
+{
+"no": 263,
+"lesson": 6,
+"word": "卵",
+"reading": "たまご",
+"hanviet": "NOÃN",
+"meaning": "Quả trứng"
+},
+{
+"no": 264,
+"lesson": 6,
+"word": "果実",
+"reading": "かじつ",
+"hanviet": "QUẢ THỰC",
+"meaning": "Hoa quả"
+},
+{
+"no": 265,
+"lesson": 6,
+"word": "果物",
+"reading": "くだもの",
+"hanviet": "QUẢ VẬT",
+"meaning": "Hoa quả, trái cây"
+},
+{
+"no": 266,
+"lesson": 6,
+"word": "結果",
+"reading": "けっか",
+"hanviet": "KẾT QUẢ",
+"meaning": "Kết quả"
+},
+{
+"no": 267,
+"lesson": 6,
+"word": "家庭",
+"reading": "かてい",
+"hanviet": "GIA ĐÌNH",
+"meaning": "Gia đình"
+},
+{
+"no": 268,
+"lesson": 6,
+"word": "庭",
+"reading": "にわ",
+"hanviet": "ĐÌNH",
+"meaning": "Sân, sân vườn"
+},
+{
+"no": 269,
+"lesson": 7,
+"word": "落第",
+"reading": "らくだい",
+"hanviet": "LẠC ĐỆ",
+"meaning": "Trượt thi, đúp lại"
+},
+{
+"no": 270,
+"lesson": 7,
+"word": "落とす",
+"reading": "おとす",
+"hanviet": "LẠC",
+"meaning": "Làm rơi, đánh rơi"
+},
+{
+"no": 271,
+"lesson": 7,
+"word": "落ち着く",
+"reading": "おちつく",
+"hanviet": "LẠC TRỨ",
+"meaning": "Bình tĩnh"
+},
+{
+"no": 272,
+"lesson": 7,
+"word": "並木",
+"reading": "なみき",
+"hanviet": "TỊNH MỘC",
+"meaning": "Hàng cây"
+},
+{
+"no": 273,
+"lesson": 7,
+"word": "並べる",
+"reading": "ならべる",
+"hanviet": "TỊNH",
+"meaning": "Xếp hàng, ngăn nắp"
+},
+{
+"no": 274,
+"lesson": 7,
+"word": "決定する",
+"reading": "けっていする",
+"hanviet": "QUYẾT ĐỊNH",
+"meaning": "Quyết định"
+},
+{
+"no": 275,
+"lesson": 7,
+"word": "決める",
+"reading": "きめる",
+"hanviet": "QUYẾT",
+"meaning": "Quyết định"
+},
+{
+"no": 276,
+"lesson": 7,
+"word": "決心",
+"reading": "けっしん",
+"hanviet": "QUYẾT TÂM",
+"meaning": "Quyết tâm"
+},
+{
+"no": 277,
+"lesson": 7,
+"word": "骨折する",
+"reading": "こっせつ",
+"hanviet": "CỐT CHIẾT",
+"meaning": "Gãy xương"
+},
+{
+"no": 278,
+"lesson": 7,
+"word": "折る",
+"reading": "おる",
+"hanviet": "CHIẾT",
+"meaning": "Làm gãy, gập"
+},
+{
+"no": 279,
+"lesson": 7,
+"word": "接続",
+"reading": "せつぞく",
+"hanviet": "TIẾP TỤC",
+"meaning": "Kết nối"
+},
+{
+"no": 280,
+"lesson": 7,
+"word": "続く",
+"reading": "つづく",
+"hanviet": "TỤC",
+"meaning": "Tiếp diễn, tiếp tục"
+},
+{
+"no": 281,
+"lesson": 7,
+"word": "連続",
+"reading": "れんぞく",
+"hanviet": "LIÊN TỤC",
+"meaning": "Liên tục"
+},
+{
+"no": 282,
+"lesson": 7,
+"word": "手続き",
+"reading": "てつづき",
+"hanviet": "THỦ TỤC",
+"meaning": "Thủ tục"
+},
+{
+"no": 283,
+"lesson": 7,
+"word": "割合",
+"reading": "わりあい",
+"hanviet": "CÁT HỢP",
+"meaning": "Tỷ lệ"
+},
+{
+"no": 284,
+"lesson": 7,
+"word": "割る",
+"reading": "わる",
+"hanviet": "CÁT",
+"meaning": "Làm vỡ, chia"
+},
+{
+"no": 285,
+"lesson": 7,
+"word": "流行",
+"reading": "りゅうこう",
+"hanviet": "LƯU HÀNH",
+"meaning": "Lưu hành"
+},
+{
+"no": 286,
+"lesson": 7,
+"word": "流れる",
+"reading": "ながれる",
+"hanviet": "LƯU",
+"meaning": "Trôi, chảy"
+},
+{
+"no": 287,
+"lesson": 7,
+"word": "交流",
+"reading": "こうりゅう",
+"hanviet": "GIAO LƯU",
+"meaning": "Giao lưu"
+},
+{
+"no": 288,
+"lesson": 7,
+"word": "流す",
+"reading": "ながす",
+"hanviet": "LƯU",
+"meaning": "Làm chảy"
+},
+{
+"no": 289,
+"lesson": 7,
+"word": "渡る",
+"reading": "わたる",
+"hanviet": "ĐỘ",
+"meaning": "Băng qua"
+},
+{
+"no": 290,
+"lesson": 7,
+"word": "曲",
+"reading": "きょく",
+"hanviet": "KHÚC",
+"meaning": "Khúc nhạc"
+},
+{
+"no": 291,
+"lesson": 7,
+"word": "曲がる",
+"reading": "まがる",
+"hanviet": "KHÚC",
+"meaning": "Rẽ, cong"
+},
+{
+"no": 292,
+"lesson": 7,
+"word": "曲線",
+"reading": "きょくせん",
+"hanviet": "KHÚC TUYẾN",
+"meaning": "Đường cong"
+},
+{
+"no": 293,
+"lesson": 7,
+"word": "通過する",
+"reading": "つうかする",
+"hanviet": "THÔNG QUÁ",
+"meaning": "Thông qua"
+},
+{
+"no": 294,
+"lesson": 7,
+"word": "過ぎる",
+"reading": "すぎる",
+"hanviet": "QUÁ",
+"meaning": "Quá, vượt quá"
+},
+{
+"no": 295,
+"lesson": 7,
+"word": "過失",
+"reading": "かしつ",
+"hanviet": "QUÁ THẤT",
+"meaning": "Tắc trách, bất cẩn"
+},
+{
+"no": 296,
+"lesson": 7,
+"word": "助手",
+"reading": "じょしゅ",
+"hanviet": "TRỢ THỦ",
+"meaning": "Trợ lí, phụ tá, người hỗ trợ"
+},
+{
+"no": 297,
+"lesson": 7,
+"word": "助ける",
+"reading": "たすける",
+"hanviet": "TRỢ",
+"meaning": "Trợ giúp"
+},
+{
+"no": 298,
+"lesson": 7,
+"word": "面倒な",
+"reading": "めんどうな",
+"hanviet": "DIỆN ĐẢO",
+"meaning": "Phiền phức"
+},
+{
+"no": 299,
+"lesson": 7,
+"word": "倒れる",
+"reading": "たおれる",
+"hanviet": "ĐẢO",
+"meaning": "Bị đổ"
+},
+{
+"no": 300,
+"lesson": 7,
+"word": "倒す",
+"reading": "たおす",
+"hanviet": "ĐẢO",
+"meaning": "Làm đổ"
+},
+{
+"no": 301,
+"lesson": 7,
+"word": "増加する",
+"reading": "ぞうか",
+"hanviet": "TĂNG GIA",
+"meaning": "Gia tăng"
+},
+{
+"no": 302,
+"lesson": 7,
+"word": "増す",
+"reading": "ます",
+"hanviet": "TĂNG",
+"meaning": "Tăng lên, làm hơn"
+},
+{
+"no": 303,
+"lesson": 7,
+"word": "増える",
+"reading": "ふえる",
+"hanviet": "TĂNG",
+"meaning": "Tăng lên"
+},
+{
+"no": 304,
+"lesson": 7,
+"word": "増減する",
+"reading": "ぞうげん",
+"hanviet": "TĂNG GIẢM",
+"meaning": "Tăng giảm"
+},
+{
+"no": 305,
+"lesson": 7,
+"word": "減る",
+"reading": "へる",
+"hanviet": "GIẢM",
+"meaning": "Giảm xuống"
+},
+{
+"no": 306,
+"lesson": 7,
+"word": "減らす",
+"reading": "へらす",
+"hanviet": "GIẢM",
+"meaning": "Làm giảm"
+},
+{
+"no": 307,
+"lesson": 7,
+"word": "伸びる",
+"reading": "のびる",
+"hanviet": "THÂN",
+"meaning": "Kéo dài, lan, mở rộng"
+},
+{
+"no": 308,
+"lesson": 7,
+"word": "伸ばす",
+"reading": "のばす",
+"hanviet": "THÂN",
+"meaning": "Kéo dài (vd: kéo dài tay chân cơ thể, cái kẹo cao su)"
+},
+{
+"no": 309,
+"lesson": 7,
+"word": "破片",
+"reading": "はへん",
+"hanviet": "PHÁ PHIẾN",
+"meaning": "Mảnh vỡ, mảnh vụn"
+},
+{
+"no": 310,
+"lesson": 7,
+"word": "破れる",
+"reading": "やぶれる",
+"hanviet": "PHÁ",
+"meaning": "Bị rách (giấy)"
+},
+{
+"no": 311,
+"lesson": 7,
+"word": "破産",
+"reading": "はさん",
+"hanviet": "PHÁ SẢN",
+"meaning": "Phá sản"
+},
+{
+"no": 312,
+"lesson": 7,
+"word": "教育",
+"reading": "きょういく",
+"hanviet": "GIÁO DỤC",
+"meaning": "Giáo dục"
+},
+{
+"no": 313,
+"lesson": 7,
+"word": "育児",
+"reading": "いくじ",
+"hanviet": "DỤC NHI",
+"meaning": "Dạy trẻ"
+},
+{
+"no": 314,
+"lesson": 7,
+"word": "育つ",
+"reading": "そだつ",
+"hanviet": "DỤC",
+"meaning": "Lớn lên"
+},
+{
+"no": 315,
+"lesson": 7,
+"word": "育てる",
+"reading": "そだてる",
+"hanviet": "DỤC",
+"meaning": "Nuôi lớn"
+},
+{
+"no": 316,
+"lesson": 7,
+"word": "燃える",
+"reading": "もえる",
+"hanviet": "NHIÊN",
+"meaning": "Cháy"
+},
+{
+"no": 317,
+"lesson": 7,
+"word": "燃やす",
+"reading": "もやす",
+"hanviet": "NHIÊN",
+"meaning": "Đốt cháy"
+},
+{
+"no": 318,
+"lesson": 7,
+"word": "残念な",
+"reading": "ざんねんな",
+"hanviet": "TÀN NIỆM",
+"meaning": "Đáng tiếc"
+},
+{
+"no": 319,
+"lesson": 7,
+"word": "残る",
+"reading": "のこる",
+"hanviet": "TÀN",
+"meaning": "Còn lại"
+},
+{
+"no": 320,
+"lesson": 7,
+"word": "残す",
+"reading": "のこす",
+"hanviet": "TÀN",
+"meaning": "Để lại"
+},
+{
+"no": 321,
+"lesson": 7,
+"word": "片付ける",
+"reading": "かたづける",
+"hanviet": "PHIẾN PHÓ",
+"meaning": "Dọn dẹp"
+},
+{
+"no": 322,
+"lesson": 7,
+"word": "片道",
+"reading": "かたみち",
+"hanviet": "PHIẾN ĐẠO",
+"meaning": "Một chiều"
+},
+{
+"no": 323,
+"lesson": 7,
+"word": "片仮名",
+"reading": "かたかな",
+"hanviet": "PHIẾN GIẢ DANH",
+"meaning": "Chữ Katakana"
+},
+{
+"no": 324,
+"lesson": 8,
+"word": "越える",
+"reading": "こえる",
+"hanviet": "VIỆT",
+"meaning": "Vượt qua"
+},
+{
+"no": 325,
+"lesson": 8,
+"word": "越す",
+"reading": "こす",
+"hanviet": "VIỆT",
+"meaning": "Đến chơi, vượt qua"
+},
+{
+"no": 326,
+"lesson": 8,
+"word": "引っ越す",
+"reading": "ひっこす",
+"hanviet": "DẪN VIỆT",
+"meaning": "Chuyển nhà"
+},
+{
+"no": 327,
+"lesson": 8,
+"word": "空港",
+"reading": "くうこう",
+"hanviet": "KHÔNG CẢNG",
+"meaning": "Sân bay"
+},
+{
+"no": 328,
+"lesson": 8,
+"word": "港",
+"reading": "みなと",
+"hanviet": "CẢNG",
+"meaning": "Cảng"
+},
+{
+"no": 329,
+"lesson": 8,
+"word": "神話",
+"reading": "しんわ",
+"hanviet": "THẦN THOẠI",
+"meaning": "Thần thoại"
+},
+{
+"no": 330,
+"lesson": 8,
+"word": "神社",
+"reading": "じんじゃ",
+"hanviet": "THẦN XÃ",
+"meaning": "Đền thờ"
+},
+{
+"no": 331,
+"lesson": 8,
+"word": "神",
+"reading": "かみ",
+"hanviet": "THẦN",
+"meaning": "Thần"
+},
+{
+"no": 332,
+"lesson": 8,
+"word": "神経",
+"reading": "しんけい",
+"hanviet": "THẦN KINH",
+"meaning": "Dây thần kinh"
+},
+{
+"no": 333,
+"lesson": 8,
+"word": "美人",
+"reading": "びじん",
+"hanviet": "MĨ NHÂN",
+"meaning": "Giai nhân, người đẹp"
+},
+{
+"no": 334,
+"lesson": 8,
+"word": "美容院",
+"reading": "びよういん",
+"hanviet": "MĨ DUNG VIỆN",
+"meaning": "Thẩm mỹ viện"
+},
+{
+"no": 335,
+"lesson": 8,
+"word": "美しい",
+"reading": "うつくしい",
+"hanviet": "MĨ",
+"meaning": "Đẹp"
+},
+{
+"no": 336,
+"lesson": 8,
+"word": "偉大な",
+"reading": "いだいな",
+"hanviet": "VĨ ĐẠI",
+"meaning": "Vĩ đại"
+},
+{
+"no": 337,
+"lesson": 8,
+"word": "偉い",
+"reading": "えらい",
+"hanviet": "VĨ",
+"meaning": "Vĩ đại, tuyệt vời, giỏi"
+},
+{
+"no": 338,
+"lesson": 8,
+"word": "園芸",
+"reading": "えんげい",
+"hanviet": "VIÊN VÂN",
+"meaning": "Làm vườn"
+},
+{
+"no": 339,
+"lesson": 8,
+"word": "芸術",
+"reading": "げいじゅつ",
+"hanviet": "VÂN THUẬT",
+"meaning": "Nghệ thuật"
+},
+{
+"no": 340,
+"lesson": 8,
+"word": "芸能",
+"reading": "げいのう",
+"hanviet": "VÂN NĂNG",
+"meaning": "Nghệ năng, nghệ thuật"
+},
+{
+"no": 341,
+"lesson": 8,
+"word": "交通",
+"reading": "こうつう",
+"hanviet": "GIAO THÔNG",
+"meaning": "Giao thông"
+},
+{
+"no": 342,
+"lesson": 8,
+"word": "交じる",
+"reading": "まじる",
+"hanviet": "GIAO",
+"meaning": "Bị trộn, lẫn vào nhau"
+},
+{
+"no": 343,
+"lesson": 8,
+"word": "交ぜる",
+"reading": "まぜる",
+"hanviet": "GIAO",
+"meaning": "Tha động từ: trộn vào nhau, pha lẫn"
+},
+{
+"no": 344,
+"lesson": 8,
+"word": "交番",
+"reading": "こうばん",
+"hanviet": "GIAO PHIÊN",
+"meaning": "Đồn cảnh sát"
+},
+{
+"no": 345,
+"lesson": 8,
+"word": "差",
+"reading": "さ",
+"hanviet": "SOA",
+"meaning": "Khác biệt, khoảng cách"
+},
+{
+"no": 346,
+"lesson": 8,
+"word": "交差点",
+"reading": "こうさてん",
+"hanviet": "GIAO SOA ĐIỂM",
+"meaning": "Ngã tư"
+},
+{
+"no": 347,
+"lesson": 8,
+"word": "市役所",
+"reading": "しやくしょ",
+"hanviet": "THỊ DỊCH SỞ",
+"meaning": "Tòa thị chính"
+},
+{
+"no": 348,
+"lesson": 8,
+"word": "役に立つ",
+"reading": "やくにたつ",
+"hanviet": "DỊCH LẬP",
+"meaning": "Hữu ích, có ích"
+},
+{
+"no": 349,
+"lesson": 8,
+"word": "主役",
+"reading": "しゅやく",
+"hanviet": "CHỦ DỊCH",
+"meaning": "Nhân vật chính"
+},
+{
+"no": 350,
+"lesson": 8,
+"word": "公共",
+"reading": "こうきょう",
+"hanviet": "CÔNG CỘNG",
+"meaning": "Công cộng"
+},
+{
+"no": 351,
+"lesson": 8,
+"word": "公平な",
+"reading": "こうへいな",
+"hanviet": "CÔNG BÌNH",
+"meaning": "Công bằng"
+},
+{
+"no": 352,
+"lesson": 8,
+"word": "公園",
+"reading": "こうえん",
+"hanviet": "CÔNG VIÊN",
+"meaning": "Công viên"
+},
+{
+"no": 353,
+"lesson": 8,
+"word": "昔",
+"reading": "むかし",
+"hanviet": "TÍCH",
+"meaning": "Ngày xưa, thuở xưa"
+},
+{
+"no": 354,
+"lesson": 8,
+"word": "城",
+"reading": "しろ",
+"hanviet": "THÀNH",
+"meaning": "Thành, lâu đài"
+},
+{
+"no": 355,
+"lesson": 8,
+"word": "警備",
+"reading": "けいび",
+"hanviet": "CẢNH BỊ",
+"meaning": "Phòng bị, cảnh vệ"
+},
+{
+"no": 356,
+"lesson": 8,
+"word": "警告",
+"reading": "けいこく",
+"hanviet": "CẢNH CÁO",
+"meaning": "Cảnh cáo"
+},
+{
+"no": 357,
+"lesson": 8,
+"word": "警察",
+"reading": "けいさつ",
+"hanviet": "CẢNH SÁT",
+"meaning": "Cảnh sát"
+},
+{
+"no": 358,
+"lesson": 8,
+"word": "観察する",
+"reading": "かんさつする",
+"hanviet": "QUAN SÁT",
+"meaning": "Quan sát"
+},
+{
+"no": 359,
+"lesson": 8,
+"word": "消防署",
+"reading": "しょうぼうしょ",
+"hanviet": "TIÊU PHÒNG THỰ",
+"meaning": "Trạm phòng cháy"
+},
+{
+"no": 360,
+"lesson": 8,
+"word": "署名",
+"reading": "しょめい",
+"hanviet": "THỰ DANH",
+"meaning": "Chữ kí"
+},
+{
+"no": 361,
+"lesson": 8,
+"word": "予防する",
+"reading": "よぼう",
+"hanviet": "DỰ PHÒNG",
+"meaning": "Đề phòng"
+},
+{
+"no": 362,
+"lesson": 8,
+"word": "防ぐ",
+"reading": "ふせぐ",
+"hanviet": "PHÒNG",
+"meaning": "Ngăn ngừa"
+},
+{
+"no": 363,
+"lesson": 8,
+"word": "防止する",
+"reading": "ぼうしする",
+"hanviet": "PHÒNG CHỈ",
+"meaning": "Phòng ngừa, ngăn cản"
+},
+{
+"no": 364,
+"lesson": 8,
+"word": "橋",
+"reading": "はし",
+"hanviet": "KIỀU",
+"meaning": "Cây cầu"
+},
+{
+"no": 365,
+"lesson": 8,
+"word": "鉄橋",
+"reading": "てっきょう",
+"hanviet": "THIẾT KIỀU",
+"meaning": "Cầu sắt"
+},
+{
+"no": 366,
+"lesson": 8,
+"word": "内容",
+"reading": "ないよう",
+"hanviet": "NỘI DUNG",
+"meaning": "Nội dung"
+},
+{
+"no": 367,
+"lesson": 8,
+"word": "容器",
+"reading": "ようき",
+"hanviet": "DUNG KHÍ",
+"meaning": "Đồ đựng"
+},
+{
+"no": 368,
+"lesson": 8,
+"word": "方角",
+"reading": "ほうがく",
+"hanviet": "PHƯƠNG GIÁC",
+"meaning": "Phương hướng"
+},
+{
+"no": 369,
+"lesson": 8,
+"word": "三角形",
+"reading": "さんかっけい",
+"hanviet": "TAM GIÁC HÌNH",
+"meaning": "Tam giác"
+},
+{
+"no": 370,
+"lesson": 8,
+"word": "四角形",
+"reading": "しかくけい",
+"hanviet": "TỨ GIÁC HÌNH",
+"meaning": "Tứ giác"
+},
+{
+"no": 371,
+"lesson": 8,
+"word": "角度",
+"reading": "かくど",
+"hanviet": "GIÁC ĐỘ",
+"meaning": "Góc độ"
+},
+{
+"no": 372,
+"lesson": 9,
+"word": "切符",
+"reading": "きっぷ",
+"hanviet": "THIẾT PHÙ",
+"meaning": "Vé"
+},
+{
+"no": 373,
+"lesson": 9,
+"word": "符号",
+"reading": "ふごう",
+"hanviet": "PHÙ HÀO",
+"meaning": "Phù hiệu"
+},
+{
+"no": 374,
+"lesson": 9,
+"word": "券",
+"reading": "けん",
+"hanviet": "KHOÁN",
+"meaning": "Vé"
+},
+{
+"no": 375,
+"lesson": 9,
+"word": "定期券",
+"reading": "ていきけん",
+"hanviet": "ĐỊNH KÌ KHOÁN",
+"meaning": "Vé định kì"
+},
+{
+"no": 376,
+"lesson": 9,
+"word": "枚",
+"reading": "まい",
+"hanviet": "MAI",
+"meaning": "Tấm, tờ"
+},
+{
+"no": 377,
+"lesson": 9,
+"word": "枚数",
+"reading": "まいすう",
+"hanviet": "MAI SỐ",
+"meaning": "Số tờ"
+},
+{
+"no": 378,
+"lesson": 9,
+"word": "千円札",
+"reading": "せんえんさつ",
+"hanviet": "THIÊN VIÊN TRÁT",
+"meaning": "Tờ 1000 yên"
+},
+{
+"no": 379,
+"lesson": 9,
+"word": "改札口",
+"reading": "かいさつぐち",
+"hanviet": "CẢI TRÁT KHẨU",
+"meaning": "Cổng soát vé"
+},
+{
+"no": 380,
+"lesson": 9,
+"word": "改める",
+"reading": "あらためる",
+"hanviet": "CẢI",
+"meaning": "Sửa đổi, cải cách"
+},
+{
+"no": 381,
+"lesson": 9,
+"word": "計算",
+"reading": "けいさん",
+"hanviet": "KẾ TOÁN",
+"meaning": "Tính toán"
+},
+{
+"no": 382,
+"lesson": 9,
+"word": "予算",
+"reading": "よさん",
+"hanviet": "DỰ TOÁN",
+"meaning": "Dự toán"
+},
+{
+"no": 383,
+"lesson": 9,
+"word": "精算",
+"reading": "せいさん",
+"hanviet": "TINH TOÁN",
+"meaning": "Tính toán"
+},
+{
+"no": 384,
+"lesson": 9,
+"word": "精神",
+"reading": "せいしん",
+"hanviet": "TINH THẦN",
+"meaning": "Tinh thần"
+},
+{
+"no": 385,
+"lesson": 9,
+"word": "表面",
+"reading": "ひょうめん",
+"hanviet": "BIỂU DIỆN",
+"meaning": "Bề mặt"
+},
+{
+"no": 386,
+"lesson": 9,
+"word": "方面",
+"reading": "ほうめん",
+"hanviet": "PHƯƠNG DIỆN",
+"meaning": "Phương hướng, phía"
+},
+{
+"no": 387,
+"lesson": 9,
+"word": "停止する",
+"reading": "ていしする",
+"hanviet": "ĐÌNH CHỈ",
+"meaning": "Tạm dừng, ngưng"
+},
+{
+"no": 388,
+"lesson": 9,
+"word": "停電",
+"reading": "ていでん",
+"hanviet": "ĐÌNH ĐIỆN",
+"meaning": "Cắt điện"
+},
+{
+"no": 389,
+"lesson": 9,
+"word": "停車する",
+"reading": "ていしゃする",
+"hanviet": "ĐÌNH XA",
+"meaning": "Dừng xe"
+},
+{
+"no": 390,
+"lesson": 9,
+"word": "停留所",
+"reading": "ていりゅうじょ",
+"hanviet": "ĐÌNH LƯU SỞ",
+"meaning": "Bãi xe buýt"
+},
+{
+"no": 391,
+"lesson": 9,
+"word": "時刻",
+"reading": "じこく",
+"hanviet": "THÌ KHẮC",
+"meaning": "Thời khắc"
+},
+{
+"no": 392,
+"lesson": 9,
+"word": "深刻な",
+"reading": "しんこく",
+"hanviet": "THÂM KHẮC",
+"meaning": "Nghiêm trọng"
+},
+{
+"no": 393,
+"lesson": 9,
+"word": "時刻表",
+"reading": "じこくひょう",
+"hanviet": "THÌ KHẮC BIỂU",
+"meaning": "Bảng giờ tàu chạy"
+},
+{
+"no": 394,
+"lesson": 9,
+"word": "刻む",
+"reading": "きざむ",
+"hanviet": "KHẮC",
+"meaning": "Thái, khắc in"
+},
+{
+"no": 395,
+"lesson": 9,
+"word": "普通",
+"reading": "ふつう",
+"hanviet": "PHỔ THÔNG",
+"meaning": "Thông thường"
+},
+{
+"no": 396,
+"lesson": 9,
+"word": "普段",
+"reading": "ふだん",
+"hanviet": "PHỔ ĐOẠN",
+"meaning": "Thường thường, thường ngày"
+},
+{
+"no": 397,
+"lesson": 9,
+"word": "快適な",
+"reading": "かいてき",
+"hanviet": "KHOÁI THÍCH",
+"meaning": "Sảng khoái"
+},
+{
+"no": 398,
+"lesson": 9,
+"word": "快速電車",
+"reading": "かいそくでんしゃ",
+"hanviet": "KHOÁI TỐC ĐIỆN XA",
+"meaning": "Tàu cao tốc"
+},
+{
+"no": 399,
+"lesson": 9,
+"word": "交換する",
+"reading": "こうかんする",
+"hanviet": "GIAO HOÁN",
+"meaning": "Trao đổi"
+},
+{
+"no": 400,
+"lesson": 9,
+"word": "換気する",
+"reading": "かんきする",
+"hanviet": "HOÁN KHÍ",
+"meaning": "Thoáng khí, thông gió"
+},
+{
+"no": 401,
+"lesson": 9,
+"word": "乗り換える",
+"reading": "のりかえる",
+"hanviet": "THỪA HOÁN",
+"meaning": "Đổi tàu, đổi xe"
+},
+{
+"no": 402,
+"lesson": 9,
+"word": "禁止する",
+"reading": "きんしする",
+"hanviet": "CẤM CHỈ",
+"meaning": "Cấm chỉ"
+},
+{
+"no": 403,
+"lesson": 9,
+"word": "煙突",
+"reading": "えんとつ",
+"hanviet": "YÊN ĐỘT",
+"meaning": "Ống khói"
+},
+{
+"no": 404,
+"lesson": 9,
+"word": "禁煙",
+"reading": "きんえん",
+"hanviet": "CẤM YÊN",
+"meaning": "Cấm hút thuốc"
+},
+{
+"no": 405,
+"lesson": 9,
+"word": "煙い",
+"reading": "けむい",
+"hanviet": "YÊN",
+"meaning": "Khói mù mịt"
+},
+{
+"no": 406,
+"lesson": 9,
+"word": "煙",
+"reading": "けむり",
+"hanviet": "YÊN",
+"meaning": "Khói"
+},
+{
+"no": 407,
+"lesson": 9,
+"word": "険しい",
+"reading": "けわしい",
+"hanviet": "HIỂM",
+"meaning": "Hiểm trở"
+},
+{
+"no": 408,
+"lesson": 9,
+"word": "冒険",
+"reading": "ぼうけん",
+"hanviet": "MẠO HIỂM",
+"meaning": "Mạo hiểm"
+},
+{
+"no": 409,
+"lesson": 9,
+"word": "危うい",
+"reading": "あやうい",
+"hanviet": "NGUY",
+"meaning": "Suýt chết"
+},
+{
+"no": 410,
+"lesson": 9,
+"word": "危ない",
+"reading": "あぶない",
+"hanviet": "NGUY",
+"meaning": "Nguy hiểm"
+},
+{
+"no": 411,
+"lesson": 9,
+"word": "危険な",
+"reading": "きけんな",
+"hanviet": "NGUY HIỂM",
+"meaning": "Nguy hiểm"
+},
+{
+"no": 412,
+"lesson": 9,
+"word": "道路",
+"reading": "どうろ",
+"hanviet": "ĐẠO LỘ",
+"meaning": "Con đường"
+},
+{
+"no": 413,
+"lesson": 9,
+"word": "線路",
+"reading": "せんろ",
+"hanviet": "TUYẾN LỘ",
+"meaning": "Tuyến đường ray"
+},
+{
+"no": 414,
+"lesson": 9,
+"word": "通路",
+"reading": "つうろ",
+"hanviet": "THÔNG LỘ",
+"meaning": "Lối đi"
+},
+{
+"no": 415,
+"lesson": 9,
+"word": "両側",
+"reading": "りょうがわ",
+"hanviet": "LƯỠNG TRẮC",
+"meaning": "Hai bên"
+},
+{
+"no": 416,
+"lesson": 9,
+"word": "窓",
+"reading": "まど",
+"hanviet": "SONG",
+"meaning": "Cửa sổ"
+},
+{
+"no": 417,
+"lesson": 9,
+"word": "窓口",
+"reading": "まどぐち",
+"hanviet": "SONG KHẨU",
+"meaning": "Cửa bán vé, quầy giao dịch"
+},
+{
+"no": 418,
+"lesson": 10,
+"word": "受験する",
+"reading": "じゅけん",
+"hanviet": "THỤ NGHIỆM",
+"meaning": "Dự thi"
+},
+{
+"no": 419,
+"lesson": 10,
+"word": "受ける",
+"reading": "うける",
+"hanviet": "THỤ",
+"meaning": "Tham dự"
+},
+{
+"no": 420,
+"lesson": 10,
+"word": "付近",
+"reading": "ふきん",
+"hanviet": "PHÓ CẬN",
+"meaning": "Lân cận"
+},
+{
+"no": 421,
+"lesson": 10,
+"word": "付属する",
+"reading": "ふぞく",
+"hanviet": "PHÓ CHÚC",
+"meaning": "Phụ kiện"
+},
+{
+"no": 422,
+"lesson": 10,
+"word": "受付",
+"reading": "うけつけ",
+"hanviet": "THỤ PHÓ",
+"meaning": "Quầy lễ tân"
+},
+{
+"no": 423,
+"lesson": 10,
+"word": "日常",
+"reading": "にちじょう",
+"hanviet": "NHẬT THƯỜNG",
+"meaning": "Ngày thường"
+},
+{
+"no": 424,
+"lesson": 10,
+"word": "正常",
+"reading": "せいじょう",
+"hanviet": "CHÁNH THƯỜNG",
+"meaning": "Bình thường"
+},
+{
+"no": 425,
+"lesson": 10,
+"word": "常に",
+"reading": "つねに",
+"hanviet": "THƯỜNG",
+"meaning": "Thường thường"
+},
+{
+"no": 426,
+"lesson": 10,
+"word": "常識",
+"reading": "じょうしき",
+"hanviet": "THƯỜNG THỨC",
+"meaning": "Kiến thức thông thường"
+},
+{
+"no": 427,
+"lesson": 10,
+"word": "非",
+"reading": "ひ",
+"hanviet": "PHI",
+"meaning": "Sai lầm, khuyết điểm"
+},
+{
+"no": 428,
+"lesson": 10,
+"word": "非常に",
+"reading": "ひじょうに",
+"hanviet": "PHI THƯỜNG",
+"meaning": "Vô cùng, cực kì"
+},
+{
+"no": 429,
+"lesson": 10,
+"word": "非常口",
+"reading": "ひじょうぐち",
+"hanviet": "PHI THƯỜNG KHẨU",
+"meaning": "Cửa thoát hiểm"
+},
+{
+"no": 430,
+"lesson": 10,
+"word": "階",
+"reading": "かい",
+"hanviet": "GIAI",
+"meaning": "Tầng"
+},
+{
+"no": 431,
+"lesson": 10,
+"word": "階段",
+"reading": "かいだん",
+"hanviet": "GIAI ĐOẠN",
+"meaning": "Cầu thang"
+},
+{
+"no": 432,
+"lesson": 10,
+"word": "手段",
+"reading": "しゅだん",
+"hanviet": "THỦ ĐOẠN",
+"meaning": "Cách thức, phương pháp"
+},
+{
+"no": 433,
+"lesson": 10,
+"word": "営業",
+"reading": "えいぎょう",
+"hanviet": "DOANH NGHIỆP",
+"meaning": "Kinh doanh"
+},
+{
+"no": 434,
+"lesson": 10,
+"word": "営業中",
+"reading": "えいぎょうちゅう",
+"hanviet": "DOANH NGHIỆP TRUNG",
+"meaning": "Đang mở cửa, đang kinh doanh"
+},
+{
+"no": 435,
+"lesson": 10,
+"word": "水準",
+"reading": "すいじゅん",
+"hanviet": "THỦY CHUẨN",
+"meaning": "Tiêu chuẩn"
+},
+{
+"no": 436,
+"lesson": 10,
+"word": "基準",
+"reading": "きじゅん",
+"hanviet": "CƠ CHUẨN",
+"meaning": "Tiêu chuẩn, quy chuẩn"
+},
+{
+"no": 437,
+"lesson": 10,
+"word": "準備",
+"reading": "じゅんび",
+"hanviet": "CHUẨN BỊ",
+"meaning": "Chuẩn bị, sắp xếp"
+},
+{
+"no": 438,
+"lesson": 10,
+"word": "備える",
+"reading": "そなえる",
+"hanviet": "BỊ",
+"meaning": "Trang bị, chuẩn bị, phòng bị"
+},
+{
+"no": 439,
+"lesson": 10,
+"word": "清潔な",
+"reading": "せいけつな",
+"hanviet": "THANH KHIẾT",
+"meaning": "Sạch sẽ, tinh khiết"
+},
+{
+"no": 440,
+"lesson": 10,
+"word": "清い",
+"reading": "きよい",
+"hanviet": "THANH",
+"meaning": "Trong trẻo, tinh khiết"
+},
+{
+"no": 441,
+"lesson": 10,
+"word": "清書",
+"reading": "せいしょ",
+"hanviet": "THANH THƯ",
+"meaning": "Bản nháp sạch"
+},
+{
+"no": 442,
+"lesson": 10,
+"word": "清掃する",
+"reading": "せいそうする",
+"hanviet": "THANH TẢO",
+"meaning": "Dọn dẹp"
+},
+{
+"no": 443,
+"lesson": 10,
+"word": "掃く",
+"reading": "はく",
+"hanviet": "TẢO",
+"meaning": "Quét"
+},
+{
+"no": 444,
+"lesson": 10,
+"word": "不思議な",
+"reading": "ふしぎな",
+"hanviet": "BẤT TƯ NGHỊ",
+"meaning": "Kì ảo, bí ẩn"
+},
+{
+"no": 445,
+"lesson": 10,
+"word": "会議",
+"reading": "かいぎ",
+"hanviet": "HỘI NGHỊ",
+"meaning": "Hội nghị"
+},
+{
+"no": 446,
+"lesson": 10,
+"word": "製作する",
+"reading": "せいさくする",
+"hanviet": "CHẾ TÁC",
+"meaning": "Chế tạo bằng máy"
+},
+{
+"no": 447,
+"lesson": 10,
+"word": "製品",
+"reading": "せいひん",
+"hanviet": "CHẾ PHẨM",
+"meaning": "Sản phẩm"
+},
+{
+"no": 448,
+"lesson": 10,
+"word": "～製",
+"reading": "～せい",
+"hanviet": "CHẾ",
+"meaning": "Sản phẩm của"
+},
+{
+"no": 449,
+"lesson": 10,
+"word": "綿",
+"reading": "わた/めん",
+"hanviet": "MIÊN",
+"meaning": "Bông thô"
+},
+{
+"no": 450,
+"lesson": 10,
+"word": "木綿",
+"reading": "もめん",
+"hanviet": "MỘC MIÊN",
+"meaning": "Bông cô-tông"
+},
+{
+"no": 451,
+"lesson": 10,
+"word": "募集する",
+"reading": "ぼしゅう",
+"hanviet": "MỘ TẬP",
+"meaning": "Tuyển dụng"
+},
+{
+"no": 452,
+"lesson": 10,
+"word": "給料",
+"reading": "きゅうりょう",
+"hanviet": "CẤP LIỆU",
+"meaning": "Lương, tiền lương"
+},
+{
+"no": 453,
+"lesson": 10,
+"word": "供給する",
+"reading": "きょうきゅうする",
+"hanviet": "CUNG CẤP",
+"meaning": "Cung cấp"
+},
+{
+"no": 454,
+"lesson": 10,
+"word": "教師",
+"reading": "きょうし",
+"hanviet": "GIÁO SƯ",
+"meaning": "Giáo viên"
+},
+{
+"no": 455,
+"lesson": 10,
+"word": "医師",
+"reading": "いし",
+"hanviet": "Y SƯ",
+"meaning": "Bác sĩ"
+},
+{
+"no": 456,
+"lesson": 10,
+"word": "要求する",
+"reading": "ようきゅう",
+"hanviet": "YẾU CẦU",
+"meaning": "Yêu cầu"
+},
+{
+"no": 457,
+"lesson": 10,
+"word": "請求する",
+"reading": "せいきゅうする",
+"hanviet": "THỈNH CẦU",
+"meaning": "Thỉnh cầu, yêu cầu"
+},
+{
+"no": 458,
+"lesson": 10,
+"word": "求める",
+"reading": "もとめる",
+"hanviet": "CẦU",
+"meaning": "Nhờ vả, tìm kiếm"
+},
+{
+"no": 459,
+"lesson": 10,
+"word": "修理する",
+"reading": "しゅうりする",
+"hanviet": "TU LÍ",
+"meaning": "Sửa chữa"
+},
+{
+"no": 460,
+"lesson": 10,
+"word": "修正する",
+"reading": "しゅうせい",
+"hanviet": "TU CHÁNH",
+"meaning": "Khắc phục"
+},
+{
+"no": 461,
+"lesson": 10,
+"word": "承認する",
+"reading": "しょうにんする",
+"hanviet": "THỪA NHẬN",
+"meaning": "Phê duyệt"
+},
+{
+"no": 462,
+"lesson": 10,
+"word": "承る",
+"reading": "うけたまわる",
+"hanviet": "THỪA",
+"meaning": "Tiếp nhận, lắng nghe"
+},
+{
+"no": 463,
+"lesson": 11,
+"word": "材料",
+"reading": "ざいりょう",
+"hanviet": "TÀI LIỆU",
+"meaning": "Tài liệu, nguyên liệu"
+},
+{
+"no": 464,
+"lesson": 11,
+"word": "玉",
+"reading": "たま",
+"hanviet": "NGỌC",
+"meaning": "Bi, viên ngọc"
+},
+{
+"no": 465,
+"lesson": 11,
+"word": "玉ねぎ",
+"reading": "たまねぎ",
+"hanviet": "NGỌC",
+"meaning": "Củ hành"
+},
+{
+"no": 466,
+"lesson": 11,
+"word": "個人",
+"reading": "こじん",
+"hanviet": "CÁ NHÂN",
+"meaning": "Cá nhân, cá thể"
+},
+{
+"no": 467,
+"lesson": 11,
+"word": "～個",
+"reading": "～こ",
+"hanviet": "CÁ",
+"meaning": "Đơn vị đếm vật nhỏ"
+},
+{
+"no": 468,
+"lesson": 11,
+"word": "塩",
+"reading": "しお",
+"hanviet": "DIÊM",
+"meaning": "Muối"
+},
+{
+"no": 469,
+"lesson": 11,
+"word": "粉",
+"reading": "こな",
+"hanviet": "PHẤN",
+"meaning": "Bột"
+},
+{
+"no": 470,
+"lesson": 11,
+"word": "小麦粉",
+"reading": "こむぎこ",
+"hanviet": "TIỂU MẠCH PHẤN",
+"meaning": "Bột mì"
+},
+{
+"no": 471,
+"lesson": 11,
+"word": "～杯",
+"reading": "いっぱい",
+"hanviet": "BÔI",
+"meaning": "Đầy, cạn chén"
+},
+{
+"no": 472,
+"lesson": 11,
+"word": "固体",
+"reading": "こたい",
+"hanviet": "CỐ THỂ",
+"meaning": "Thể rắn"
+},
+{
+"no": 473,
+"lesson": 11,
+"word": "固い",
+"reading": "かたい",
+"hanviet": "CỐ",
+"meaning": "Cứng"
+},
+{
+"no": 474,
+"lesson": 11,
+"word": "厚生労働省",
+"reading": "こうせいろうどうしょう",
+"hanviet": "HẬU SINH LAO ĐỘNG TỈNH",
+"meaning": "Bộ Y tế, Lao động và Phúc lợi"
+},
+{
+"no": 475,
+"lesson": 11,
+"word": "厚かましい",
+"reading": "あつかましい",
+"hanviet": "HẬU",
+"meaning": "Mặt dày"
+},
+{
+"no": 476,
+"lesson": 11,
+"word": "厚い",
+"reading": "あつい",
+"hanviet": "HẬU",
+"meaning": "Dày"
+},
+{
+"no": 477,
+"lesson": 11,
+"word": "薄い",
+"reading": "うすい",
+"hanviet": "BẠC",
+"meaning": "Nhạt, mỏng"
+},
+{
+"no": 478,
+"lesson": 11,
+"word": "量",
+"reading": "りょう",
+"hanviet": "LƯỢNG",
+"meaning": "Lượng"
+},
+{
+"no": 479,
+"lesson": 11,
+"word": "量る",
+"reading": "はかる",
+"hanviet": "LƯỢNG",
+"meaning": "Cân, đo"
+},
+{
+"no": 480,
+"lesson": 11,
+"word": "分量",
+"reading": "ぶんりょう",
+"hanviet": "PHÂN LƯỢNG",
+"meaning": "Phân lượng"
+},
+{
+"no": 481,
+"lesson": 11,
+"word": "湯",
+"reading": "ゆ",
+"hanviet": "THANG",
+"meaning": "Nước sôi"
+},
+{
+"no": 482,
+"lesson": 11,
+"word": "沸く",
+"reading": "わく",
+"hanviet": "PHÍ",
+"meaning": "Sôi lên"
+},
+{
+"no": 483,
+"lesson": 11,
+"word": "沸かす",
+"reading": "わかす",
+"hanviet": "PHÍ",
+"meaning": "Đun sôi"
+},
+{
+"no": 484,
+"lesson": 11,
+"word": "軟らかい",
+"reading": "やわらかい",
+"hanviet": "NHUYỄN",
+"meaning": "Mềm, nhão"
+},
+{
+"no": 485,
+"lesson": 11,
+"word": "混雑",
+"reading": "こんざつ",
+"hanviet": "HỖN TẠP",
+"meaning": "Đông đúc, hỗn loạn"
+},
+{
+"no": 486,
+"lesson": 11,
+"word": "混ぜる",
+"reading": "まぜる",
+"hanviet": "HỖN",
+"meaning": "Trộn, khuấy"
+},
+{
+"no": 487,
+"lesson": 11,
+"word": "～等",
+"reading": "～とう",
+"hanviet": "ĐẲNG",
+"meaning": "Vân vân..."
+},
+{
+"no": 488,
+"lesson": 11,
+"word": "高等の",
+"reading": "こうとう",
+"hanviet": "CAO ĐẲNG",
+"meaning": "Cao đẳng, đẳng cấp cao"
+},
+{
+"no": 489,
+"lesson": 11,
+"word": "等分",
+"reading": "とうぶん",
+"hanviet": "ĐẲNG PHÂN",
+"meaning": "Chia đều"
+},
+{
+"no": 490,
+"lesson": 11,
+"word": "平等な",
+"reading": "びょうどう",
+"hanviet": "BÌNH ĐẲNG",
+"meaning": "Bình đẳng"
+},
+{
+"no": 491,
+"lesson": 11,
+"word": "等しい",
+"reading": "ひとしい",
+"hanviet": "ĐẲNG",
+"meaning": "Tương tự, giống nhau"
+},
+{
+"no": 492,
+"lesson": 11,
+"word": "丸",
+"reading": "まる",
+"hanviet": "HOÀN",
+"meaning": "Hình tròn"
+},
+{
+"no": 493,
+"lesson": 11,
+"word": "丸い",
+"reading": "まるい",
+"hanviet": "HOÀN",
+"meaning": "Tròn"
+},
+{
+"no": 494,
+"lesson": 11,
+"word": "包装",
+"reading": "ほうそう",
+"hanviet": "BAO TRANG",
+"meaning": "Đóng gói, bao bì"
+},
+{
+"no": 495,
+"lesson": 11,
+"word": "包帯",
+"reading": "ほうたい",
+"hanviet": "BAO ĐỚI",
+"meaning": "Băng y tế, băng bó"
+},
+{
+"no": 496,
+"lesson": 11,
+"word": "包む",
+"reading": "つつむ",
+"hanviet": "BAO",
+"meaning": "Gói, bọc"
+},
+{
+"no": 497,
+"lesson": 11,
+"word": "小包",
+"reading": "こづつみ",
+"hanviet": "TIỂU BAO",
+"meaning": "Bưu kiện, bưu phẩm"
+},
+{
+"no": 498,
+"lesson": 11,
+"word": "～巻",
+"reading": "～かん",
+"hanviet": "QUYỂN",
+"meaning": "Cuốn, quyển"
+},
+{
+"no": 499,
+"lesson": 11,
+"word": "巻く",
+"reading": "まく",
+"hanviet": "QUYỂN",
+"meaning": "Cuốn"
+},
+{
+"no": 500,
+"lesson": 11,
+"word": "小麦",
+"reading": "こむぎ",
+"hanviet": "TIỂU MẠCH",
+"meaning": "Lúa mì"
+},
+{
+"no": 501,
+"lesson": 11,
+"word": "蕎麦",
+"reading": "そば",
+"hanviet": "KIỀU MẠCH",
+"meaning": "Mỳ soba"
+},
+{
+"no": 502,
+"lesson": 11,
+"word": "焼ける",
+"reading": "やける",
+"hanviet": "THIÊU",
+"meaning": "Được nướng, bị cháy"
+},
+{
+"no": 503,
+"lesson": 11,
+"word": "焼く",
+"reading": "やく",
+"hanviet": "THIÊU",
+"meaning": "Nướng"
+},
+{
+"no": 504,
+"lesson": 12,
+"word": "編集",
+"reading": "へんしゅう",
+"hanviet": "BIÊN TẬP",
+"meaning": "Chỉnh sửa, biên tập"
+},
+{
+"no": 505,
+"lesson": 12,
+"word": "編む",
+"reading": "あむ",
+"hanviet": "BIÊN",
+"meaning": "Đan, móc"
+},
+{
+"no": 506,
+"lesson": 12,
+"word": "指示",
+"reading": "しじ",
+"hanviet": "CHỈ KÌ",
+"meaning": "Hướng dẫn, chỉ thị"
+},
+{
+"no": 507,
+"lesson": 12,
+"word": "示す",
+"reading": "しめす",
+"hanviet": "KÌ",
+"meaning": "Chỉ ra cho thấy"
+},
+{
+"no": 508,
+"lesson": 12,
+"word": "成長",
+"reading": "せいちょう",
+"hanviet": "THÀNH TRƯỞNG",
+"meaning": "Tăng trưởng, trưởng thành"
+},
+{
+"no": 509,
+"lesson": 12,
+"word": "作成",
+"reading": "さくせい",
+"hanviet": "TÁC THÀNH",
+"meaning": "Tạo ra, tạo thành"
+},
+{
+"no": 510,
+"lesson": 12,
+"word": "成田国際空港",
+"reading": "なりたこくさいくうこう",
+"hanviet": "THÀNH ĐIỀN QUỐC TẾ KHÔNG CẢNG",
+"meaning": "Sân bay quốc tế Narita"
+},
+{
+"no": 511,
+"lesson": 12,
+"word": "成人",
+"reading": "せいじん",
+"hanviet": "THÀNH NHÂN",
+"meaning": "Người trưởng thành"
+},
+{
+"no": 512,
+"lesson": 12,
+"word": "存じる",
+"reading": "ぞんじる",
+"hanviet": "TỒN",
+"meaning": "Biết, biết đến"
+},
+{
+"no": 513,
+"lesson": 12,
+"word": "存在",
+"reading": "そんざい",
+"hanviet": "TỒN TẠI",
+"meaning": "Tồn tại"
+},
+{
+"no": 514,
+"lesson": 12,
+"word": "保存",
+"reading": "ほぞん",
+"hanviet": "BẢO TỒN",
+"meaning": "Bảo quản, bảo tồn"
+},
+{
+"no": 515,
+"lesson": 12,
+"word": "保証",
+"reading": "ほしょう",
+"hanviet": "BẢO CHỨNG",
+"meaning": "Bảo hành"
+},
+{
+"no": 516,
+"lesson": 12,
+"word": "設計",
+"reading": "せっけい",
+"hanviet": "THIẾT KẾ",
+"meaning": "Thiết kế"
+},
+{
+"no": 517,
+"lesson": 12,
+"word": "設定する",
+"reading": "せっていする",
+"hanviet": "THIẾT ĐỊNH",
+"meaning": "Cài đặt, thiết lập"
+},
+{
+"no": 518,
+"lesson": 12,
+"word": "建設",
+"reading": "けんせつ",
+"hanviet": "KIẾN THIẾT",
+"meaning": "Xây dựng"
+},
+{
+"no": 519,
+"lesson": 12,
+"word": "印",
+"reading": "しるし",
+"hanviet": "ẤN",
+"meaning": "Dấu, dấu hiệu"
+},
+{
+"no": 520,
+"lesson": 12,
+"word": "目印",
+"reading": "めじるし",
+"hanviet": "MỤC ẤN",
+"meaning": "Mã hiệu, dấu hiệu"
+},
+{
+"no": 521,
+"lesson": 12,
+"word": "刷る",
+"reading": "する",
+"hanviet": "XOÁT",
+"meaning": "In"
+},
+{
+"no": 522,
+"lesson": 12,
+"word": "印刷",
+"reading": "いんさつ",
+"hanviet": "ẤN XOÁT",
+"meaning": "In ấn"
+},
+{
+"no": 523,
+"lesson": 12,
+"word": "通信",
+"reading": "つうしん",
+"hanviet": "THÔNG TÍN",
+"meaning": "Truyền tin"
+},
+{
+"no": 524,
+"lesson": 12,
+"word": "自信",
+"reading": "じしん",
+"hanviet": "TỰ TÍN",
+"meaning": "Tự tin"
+},
+{
+"no": 525,
+"lesson": 12,
+"word": "信じる",
+"reading": "しんじる",
+"hanviet": "TÍN",
+"meaning": "Tin tưởng"
+},
+{
+"no": 526,
+"lesson": 12,
+"word": "送信",
+"reading": "そうしん",
+"hanviet": "TỐNG TÍN",
+"meaning": "Gửi tin, chuyển đi, phát thanh"
+},
+{
+"no": 527,
+"lesson": 12,
+"word": "信号",
+"reading": "しんごう",
+"hanviet": "TÍN HÀO",
+"meaning": "Đèn hiệu giao thông"
+},
+{
+"no": 528,
+"lesson": 12,
+"word": "完了する",
+"reading": "かんりょうする",
+"hanviet": "HOÀN LIỄU",
+"meaning": "Hoàn thành"
+},
+{
+"no": 529,
+"lesson": 12,
+"word": "終了する",
+"reading": "しゅうりょうする",
+"hanviet": "CHUNG LIỄU",
+"meaning": "Kết thúc"
+},
+{
+"no": 530,
+"lesson": 12,
+"word": "列",
+"reading": "れつ",
+"hanviet": "LIỆT",
+"meaning": "Hàng lối"
+},
+{
+"no": 531,
+"lesson": 12,
+"word": "列島",
+"reading": "れっとう",
+"hanviet": "LIỆT ĐẢO",
+"meaning": "Quần đảo"
+},
+{
+"no": 532,
+"lesson": 12,
+"word": "列車",
+"reading": "れっしゃ",
+"hanviet": "LIỆT XA",
+"meaning": "Đoàn tàu"
+},
+{
+"no": 533,
+"lesson": 12,
+"word": "行列",
+"reading": "ぎょうれつ",
+"hanviet": "HÀNH LIỆT",
+"meaning": "Xếp hàng, thành hàng"
+},
+{
+"no": 534,
+"lesson": 12,
+"word": "戻す",
+"reading": "もどす",
+"hanviet": "LỆ",
+"meaning": "Hoàn lại, trả lại"
+},
+{
+"no": 535,
+"lesson": 12,
+"word": "戻る",
+"reading": "もどる",
+"hanviet": "LỆ",
+"meaning": "Quay lại, trở lại"
+},
+{
+"no": 536,
+"lesson": 12,
+"word": "更に",
+"reading": "さらに",
+"hanviet": "CANH",
+"meaning": "Ngoài ra, vả lại, hơn nữa"
+},
+{
+"no": 537,
+"lesson": 12,
+"word": "変更する",
+"reading": "へんこうする",
+"hanviet": "BIẾN CANH",
+"meaning": "Biến đổi"
+},
+{
+"no": 538,
+"lesson": 12,
+"word": "夜が更ける",
+"reading": "よるがふける",
+"hanviet": "DẠ CANH",
+"meaning": "Đêm xuống"
+},
+{
+"no": 539,
+"lesson": 12,
+"word": "更新",
+"reading": "こうしん",
+"hanviet": "CANH TÂN",
+"meaning": "Làm mới, gia hạn"
+},
+{
+"no": 540,
+"lesson": 12,
+"word": "移る",
+"reading": "うつる",
+"hanviet": "DI",
+"meaning": "Di chuyển, lây nhiễm"
+},
+{
+"no": 541,
+"lesson": 12,
+"word": "移す",
+"reading": "うつす",
+"hanviet": "DI",
+"meaning": "Dọn đi, chuyển đi"
+},
+{
+"no": 542,
+"lesson": 12,
+"word": "移動",
+"reading": "いどう",
+"hanviet": "DI ĐỘNG",
+"meaning": "Di chuyển"
+},
+{
+"no": 543,
+"lesson": 12,
+"word": "削除",
+"reading": "さくじょ",
+"hanviet": "TƯỚC TRỪ",
+"meaning": "Xóa bỏ, loại trừ"
+},
+{
+"no": 544,
+"lesson": 12,
+"word": "掃除する",
+"reading": "そうじ",
+"hanviet": "TẢO TRỪ",
+"meaning": "Dọn dẹp"
+},
+{
+"no": 545,
+"lesson": 12,
+"word": "除く",
+"reading": "のぞく",
+"hanviet": "TRỪ",
+"meaning": "Loại bỏ, loại trừ"
+},
+{
+"no": 546,
+"lesson": 12,
+"word": "能力",
+"reading": "のうりょく",
+"hanviet": "NĂNG LỰC",
+"meaning": "Năng lực"
+},
+{
+"no": 547,
+"lesson": 12,
+"word": "性能",
+"reading": "せいのう",
+"hanviet": "TÍNH NĂNG",
+"meaning": "Hiệu năng, tính năng"
+},
+{
+"no": 548,
+"lesson": 12,
+"word": "機能",
+"reading": "きのう",
+"hanviet": "KI NĂNG",
+"meaning": "Chức năng, tính năng, vai trò"
+},
+{
+"no": 549,
+"lesson": 12,
+"word": "面接",
+"reading": "めんせつ",
+"hanviet": "DIỆN TIẾP",
+"meaning": "Phỏng vấn"
+},
+{
+"no": 550,
+"lesson": 12,
+"word": "直接",
+"reading": "ちょくせつ",
+"hanviet": "TRỰC TIẾP",
+"meaning": "Trực tiếp"
+},
+{
+"no": 551,
+"lesson": 12,
+"word": "接続する",
+"reading": "せつぞくする",
+"hanviet": "TIẾP TỤC",
+"meaning": "Tiếp tục, kết nối"
+},
+{
+"no": 552,
+"lesson": 12,
+"word": "気候",
+"reading": "きこう",
+"hanviet": "KHÍ HẬU",
+"meaning": "Khí hậu"
+},
+{
+"no": 553,
+"lesson": 12,
+"word": "天候",
+"reading": "てんこう",
+"hanviet": "THIÊN HẬU",
+"meaning": "Khí hậu"
+},
+{
+"no": 554,
+"lesson": 12,
+"word": "候補",
+"reading": "こうほ",
+"hanviet": "HẬU BỔ",
+"meaning": "Ứng cử"
+},
+{
+"no": 555,
+"lesson": 12,
+"word": "補う",
+"reading": "おぎなう",
+"hanviet": "BỔ",
+"meaning": "Bổ sung"
+},
+{
+"no": 556,
+"lesson": 12,
+"word": "周囲",
+"reading": "しゅうい",
+"hanviet": "CHU VI",
+"meaning": "Chu vi, xung quanh"
+},
+{
+"no": 557,
+"lesson": 12,
+"word": "範囲",
+"reading": "はんい",
+"hanviet": "PHẠM VI",
+"meaning": "Phạm vi"
+},
+{
+"no": 558,
+"lesson": 12,
+"word": "囲む",
+"reading": "かこむ",
+"hanviet": "VI",
+"meaning": "Bao quanh, bao bọc"
+},
+{
+"no": 559,
+"lesson": 13,
+"word": "祖先",
+"reading": "そせん",
+"hanviet": "TỔ TIÊN",
+"meaning": "Tổ tiên"
+},
+{
+"no": 560,
+"lesson": 13,
+"word": "祖父",
+"reading": "そふ",
+"hanviet": "TỔ PHỤ",
+"meaning": "Ông"
+},
+{
+"no": 561,
+"lesson": 13,
+"word": "祖母",
+"reading": "そぼ",
+"hanviet": "TỔ MẪU",
+"meaning": "Bà"
+},
+{
+"no": 562,
+"lesson": 13,
+"word": "先祖",
+"reading": "せんぞ",
+"hanviet": "TIÊN TỔ",
+"meaning": "Tổ tiên"
+},
+{
+"no": 563,
+"lesson": 13,
+"word": "怒る",
+"reading": "おこる",
+"hanviet": "NỘ",
+"meaning": "Nổi giận"
+},
+{
+"no": 564,
+"lesson": 13,
+"word": "泣く",
+"reading": "なく",
+"hanviet": "KHẤP",
+"meaning": "Khóc"
+},
+{
+"no": 565,
+"lesson": 13,
+"word": "彼",
+"reading": "かれ",
+"hanviet": "BỈ",
+"meaning": "Anh ta"
+},
+{
+"no": 566,
+"lesson": 13,
+"word": "彼女",
+"reading": "かのじょ",
+"hanviet": "BỈ NỮ",
+"meaning": "Cô ta"
+},
+{
+"no": 567,
+"lesson": 13,
+"word": "恥ずかしい",
+"reading": "はずかしい",
+"hanviet": "SỈ",
+"meaning": "Xấu hổ"
+},
+{
+"no": 568,
+"lesson": 13,
+"word": "休息",
+"reading": "きゅうそく",
+"hanviet": "HƯU TỨC",
+"meaning": "Nghỉ giải lao"
+},
+{
+"no": 569,
+"lesson": 13,
+"word": "ため息",
+"reading": "ためいき",
+"hanviet": "TỨC",
+"meaning": "Thở dài"
+},
+{
+"no": 570,
+"lesson": 13,
+"word": "息",
+"reading": "いき",
+"hanviet": "TỨC",
+"meaning": "Hơi thở"
+},
+{
+"no": 571,
+"lesson": 13,
+"word": "息子",
+"reading": "むすこ",
+"hanviet": "TỨC TỬ",
+"meaning": "Con trai"
+},
+{
+"no": 572,
+"lesson": 13,
+"word": "抱く",
+"reading": "いだく",
+"hanviet": "BÃO",
+"meaning": "Bế, ôm ấp ủ, ôm ấp, chứa đựng"
+},
+{
+"no": 573,
+"lesson": 13,
+"word": "抱える",
+"reading": "かかえる",
+"hanviet": "BÃO",
+"meaning": "Ôm, cầm trong tay"
+},
+{
+"no": 574,
+"lesson": 13,
+"word": "娘",
+"reading": "むすめ",
+"hanviet": "NƯƠNG",
+"meaning": "Con gái"
+},
+{
+"no": 575,
+"lesson": 13,
+"word": "子孫",
+"reading": "しそん",
+"hanviet": "TỬ TÔN",
+"meaning": "Con cháu"
+},
+{
+"no": 576,
+"lesson": 13,
+"word": "孫",
+"reading": "まご",
+"hanviet": "TÔN",
+"meaning": "Cháu"
+},
+{
+"no": 577,
+"lesson": 13,
+"word": "君",
+"reading": "きみ",
+"hanviet": "QUÂN",
+"meaning": "Bạn, cậu"
+},
+{
+"no": 578,
+"lesson": 13,
+"word": "似る",
+"reading": "にる",
+"hanviet": "TỰ",
+"meaning": "Giống"
+},
+{
+"no": 579,
+"lesson": 13,
+"word": "真似",
+"reading": "まね",
+"hanviet": "CHÂN TỰ",
+"meaning": "Bắt chước"
+},
+{
+"no": 580,
+"lesson": 13,
+"word": "珍しい",
+"reading": "めずらしい",
+"hanviet": "TRÂN",
+"meaning": "Hiếm có"
+},
+{
+"no": 581,
+"lesson": 13,
+"word": "～寺",
+"reading": "てら",
+"hanviet": "TỰ",
+"meaning": "Chùa"
+},
+{
+"no": 582,
+"lesson": 13,
+"word": "寺院",
+"reading": "じいん",
+"hanviet": "TỰ VIỆN",
+"meaning": "Chùa chiền"
+},
+{
+"no": 583,
+"lesson": 13,
+"word": "仏",
+"reading": "ほとけ",
+"hanviet": "PHẬT",
+"meaning": "Phật"
+},
+{
+"no": 584,
+"lesson": 13,
+"word": "祈る",
+"reading": "いのる",
+"hanviet": "KÌ",
+"meaning": "Cầu nguyện"
+},
+{
+"no": 585,
+"lesson": 13,
+"word": "建築",
+"reading": "けんちく",
+"hanviet": "KIẾN TRÚC",
+"meaning": "Kiến trúc"
+},
+{
+"no": 586,
+"lesson": 13,
+"word": "生徒",
+"reading": "せいと",
+"hanviet": "SANH ĐỒ",
+"meaning": "Học sinh (trung học cơ sở, trung học phổ thông, ...)"
+},
+{
+"no": 587,
+"lesson": 13,
+"word": "将来",
+"reading": "しょうらい",
+"hanviet": "TƯƠNG LAI",
+"meaning": "Tương lai"
+},
+{
+"no": 588,
+"lesson": 13,
+"word": "将棋",
+"reading": "しょうぎ",
+"hanviet": "TƯƠNG KÌ",
+"meaning": "Cờ tướng"
+},
+{
+"no": 589,
+"lesson": 13,
+"word": "経験",
+"reading": "けいけん",
+"hanviet": "KINH NGHIỆM",
+"meaning": "Kinh nghiệm"
+},
+{
+"no": 590,
+"lesson": 13,
+"word": "経営",
+"reading": "けいえい",
+"hanviet": "KINH DOANH",
+"meaning": "Kinh doanh"
+},
+{
+"no": 591,
+"lesson": 13,
+"word": "生活",
+"reading": "せいかつ",
+"hanviet": "SANH HOẠT",
+"meaning": "Đời sống"
+},
+{
+"no": 592,
+"lesson": 13,
+"word": "活動",
+"reading": "かつどう",
+"hanviet": "HOẠT ĐỘNG",
+"meaning": "Hoạt động"
+},
+{
+"no": 593,
+"lesson": 14,
+"word": "雪",
+"reading": "ゆき",
+"hanviet": "TUYẾT",
+"meaning": "Tuyết"
+},
+{
+"no": 594,
+"lesson": 14,
+"word": "寄付する",
+"reading": "きふする",
+"hanviet": "KÍ PHÓ",
+"meaning": "Quyên góp"
+},
+{
+"no": 595,
+"lesson": 14,
+"word": "寄せる",
+"reading": "よせる",
+"hanviet": "KÍ",
+"meaning": "Dựa vào, dời sang một bên"
+},
+{
+"no": 596,
+"lesson": 14,
+"word": "寄る",
+"reading": "よる",
+"hanviet": "KÍ",
+"meaning": "Ghé vào, tập hợp, thăm, tăng lên, dựa vào, đến gần"
+},
+{
+"no": 597,
+"lesson": 14,
+"word": "月末",
+"reading": "げつまつ",
+"hanviet": "NGUYỆT MẠT",
+"meaning": "Cuối tháng"
+},
+{
+"no": 598,
+"lesson": 14,
+"word": "末っ子",
+"reading": "すえっこ",
+"hanviet": "MẠT TỬ",
+"meaning": "Con út"
+},
+{
+"no": 599,
+"lesson": 14,
+"word": "末",
+"reading": "すえ",
+"hanviet": "MẠT",
+"meaning": "Cuối"
+},
+{
+"no": 600,
+"lesson": 14,
+"word": "猫",
+"reading": "ねこ",
+"hanviet": "MIÊU",
+"meaning": "Con mèo"
+},
+{
+"no": 601,
+"lesson": 14,
+"word": "迷惑",
+"reading": "めいわく",
+"hanviet": "MÊ HOẶC",
+"meaning": "Phiền hà"
+},
+{
+"no": 602,
+"lesson": 14,
+"word": "迷う",
+"reading": "まよう",
+"hanviet": "MÊ",
+"meaning": "Lạc đường, lúng túng, phân vân"
+},
+{
+"no": 603,
+"lesson": 14,
+"word": "迷子",
+"reading": "まいご",
+"hanviet": "MÊ TỬ",
+"meaning": "Trẻ lạc"
+},
+{
+"no": 604,
+"lesson": 14,
+"word": "昨年",
+"reading": "さくねん",
+"hanviet": "TẠC NIÊN",
+"meaning": "Năm ngoái, năm qua"
+},
+{
+"no": 605,
+"lesson": 14,
+"word": "昨日",
+"reading": "さくじつ",
+"hanviet": "TẠC NHẬT",
+"meaning": "Hôm qua"
+},
+{
+"no": 606,
+"lesson": 14,
+"word": "坊ちゃん",
+"reading": "ぼっちゃん",
+"hanviet": "PHƯỜNG",
+"meaning": "Bé, bé con, cậu ấm"
+},
+{
+"no": 607,
+"lesson": 14,
+"word": "寝坊する",
+"reading": "ねぼうする",
+"hanviet": "TẨM PHƯỜNG",
+"meaning": "Ngủ nướng"
+},
+{
+"no": 608,
+"lesson": 14,
+"word": "伝記",
+"reading": "でんき",
+"hanviet": "TRUYỀN KÍ",
+"meaning": "Tiểu sử, lí lịch"
+},
+{
+"no": 609,
+"lesson": 14,
+"word": "伝言",
+"reading": "でんごん",
+"hanviet": "TRUYỀN NGÔN",
+"meaning": "Lời nhắn, tin nhắn"
+},
+{
+"no": 610,
+"lesson": 14,
+"word": "手伝う",
+"reading": "てつだう",
+"hanviet": "THỦ TRUYỀN",
+"meaning": "Giúp đỡ"
+},
+{
+"no": 611,
+"lesson": 14,
+"word": "頭痛",
+"reading": "ずつう",
+"hanviet": "ĐẦU THỐNG",
+"meaning": "Đau đầu"
+},
+{
+"no": 612,
+"lesson": 14,
+"word": "痛い",
+"reading": "いたい",
+"hanviet": "THỐNG",
+"meaning": "Đau"
+},
+{
+"no": 613,
+"lesson": 14,
+"word": "苦痛",
+"reading": "くつう",
+"hanviet": "KHỔ THỐNG",
+"meaning": "Đau đớn"
+},
+{
+"no": 614,
+"lesson": 14,
+"word": "冷凍する",
+"reading": "れいとうする",
+"hanviet": "LÃNH ĐỐNG",
+"meaning": "Đông lạnh, ướp lạnh"
+},
+{
+"no": 615,
+"lesson": 14,
+"word": "凍える",
+"reading": "こごえる",
+"hanviet": "ĐỐNG",
+"meaning": "Đóng băng"
+},
+{
+"no": 616,
+"lesson": 14,
+"word": "労働",
+"reading": "ろうどう",
+"hanviet": "LAO ĐỘNG",
+"meaning": "Lao động"
+},
+{
+"no": 617,
+"lesson": 14,
+"word": "苦労",
+"reading": "くろう",
+"hanviet": "KHỔ LAO",
+"meaning": "Khó khăn, gian khổ"
+},
+{
+"no": 618,
+"lesson": 14,
+"word": "暮れる",
+"reading": "くれる",
+"hanviet": "MỘ",
+"meaning": "Lặn (mặt trời), hết (ngày tháng)"
+},
+{
+"no": 619,
+"lesson": 14,
+"word": "暮らし",
+"reading": "くらし",
+"hanviet": "MỘ",
+"meaning": "Sinh sống"
+},
+{
+"no": 620,
+"lesson": 14,
+"word": "通勤する",
+"reading": "つうきんする",
+"hanviet": "THÔNG CẦN",
+"meaning": "Đi làm"
+},
+{
+"no": 621,
+"lesson": 14,
+"word": "勤める",
+"reading": "つとめる",
+"hanviet": "CẦN",
+"meaning": "Làm việc (địa điểm cụ thể)"
+},
+{
+"no": 622,
+"lesson": 14,
+"word": "習慣",
+"reading": "しゅうかん",
+"hanviet": "TẬP QUÁN",
+"meaning": "Thói quen, tập quán"
+},
+{
+"no": 623,
+"lesson": 14,
+"word": "慣れる",
+"reading": "なれる",
+"hanviet": "QUÁN",
+"meaning": "Quen với, trở nên quen"
+},
+{
+"no": 624,
+"lesson": 14,
+"word": "干す",
+"reading": "ほす",
+"hanviet": "KIỀN",
+"meaning": "Phơi khô, sấy"
+},
+{
+"no": 625,
+"lesson": 14,
+"word": "水泳",
+"reading": "すいえい",
+"hanviet": "THỦY VỊNH",
+"meaning": "Bơi lội, môn bơi lội"
+},
+{
+"no": 626,
+"lesson": 14,
+"word": "泳ぐ",
+"reading": "およぐ",
+"hanviet": "VỊNH",
+"meaning": "Bơi, lội"
+},
+{
+"no": 627,
+"lesson": 14,
+"word": "誤解する",
+"reading": "ごかいする",
+"hanviet": "NGỘ GIẢI",
+"meaning": "Hiểu lầm, hiểu sai"
+},
+{
+"no": 628,
+"lesson": 14,
+"word": "誤り",
+"reading": "あやまり",
+"hanviet": "NGỘ",
+"meaning": "Lỗi, nhầm"
+},
+{
+"no": 629,
+"lesson": 14,
+"word": "家賃",
+"reading": "やちん",
+"hanviet": "GIA NHẪM",
+"meaning": "Tiền thuê nhà"
+},
+{
+"no": 630,
+"lesson": 14,
+"word": "貯金する",
+"reading": "ちょきん",
+"hanviet": "TRỮ KIM",
+"meaning": "Tiền tiết kiệm gửi ngân hàng"
+},
+{
+"no": 631,
+"lesson": 14,
+"word": "貯蔵する",
+"reading": "ちょぞうする",
+"hanviet": "TRỮ TÀNG",
+"meaning": "Góp, trữ"
+},
+{
+"no": 632,
+"lesson": 14,
+"word": "皿",
+"reading": "さら",
+"hanviet": "MÃNH",
+"meaning": "Đĩa"
+},
+{
+"no": 633,
+"lesson": 15,
+"word": "快晴",
+"reading": "かいせい",
+"hanviet": "KHOÁI TÌNH",
+"meaning": "Thời tiết đẹp"
+},
+{
+"no": 634,
+"lesson": 15,
+"word": "晴れる",
+"reading": "はれる",
+"hanviet": "TÌNH",
+"meaning": "Nắng"
+},
+{
+"no": 635,
+"lesson": 15,
+"word": "永久",
+"reading": "えいきゅう",
+"hanviet": "VĨNH CỬU",
+"meaning": "Vĩnh cửu, mãi mãi"
+},
+{
+"no": 636,
+"lesson": 15,
+"word": "久しぶりに",
+"reading": "ひさしぶりに",
+"hanviet": "CỬU",
+"meaning": "Sau một thời gian lâu"
+},
+{
+"no": 637,
+"lesson": 15,
+"word": "遊園地",
+"reading": "ゆうえんち",
+"hanviet": "DU VIÊN ĐỊA",
+"meaning": "Khu vui chơi giải trí"
+},
+{
+"no": 638,
+"lesson": 15,
+"word": "遊ぶ",
+"reading": "あそぶ",
+"hanviet": "DU",
+"meaning": "Vui chơi"
+},
+{
+"no": 639,
+"lesson": 15,
+"word": "連続",
+"reading": "れんぞく",
+"hanviet": "LIÊN TỤC",
+"meaning": "Liên tục, liên tiếp"
+},
+{
+"no": 640,
+"lesson": 15,
+"word": "連れて行く",
+"reading": "つれていく",
+"hanviet": "LIÊN",
+"meaning": "Dẫn đi, đưa theo"
+},
+{
+"no": 641,
+"lesson": 15,
+"word": "約束する",
+"reading": "やくそくする",
+"hanviet": "ƯỚC THÚC",
+"meaning": "Hẹn hò"
+},
+{
+"no": 642,
+"lesson": 15,
+"word": "束",
+"reading": "たば",
+"hanviet": "THÚC",
+"meaning": "Bó, cuộn"
+},
+{
+"no": 643,
+"lesson": 15,
+"word": "喜ぶ",
+"reading": "よろこぶ",
+"hanviet": "HỈ",
+"meaning": "Vui mừng"
+},
+{
+"no": 644,
+"lesson": 15,
+"word": "徹底的",
+"reading": "てっていてき",
+"hanviet": "TRIỆT ĐỂ ĐÍCH",
+"meaning": "Tính triệt để"
+},
+{
+"no": 645,
+"lesson": 15,
+"word": "底",
+"reading": "そこ",
+"hanviet": "ĐỂ",
+"meaning": "Đáy"
+},
+{
+"no": 646,
+"lesson": 15,
+"word": "記念",
+"reading": "きねん",
+"hanviet": "KÍ NIỆM",
+"meaning": "Kỉ niệm"
+},
+{
+"no": 647,
+"lesson": 15,
+"word": "事故",
+"reading": "じこ",
+"hanviet": "SỰ CỐ",
+"meaning": "Sự cố, tai nạn"
+},
+{
+"no": 648,
+"lesson": 15,
+"word": "故障",
+"reading": "こしょう",
+"hanviet": "CỐ CHƯỚNG",
+"meaning": "Hỏng, trục trặc"
+},
+{
+"no": 649,
+"lesson": 15,
+"word": "疲れる",
+"reading": "つかれる",
+"hanviet": "BÌ",
+"meaning": "Mệt"
+},
+{
+"no": 650,
+"lesson": 15,
+"word": "曇る",
+"reading": "くもる",
+"hanviet": "ĐÀM",
+"meaning": "Râm (trời râm), u ám (thời tiết, diện mạo)"
+},
+{
+"no": 651,
+"lesson": 15,
+"word": "出張する",
+"reading": "しゅっちょう",
+"hanviet": "XUẤT TRƯƠNG",
+"meaning": "Đi công tác"
+},
+{
+"no": 652,
+"lesson": 15,
+"word": "緊張する",
+"reading": "きんちょう",
+"hanviet": "KHẨN TRƯƠNG",
+"meaning": "Căng thẳng"
+},
+{
+"no": 653,
+"lesson": 15,
+"word": "お宅",
+"reading": "おたく",
+"hanviet": "TRẠCH",
+"meaning": "Nhà người khác"
+},
+{
+"no": 654,
+"lesson": 15,
+"word": "住宅",
+"reading": "じゅうたく",
+"hanviet": "TRỤ TRẠCH",
+"meaning": "Nhà ở"
+},
+{
+"no": 655,
+"lesson": 15,
+"word": "帰宅する",
+"reading": "きたくする",
+"hanviet": "QUY TRẠCH",
+"meaning": "Về nhà, trở về nhà"
+},
+{
+"no": 656,
+"lesson": 15,
+"word": "幼児",
+"reading": "ようじ",
+"hanviet": "ẤU NHI",
+"meaning": "Trẻ dưới 5 tuổi"
+},
+{
+"no": 657,
+"lesson": 15,
+"word": "幼稚園",
+"reading": "ようちえん",
+"hanviet": "ẤU TRĨ VIÊN",
+"meaning": "Trường mẫu giáo"
+},
+{
+"no": 658,
+"lesson": 15,
+"word": "幼い",
+"reading": "おさない",
+"hanviet": "ẤU",
+"meaning": "Trẻ con, ngây thơ"
+},
+{
+"no": 659,
+"lesson": 15,
+"word": "歓迎する",
+"reading": "かんげいする",
+"hanviet": "HOAN NGHÊNH",
+"meaning": "Chào mừng, hoan nghênh"
+},
+{
+"no": 660,
+"lesson": 15,
+"word": "迎える",
+"reading": "むかえる",
+"hanviet": "NGHÊNH",
+"meaning": "Đón"
+},
+{
+"no": 661,
+"lesson": 15,
+"word": "祝日",
+"reading": "しゅくじつ",
+"hanviet": "CHÚC NHẬT",
+"meaning": "Ngày lễ"
+},
+{
+"no": 662,
+"lesson": 15,
+"word": "祝う",
+"reading": "いわう",
+"hanviet": "CHÚC",
+"meaning": "Chúc mừng"
+},
+{
+"no": 663,
+"lesson": 15,
+"word": "お菓子",
+"reading": "おかし",
+"hanviet": "QUẢ TỬ",
+"meaning": "Bánh kẹo"
+},
+{
+"no": 664,
+"lesson": 15,
+"word": "得意な",
+"reading": "とくい",
+"hanviet": "ĐẮC Ý",
+"meaning": "Giỏi, mạnh, sở trường"
+},
+{
+"no": 665,
+"lesson": 15,
+"word": "損得",
+"reading": "そんとく",
+"hanviet": "TỔN ĐẮC",
+"meaning": "Được và mất"
+},
+{
+"no": 666,
+"lesson": 15,
+"word": "得る",
+"reading": "える",
+"hanviet": "ĐẮC",
+"meaning": "Đạt được"
+},
+{
+"no": 667,
+"lesson": 15,
+"word": "呼吸する",
+"reading": "こきゅう",
+"hanviet": "HÔ HẤP",
+"meaning": "Hô hấp"
+},
+{
+"no": 668,
+"lesson": 15,
+"word": "呼ぶ",
+"reading": "よぶ",
+"hanviet": "HÔ",
+"meaning": "Gọi (taxi, bác sĩ...)"
+},
+{
+"no": 669,
+"lesson": 15,
+"word": "雲",
+"reading": "くも",
+"hanviet": "VÂN",
+"meaning": "Mây"
+},
+{
+"no": 670,
+"lesson": 16,
+"word": "状態",
+"reading": "じょうたい",
+"hanviet": "TRẠNG THÁI",
+"meaning": "Tình trạng, trạng thái"
+},
+{
+"no": 671,
+"lesson": 16,
+"word": "年賀状",
+"reading": "ねんがじょう",
+"hanviet": "NIÊN HẠ TRẠNG",
+"meaning": "Thiệp chúc mừng năm mới"
+},
+{
+"no": 672,
+"lesson": 16,
+"word": "合格する",
+"reading": "ごうかくする",
+"hanviet": "HỢP CÁCH",
+"meaning": "Đỗ đạt"
+},
+{
+"no": 673,
+"lesson": 16,
+"word": "性格",
+"reading": "せいかく",
+"hanviet": "TÍNH CÁCH",
+"meaning": "Tính cách"
+},
+{
+"no": 674,
+"lesson": 16,
+"word": "願う",
+"reading": "ねがう",
+"hanviet": "NGUYỆN",
+"meaning": "Làm ơn, cầu mong"
+},
+{
+"no": 675,
+"lesson": 16,
+"word": "様子",
+"reading": "ようす",
+"hanviet": "DẠNG TỬ",
+"meaning": "Tình trạng, vẻ bên ngoài"
+},
+{
+"no": 676,
+"lesson": 16,
+"word": "～様",
+"reading": "～さま",
+"hanviet": "DẠNG",
+"meaning": "Ngài"
+},
+{
+"no": 677,
+"lesson": 16,
+"word": "模様",
+"reading": "もよう",
+"hanviet": "MÔ DẠNG",
+"meaning": "Hoa văn, tình trạng"
+},
+{
+"no": 678,
+"lesson": 16,
+"word": "皆",
+"reading": "みんな",
+"hanviet": "GIAI",
+"meaning": "Tất cả, mọi thứ"
+},
+{
+"no": 679,
+"lesson": 16,
+"word": "舞台",
+"reading": "ぶたい",
+"hanviet": "VŨ THAI",
+"meaning": "Sân khấu, bối cảnh"
+},
+{
+"no": 680,
+"lesson": 16,
+"word": "見舞い",
+"reading": "みまい",
+"hanviet": "KIẾN VŨ",
+"meaning": "Thăm người ốm"
+},
+{
+"no": 681,
+"lesson": 16,
+"word": "振る舞う",
+"reading": "ふるまう",
+"hanviet": "CHẤN VŨ",
+"meaning": "Cư xử, tiếp đãi"
+},
+{
+"no": 682,
+"lesson": 16,
+"word": "忙しい",
+"reading": "いそがしい",
+"hanviet": "MANG",
+"meaning": "Bận rộn"
+},
+{
+"no": 683,
+"lesson": 16,
+"word": "順番",
+"reading": "じゅんばん",
+"hanviet": "THUẬN PHIÊN",
+"meaning": "Thứ tự, lần lượt"
+},
+{
+"no": 684,
+"lesson": 16,
+"word": "順調な",
+"reading": "じゅんちょうな",
+"hanviet": "THUẬN ĐIỀU",
+"meaning": "Thuận lợi"
+},
+{
+"no": 685,
+"lesson": 16,
+"word": "伺う",
+"reading": "うかがう",
+"hanviet": "TÝ",
+"meaning": "Đến, hỏi thăm, nghe"
+},
+{
+"no": 686,
+"lesson": 16,
+"word": "平成",
+"reading": "へいせい",
+"hanviet": "BÌNH THÀNH",
+"meaning": "Năm Bình Thành, niên hiệu"
+},
+{
+"no": 687,
+"lesson": 16,
+"word": "平等な",
+"reading": "びょうどう",
+"hanviet": "BÌNH ĐẲNG",
+"meaning": "Bình đẳng"
+},
+{
+"no": 688,
+"lesson": 16,
+"word": "平らな",
+"reading": "たいら",
+"hanviet": "BÌNH",
+"meaning": "Bằng phẳng"
+},
+{
+"no": 689,
+"lesson": 16,
+"word": "平仮名",
+"reading": "ひらがな",
+"hanviet": "BÌNH GIẢ DANH",
+"meaning": "Chữ hiragana"
+},
+{
+"no": 690,
+"lesson": 16,
+"word": "御飯",
+"reading": "ごはん",
+"hanviet": "NGỰ PHẠN",
+"meaning": "Cơm"
+},
+{
+"no": 691,
+"lesson": 16,
+"word": "御中",
+"reading": "おんちゅう",
+"hanviet": "NGỰ TRUNG",
+"meaning": "Kính thưa, kính gửi"
+},
+{
+"no": 692,
+"lesson": 16,
+"word": "御家族",
+"reading": "ごかぞく",
+"hanviet": "NGỰ GIA TỘC",
+"meaning": "Gia đình người ta"
+},
+{
+"no": 693,
+"lesson": 16,
+"word": "返事",
+"reading": "へんじ",
+"hanviet": "PHẢN SỰ",
+"meaning": "Hồi đáp, phản hồi"
+},
+{
+"no": 694,
+"lesson": 16,
+"word": "返る",
+"reading": "かえる",
+"hanviet": "PHẢN",
+"meaning": "Được trả lại"
+},
+{
+"no": 695,
+"lesson": 16,
+"word": "頂上",
+"reading": "ちょうじょう",
+"hanviet": "ĐÍNH THƯỢNG",
+"meaning": "Đỉnh"
+},
+{
+"no": 696,
+"lesson": 16,
+"word": "頂く",
+"reading": "いただく",
+"hanviet": "ĐÍNH",
+"meaning": "Nhận, ăn uống (khiêm nhường ngữ của 食べる/飲む/もらう)"
+},
+{
+"no": 697,
+"lesson": 16,
+"word": "幸福",
+"reading": "こうふく",
+"hanviet": "HẠNH PHÚC",
+"meaning": "Hạnh phúc"
+},
+{
+"no": 698,
+"lesson": 16,
+"word": "幸い",
+"reading": "さいわい",
+"hanviet": "HẠNH",
+"meaning": "Vinh dự, may mắn"
+},
+{
+"no": 699,
+"lesson": 16,
+"word": "礼",
+"reading": "れい",
+"hanviet": "LỄ",
+"meaning": "Đáp lễ, chào hỏi"
+},
+{
+"no": 700,
+"lesson": 16,
+"word": "礼儀",
+"reading": "れいぎ",
+"hanviet": "LỄ NGHI",
+"meaning": "Lễ nghi"
+},
+{
+"no": 701,
+"lesson": 16,
+"word": "拝見する",
+"reading": "はいけん",
+"hanviet": "BÁI KIẾN",
+"meaning": "Xem (khiêm nhường ngữ của 見る)"
+},
+{
+"no": 702,
+"lesson": 16,
+"word": "拝む",
+"reading": "おがむ",
+"hanviet": "BÁI",
+"meaning": "Mong cầu, chắp tay, cúi đầu lạy"
+},
+{
+"no": 703,
+"lesson": 16,
+"word": "殿",
+"reading": "どの",
+"hanviet": "ĐIỆN",
+"meaning": "Ngài~ (kính ngữ của ~さん, さま)"
+},
+{
+"no": 704,
+"lesson": 16,
+"word": "冗談",
+"reading": "じょうだん",
+"hanviet": "NHŨNG ĐÀM",
+"meaning": "Nói đùa, bông đùa"
+},
+{
+"no": 705,
+"lesson": 16,
+"word": "相談する",
+"reading": "そうだんする",
+"hanviet": "TƯƠNG ĐÀM",
+"meaning": "Bàn bạc"
+},
+{
+"no": 706,
+"lesson": 16,
+"word": "首相",
+"reading": "しゅしょう",
+"hanviet": "THỦ TƯỚNG",
+"meaning": "Thủ tướng"
+},
+{
+"no": 707,
+"lesson": 16,
+"word": "相手",
+"reading": "あいて",
+"hanviet": "TƯƠNG THỦ",
+"meaning": "Đối phương"
+},
+{
+"no": 708,
+"lesson": 16,
+"word": "相撲",
+"reading": "すもう",
+"hanviet": "TƯƠNG PHÁC",
+"meaning": "Vật sumo"
+},
+{
+"no": 709,
+"lesson": 16,
+"word": "旧正月",
+"reading": "きゅうしょうがつ",
+"hanviet": "CỰU CHÁNH NGUYỆT",
+"meaning": "Tết Nguyên Đán, Tết âm lịch, tết cổ truyền"
+},
+{
+"no": 710,
+"lesson": 17,
+"word": "販売する",
+"reading": "はんばい",
+"hanviet": "PHIẾN MẠI",
+"meaning": "Bày bán"
+},
+{
+"no": 711,
+"lesson": 17,
+"word": "商業",
+"reading": "しょうぎょう",
+"hanviet": "THƯƠNG NGHIỆP",
+"meaning": "Thương nghiệp"
+},
+{
+"no": 712,
+"lesson": 17,
+"word": "商品",
+"reading": "しょうひん",
+"hanviet": "THƯƠNG PHẨM",
+"meaning": "Hàng hóa"
+},
+{
+"no": 713,
+"lesson": 17,
+"word": "支店",
+"reading": "してん",
+"hanviet": "CHI ĐIẾM",
+"meaning": "Chi nhánh"
+},
+{
+"no": 714,
+"lesson": 17,
+"word": "差し支え",
+"reading": "さしつかえ",
+"hanviet": "SOA CHI",
+"meaning": "Gây cản trở"
+},
+{
+"no": 715,
+"lesson": 17,
+"word": "払う",
+"reading": "はらう",
+"hanviet": "PHẤT",
+"meaning": "Trả"
+},
+{
+"no": 716,
+"lesson": 17,
+"word": "方法",
+"reading": "ほうほう",
+"hanviet": "PHƯƠNG PHÁP",
+"meaning": "Phương pháp"
+},
+{
+"no": 717,
+"lesson": 17,
+"word": "文法",
+"reading": "ぶんぽう",
+"hanviet": "VĂN PHÁP",
+"meaning": "Ngữ pháp"
+},
+{
+"no": 718,
+"lesson": 17,
+"word": "速達",
+"reading": "そくたつ",
+"hanviet": "TỐC ĐẠT",
+"meaning": "Chuyển phát nhanh, giao gấp"
+},
+{
+"no": 719,
+"lesson": 17,
+"word": "友達",
+"reading": "ともだち",
+"hanviet": "HỮU ĐẠT",
+"meaning": "Bạn bè"
+},
+{
+"no": 720,
+"lesson": 17,
+"word": "発達する",
+"reading": "はったつする",
+"hanviet": "PHÁT ĐẠT",
+"meaning": "Phát đạt"
+},
+{
+"no": 721,
+"lesson": 17,
+"word": "額",
+"reading": "ひたい",
+"hanviet": "NGẠCH",
+"meaning": "Vầng trán"
+},
+{
+"no": 722,
+"lesson": 17,
+"word": "金額",
+"reading": "きんがく",
+"hanviet": "KIM NGẠCH",
+"meaning": "Khoản tiền, số tiền"
+},
+{
+"no": 723,
+"lesson": 17,
+"word": "超過する",
+"reading": "ちょうか",
+"hanviet": "SIÊU QUÁ",
+"meaning": "Vượt quá, vượt lên"
+},
+{
+"no": 724,
+"lesson": 17,
+"word": "超す",
+"reading": "こす",
+"hanviet": "SIÊU",
+"meaning": "Làm vượt"
+},
+{
+"no": 725,
+"lesson": 17,
+"word": "無理な",
+"reading": "むり",
+"hanviet": "VÔ LÍ",
+"meaning": "Quá sức, vô lý"
+},
+{
+"no": 726,
+"lesson": 17,
+"word": "無料の",
+"reading": "むりょう",
+"hanviet": "VÔ LIỆU",
+"meaning": "Miễn phí"
+},
+{
+"no": 727,
+"lesson": 17,
+"word": "無事な",
+"reading": "ぶじ",
+"hanviet": "VÔ SỰ",
+"meaning": "Bình an, vô sự"
+},
+{
+"no": 728,
+"lesson": 17,
+"word": "正確な",
+"reading": "せいかくな",
+"hanviet": "CHÁNH XÁC",
+"meaning": "Chính xác"
+},
+{
+"no": 729,
+"lesson": 17,
+"word": "確かに",
+"reading": "たしかに",
+"hanviet": "XÁC",
+"meaning": "Quả là, quả thật"
+},
+{
+"no": 730,
+"lesson": 17,
+"word": "確認する",
+"reading": "かくにん",
+"hanviet": "XÁC NHẬN",
+"meaning": "Xác nhận"
+},
+{
+"no": 731,
+"lesson": 17,
+"word": "認める",
+"reading": "みとめる",
+"hanviet": "NHẬN",
+"meaning": "Chấp nhận, thừa nhận"
+},
+{
+"no": 732,
+"lesson": 17,
+"word": "収入",
+"reading": "しゅうにゅう",
+"hanviet": "THU NHẬP",
+"meaning": "Thu nhập"
+},
+{
+"no": 733,
+"lesson": 17,
+"word": "収める",
+"reading": "おさめる",
+"hanviet": "THU",
+"meaning": "Thu vào"
+},
+{
+"no": 734,
+"lesson": 17,
+"word": "大統領",
+"reading": "だいとうりょう",
+"hanviet": "ĐẠI THỐNG LĨNH",
+"meaning": "Tổng thống"
+},
+{
+"no": 735,
+"lesson": 17,
+"word": "領収書",
+"reading": "りょうしゅうしょ",
+"hanviet": "LĨNH THU",
+"meaning": "Hóa đơn"
+},
+{
+"no": 736,
+"lesson": 17,
+"word": "翌日",
+"reading": "よくじつ",
+"hanviet": "DỰC NHẬT",
+"meaning": "Ngày hôm sau"
+},
+{
+"no": 737,
+"lesson": 17,
+"word": "翌年",
+"reading": "よくねん",
+"hanviet": "DỰC NIÊN",
+"meaning": "Năm sau"
+},
+{
+"no": 738,
+"lesson": 17,
+"word": "客",
+"reading": "きゃく",
+"hanviet": "KHÁCH",
+"meaning": "Khách hàng"
+},
+{
+"no": 739,
+"lesson": 17,
+"word": "乗客",
+"reading": "じょうきゃく",
+"hanviet": "THỪA KHÁCH",
+"meaning": "Hành khách"
+},
+{
+"no": 740,
+"lesson": 17,
+"word": "届く",
+"reading": "とどく",
+"hanviet": "GIỚI",
+"meaning": "Được gửi đến"
+},
+{
+"no": 741,
+"lesson": 17,
+"word": "毛布",
+"reading": "もうふ",
+"hanviet": "MAO BỐ",
+"meaning": "Chăn"
+},
+{
+"no": 742,
+"lesson": 17,
+"word": "布",
+"reading": "ぬの",
+"hanviet": "BỐ",
+"meaning": "Vải"
+},
+{
+"no": 743,
+"lesson": 17,
+"word": "財産",
+"reading": "ざいさん",
+"hanviet": "TÀI SẢN",
+"meaning": "Tài sản"
+},
+{
+"no": 744,
+"lesson": 17,
+"word": "財布",
+"reading": "さいふ",
+"hanviet": "TÀI BỐ",
+"meaning": "Ví tiền"
+},
+{
+"no": 745,
+"lesson": 17,
+"word": "価値",
+"reading": "かち",
+"hanviet": "GIÁ TRỊ",
+"meaning": "Giá trị"
+},
+{
+"no": 746,
+"lesson": 17,
+"word": "費用",
+"reading": "ひよう",
+"hanviet": "PHÍ DỤNG",
+"meaning": "Phí tiêu dùng, lệ phí"
+},
+{
+"no": 747,
+"lesson": 17,
+"word": "食費",
+"reading": "しょくひ",
+"hanviet": "THỰC PHÍ",
+"meaning": "Phí ăn uống"
+},
+{
+"no": 748,
+"lesson": 18,
+"word": "中央",
+"reading": "ちゅうおう",
+"hanviet": "TRUNG ƯƠNG",
+"meaning": "Trung ương"
+},
+{
+"no": 749,
+"lesson": 18,
+"word": "国際的",
+"reading": "こくさいてき",
+"hanviet": "QUỐC TẾ ĐÍCH",
+"meaning": "Tính quốc tế"
+},
+{
+"no": 750,
+"lesson": 18,
+"word": "際",
+"reading": "さい",
+"hanviet": "TẾ",
+"meaning": "Lúc"
+},
+{
+"no": 751,
+"lesson": 18,
+"word": "到着する",
+"reading": "とうちゃくする",
+"hanviet": "ĐÁO TRỨ",
+"meaning": "Đến"
+},
+{
+"no": 752,
+"lesson": 18,
+"word": "案内する",
+"reading": "あんないする",
+"hanviet": "ÁN NỘI",
+"meaning": "Hướng dẫn, chỉ dẫn"
+},
+{
+"no": 753,
+"lesson": 18,
+"word": "両",
+"reading": "りょう",
+"hanviet": "LƯỠNG",
+"meaning": "Lượng (đơn vị tiền ngày xưa), toa (tàu), cả 2"
+},
+{
+"no": 754,
+"lesson": 18,
+"word": "交替",
+"reading": "こうたい",
+"hanviet": "GIAO THẾ",
+"meaning": "Thay thế, thay phiên"
+},
+{
+"no": 755,
+"lesson": 18,
+"word": "取り替える",
+"reading": "とりかえる",
+"hanviet": "THỦ THẾ",
+"meaning": "Trao đổi, đổi"
+},
+{
+"no": 756,
+"lesson": 18,
+"word": "両替",
+"reading": "りょうがえ",
+"hanviet": "LƯỠNG THẾ",
+"meaning": "Đổi tiền"
+},
+{
+"no": 757,
+"lesson": 18,
+"word": "外国為替",
+"reading": "がいこくかわせ",
+"hanviet": "NGOẠI QUỐC VI THẾ",
+"meaning": "Đổi ngoại tệ"
+},
+{
+"no": 758,
+"lesson": 18,
+"word": "喫茶店",
+"reading": "きっさてん",
+"hanviet": "KHIẾT TRÀ ĐIẾM",
+"meaning": "Quán giải khát"
+},
+{
+"no": 759,
+"lesson": 18,
+"word": "喫煙所",
+"reading": "きつえんじょ",
+"hanviet": "KHIẾT YÊN SỞ",
+"meaning": "Nơi hút thuốc"
+},
+{
+"no": 760,
+"lesson": 18,
+"word": "郵便局",
+"reading": "ゆうびんきょく",
+"hanviet": "BƯU TIỆN CỤC",
+"meaning": "Bưu điện"
+},
+{
+"no": 761,
+"lesson": 18,
+"word": "郵送する",
+"reading": "ゆうそう",
+"hanviet": "BƯU TỐNG",
+"meaning": "Gửi qua đường bưu điện"
+},
+{
+"no": 762,
+"lesson": 18,
+"word": "荷物",
+"reading": "にもつ",
+"hanviet": "HÀ VẬT",
+"meaning": "Hành lý"
+},
+{
+"no": 763,
+"lesson": 18,
+"word": "預かる",
+"reading": "あずかる",
+"hanviet": "DỰ",
+"meaning": "Chăm sóc"
+},
+{
+"no": 764,
+"lesson": 18,
+"word": "関係する",
+"reading": "かんけいする",
+"hanviet": "QUAN HỆ",
+"meaning": "Liên quan, quan hệ"
+},
+{
+"no": 765,
+"lesson": 18,
+"word": "機関",
+"reading": "きかん",
+"hanviet": "KI QUAN",
+"meaning": "Cơ quan"
+},
+{
+"no": 766,
+"lesson": 18,
+"word": "税関",
+"reading": "ぜいかん",
+"hanviet": "THUẾ QUAN",
+"meaning": "Hải quan"
+},
+{
+"no": 767,
+"lesson": 18,
+"word": "税金",
+"reading": "ぜいきん",
+"hanviet": "THUẾ KIM",
+"meaning": "Tiền thuế"
+},
+{
+"no": 768,
+"lesson": 18,
+"word": "消費税",
+"reading": "しょうひぜい",
+"hanviet": "TIÊU PHÍ THUẾ",
+"meaning": "Thuế tiêu dùng"
+},
+{
+"no": 769,
+"lesson": 18,
+"word": "調査する",
+"reading": "ちょうさする",
+"hanviet": "ĐIỀU TRA",
+"meaning": "Điều tra"
+},
+{
+"no": 770,
+"lesson": 18,
+"word": "検査する",
+"reading": "けんさする",
+"hanviet": "KIỂM TRA",
+"meaning": "Kiểm tra"
+},
+{
+"no": 771,
+"lesson": 18,
+"word": "機械",
+"reading": "きかい",
+"hanviet": "KI GIỚI",
+"meaning": "Máy móc, cơ khí"
+},
+{
+"no": 772,
+"lesson": 18,
+"word": "職業",
+"reading": "しょくぎょう",
+"hanviet": "CHỨC NGHIỆP",
+"meaning": "Nghề nghiệp, nghề"
+},
+{
+"no": 773,
+"lesson": 18,
+"word": "就職する",
+"reading": "しゅうしょくする",
+"hanviet": "TỰU CHỨC",
+"meaning": "Tìm việc"
+},
+{
+"no": 774,
+"lesson": 18,
+"word": "協力する",
+"reading": "きょうりょくする",
+"hanviet": "HIỆP LỰC",
+"meaning": "Chung sức cùng nhau"
+},
+{
+"no": 775,
+"lesson": 18,
+"word": "航空便",
+"reading": "こうくうびん",
+"hanviet": "HÀNG KHÔNG TIỆN",
+"meaning": "Gửi bằng đường hàng không"
+},
+{
+"no": 776,
+"lesson": 18,
+"word": "航空会社",
+"reading": "こうくうがいしゃ",
+"hanviet": "HÀNG KHÔNG HỘI XÃ",
+"meaning": "Công ty hàng không"
+},
+{
+"no": 777,
+"lesson": 18,
+"word": "姓",
+"reading": "せい",
+"hanviet": "TÍNH",
+"meaning": "Họ"
+},
+{
+"no": 778,
+"lesson": 18,
+"word": "男性",
+"reading": "だんせい",
+"hanviet": "NAM TÍNH",
+"meaning": "Nam giới"
+},
+{
+"no": 779,
+"lesson": 18,
+"word": "性別",
+"reading": "せいべつ",
+"hanviet": "TÍNH BIỆT",
+"meaning": "Giới tính"
+},
+{
+"no": 780,
+"lesson": 18,
+"word": "年齢",
+"reading": "ねんれい",
+"hanviet": "NIÊN LINH",
+"meaning": "Độ tuổi, tuổi tác"
+},
+{
+"no": 781,
+"lesson": 18,
+"word": "有効な",
+"reading": "ゆうこうな",
+"hanviet": "HỮU HIỆU",
+"meaning": "Hiệu lực"
+},
+{
+"no": 782,
+"lesson": 18,
+"word": "効く",
+"reading": "きく",
+"hanviet": "HIỆU",
+"meaning": "Tác dụng"
+},
+{
+"no": 783,
+"lesson": 18,
+"word": "飛行機",
+"reading": "ひこうき",
+"hanviet": "PHI HÀNH KI",
+"meaning": "Máy bay"
+},
+{
+"no": 784,
+"lesson": 18,
+"word": "飛ぶ",
+"reading": "とぶ",
+"hanviet": "PHI",
+"meaning": "Bay, lượn"
+},
+{
+"no": 785,
+"lesson": 18,
+"word": "羽根",
+"reading": "はね",
+"hanviet": "VŨ CĂN",
+"meaning": "Cầu lông, lông vũ"
+},
+{
+"no": 786,
+"lesson": 18,
+"word": "羽",
+"reading": "わ",
+"hanviet": "VŨ",
+"meaning": "Đếm con vật có cánh"
+},
+{
+"no": 787,
+"lesson": 19,
+"word": "恩恵",
+"reading": "おんけい",
+"hanviet": "ÂN HUỆ",
+"meaning": "Ân huệ, lợi ích"
+},
+{
+"no": 788,
+"lesson": 19,
+"word": "知恵",
+"reading": "ちえ",
+"hanviet": "TRI HUỆ",
+"meaning": "Trí tuệ"
+},
+{
+"no": 789,
+"lesson": 19,
+"word": "恵まれる",
+"reading": "めぐまれる",
+"hanviet": "HUỆ",
+"meaning": "Được ban cho"
+},
+{
+"no": 790,
+"lesson": 19,
+"word": "賢い",
+"reading": "かしこい",
+"hanviet": "HIỀN",
+"meaning": "Thông minh"
+},
+{
+"no": 791,
+"lesson": 19,
+"word": "笑う",
+"reading": "わらう",
+"hanviet": "TIẾU",
+"meaning": "Cười"
+},
+{
+"no": 792,
+"lesson": 19,
+"word": "笑顔",
+"reading": "えがお",
+"hanviet": "TIẾU NHAN",
+"meaning": "Mặt cười"
+},
+{
+"no": 793,
+"lesson": 19,
+"word": "劇",
+"reading": "げき",
+"hanviet": "KỊCH",
+"meaning": "Kịch"
+},
+{
+"no": 794,
+"lesson": 19,
+"word": "劇場",
+"reading": "げきじょう",
+"hanviet": "KỊCH TRÀNG",
+"meaning": "Kịch trường, nhà kịch, nhà hát"
+},
+{
+"no": 795,
+"lesson": 19,
+"word": "夢中",
+"reading": "むちゅう",
+"hanviet": "MỘNG TRUNG",
+"meaning": "Say sưa"
+},
+{
+"no": 796,
+"lesson": 19,
+"word": "夢",
+"reading": "ゆめ",
+"hanviet": "MỘNG",
+"meaning": "Giấc mơ"
+},
+{
+"no": 797,
+"lesson": 19,
+"word": "食欲",
+"reading": "しょくよく",
+"hanviet": "THỰC DỤC",
+"meaning": "Thèm ăn"
+},
+{
+"no": 798,
+"lesson": 19,
+"word": "欲しい",
+"reading": "ほしい",
+"hanviet": "DỤC",
+"meaning": "Mong muốn"
+},
+{
+"no": 799,
+"lesson": 19,
+"word": "欲張り",
+"reading": "よくばり",
+"hanviet": "DỤC TRƯƠNG",
+"meaning": "Tham lam, hám lợi"
+},
+{
+"no": 800,
+"lesson": 19,
+"word": "幸福",
+"reading": "こうふく",
+"hanviet": "HẠNH PHÚC",
+"meaning": "Hạnh phúc"
+},
+{
+"no": 801,
+"lesson": 19,
+"word": "永遠の",
+"reading": "えいえん",
+"hanviet": "VĨNH VIỄN",
+"meaning": "Vĩnh viễn"
+},
+{
+"no": 802,
+"lesson": 19,
+"word": "勇気",
+"reading": "ゆうき",
+"hanviet": "DŨNG KHÍ",
+"meaning": "Dũng khí"
+},
+{
+"no": 803,
+"lesson": 19,
+"word": "勇ましい",
+"reading": "いさましい",
+"hanviet": "DŨNG",
+"meaning": "Dũng cảm"
+},
+{
+"no": 804,
+"lesson": 19,
+"word": "感情",
+"reading": "かんじょう",
+"hanviet": "CẢM TÌNH",
+"meaning": "Tình cảm, cảm xúc"
+},
+{
+"no": 805,
+"lesson": 19,
+"word": "事情",
+"reading": "じじょう",
+"hanviet": "SỰ TÌNH",
+"meaning": "Sự cố, sự tình"
+},
+{
+"no": 806,
+"lesson": 19,
+"word": "友情",
+"reading": "ゆうじょう",
+"hanviet": "HỮU TÌNH",
+"meaning": "Tình bạn"
+},
+{
+"no": 807,
+"lesson": 19,
+"word": "演習",
+"reading": "えんしゅう",
+"hanviet": "DIỄN TẬP",
+"meaning": "Diễn tập"
+},
+{
+"no": 808,
+"lesson": 19,
+"word": "演説",
+"reading": "えんぜつ",
+"hanviet": "DIỄN THUYẾT",
+"meaning": "Diễn thuyết"
+},
+{
+"no": 809,
+"lesson": 19,
+"word": "招待する",
+"reading": "しょうたいする",
+"hanviet": "CHIÊU ĐÃI",
+"meaning": "Mời, chiêu đãi"
+},
+{
+"no": 810,
+"lesson": 19,
+"word": "招く",
+"reading": "まねく",
+"hanviet": "CHIÊU",
+"meaning": "Đãi, mời"
+},
+{
+"no": 811,
+"lesson": 19,
+"word": "失恋する",
+"reading": "しつれん",
+"hanviet": "THẤT LUYẾN",
+"meaning": "Thất tình"
+},
+{
+"no": 812,
+"lesson": 19,
+"word": "恋しい",
+"reading": "こいしい",
+"hanviet": "LUYẾN",
+"meaning": "Thương nhớ, quý mến"
+},
+{
+"no": 813,
+"lesson": 19,
+"word": "当然",
+"reading": "とうぜん",
+"hanviet": "ĐƯƠNG NHIÊN",
+"meaning": "Đương nhiên"
+},
+{
+"no": 814,
+"lesson": 19,
+"word": "天然",
+"reading": "てんねん",
+"hanviet": "THIÊN NHIÊN",
+"meaning": "Thiên nhiên"
+},
+{
+"no": 815,
+"lesson": 19,
+"word": "突然",
+"reading": "とつぜん",
+"hanviet": "ĐỘT NHIÊN",
+"meaning": "Đột nhiên"
+},
+{
+"no": 816,
+"lesson": 19,
+"word": "突き当たる",
+"reading": "つきあたる",
+"hanviet": "ĐỘT ĐƯƠNG",
+"meaning": "Cùng đường, đối mặt với"
+},
+{
+"no": 817,
+"lesson": 19,
+"word": "再来週",
+"reading": "さらいしゅう",
+"hanviet": "TÁI LAI CHU",
+"meaning": "Tuần sau nữa"
+},
+{
+"no": 818,
+"lesson": 19,
+"word": "愛する",
+"reading": "あいする",
+"hanviet": "ÁI",
+"meaning": "Yêu mến, hâm mộ"
+},
+{
+"no": 819,
+"lesson": 19,
+"word": "愛情",
+"reading": "あいじょう",
+"hanviet": "ÁI TÌNH",
+"meaning": "Tình thương, tình cảm chung chung (tình cha mẹ với con cái, v.v.)"
+},
+{
+"no": 820,
+"lesson": 19,
+"word": "感動する",
+"reading": "かんどうする",
+"hanviet": "CẢM ĐỘNG",
+"meaning": "Xúc động, động lòng"
+},
+{
+"no": 821,
+"lesson": 19,
+"word": "贈り物",
+"reading": "おくりもの",
+"hanviet": "TẶNG VẬT",
+"meaning": "Quà tặng, đồ lễ"
+},
+{
+"no": 822,
+"lesson": 19,
+"word": "涙",
+"reading": "なみだ",
+"hanviet": "LỆ",
+"meaning": "Nước mắt"
+},
+{
+"no": 823,
+"lesson": 19,
+"word": "武器",
+"reading": "ぶき",
+"hanviet": "VŨ KHÍ",
+"meaning": "Vũ khí"
+},
+{
+"no": 824,
+"lesson": 19,
+"word": "悲劇",
+"reading": "ひげき",
+"hanviet": "BI KỊCH",
+"meaning": "Thảm kịch, bi kịch"
+},
+{
+"no": 825,
+"lesson": 19,
+"word": "女王",
+"reading": "じょおう",
+"hanviet": "NỮ VƯƠNG",
+"meaning": "Hoàng hậu"
+},
+{
+"no": 826,
+"lesson": 19,
+"word": "感想",
+"reading": "かんそう",
+"hanviet": "CẢM TƯỞNG",
+"meaning": "Cảm tưởng, ấn tượng"
+},
+{
+"no": 827,
+"lesson": 19,
+"word": "思想",
+"reading": "しそう",
+"hanviet": "TƯ TƯỞNG",
+"meaning": "Tư tưởng"
+},
+{
+"no": 828,
+"lesson": 20,
+"word": "才能",
+"reading": "さいのう",
+"hanviet": "TÀI NĂNG",
+"meaning": "Tài năng"
+},
+{
+"no": 829,
+"lesson": 20,
+"word": "裁",
+"reading": "さい",
+"hanviet": "TÀI",
+"meaning": "Xét đoán"
+},
+{
+"no": 830,
+"lesson": 20,
+"word": "満員",
+"reading": "まんいん",
+"hanviet": "MÃN VIÊN",
+"meaning": "Đầy người"
+},
+{
+"no": 831,
+"lesson": 20,
+"word": "満ちる",
+"reading": "みちる",
+"hanviet": "MÃN",
+"meaning": "Đủ đầy, viên mãn"
+},
+{
+"no": 832,
+"lesson": 20,
+"word": "未来",
+"reading": "みらい",
+"hanviet": "VỊ LAI",
+"meaning": "Tương lai xa"
+},
+{
+"no": 833,
+"lesson": 20,
+"word": "未満",
+"reading": "みまん",
+"hanviet": "VỊ MÃN",
+"meaning": "Chưa đầy, chưa đủ"
+},
+{
+"no": 834,
+"lesson": 20,
+"word": "整理する",
+"reading": "せいりする",
+"hanviet": "CHỈNH LÍ",
+"meaning": "Chỉnh sửa"
+},
+{
+"no": 835,
+"lesson": 20,
+"word": "関係する",
+"reading": "かんけいする",
+"hanviet": "QUAN HỆ",
+"meaning": "Liên quan, quan hệ"
+},
+{
+"no": 836,
+"lesson": 20,
+"word": "現在",
+"reading": "げんざい",
+"hanviet": "HIỆN TẠI",
+"meaning": "Hiện tại"
+},
+{
+"no": 837,
+"lesson": 20,
+"word": "現す",
+"reading": "あらわす",
+"hanviet": "HIỆN",
+"meaning": "Xuất hiện"
+},
+{
+"no": 838,
+"lesson": 20,
+"word": "貨物",
+"reading": "かもつ",
+"hanviet": "HÓA VẬT",
+"meaning": "Hàng hoá"
+},
+{
+"no": 839,
+"lesson": 20,
+"word": "硬貨",
+"reading": "こうか",
+"hanviet": "NGẠNH HÓA",
+"meaning": "Tiền xu"
+},
+{
+"no": 840,
+"lesson": 20,
+"word": "硬い",
+"reading": "かたい",
+"hanviet": "NGẠNH",
+"meaning": "Cứng"
+},
+{
+"no": 841,
+"lesson": 20,
+"word": "防犯",
+"reading": "ぼうはん",
+"hanviet": "PHÒNG PHẠM",
+"meaning": "Phòng trộm, tội phạm"
+},
+{
+"no": 842,
+"lesson": 20,
+"word": "犯す",
+"reading": "おかす",
+"hanviet": "PHẠM",
+"meaning": "Vi phạm (版権を犯す)"
+},
+{
+"no": 843,
+"lesson": 20,
+"word": "駐車",
+"reading": "ちゅうしゃ",
+"hanviet": "TRÚ XA",
+"meaning": "Đỗ xe"
+},
+{
+"no": 844,
+"lesson": 20,
+"word": "判断する",
+"reading": "はんだんする",
+"hanviet": "PHÁN ĐOÁN",
+"meaning": "Phán đoán, phán xét"
+},
+{
+"no": 845,
+"lesson": 20,
+"word": "断る",
+"reading": "ことわる",
+"hanviet": "ĐOẠN",
+"meaning": "Từ chối"
+},
+{
+"no": 846,
+"lesson": 20,
+"word": "捨てる",
+"reading": "すてる",
+"hanviet": "XẢ",
+"meaning": "Vứt, bỏ đi"
+},
+{
+"no": 847,
+"lesson": 20,
+"word": "召し上がる",
+"reading": "めしあがる",
+"hanviet": "TRIỆU THƯỢNG",
+"meaning": "Kính ngữ của 食べる/飲む"
+},
+{
+"no": 848,
+"lesson": 20,
+"word": "強盗",
+"reading": "ごうとう",
+"hanviet": "CƯỜNG ĐẠO",
+"meaning": "Tên trộm, cướp"
+},
+{
+"no": 849,
+"lesson": 20,
+"word": "盗難",
+"reading": "とうなん",
+"hanviet": "ĐẠO NAN",
+"meaning": "Vụ trộm, vụ cướp"
+},
+{
+"no": 850,
+"lesson": 20,
+"word": "盗む",
+"reading": "ぬすむ",
+"hanviet": "ĐẠO",
+"meaning": "Trộm cắp"
+},
+{
+"no": 851,
+"lesson": 20,
+"word": "触る",
+"reading": "さわる",
+"hanviet": "XÚC",
+"meaning": "Sờ, mó, chạm"
+},
+{
+"no": 852,
+"lesson": 20,
+"word": "触れる",
+"reading": "ふれる",
+"hanviet": "XÚC",
+"meaning": "Tiếp xúc"
+},
+{
+"no": 853,
+"lesson": 20,
+"word": "装置",
+"reading": "そうち",
+"hanviet": "TRANG TRÍ",
+"meaning": "Trang thiết bị"
+},
+{
+"no": 854,
+"lesson": 20,
+"word": "置く",
+"reading": "おく",
+"hanviet": "TRÍ",
+"meaning": "Đặt, để"
+},
+{
+"no": 855,
+"lesson": 20,
+"word": "睡眠",
+"reading": "すいみん",
+"hanviet": "THỤY MIÊN",
+"meaning": "Giấc ngủ"
+},
+{
+"no": 856,
+"lesson": 20,
+"word": "手袋",
+"reading": "てぶくろ",
+"hanviet": "THỦ ĐẠI",
+"meaning": "Găng tay"
+},
+{
+"no": 857,
+"lesson": 20,
+"word": "足袋",
+"reading": "たび",
+"hanviet": "TÚC ĐẠI",
+"meaning": "Tất mặc dành cho kimono"
+},
+{
+"no": 858,
+"lesson": 20,
+"word": "挟まる",
+"reading": "はさまる",
+"hanviet": "HIỆP",
+"meaning": "Bị chèn, bị kẹp"
+},
+{
+"no": 859,
+"lesson": 20,
+"word": "責任",
+"reading": "せきにん",
+"hanviet": "TRÁCH NHẬM",
+"meaning": "Trách nhiệm"
+},
+{
+"no": 860,
+"lesson": 20,
+"word": "任せる",
+"reading": "まかせる",
+"hanviet": "NHẬM",
+"meaning": "Phó thác, giao phó"
+},
+{
+"no": 861,
+"lesson": 20,
+"word": "責める",
+"reading": "せめる",
+"hanviet": "TRÁCH",
+"meaning": "Đổ lỗi, trách móc"
+},
+{
+"no": 862,
+"lesson": 20,
+"word": "担当する",
+"reading": "たんとうする",
+"hanviet": "ĐẢM ĐƯƠNG",
+"meaning": "Đảm đương"
+},
+{
+"no": 863,
+"lesson": 20,
+"word": "担ぐ",
+"reading": "かつぐ",
+"hanviet": "ĐẢM",
+"meaning": "Khiêng (đồ), gánh vác (công việc, sự nghiệp), lừa bịp"
+},
+{
+"no": 864,
+"lesson": 21,
+"word": "講義",
+"reading": "こうぎ",
+"hanviet": "GIẢNG NGHĨA",
+"meaning": "Bài giảng"
+},
+{
+"no": 865,
+"lesson": 21,
+"word": "申請",
+"reading": "しんせい",
+"hanviet": "THÂN THỈNH",
+"meaning": "Đăng kí, thỉnh cầu"
+},
+{
+"no": 866,
+"lesson": 21,
+"word": "込む",
+"reading": "こむ",
+"hanviet": "DẪN/ NHẬP",
+"meaning": "Đông đúc"
+},
+{
+"no": 867,
+"lesson": 21,
+"word": "申し込む",
+"reading": "もうしこむ",
+"hanviet": "THÂN DẪN",
+"meaning": "Đăng ký"
+},
+{
+"no": 868,
+"lesson": 21,
+"word": "指導する",
+"reading": "しどう",
+"hanviet": "CHỈ ĐẠO",
+"meaning": "Chỉ đạo"
+},
+{
+"no": 869,
+"lesson": 21,
+"word": "連絡",
+"reading": "れんらく",
+"hanviet": "LIÊN LẠC",
+"meaning": "Liên lạc"
+},
+{
+"no": 870,
+"lesson": 21,
+"word": "望遠鏡",
+"reading": "ぼうえんきょう",
+"hanviet": "VỌNG VIỄN KÍNH",
+"meaning": "Kính viễn vọng"
+},
+{
+"no": 871,
+"lesson": 21,
+"word": "望み",
+"reading": "のぞみ",
+"hanviet": "VỌNG",
+"meaning": "Trông mong, mong muốn"
+},
+{
+"no": 872,
+"lesson": 21,
+"word": "失望する",
+"reading": "しつぼう",
+"hanviet": "THẤT VỌNG",
+"meaning": "Thất vọng"
+},
+{
+"no": 873,
+"lesson": 21,
+"word": "希望",
+"reading": "きぼう",
+"hanviet": "HI VỌNG",
+"meaning": "Hy vọng"
+},
+{
+"no": 874,
+"lesson": 21,
+"word": "滞在する",
+"reading": "たいざいする",
+"hanviet": "TRỆ TẠI",
+"meaning": "Lưu trú, cư trú"
+},
+{
+"no": 875,
+"lesson": 21,
+"word": "可能な",
+"reading": "かのうな",
+"hanviet": "KHẢ NĂNG",
+"meaning": "Có thể, khả năng"
+},
+{
+"no": 876,
+"lesson": 21,
+"word": "不可",
+"reading": "ふか",
+"hanviet": "BẤT KHẢ",
+"meaning": "Không thể, không có khả năng"
+},
+{
+"no": 877,
+"lesson": 21,
+"word": "許可する",
+"reading": "きょかする",
+"hanviet": "HỨA KHẢ",
+"meaning": "Cho phép"
+},
+{
+"no": 878,
+"lesson": 21,
+"word": "重要な",
+"reading": "じゅうような",
+"hanviet": "TRỌNG YẾU",
+"meaning": "Quan trọng"
+},
+{
+"no": 879,
+"lesson": 21,
+"word": "要点",
+"reading": "ようてん",
+"hanviet": "YẾU ĐIỂM",
+"meaning": "Điểm quan trọng"
+},
+{
+"no": 880,
+"lesson": 21,
+"word": "要る",
+"reading": "いる",
+"hanviet": "YẾU",
+"meaning": "Cần"
+},
+{
+"no": 881,
+"lesson": 21,
+"word": "必要な",
+"reading": "ひつような",
+"hanviet": "TẤT YẾU",
+"meaning": "Cần thiết"
+},
+{
+"no": 882,
+"lesson": 21,
+"word": "必ず",
+"reading": "かならず",
+"hanviet": "TẤT",
+"meaning": "Khá, nhất định, chắc chắn"
+},
+{
+"no": 883,
+"lesson": 21,
+"word": "必死",
+"reading": "ひっし",
+"hanviet": "TẤT TỬ",
+"meaning": "Quyết tâm, liều mạng"
+},
+{
+"no": 884,
+"lesson": 21,
+"word": "書類",
+"reading": "しょるい",
+"hanviet": "THƯ LOẠI",
+"meaning": "Chứng từ, hồ sơ giấy tờ"
+},
+{
+"no": 885,
+"lesson": 21,
+"word": "分類する",
+"reading": "ぶんるい",
+"hanviet": "PHÂN LOẠI",
+"meaning": "Phân loại"
+},
+{
+"no": 886,
+"lesson": 21,
+"word": "水筒",
+"reading": "すいとう",
+"hanviet": "THỦY ĐỒNG",
+"meaning": "Bình đựng nước"
+},
+{
+"no": 887,
+"lesson": 21,
+"word": "封筒",
+"reading": "ふうとう",
+"hanviet": "PHONG ĐỒNG",
+"meaning": "Phong bì"
+},
+{
+"no": 888,
+"lesson": 21,
+"word": "事務所",
+"reading": "じむしょ",
+"hanviet": "SỰ VỤ SỞ",
+"meaning": "Văn phòng, phòng làm việc"
+},
+{
+"no": 889,
+"lesson": 21,
+"word": "務める",
+"reading": "つとめる",
+"hanviet": "VỤ",
+"meaning": "Đảm nhiệm, làm việc ở đâu đó (vị trí cụ thể như công ty)"
+},
+{
+"no": 890,
+"lesson": 21,
+"word": "学期",
+"reading": "がっき",
+"hanviet": "HỌC KÌ",
+"meaning": "Học kỳ"
+},
+{
+"no": 891,
+"lesson": 21,
+"word": "期待する",
+"reading": "きたいする",
+"hanviet": "KÌ ĐÃI",
+"meaning": "Kỳ vọng, mong chờ"
+},
+{
+"no": 892,
+"lesson": 21,
+"word": "限界",
+"reading": "げんかい",
+"hanviet": "HẠN GIỚI",
+"meaning": "Giới hạn (của bản thân, năng lực, thể lực...)"
+},
+{
+"no": 893,
+"lesson": 21,
+"word": "限り",
+"reading": "かぎり",
+"hanviet": "HẠN",
+"meaning": "Hạn chế, giới hạn"
+},
+{
+"no": 894,
+"lesson": 21,
+"word": "留守",
+"reading": "るす",
+"hanviet": "LƯU THỦ",
+"meaning": "Vắng nhà"
+},
+{
+"no": 895,
+"lesson": 21,
+"word": "進む",
+"reading": "すすむ",
+"hanviet": "TIẾN",
+"meaning": "Tiến triển, tiến bộ"
+},
+{
+"no": 896,
+"lesson": 21,
+"word": "進歩する",
+"reading": "しんぽする",
+"hanviet": "TIẾN BỘ",
+"meaning": "Tiến bộ"
+},
+{
+"no": 897,
+"lesson": 21,
+"word": "採点する",
+"reading": "さいてんする",
+"hanviet": "THẢI ĐIỂM",
+"meaning": "Chấm điểm"
+},
+{
+"no": 898,
+"lesson": 21,
+"word": "物価",
+"reading": "ぶっか",
+"hanviet": "VẬT GIÁ",
+"meaning": "Giá cả"
+},
+{
+"no": 899,
+"lesson": 21,
+"word": "評価",
+"reading": "ひょうか",
+"hanviet": "BÌNH GIÁ",
+"meaning": "Bình phẩm, đánh giá"
+},
+{
+"no": 900,
+"lesson": 21,
+"word": "評論",
+"reading": "ひょうろん",
+"hanviet": "BÌNH LUẬN",
+"meaning": "Bình luận"
+},
+{
+"no": 901,
+"lesson": 21,
+"word": "評判",
+"reading": "ひょうばん",
+"hanviet": "BÌNH PHÁN",
+"meaning": "Đánh giá, bình luận"
+},
+{
+"no": 902,
+"lesson": 21,
+"word": "成績",
+"reading": "せいせき",
+"hanviet": "THÀNH TÍCH",
+"meaning": "Thành tích"
+},
+{
+"no": 903,
+"lesson": 21,
+"word": "実績",
+"reading": "じっせき",
+"hanviet": "THỰC TÍCH",
+"meaning": "Thành tích thực tế, thành tựu"
+},
+{
+"no": 904,
+"lesson": 22,
+"word": "紅茶",
+"reading": "こうちゃ",
+"hanviet": "HỒNG TRÀ",
+"meaning": "Trà đen, hồng trà"
+},
+{
+"no": 905,
+"lesson": 22,
+"word": "口紅",
+"reading": "くちべに",
+"hanviet": "KHẨU HỒNG",
+"meaning": "Thỏi son"
+},
+{
+"no": 906,
+"lesson": 22,
+"word": "葉",
+"reading": "は",
+"hanviet": "DIỆP",
+"meaning": "Lá cây"
+},
+{
+"no": 907,
+"lesson": 22,
+"word": "紅葉",
+"reading": "もみじ",
+"hanviet": "HỒNG DIỆP",
+"meaning": "Cây lá đỏ (cây thích)"
+},
+{
+"no": 908,
+"lesson": 22,
+"word": "対象",
+"reading": "たいしょう",
+"hanviet": "ĐỐI TƯỢNG",
+"meaning": "Đối tượng"
+},
+{
+"no": 909,
+"lesson": 22,
+"word": "絶対に",
+"reading": "ぜったいに",
+"hanviet": "TUYỆT ĐỐI",
+"meaning": "Tuyệt đối, chắc chắn, nhất định"
+},
+{
+"no": 910,
+"lesson": 22,
+"word": "絶滅する",
+"reading": "ぜつめつする",
+"hanviet": "TUYỆT DIỆT",
+"meaning": "Tuyệt chủng, hủy diệt"
+},
+{
+"no": 911,
+"lesson": 22,
+"word": "絶えず",
+"reading": "たえず",
+"hanviet": "TUYỆT",
+"meaning": "Liên tục, luôn luôn"
+},
+{
+"no": 912,
+"lesson": 22,
+"word": "宿泊する",
+"reading": "しゅくはくする",
+"hanviet": "TÚC BẠC",
+"meaning": "Ngủ trọ"
+},
+{
+"no": 913,
+"lesson": 22,
+"word": "泊まる",
+"reading": "とまる",
+"hanviet": "BẠC",
+"meaning": "Ở lại, trọ lại"
+},
+{
+"no": 914,
+"lesson": 22,
+"word": "～泊",
+"reading": "～ぱく",
+"hanviet": "BẠC",
+"meaning": "Đêm, số đêm trọ lại"
+},
+{
+"no": 915,
+"lesson": 22,
+"word": "程度",
+"reading": "ていど",
+"hanviet": "TRÌNH ĐỘ",
+"meaning": "Mức độ, trình độ"
+},
+{
+"no": 916,
+"lesson": 22,
+"word": "日程",
+"reading": "にってい",
+"hanviet": "NHẬT TRÌNH",
+"meaning": "Lịch trình"
+},
+{
+"no": 917,
+"lesson": 22,
+"word": "世界史",
+"reading": "せかいし",
+"hanviet": "THẾ GIỚI SỬ",
+"meaning": "Lịch sử thế giới"
+},
+{
+"no": 918,
+"lesson": 22,
+"word": "歴史",
+"reading": "れきし",
+"hanviet": "LỊCH SỬ",
+"meaning": "Lịch sử"
+},
+{
+"no": 919,
+"lesson": 22,
+"word": "灯油",
+"reading": "とうゆ",
+"hanviet": "ĐĂNG DU",
+"meaning": "Dầu hoả"
+},
+{
+"no": 920,
+"lesson": 22,
+"word": "灯台",
+"reading": "とうだい",
+"hanviet": "ĐĂNG THAI",
+"meaning": "Đèn hải đăng"
+},
+{
+"no": 921,
+"lesson": 22,
+"word": "靴下",
+"reading": "くつした",
+"hanviet": "NGOA HẠ",
+"meaning": "Tất"
+},
+{
+"no": 922,
+"lesson": 22,
+"word": "服装",
+"reading": "ふくそう",
+"hanviet": "PHỤC TRANG",
+"meaning": "Phục trang"
+},
+{
+"no": 923,
+"lesson": 22,
+"word": "装置",
+"reading": "そうち",
+"hanviet": "TRANG TRÍ",
+"meaning": "Trang thiết bị"
+},
+{
+"no": 924,
+"lesson": 22,
+"word": "加熱する",
+"reading": "かねつ",
+"hanviet": "GIA NHIỆT",
+"meaning": "Đun nóng, làm nóng"
+},
+{
+"no": 925,
+"lesson": 22,
+"word": "加わる",
+"reading": "くわわる",
+"hanviet": "GIA",
+"meaning": "Tăng thêm, tham gia"
+},
+{
+"no": 926,
+"lesson": 22,
+"word": "帽子",
+"reading": "ぼうし",
+"hanviet": "MẠO TỬ",
+"meaning": "Mũ nón"
+},
+{
+"no": 927,
+"lesson": 22,
+"word": "産業",
+"reading": "さんぎょう",
+"hanviet": "SẢN NGHIỆP",
+"meaning": "Ngành nghề, sản xuất"
+},
+{
+"no": 928,
+"lesson": 22,
+"word": "土産",
+"reading": "みやげ",
+"hanviet": "THỔ SẢN",
+"meaning": "Quà tặng (quà quê)"
+},
+{
+"no": 929,
+"lesson": 22,
+"word": "祭り",
+"reading": "まつり",
+"hanviet": "TẾ",
+"meaning": "Lễ hội"
+},
+{
+"no": 930,
+"lesson": 22,
+"word": "踊り",
+"reading": "おどり",
+"hanviet": "DŨNG",
+"meaning": "Nhảy múa"
+},
+{
+"no": 931,
+"lesson": 22,
+"word": "衣服",
+"reading": "いふく",
+"hanviet": "Y PHỤC",
+"meaning": "Quần áo"
+},
+{
+"no": 932,
+"lesson": 22,
+"word": "浴衣",
+"reading": "ゆかた",
+"hanviet": "DỤC Y",
+"meaning": "Bộ Yukata (kimono mùa hè)"
+},
+{
+"no": 933,
+"lesson": 22,
+"word": "緑",
+"reading": "みどり",
+"hanviet": "LỤC",
+"meaning": "Màu xanh lá cây"
+},
+{
+"no": 934,
+"lesson": 22,
+"word": "指定の",
+"reading": "してい",
+"hanviet": "CHỈ ĐỊNH",
+"meaning": "Chỉ định"
+},
+{
+"no": 935,
+"lesson": 22,
+"word": "指",
+"reading": "ゆび",
+"hanviet": "CHỈ",
+"meaning": "Ngón tay"
+},
+{
+"no": 936,
+"lesson": 22,
+"word": "約束する",
+"reading": "やくそくする",
+"hanviet": "ƯỚC THÚC",
+"meaning": "Hẹn hò"
+},
+{
+"no": 937,
+"lesson": 22,
+"word": "予約する",
+"reading": "よやくする",
+"hanviet": "DỰ ƯỚC",
+"meaning": "Đặt trước"
+},
+{
+"no": 938,
+"lesson": 22,
+"word": "拾う",
+"reading": "ひろう",
+"hanviet": "THẬP",
+"meaning": "Lượm, nhặt"
+},
+{
+"no": 939,
+"lesson": 22,
+"word": "景気",
+"reading": "けいき",
+"hanviet": "CẢNH KHÍ",
+"meaning": "Tình hình kinh tế"
+},
+{
+"no": 940,
+"lesson": 22,
+"word": "風景",
+"reading": "ふうけい",
+"hanviet": "PHONG CẢNH",
+"meaning": "Phong cảnh, khung cảnh"
+},
+{
+"no": 941,
+"lesson": 22,
+"word": "景色",
+"reading": "けしき",
+"hanviet": "CẢNH SẮC",
+"meaning": "Cảnh sắc"
+},
+{
+"no": 942,
+"lesson": 22,
+"word": "詰まる",
+"reading": "つまる",
+"hanviet": "CẬT",
+"meaning": "Bị tắc nghẽn"
+},
+{
+"no": 943,
+"lesson": 22,
+"word": "缶詰",
+"reading": "かんづめ",
+"hanviet": "PHỮU CẬT",
+"meaning": "Đồ hộp, lon"
+},
+{
+"no": 944,
+"lesson": 23,
+"word": "諸国",
+"reading": "しょこく",
+"hanviet": "CHƯ QUỐC",
+"meaning": "Các nước"
+},
+{
+"no": 945,
+"lesson": 23,
+"word": "諸問題",
+"reading": "しょもんだい",
+"hanviet": "CHƯ VẤN ĐỀ",
+"meaning": "Các vấn đề"
+},
+{
+"no": 946,
+"lesson": 23,
+"word": "敬語",
+"reading": "けいご",
+"hanviet": "KÍNH NGỮ",
+"meaning": "Kính ngữ"
+},
+{
+"no": 947,
+"lesson": 23,
+"word": "敬う",
+"reading": "うやまう",
+"hanviet": "KÍNH",
+"meaning": "Kính trọng, tôn trọng"
+},
+{
+"no": 948,
+"lesson": 23,
+"word": "尊敬語",
+"reading": "そんけいご",
+"hanviet": "TÔN KÍNH NGỮ",
+"meaning": "Tôn kính ngữ"
+},
+{
+"no": 949,
+"lesson": 23,
+"word": "名詞",
+"reading": "めいし",
+"hanviet": "DANH TỪ",
+"meaning": "Danh từ"
+},
+{
+"no": 950,
+"lesson": 23,
+"word": "動詞",
+"reading": "どうし",
+"hanviet": "ĐỘNG TỪ",
+"meaning": "Động từ"
+},
+{
+"no": 951,
+"lesson": 23,
+"word": "形容詞",
+"reading": "けいようし",
+"hanviet": "HÌNH DUNG TỪ",
+"meaning": "Tính từ"
+},
+{
+"no": 952,
+"lesson": 23,
+"word": "副",
+"reading": "ふく",
+"hanviet": "PHÓ",
+"meaning": "Phụ, phó"
+},
+{
+"no": 953,
+"lesson": 23,
+"word": "意志",
+"reading": "いし",
+"hanviet": "Ý CHÍ",
+"meaning": "Ý chí, mong muốn"
+},
+{
+"no": 954,
+"lesson": 23,
+"word": "司会",
+"reading": "しかい",
+"hanviet": "TI HỘI",
+"meaning": "Chủ tịch, dẫn chương trình, MC"
+},
+{
+"no": 955,
+"lesson": 23,
+"word": "資料",
+"reading": "しりょう",
+"hanviet": "TƯ LIỆU",
+"meaning": "Tài liệu"
+},
+{
+"no": 956,
+"lesson": 23,
+"word": "資源",
+"reading": "しげん",
+"hanviet": "TƯ NGUYÊN",
+"meaning": "Tài nguyên"
+},
+{
+"no": 957,
+"lesson": 23,
+"word": "反省する",
+"reading": "はんせい",
+"hanviet": "PHẢN TỈNH",
+"meaning": "Rút kinh nghiệm, kiểm điểm, xem xét lại"
+},
+{
+"no": 958,
+"lesson": 23,
+"word": "省く",
+"reading": "はぶく",
+"hanviet": "TỈNH",
+"meaning": "Loại bỏ, lược bớt"
+},
+{
+"no": 959,
+"lesson": 23,
+"word": "省略する",
+"reading": "しょうりゃくする",
+"hanviet": "TỈNH LƯỢC",
+"meaning": "Rút gọn, giản lược"
+},
+{
+"no": 960,
+"lesson": 23,
+"word": "生命",
+"reading": "せいめい",
+"hanviet": "SANH MỆNH",
+"meaning": "Sinh mệnh"
+},
+{
+"no": 961,
+"lesson": 23,
+"word": "寿命",
+"reading": "じゅみょう",
+"hanviet": "THỌ MỆNH",
+"meaning": "Tuổi thọ"
+},
+{
+"no": 962,
+"lesson": 23,
+"word": "命",
+"reading": "いのち",
+"hanviet": "MỆNH",
+"meaning": "Sự sống"
+},
+{
+"no": 963,
+"lesson": 23,
+"word": "共通",
+"reading": "きょうつう",
+"hanviet": "CỘNG THÔNG",
+"meaning": "Điểm chung"
+},
+{
+"no": 964,
+"lesson": 23,
+"word": "共同",
+"reading": "きょうどう",
+"hanviet": "CỘNG ĐỒNG",
+"meaning": "Cộng tác, cộng đồng"
+},
+{
+"no": 965,
+"lesson": 23,
+"word": "強調する",
+"reading": "きょうちょう",
+"hanviet": "CƯỜNG ĐIỆU",
+"meaning": "Nhấn mạnh"
+},
+{
+"no": 966,
+"lesson": 23,
+"word": "調整",
+"reading": "ちょうせい",
+"hanviet": "ĐIỀU CHỈNH",
+"meaning": "Điều chỉnh"
+},
+{
+"no": 967,
+"lesson": 23,
+"word": "調べる",
+"reading": "しらべる",
+"hanviet": "ĐIỀU",
+"meaning": "Tìm kiếm, điều tra"
+},
+{
+"no": 968,
+"lesson": 23,
+"word": "情報",
+"reading": "じょうほう",
+"hanviet": "TÌNH BÁO",
+"meaning": "Thông tin, tin tức"
+},
+{
+"no": 969,
+"lesson": 23,
+"word": "報告",
+"reading": "ほうこく",
+"hanviet": "BÁO CÁO",
+"meaning": "Báo cáo"
+},
+{
+"no": 970,
+"lesson": 23,
+"word": "事実",
+"reading": "じじつ",
+"hanviet": "SỰ THỰC",
+"meaning": "Sự thực, thật sự"
+},
+{
+"no": 971,
+"lesson": 23,
+"word": "実る",
+"reading": "みのる",
+"hanviet": "THỰC",
+"meaning": "Ra quả, chín"
+},
+{
+"no": 972,
+"lesson": 23,
+"word": "結構な",
+"reading": "けっこう",
+"hanviet": "KẾT CẤU",
+"meaning": "Đủ, khá, tương đối, kết cấu"
+},
+{
+"no": 973,
+"lesson": 23,
+"word": "構わない",
+"reading": "かまわない",
+"hanviet": "CẤU",
+"meaning": "Không sao"
+},
+{
+"no": 974,
+"lesson": 23,
+"word": "処理",
+"reading": "しょり",
+"hanviet": "XỬ LÍ",
+"meaning": "Xử lí"
+},
+{
+"no": 975,
+"lesson": 23,
+"word": "肯定",
+"reading": "こうてい",
+"hanviet": "KHẲNG ĐỊNH",
+"meaning": "Khẳng định"
+},
+{
+"no": 976,
+"lesson": 23,
+"word": "否定",
+"reading": "ひてい",
+"hanviet": "PHỦ ĐỊNH",
+"meaning": "Phủ định"
+},
+{
+"no": 977,
+"lesson": 23,
+"word": "命令する",
+"reading": "めいれいする",
+"hanviet": "MỆNH LỆNH",
+"meaning": "Mệnh lệnh"
+},
+{
+"no": 978,
+"lesson": 23,
+"word": "基本",
+"reading": "きほん",
+"hanviet": "CƠ BẢN",
+"meaning": "Cơ bản"
+},
+{
+"no": 979,
+"lesson": 23,
+"word": "基礎",
+"reading": "きそ",
+"hanviet": "CƠ SỞ",
+"meaning": "Nền móng, cơ bản"
+},
+{
+"no": 980,
+"lesson": 23,
+"word": "基",
+"reading": "もと",
+"hanviet": "CƠ",
+"meaning": "Chỗ cũ"
+},
+{
+"no": 981,
+"lesson": 23,
+"word": "法則",
+"reading": "ほうそく",
+"hanviet": "PHÁP TẮC",
+"meaning": "Phép tắc"
+},
+{
+"no": 982,
+"lesson": 23,
+"word": "規則",
+"reading": "きそく",
+"hanviet": "QUY TẮC",
+"meaning": "Quy tắc"
+},
+{
+"no": 983,
+"lesson": 24,
+"word": "論文",
+"reading": "ろんぶん",
+"hanviet": "LUẬN VĂN",
+"meaning": "Luận văn"
+},
+{
+"no": 984,
+"lesson": 24,
+"word": "結論",
+"reading": "けつろん",
+"hanviet": "KẾT LUẬN",
+"meaning": "Kết luận"
+},
+{
+"no": 985,
+"lesson": 24,
+"word": "占める",
+"reading": "しめる",
+"hanviet": "CHIẾM",
+"meaning": "Chiếm"
+},
+{
+"no": 986,
+"lesson": 24,
+"word": "幅",
+"reading": "はば",
+"hanviet": "PHÚC",
+"meaning": "Chiều rộng, phạm vi, khoảng cách"
+},
+{
+"no": 987,
+"lesson": 24,
+"word": "横断",
+"reading": "おうだん",
+"hanviet": "HOÀNH ĐOẠN",
+"meaning": "Băng qua"
+},
+{
+"no": 988,
+"lesson": 24,
+"word": "横切る",
+"reading": "よこぎる",
+"hanviet": "HOÀNH THIẾT",
+"meaning": "Cắt ngang qua, băng ngang qua"
+},
+{
+"no": 989,
+"lesson": 24,
+"word": "国境",
+"reading": "こっきょう/くにざかい",
+"hanviet": "QUỐC CẢNH",
+"meaning": "Biên giới quốc gia"
+},
+{
+"no": 990,
+"lesson": 24,
+"word": "境",
+"reading": "さかい",
+"hanviet": "CẢNH",
+"meaning": "Biên giới, ranh giới"
+},
+{
+"no": 991,
+"lesson": 24,
+"word": "逆",
+"reading": "ぎゃく",
+"hanviet": "NGHỊCH",
+"meaning": "Ngược bên"
+},
+{
+"no": 992,
+"lesson": 24,
+"word": "逆さま",
+"reading": "さかさま",
+"hanviet": "NGHỊCH",
+"meaning": "Đảo ngược"
+},
+{
+"no": 993,
+"lesson": 24,
+"word": "率直な",
+"reading": "そっちょくな",
+"hanviet": "SUẤT TRỰC",
+"meaning": "Thẳng tính, bộc trực"
+},
+{
+"no": 994,
+"lesson": 24,
+"word": "確率",
+"reading": "かくりつ",
+"hanviet": "XÁC SUẤT",
+"meaning": "Xác suất"
+},
+{
+"no": 995,
+"lesson": 24,
+"word": "比例する",
+"reading": "ひれい",
+"hanviet": "BỈ LỆ",
+"meaning": "Tương ứng, tương xứng, tỉ lệ"
+},
+{
+"no": 996,
+"lesson": 24,
+"word": "比べる",
+"reading": "くらべる",
+"hanviet": "BỈ",
+"meaning": "So sánh"
+},
+{
+"no": 997,
+"lesson": 24,
+"word": "他人",
+"reading": "たにん",
+"hanviet": "THA NHÂN",
+"meaning": "Người lạ, người khác"
+},
+{
+"no": 998,
+"lesson": 24,
+"word": "他の",
+"reading": "ほかの",
+"hanviet": "THA",
+"meaning": "Khác"
+},
+{
+"no": 999,
+"lesson": 24,
+"word": "比較",
+"reading": "ひかく",
+"hanviet": "BỈ GIẢO",
+"meaning": "So sánh"
+},
+{
+"no": 1000,
+"lesson": 24,
+"word": "文章",
+"reading": "ぶんしょう",
+"hanviet": "VĂN CHƯƠNG",
+"meaning": "Đoạn văn, bài viết"
+},
+{
+"no": 1001,
+"lesson": 24,
+"word": "述語",
+"reading": "じゅつご",
+"hanviet": "THUẬT NGỮ",
+"meaning": "Vị ngữ"
+},
+{
+"no": 1002,
+"lesson": 24,
+"word": "述べる",
+"reading": "のべる",
+"hanviet": "THUẬT",
+"meaning": "Bày tỏ"
+},
+{
+"no": 1003,
+"lesson": 24,
+"word": "平均",
+"reading": "へいきん",
+"hanviet": "BÌNH QUÂN",
+"meaning": "Bình quân"
+},
+{
+"no": 1004,
+"lesson": 24,
+"word": "傾向",
+"reading": "けいこう",
+"hanviet": "KHUYNH HƯỚNG",
+"meaning": "Khuynh hướng"
+},
+{
+"no": 1005,
+"lesson": 24,
+"word": "傾く",
+"reading": "かたむく",
+"hanviet": "KHUYNH",
+"meaning": "Nghiêng về, thiên về, khuynh hướng"
+},
+{
+"no": 1006,
+"lesson": 24,
+"word": "事件",
+"reading": "じけん",
+"hanviet": "SỰ KIỆN",
+"meaning": "Vụ việc, vụ án"
+},
+{
+"no": 1007,
+"lesson": 24,
+"word": "条件",
+"reading": "じょうけん",
+"hanviet": "ĐIỀU KIỆN",
+"meaning": "Điều kiện"
+},
+{
+"no": 1008,
+"lesson": 24,
+"word": "仮名",
+"reading": "かな",
+"hanviet": "GIẢ DANH",
+"meaning": "Chữ Kana"
+},
+{
+"no": 1009,
+"lesson": 24,
+"word": "仮定",
+"reading": "かてい",
+"hanviet": "GIẢ ĐỊNH",
+"meaning": "Giả định"
+},
+{
+"no": 1010,
+"lesson": 24,
+"word": "倍",
+"reading": "ばい",
+"hanviet": "BỘI",
+"meaning": "Gấp đôi"
+},
+{
+"no": 1011,
+"lesson": 24,
+"word": "拡大",
+"reading": "かくだい",
+"hanviet": "KHUẾCH ĐẠI",
+"meaning": "Phóng to, mở rộng"
+},
+{
+"no": 1012,
+"lesson": 24,
+"word": "拡張",
+"reading": "かくちょう",
+"hanviet": "KHUẾCH TRƯƠNG",
+"meaning": "Mở rộng, khuếch trương"
+},
+{
+"no": 1013,
+"lesson": 24,
+"word": "著者",
+"reading": "ちょしゃ",
+"hanviet": "TRỨ GIẢ",
+"meaning": "Tác giả, nhà văn"
+},
+{
+"no": 1014,
+"lesson": 24,
+"word": "著す",
+"reading": "あらわす",
+"hanviet": "TRỨ",
+"meaning": "Xuất bản, công bố"
+},
+{
+"no": 1015,
+"lesson": 24,
+"word": "出版",
+"reading": "しゅっぱん",
+"hanviet": "XUẤT BẢN",
+"meaning": "Xuất bản"
+},
+{
+"no": 1016,
+"lesson": 24,
+"word": "環境",
+"reading": "かんきょう",
+"hanviet": "HOÀN CẢNH",
+"meaning": "Môi trường"
+},
+{
+"no": 1017,
+"lesson": 24,
+"word": "判断する",
+"reading": "はんだん",
+"hanviet": "PHÁN ĐOÁN",
+"meaning": "Suy xét, xem xét"
+},
+{
+"no": 1018,
+"lesson": 24,
+"word": "裁判",
+"reading": "さいばん",
+"hanviet": "TÀI PHÁN",
+"meaning": "Phiên toà, xét xử"
+},
+{
+"no": 1019,
+"lesson": 24,
+"word": "判子",
+"reading": "はんこ",
+"hanviet": "PHÁN TỬ",
+"meaning": "Con dấu"
+},
+{
+"no": 1020,
+"lesson": 24,
+"word": "評判",
+"reading": "ひょうばん",
+"hanviet": "BÌNH PHÁN",
+"meaning": "Bình luận"
+},
+{
+"no": 1021,
+"lesson": 24,
+"word": "批評",
+"reading": "ひひょう",
+"hanviet": "PHÊ BÌNH",
+"meaning": "Đánh giá, bình luận"
+},
+{
+"no": 1022,
+"lesson": 24,
+"word": "批判",
+"reading": "ひはん",
+"hanviet": "PHÊ PHÁN",
+"meaning": "Phê phán, phê bình"
+},
+{
+"no": 1023,
+"lesson": 25,
+"word": "保健",
+"reading": "ほけん",
+"hanviet": "BẢO KIỆN",
+"meaning": "Bảo vệ sức khỏe"
+},
+{
+"no": 1024,
+"lesson": 25,
+"word": "健康",
+"reading": "けんこう",
+"hanviet": "KIỆN KHANG",
+"meaning": "Sức khỏe"
+},
+{
+"no": 1025,
+"lesson": 25,
+"word": "操作する",
+"reading": "そうさする",
+"hanviet": "THAO TÁC",
+"meaning": "Thao tác"
+},
+{
+"no": 1026,
+"lesson": 25,
+"word": "体操",
+"reading": "たいそう",
+"hanviet": "THỂ THAO",
+"meaning": "Thể dục"
+},
+{
+"no": 1027,
+"lesson": 25,
+"word": "肩",
+"reading": "かた",
+"hanviet": "KIÊN",
+"meaning": "Vai, bờ vai"
+},
+{
+"no": 1028,
+"lesson": 25,
+"word": "背",
+"reading": "せ",
+"hanviet": "BỐI",
+"meaning": "Lưng"
+},
+{
+"no": 1029,
+"lesson": 25,
+"word": "背中",
+"reading": "せなか",
+"hanviet": "BỐI TRUNG",
+"meaning": "Lưng, mặt sau lưng"
+},
+{
+"no": 1030,
+"lesson": 25,
+"word": "腰",
+"reading": "こし",
+"hanviet": "YÊU",
+"meaning": "Eo"
+},
+{
+"no": 1031,
+"lesson": 25,
+"word": "腰掛",
+"reading": "こしかけ",
+"hanviet": "YÊU QUẢI",
+"meaning": "Ghế tựa, chỗ để lưng"
+},
+{
+"no": 1032,
+"lesson": 25,
+"word": "腕",
+"reading": "うで",
+"hanviet": "OẢN",
+"meaning": "Cánh tay"
+},
+{
+"no": 1033,
+"lesson": 25,
+"word": "鼻",
+"reading": "はな",
+"hanviet": "TỊ",
+"meaning": "Mũi"
+},
+{
+"no": 1034,
+"lesson": 25,
+"word": "吸収する",
+"reading": "きゅうしゅうする",
+"hanviet": "HẤP THU",
+"meaning": "Hấp thụ"
+},
+{
+"no": 1035,
+"lesson": 25,
+"word": "吸う",
+"reading": "すう",
+"hanviet": "HẤP",
+"meaning": "Hít vào, hút"
+},
+{
+"no": 1036,
+"lesson": 25,
+"word": "胸",
+"reading": "むね",
+"hanviet": "HUNG",
+"meaning": "Ngực"
+},
+{
+"no": 1037,
+"lesson": 25,
+"word": "栄養",
+"reading": "えいよう",
+"hanviet": "VINH DƯỠNG",
+"meaning": "Dinh dưỡng"
+},
+{
+"no": 1038,
+"lesson": 25,
+"word": "骨折する",
+"reading": "こっせつする",
+"hanviet": "CỐT CHIẾT",
+"meaning": "Gãy xương"
+},
+{
+"no": 1039,
+"lesson": 25,
+"word": "骨",
+"reading": "ほね",
+"hanviet": "CỐT",
+"meaning": "Xương cốt"
+},
+{
+"no": 1040,
+"lesson": 25,
+"word": "悩む",
+"reading": "なやむ",
+"hanviet": "NÃO",
+"meaning": "Băn khoăn"
+},
+{
+"no": 1041,
+"lesson": 25,
+"word": "胃",
+"reading": "い",
+"hanviet": "VỊ",
+"meaning": "Dạ dày"
+},
+{
+"no": 1042,
+"lesson": 25,
+"word": "髪",
+"reading": "かみ",
+"hanviet": "PHÁT",
+"meaning": "Tóc"
+},
+{
+"no": 1043,
+"lesson": 25,
+"word": "抜ける",
+"reading": "ぬける",
+"hanviet": "BẠT",
+"meaning": "Rụng, rơi"
+},
+{
+"no": 1044,
+"lesson": 25,
+"word": "医療",
+"reading": "いりょう",
+"hanviet": "Y LIỆU",
+"meaning": "Y tế"
+},
+{
+"no": 1045,
+"lesson": 25,
+"word": "歯",
+"reading": "は",
+"hanviet": "XỈ",
+"meaning": "Răng"
+},
+{
+"no": 1046,
+"lesson": 25,
+"word": "磨く",
+"reading": "みがく",
+"hanviet": "MA",
+"meaning": "Đánh, chải"
+},
+{
+"no": 1047,
+"lesson": 25,
+"word": "汗",
+"reading": "あせ",
+"hanviet": "HÃN",
+"meaning": "Mồ hôi"
+},
+{
+"no": 1048,
+"lesson": 25,
+"word": "汚染",
+"reading": "おせん",
+"hanviet": "Ô NHIỄM",
+"meaning": "Ô nhiễm"
+},
+{
+"no": 1049,
+"lesson": 25,
+"word": "汚い",
+"reading": "きたない",
+"hanviet": "Ô",
+"meaning": "Dơ, bẩn"
+},
+{
+"no": 1050,
+"lesson": 25,
+"word": "汚れる",
+"reading": "よごれる",
+"hanviet": "Ô",
+"meaning": "Bị bẩn, bị bôi nhọ"
+},
+{
+"no": 1051,
+"lesson": 25,
+"word": "薬局",
+"reading": "やっきょく",
+"hanviet": "DƯỢC CỤC",
+"meaning": "Tiệm thuốc"
+},
+{
+"no": 1052,
+"lesson": 25,
+"word": "結局",
+"reading": "けっきょく",
+"hanviet": "KẾT CỤC",
+"meaning": "Kết cục"
+},
+{
+"no": 1053,
+"lesson": 25,
+"word": "看病する",
+"reading": "かんびょう",
+"hanviet": "KHÁN BỆNH",
+"meaning": "Chăm người bệnh"
+},
+{
+"no": 1054,
+"lesson": 25,
+"word": "看護師",
+"reading": "かんごし",
+"hanviet": "KHÁN HỘ SƯ",
+"meaning": "Y tá, hộ lí"
+},
+{
+"no": 1055,
+"lesson": 25,
+"word": "血液",
+"reading": "けつえき",
+"hanviet": "HUYẾT DỊCH",
+"meaning": "Huyết tương (máu)"
+},
+{
+"no": 1056,
+"lesson": 25,
+"word": "輸血",
+"reading": "ゆけつ",
+"hanviet": "THÂU HUYẾT",
+"meaning": "Truyền máu"
+},
+{
+"no": 1057,
+"lesson": 25,
+"word": "血",
+"reading": "ち",
+"hanviet": "HUYẾT",
+"meaning": "Máu"
+},
+{
+"no": 1058,
+"lesson": 26,
+"word": "州",
+"reading": "す",
+"hanviet": "CHÂU",
+"meaning": "Bãi cát"
+},
+{
+"no": 1059,
+"lesson": 26,
+"word": "地帯",
+"reading": "ちたい",
+"hanviet": "ĐỊA ĐỚI",
+"meaning": "Khu vực, vành đai"
+},
+{
+"no": 1060,
+"lesson": 26,
+"word": "熱帯",
+"reading": "ねったい",
+"hanviet": "NHIỆT ĐỚI",
+"meaning": "Nhiệt đới"
+},
+{
+"no": 1061,
+"lesson": 26,
+"word": "携帯電話",
+"reading": "けいたいでんわ",
+"hanviet": "HUỀ ĐỚI ĐIỆN THOẠI",
+"meaning": "Điện thoại di động"
+},
+{
+"no": 1062,
+"lesson": 26,
+"word": "調節",
+"reading": "ちょうせつ",
+"hanviet": "ĐIỀU TIẾT",
+"meaning": "Điều tiết"
+},
+{
+"no": 1063,
+"lesson": 26,
+"word": "節",
+"reading": "せつ",
+"hanviet": "TIẾT",
+"meaning": "Tiết, mùa, nhịp"
+},
+{
+"no": 1064,
+"lesson": 26,
+"word": "季節",
+"reading": "きせつ",
+"hanviet": "QUÝ TIẾT",
+"meaning": "Mùa, thời vụ"
+},
+{
+"no": 1065,
+"lesson": 26,
+"word": "四季",
+"reading": "しき",
+"hanviet": "TỨ QUÝ",
+"meaning": "Bốn mùa"
+},
+{
+"no": 1066,
+"lesson": 26,
+"word": "湿度",
+"reading": "しつど",
+"hanviet": "THẤP ĐỘ",
+"meaning": "Độ ẩm"
+},
+{
+"no": 1067,
+"lesson": 26,
+"word": "蒸気",
+"reading": "じょうき",
+"hanviet": "CHƯNG KHÍ",
+"meaning": "Hơi nước"
+},
+{
+"no": 1068,
+"lesson": 26,
+"word": "蒸し暑い",
+"reading": "むしあつい",
+"hanviet": "CHƯNG THỬ",
+"meaning": "Nóng oi bức"
+},
+{
+"no": 1069,
+"lesson": 26,
+"word": "陸",
+"reading": "りく",
+"hanviet": "LỤC",
+"meaning": "Đất liền"
+},
+{
+"no": 1070,
+"lesson": 26,
+"word": "陸地",
+"reading": "りくち",
+"hanviet": "LỤC ĐỊA",
+"meaning": "Lục địa"
+},
+{
+"no": 1071,
+"lesson": 26,
+"word": "吹雪",
+"reading": "ふぶき",
+"hanviet": "XUY TUYẾT",
+"meaning": "Bão tuyết"
+},
+{
+"no": 1072,
+"lesson": 26,
+"word": "乾電池",
+"reading": "かんでんち",
+"hanviet": "KIỀN ĐIỆN TRÌ",
+"meaning": "Pin khô"
+},
+{
+"no": 1073,
+"lesson": 26,
+"word": "乾く",
+"reading": "かわく",
+"hanviet": "KIỀN",
+"meaning": "Khô"
+},
+{
+"no": 1074,
+"lesson": 26,
+"word": "乾燥する",
+"reading": "かんそうする",
+"hanviet": "KIỀN TÁO",
+"meaning": "Sấy khô"
+},
+{
+"no": 1075,
+"lesson": 26,
+"word": "地震",
+"reading": "じしん",
+"hanviet": "ĐỊA CHẤN",
+"meaning": "Động đất"
+},
+{
+"no": 1076,
+"lesson": 26,
+"word": "震える",
+"reading": "ふるえる",
+"hanviet": "CHẤN",
+"meaning": "Rung lắc, rung động"
+},
+{
+"no": 1077,
+"lesson": 26,
+"word": "温泉",
+"reading": "おんせん",
+"hanviet": "ÔN TUYỀN",
+"meaning": "Suối nước nóng"
+},
+{
+"no": 1078,
+"lesson": 26,
+"word": "泉",
+"reading": "いずみ",
+"hanviet": "TUYỀN",
+"meaning": "Con suối"
+},
+{
+"no": 1079,
+"lesson": 26,
+"word": "豊富な",
+"reading": "ほうふな",
+"hanviet": "PHONG PHÚ",
+"meaning": "Phong phú"
+},
+{
+"no": 1080,
+"lesson": 26,
+"word": "湖",
+"reading": "みずうみ",
+"hanviet": "HỒ",
+"meaning": "Hồ"
+},
+{
+"no": 1081,
+"lesson": 26,
+"word": "豊富な",
+"reading": "ほうふな",
+"hanviet": "PHONG PHÚ",
+"meaning": "Phong phú"
+},
+{
+"no": 1082,
+"lesson": 26,
+"word": "豊かな",
+"reading": "ゆたかな",
+"hanviet": "PHONG",
+"meaning": "Giàu có, phong phú"
+},
+{
+"no": 1083,
+"lesson": 26,
+"word": "湾",
+"reading": "わん",
+"hanviet": "LOAN",
+"meaning": "Vịnh"
+},
+{
+"no": 1084,
+"lesson": 26,
+"word": "砂漠",
+"reading": "さばく",
+"hanviet": "SA MẠC",
+"meaning": "Sa mạc"
+},
+{
+"no": 1085,
+"lesson": 26,
+"word": "砂糖",
+"reading": "さとう",
+"hanviet": "SA ĐƯỜNG",
+"meaning": "Đường (ăn)"
+},
+{
+"no": 1086,
+"lesson": 26,
+"word": "埋める",
+"reading": "うめる",
+"hanviet": "MAI",
+"meaning": "Chôn lấp"
+},
+{
+"no": 1087,
+"lesson": 26,
+"word": "海岸",
+"reading": "かいがん",
+"hanviet": "HẢI NGẠN",
+"meaning": "Bờ biển"
+},
+{
+"no": 1088,
+"lesson": 26,
+"word": "岸",
+"reading": "きし",
+"hanviet": "NGẠN",
+"meaning": "Bờ"
+},
+{
+"no": 1089,
+"lesson": 26,
+"word": "浮かぶ",
+"reading": "うかぶ",
+"hanviet": "PHÙ",
+"meaning": "Nghĩ ra, trôi nổi"
+},
+{
+"no": 1090,
+"lesson": 26,
+"word": "欧州",
+"reading": "おうしゅう",
+"hanviet": "ÂU CHÂU",
+"meaning": "Châu Âu"
+},
+{
+"no": 1091,
+"lesson": 26,
+"word": "欧米",
+"reading": "おうべい",
+"hanviet": "ÂU MỄ",
+"meaning": "Âu Mĩ"
+},
+{
+"no": 1092,
+"lesson": 26,
+"word": "面積",
+"reading": "めんせき",
+"hanviet": "DIỆN TÍCH",
+"meaning": "Diện tích"
+},
+{
+"no": 1093,
+"lesson": 26,
+"word": "体積",
+"reading": "たいせき",
+"hanviet": "THỂ TÍCH",
+"meaning": "Thể tích"
+},
+{
+"no": 1094,
+"lesson": 26,
+"word": "積もる",
+"reading": "つもる",
+"hanviet": "TÍCH",
+"meaning": "Tích tụ, chất đống"
+},
+{
+"no": 1095,
+"lesson": 26,
+"word": "沈む",
+"reading": "しずむ",
+"hanviet": "TRẦM",
+"meaning": "Chìm"
+},
+{
+"no": 1096,
+"lesson": 26,
+"word": "泥",
+"reading": "どろ",
+"hanviet": "NÊ",
+"meaning": "Bùn đất"
+},
+{
+"no": 1097,
+"lesson": 26,
+"word": "泥棒",
+"reading": "どろぼう",
+"hanviet": "NÊ BỔNG",
+"meaning": "Tên trộm"
+},
+{
+"no": 1098,
+"lesson": 27,
+"word": "植物",
+"reading": "しょくぶつ",
+"hanviet": "THỰC VẬT",
+"meaning": "Thực vật"
+},
+{
+"no": 1099,
+"lesson": 27,
+"word": "植える",
+"reading": "うえる",
+"hanviet": "THỰC",
+"meaning": "Trồng cây"
+},
+{
+"no": 1100,
+"lesson": 27,
+"word": "虫",
+"reading": "むし",
+"hanviet": "TRÙNG",
+"meaning": "Sâu bọ, côn trùng"
+},
+{
+"no": 1101,
+"lesson": 27,
+"word": "虫歯",
+"reading": "むしば",
+"hanviet": "TRÙNG XỈ",
+"meaning": "Sâu răng"
+},
+{
+"no": 1102,
+"lesson": 27,
+"word": "甘い",
+"reading": "あまい",
+"hanviet": "CAM",
+"meaning": "Ngọt"
+},
+{
+"no": 1103,
+"lesson": 27,
+"word": "液体",
+"reading": "えきたい",
+"hanviet": "DỊCH THỂ",
+"meaning": "Thể lỏng"
+},
+{
+"no": 1104,
+"lesson": 27,
+"word": "群れ",
+"reading": "むれ",
+"hanviet": "QUẦN",
+"meaning": "Bầy, đàn"
+},
+{
+"no": 1105,
+"lesson": 27,
+"word": "根",
+"reading": "ね",
+"hanviet": "CĂN",
+"meaning": "Rễ cây, cội"
+},
+{
+"no": 1106,
+"lesson": 27,
+"word": "巨大な",
+"reading": "きょだいな",
+"hanviet": "CỰ ĐẠI",
+"meaning": "Khổng lồ, vĩ đại"
+},
+{
+"no": 1107,
+"lesson": 27,
+"word": "方針",
+"reading": "ほうしん",
+"hanviet": "PHƯƠNG CHÂM",
+"meaning": "Phương châm"
+},
+{
+"no": 1108,
+"lesson": 27,
+"word": "針",
+"reading": "はり",
+"hanviet": "CHÂM",
+"meaning": "Cây kim"
+},
+{
+"no": 1109,
+"lesson": 27,
+"word": "枝",
+"reading": "えだ",
+"hanviet": "CHI",
+"meaning": "Cành cây"
+},
+{
+"no": 1110,
+"lesson": 27,
+"word": "辺",
+"reading": "へん",
+"hanviet": "BIÊN",
+"meaning": "Vùng"
+},
+{
+"no": 1111,
+"lesson": 27,
+"word": "周辺",
+"reading": "しゅうへん",
+"hanviet": "CHU BIÊN",
+"meaning": "Vùng lân cận, vùng xung quanh"
+},
+{
+"no": 1112,
+"lesson": 27,
+"word": "散歩",
+"reading": "さんぽ",
+"hanviet": "TẢN BỘ",
+"meaning": "Đi dạo, tản bộ"
+},
+{
+"no": 1113,
+"lesson": 27,
+"word": "散らかる",
+"reading": "ちらかる",
+"hanviet": "TẢN",
+"meaning": "Vương vãi lung tung"
+},
+{
+"no": 1114,
+"lesson": 27,
+"word": "香水",
+"reading": "こうすい",
+"hanviet": "HƯƠNG THỦY",
+"meaning": "Nước hoa"
+},
+{
+"no": 1115,
+"lesson": 27,
+"word": "香り",
+"reading": "かおり",
+"hanviet": "HƯƠNG",
+"meaning": "Mùi thơm"
+},
+{
+"no": 1116,
+"lesson": 27,
+"word": "草",
+"reading": "くさ",
+"hanviet": "THẢO",
+"meaning": "Cỏ"
+},
+{
+"no": 1117,
+"lesson": 27,
+"word": "耕地",
+"reading": "こうち",
+"hanviet": "CANH ĐỊA",
+"meaning": "Đất canh tác"
+},
+{
+"no": 1118,
+"lesson": 27,
+"word": "耕す",
+"reading": "たがやす",
+"hanviet": "CANH",
+"meaning": "Canh tác, cày cấy"
+},
+{
+"no": 1119,
+"lesson": 27,
+"word": "種類",
+"reading": "しゅるい",
+"hanviet": "CHỦNG LOẠI",
+"meaning": "Chủng loại"
+},
+{
+"no": 1120,
+"lesson": 27,
+"word": "種",
+"reading": "たね",
+"hanviet": "CHỦNG",
+"meaning": "Hạt"
+},
+{
+"no": 1121,
+"lesson": 27,
+"word": "皮膚",
+"reading": "ひふ",
+"hanviet": "BÌ PHU",
+"meaning": "Da liễu"
+},
+{
+"no": 1122,
+"lesson": 27,
+"word": "皮",
+"reading": "かわ",
+"hanviet": "BÌ",
+"meaning": "Bì, vỏ"
+},
+{
+"no": 1123,
+"lesson": 27,
+"word": "含める",
+"reading": "ふくめる",
+"hanviet": "HÀM",
+"meaning": "Bao gồm"
+},
+{
+"no": 1124,
+"lesson": 27,
+"word": "辛い",
+"reading": "つらい",
+"hanviet": "TÂN",
+"meaning": "Đau khổ, nghiệt ngã"
+},
+{
+"no": 1125,
+"lesson": 27,
+"word": "照らす",
+"reading": "てらす",
+"hanviet": "CHIẾU",
+"meaning": "Chiếu rọi"
+},
+{
+"no": 1126,
+"lesson": 27,
+"word": "照る",
+"reading": "てる",
+"hanviet": "CHIẾU",
+"meaning": "Chiếu sáng"
+},
+{
+"no": 1127,
+"lesson": 27,
+"word": "鳴く",
+"reading": "なく",
+"hanviet": "MINH",
+"meaning": "Kêu, hót, hú"
+},
+{
+"no": 1128,
+"lesson": 27,
+"word": "鳴る",
+"reading": "なる",
+"hanviet": "MINH",
+"meaning": "Kêu, reo (dùng cho đồ vật)"
+},
+{
+"no": 1129,
+"lesson": 27,
+"word": "谷",
+"reading": "たに",
+"hanviet": "CỐC",
+"meaning": "Thung lũng"
+},
+{
+"no": 1130,
+"lesson": 27,
+"word": "地域",
+"reading": "ちいき",
+"hanviet": "ĐỊA VỰC",
+"meaning": "Khu vực, lãnh thổ"
+},
+{
+"no": 1131,
+"lesson": 27,
+"word": "流域",
+"reading": "りゅういき",
+"hanviet": "LƯU VỰC",
+"meaning": "Lưu vực"
+},
+{
+"no": 1132,
+"lesson": 27,
+"word": "咲く",
+"reading": "さく",
+"hanviet": "TIẾU",
+"meaning": "Nở"
+},
+{
+"no": 1133,
+"lesson": 28,
+"word": "星",
+"reading": "ほし",
+"hanviet": "TINH",
+"meaning": "Ngôi sao"
+},
+{
+"no": 1134,
+"lesson": 28,
+"word": "太陽",
+"reading": "たいよう",
+"hanviet": "THÁI DƯƠNG",
+"meaning": "Mặt trời"
+},
+{
+"no": 1135,
+"lesson": 28,
+"word": "陽気な",
+"reading": "ようきな",
+"hanviet": "DƯƠNG KHÍ",
+"meaning": "Cởi mở, sảng khoái, thời tiết đẹp"
+},
+{
+"no": 1136,
+"lesson": 28,
+"word": "周囲",
+"reading": "しゅうい",
+"hanviet": "CHU VI",
+"meaning": "Chu vi, xung quanh"
+},
+{
+"no": 1137,
+"lesson": 28,
+"word": "周り",
+"reading": "まわり",
+"hanviet": "CHU",
+"meaning": "Xung quanh"
+},
+{
+"no": 1138,
+"lesson": 28,
+"word": "北極",
+"reading": "ほっきょく",
+"hanviet": "BẮC CỰC",
+"meaning": "Bắc cực"
+},
+{
+"no": 1139,
+"lesson": 28,
+"word": "南極",
+"reading": "なんきょく",
+"hanviet": "NAM CỰC",
+"meaning": "Nam cực"
+},
+{
+"no": 1140,
+"lesson": 28,
+"word": "裏",
+"reading": "うら",
+"hanviet": "LÍ",
+"meaning": "Mặt trái"
+},
+{
+"no": 1141,
+"lesson": 28,
+"word": "裏返す",
+"reading": "うらがえす",
+"hanviet": "LÍ PHẢN",
+"meaning": "Lật ngược"
+},
+{
+"no": 1142,
+"lesson": 28,
+"word": "宇宙",
+"reading": "うちゅう",
+"hanviet": "VŨ TRỤ",
+"meaning": "Vũ trụ"
+},
+{
+"no": 1143,
+"lesson": 28,
+"word": "河",
+"reading": "かわ",
+"hanviet": "HÀ",
+"meaning": "Con sông"
+},
+{
+"no": 1144,
+"lesson": 28,
+"word": "光線",
+"reading": "こうせん",
+"hanviet": "QUANG TUYẾN",
+"meaning": "Tia sáng"
+},
+{
+"no": 1145,
+"lesson": 28,
+"word": "光",
+"reading": "ひかり",
+"hanviet": "QUANG",
+"meaning": "Ánh sáng"
+},
+{
+"no": 1146,
+"lesson": 28,
+"word": "光景",
+"reading": "こうけい",
+"hanviet": "QUANG CẢNH",
+"meaning": "Quang cảnh"
+},
+{
+"no": 1147,
+"lesson": 28,
+"word": "逃げる",
+"reading": "にげる",
+"hanviet": "ĐÀO",
+"meaning": "Trốn chạy"
+},
+{
+"no": 1148,
+"lesson": 28,
+"word": "異なる",
+"reading": "ことなる",
+"hanviet": "DỊ",
+"meaning": "Khác thường"
+},
+{
+"no": 1149,
+"lesson": 28,
+"word": "測定",
+"reading": "そくてい",
+"hanviet": "TRẮC ĐỊNH",
+"meaning": "Đo đạc"
+},
+{
+"no": 1150,
+"lesson": 28,
+"word": "測る",
+"reading": "はかる",
+"hanviet": "TRẮC",
+"meaning": "Đo chiều cao, chiều dài, chiều rộng, cân, kiểm tra"
+},
+{
+"no": 1151,
+"lesson": 28,
+"word": "予測",
+"reading": "よそく",
+"hanviet": "DỰ TRẮC",
+"meaning": "Ước lượng"
+},
+{
+"no": 1152,
+"lesson": 28,
+"word": "観察",
+"reading": "かんさつ",
+"hanviet": "QUAN SÁT",
+"meaning": "Quan sát"
+},
+{
+"no": 1153,
+"lesson": 28,
+"word": "観光",
+"reading": "かんこう",
+"hanviet": "QUAN QUANG",
+"meaning": "Thăm quan"
+},
+{
+"no": 1154,
+"lesson": 28,
+"word": "氷",
+"reading": "こおり",
+"hanviet": "BĂNG",
+"meaning": "Đá ăn"
+},
+{
+"no": 1155,
+"lesson": 28,
+"word": "溶岩",
+"reading": "ようがん",
+"hanviet": "DONG NHAM",
+"meaning": "Dung nham"
+},
+{
+"no": 1156,
+"lesson": 28,
+"word": "溶ける",
+"reading": "とける",
+"hanviet": "DONG",
+"meaning": "Bị chảy"
+},
+{
+"no": 1157,
+"lesson": 28,
+"word": "恐縮",
+"reading": "きょうしゅく",
+"hanviet": "KHỦNG SÚC",
+"meaning": "Mong bỏ qua, thấy ngại, thấy mình làm phiền người khác"
+},
+{
+"no": 1158,
+"lesson": 28,
+"word": "気圧",
+"reading": "きあつ",
+"hanviet": "KHÍ ÁP",
+"meaning": "Áp suất không khí"
+},
+{
+"no": 1159,
+"lesson": 28,
+"word": "探る",
+"reading": "さぐる",
+"hanviet": "THAM",
+"meaning": "Lục thấy, sờ thấy"
+},
+{
+"no": 1160,
+"lesson": 28,
+"word": "官庁",
+"reading": "かんちょう",
+"hanviet": "QUAN SẢNH",
+"meaning": "Cơ quan chức năng"
+},
+{
+"no": 1161,
+"lesson": 28,
+"word": "恐怖",
+"reading": "きょうふ",
+"hanviet": "KHỦNG PHỐ",
+"meaning": "Sợ hãi"
+},
+{
+"no": 1162,
+"lesson": 28,
+"word": "怖い",
+"reading": "こわい",
+"hanviet": "PHỐ",
+"meaning": "Đáng sợ"
+},
+{
+"no": 1163,
+"lesson": 28,
+"word": "電波",
+"reading": "でんぱ",
+"hanviet": "ĐIỆN BA",
+"meaning": "Sóng điện"
+},
+{
+"no": 1164,
+"lesson": 28,
+"word": "波",
+"reading": "なみ",
+"hanviet": "BA",
+"meaning": "Sóng, nhăn (da)"
+},
+{
+"no": 1165,
+"lesson": 28,
+"word": "零",
+"reading": "れい",
+"hanviet": "LINH",
+"meaning": "Số không"
+},
+{
+"no": 1166,
+"lesson": 28,
+"word": "一兆",
+"reading": "いっちょう",
+"hanviet": "NHẤT TRIỆU",
+"meaning": "1 nghìn tỷ"
+},
+{
+"no": 1167,
+"lesson": 29,
+"word": "死亡",
+"reading": "しぼう",
+"hanviet": "TỬ VONG",
+"meaning": "Mất, chết, tử vong"
+},
+{
+"no": 1168,
+"lesson": 29,
+"word": "発展",
+"reading": "はってん",
+"hanviet": "PHÁT TRIỂN",
+"meaning": "Phát triển"
+},
+{
+"no": 1169,
+"lesson": 29,
+"word": "展覧会",
+"reading": "てんらんかい",
+"hanviet": "TRIỂN LÃM HỘI",
+"meaning": "Hội triển lãm"
+},
+{
+"no": 1170,
+"lesson": 29,
+"word": "逮捕",
+"reading": "たいほ",
+"hanviet": "ĐÃI BỘ",
+"meaning": "Bị bắt giữ do vi phạm pháp luật"
+},
+{
+"no": 1171,
+"lesson": 29,
+"word": "捕る",
+"reading": "とる",
+"hanviet": "BỘ",
+"meaning": "Nắm, bắt giữ"
+},
+{
+"no": 1172,
+"lesson": 29,
+"word": "宝石",
+"reading": "ほうせき",
+"hanviet": "BẢO THẠCH",
+"meaning": "Đá quý"
+},
+{
+"no": 1173,
+"lesson": 29,
+"word": "宝",
+"reading": "たから",
+"hanviet": "BẢO",
+"meaning": "Bảo vật"
+},
+{
+"no": 1174,
+"lesson": 29,
+"word": "棒",
+"reading": "ぼう",
+"hanviet": "BỔNG",
+"meaning": "Gậy"
+},
+{
+"no": 1175,
+"lesson": 29,
+"word": "車輪",
+"reading": "しゃりん",
+"hanviet": "XA LUÂN",
+"meaning": "Bánh xe"
+},
+{
+"no": 1176,
+"lesson": 29,
+"word": "輪",
+"reading": "わ",
+"hanviet": "LUÂN",
+"meaning": "Bánh xe"
+},
+{
+"no": 1177,
+"lesson": 29,
+"word": "爆発",
+"reading": "ばくはつ",
+"hanviet": "BẠO PHÁT",
+"meaning": "Bộc phát"
+},
+{
+"no": 1178,
+"lesson": 29,
+"word": "原料",
+"reading": "げんりょう",
+"hanviet": "NGUYÊN LIỆU",
+"meaning": "Nguyên liệu"
+},
+{
+"no": 1179,
+"lesson": 29,
+"word": "原因",
+"reading": "げんいん",
+"hanviet": "NGUYÊN NHÂN",
+"meaning": "Nguyên nhân"
+},
+{
+"no": 1180,
+"lesson": 29,
+"word": "捜す",
+"reading": "さがす",
+"hanviet": "SƯU",
+"meaning": "Tìm kiếm"
+},
+{
+"no": 1181,
+"lesson": 29,
+"word": "救助",
+"reading": "きゅうじょ",
+"hanviet": "CỨU TRỢ",
+"meaning": "Cứu trợ"
+},
+{
+"no": 1182,
+"lesson": 29,
+"word": "救う",
+"reading": "すくう",
+"hanviet": "CỨU",
+"meaning": "Cứu"
+},
+{
+"no": 1183,
+"lesson": 29,
+"word": "意識",
+"reading": "いしき",
+"hanviet": "Ý THỨC",
+"meaning": "Nhận thức, ý thức"
+},
+{
+"no": 1184,
+"lesson": 29,
+"word": "知識",
+"reading": "ちしき",
+"hanviet": "TRI THỨC",
+"meaning": "Tri thức"
+},
+{
+"no": 1185,
+"lesson": 29,
+"word": "住居",
+"reading": "じゅうきょ",
+"hanviet": "TRỤ CƯ",
+"meaning": "Chỗ ở"
+},
+{
+"no": 1186,
+"lesson": 29,
+"word": "居間",
+"reading": "いま",
+"hanviet": "CƯ GIAN",
+"meaning": "Phòng khách"
+},
+{
+"no": 1187,
+"lesson": 29,
+"word": "居眠り",
+"reading": "いねむり",
+"hanviet": "CƯ MIÊN",
+"meaning": "Ngủ gật"
+},
+{
+"no": 1188,
+"lesson": 29,
+"word": "疑問",
+"reading": "ぎもん",
+"hanviet": "NGHI VẤN",
+"meaning": "Nghi vấn"
+},
+{
+"no": 1189,
+"lesson": 29,
+"word": "疑う",
+"reading": "うたがう",
+"hanviet": "NGHI",
+"meaning": "Nghi ngờ"
+},
+{
+"no": 1190,
+"lesson": 29,
+"word": "反対する",
+"reading": "はんたい",
+"hanviet": "PHẢN ĐỐI",
+"meaning": "Phản đối, ngược lại"
+},
+{
+"no": 1191,
+"lesson": 29,
+"word": "違反する",
+"reading": "いはんする",
+"hanviet": "VI PHẢN",
+"meaning": "Vi phạm"
+},
+{
+"no": 1192,
+"lesson": 29,
+"word": "犯罪",
+"reading": "はんざい",
+"hanviet": "PHẠM TỘI",
+"meaning": "Tội phạm"
+},
+{
+"no": 1193,
+"lesson": 29,
+"word": "罪",
+"reading": "つみ",
+"hanviet": "TỘI",
+"meaning": "Tội"
+},
+{
+"no": 1194,
+"lesson": 29,
+"word": "叫ぶ",
+"reading": "さけぶ",
+"hanviet": "KHIẾU",
+"meaning": "Kêu gọi, hô hào, hét"
+},
+{
+"no": 1195,
+"lesson": 29,
+"word": "状況",
+"reading": "じょうきょう",
+"hanviet": "TRẠNG HUỐNG",
+"meaning": "Tình hình"
+},
+{
+"no": 1196,
+"lesson": 29,
+"word": "自殺",
+"reading": "じさつ",
+"hanviet": "TỰ SÁT",
+"meaning": "Tự sát"
+},
+{
+"no": 1197,
+"lesson": 29,
+"word": "追加",
+"reading": "ついか",
+"hanviet": "TRUY GIA",
+"meaning": "Bổ sung, thêm vào"
+},
+{
+"no": 1198,
+"lesson": 29,
+"word": "追い越す",
+"reading": "おいこす",
+"hanviet": "TRUY VIỆT",
+"meaning": "Đuổi vượt qua"
+},
+{
+"no": 1199,
+"lesson": 29,
+"word": "主婦",
+"reading": "しゅふ",
+"hanviet": "CHỦ PHỤ",
+"meaning": "Nội trợ"
+},
+{
+"no": 1200,
+"lesson": 29,
+"word": "途中で",
+"reading": "とちゅうで",
+"hanviet": "ĐỒ TRUNG",
+"meaning": "Nửa chừng"
+},
+{
+"no": 1201,
+"lesson": 29,
+"word": "灰",
+"reading": "はい",
+"hanviet": "HÔI",
+"meaning": "Tro tàn"
+},
+{
+"no": 1202,
+"lesson": 29,
+"word": "灰皿",
+"reading": "はいざら",
+"hanviet": "HÔI MÃNH",
+"meaning": "Gạt tàn"
+},
+{
+"no": 1203,
+"lesson": 29,
+"word": "灰色",
+"reading": "はいいろ",
+"hanviet": "HÔI SẮC",
+"meaning": "Màu xám"
+},
+{
+"no": 1204,
+"lesson": 29,
+"word": "乱暴",
+"reading": "らんぼう",
+"hanviet": "LOẠN BẠO",
+"meaning": "Bạo loạn"
+},
+{
+"no": 1205,
+"lesson": 29,
+"word": "暴れる",
+"reading": "あばれる",
+"hanviet": "BẠO",
+"meaning": "Quậy phá"
+},
+{
+"no": 1206,
+"lesson": 30,
+"word": "国民",
+"reading": "こくみん",
+"hanviet": "QUỐC DÂN",
+"meaning": "Quốc dân"
+},
+{
+"no": 1207,
+"lesson": 30,
+"word": "市民",
+"reading": "しみん",
+"hanviet": "THỊ DÂN",
+"meaning": "Dân thành phố"
+},
+{
+"no": 1208,
+"lesson": 30,
+"word": "民主主義",
+"reading": "みんしゅしゅぎ",
+"hanviet": "DÂN CHỦ CHỦ NGHĨA",
+"meaning": "Chủ nghĩa dân chủ"
+},
+{
+"no": 1209,
+"lesson": 30,
+"word": "録音",
+"reading": "ろくおん",
+"hanviet": "LỤC ÂM",
+"meaning": "Ghi âm"
+},
+{
+"no": 1210,
+"lesson": 30,
+"word": "記録する",
+"reading": "きろくする",
+"hanviet": "KÍ LỤC",
+"meaning": "Ghi chép"
+},
+{
+"no": 1211,
+"lesson": 30,
+"word": "地位",
+"reading": "ちい",
+"hanviet": "ĐỊA VỊ",
+"meaning": "Vị trí, địa vị"
+},
+{
+"no": 1212,
+"lesson": 30,
+"word": "単位",
+"reading": "たんい",
+"hanviet": "ĐƠN VỊ",
+"meaning": "Đơn vị"
+},
+{
+"no": 1213,
+"lesson": 30,
+"word": "秒",
+"reading": "びょう",
+"hanviet": "MIỂU",
+"meaning": "Giây"
+},
+{
+"no": 1214,
+"lesson": 30,
+"word": "優秀な",
+"reading": "ゆうしゅうな",
+"hanviet": "ƯU TÚ",
+"meaning": "Ưu tú, xuất sắc"
+},
+{
+"no": 1215,
+"lesson": 30,
+"word": "俳優",
+"reading": "はいゆう",
+"hanviet": "BÀI ƯU",
+"meaning": "Diễn viên"
+},
+{
+"no": 1216,
+"lesson": 30,
+"word": "優しい",
+"reading": "やさしい",
+"hanviet": "ƯU",
+"meaning": "Dịu dàng, hiền lành"
+},
+{
+"no": 1217,
+"lesson": 30,
+"word": "優勝する",
+"reading": "ゆうしょうする",
+"hanviet": "ƯU THẮNG",
+"meaning": "Vô địch"
+},
+{
+"no": 1218,
+"lesson": 30,
+"word": "勝つ",
+"reading": "かつ",
+"hanviet": "THẮNG",
+"meaning": "Thắng"
+},
+{
+"no": 1219,
+"lesson": 30,
+"word": "勝手に",
+"reading": "かって",
+"hanviet": "THẮNG THỦ",
+"meaning": "Ích kỷ"
+},
+{
+"no": 1220,
+"lesson": 30,
+"word": "退院",
+"reading": "たいいん",
+"hanviet": "THỐI VIỆN",
+"meaning": "Xuất viện"
+},
+{
+"no": 1221,
+"lesson": 30,
+"word": "引退する",
+"reading": "いんたい",
+"hanviet": "DẪN THỐI",
+"meaning": "Giải nghệ, nghỉ hưu"
+},
+{
+"no": 1222,
+"lesson": 30,
+"word": "大勢",
+"reading": "おおぜい",
+"hanviet": "ĐẠI THẾ",
+"meaning": "Đám đông"
+},
+{
+"no": 1223,
+"lesson": 30,
+"word": "姿勢",
+"reading": "しせい",
+"hanviet": "TƯ THẾ",
+"meaning": "Tư thế, điệu bộ"
+},
+{
+"no": 1224,
+"lesson": 30,
+"word": "勢い",
+"reading": "いきおい",
+"hanviet": "THẾ",
+"meaning": "Khí thế"
+},
+{
+"no": 1225,
+"lesson": 30,
+"word": "仲直り",
+"reading": "なかなおり",
+"hanviet": "TRỌNG TRỰC",
+"meaning": "Hòa giải"
+},
+{
+"no": 1226,
+"lesson": 30,
+"word": "仲間",
+"reading": "なかま",
+"hanviet": "TRỌNG GIAN",
+"meaning": "Đồng nghiệp"
+},
+{
+"no": 1227,
+"lesson": 30,
+"word": "仲良し",
+"reading": "なかよし",
+"hanviet": "TRỌNG LƯƠNG",
+"meaning": "Quan hệ tốt"
+},
+{
+"no": 1228,
+"lesson": 30,
+"word": "打つ",
+"reading": "うつ",
+"hanviet": "ĐẢ",
+"meaning": "Bắn, búng, cốc"
+},
+{
+"no": 1229,
+"lesson": 30,
+"word": "投げる",
+"reading": "なげる",
+"hanviet": "ĐẦU",
+"meaning": "Ném"
+},
+{
+"no": 1230,
+"lesson": 30,
+"word": "投書",
+"reading": "とうしょ",
+"hanviet": "ĐẦU THƯ",
+"meaning": "Ý kiến người đọc"
+},
+{
+"no": 1231,
+"lesson": 30,
+"word": "信頼",
+"reading": "しんらい",
+"hanviet": "TÍN LẠI",
+"meaning": "Tin cậy, tín nhiệm"
+},
+{
+"no": 1232,
+"lesson": 30,
+"word": "頼もしい",
+"reading": "たのもしい",
+"hanviet": "LẠI",
+"meaning": "Tin cậy"
+},
+{
+"no": 1233,
+"lesson": 30,
+"word": "頼む",
+"reading": "たのむ",
+"hanviet": "LẠI",
+"meaning": "Nhờ"
+},
+{
+"no": 1234,
+"lesson": 30,
+"word": "頼る",
+"reading": "たよる",
+"hanviet": "LẠI",
+"meaning": "Phụ thuộc, nhờ cậy, dựa vào"
+},
+{
+"no": 1235,
+"lesson": 30,
+"word": "戦う",
+"reading": "たたかう",
+"hanviet": "CHIẾN",
+"meaning": "Chiến đấu"
+},
+{
+"no": 1236,
+"lesson": 30,
+"word": "戦争",
+"reading": "せんそう",
+"hanviet": "CHIẾN TRANH",
+"meaning": "Chiến tranh"
+},
+{
+"no": 1237,
+"lesson": 30,
+"word": "延期",
+"reading": "えんき",
+"hanviet": "DUYÊN KÌ",
+"meaning": "Trì hoãn"
+},
+{
+"no": 1238,
+"lesson": 30,
+"word": "延ばす",
+"reading": "のばす",
+"hanviet": "DUYÊN",
+"meaning": "Hoãn lại, kéo dài"
+},
+{
+"no": 1239,
+"lesson": 30,
+"word": "勝負",
+"reading": "しょうぶ",
+"hanviet": "THẮNG PHỤ",
+"meaning": "Thắng thua"
+},
+{
+"no": 1240,
+"lesson": 30,
+"word": "負ける",
+"reading": "まける",
+"hanviet": "PHỤ",
+"meaning": "Thua, thất bại"
+},
+{
+"no": 1241,
+"lesson": 30,
+"word": "賞金",
+"reading": "しょうきん",
+"hanviet": "THƯỞNG KIM",
+"meaning": "Tiền thưởng"
+},
+{
+"no": 1242,
+"lesson": 30,
+"word": "競争する",
+"reading": "きょうそう",
+"hanviet": "CẠNH TRANH",
+"meaning": "Cạnh tranh"
+},
+{
+"no": 1243,
+"lesson": 30,
+"word": "争う",
+"reading": "あらそう",
+"hanviet": "TRANH",
+"meaning": "Cạnh tranh, đấu tranh"
+},
+{
+"no": 1244,
+"lesson": 30,
+"word": "団地",
+"reading": "だんち",
+"hanviet": "ĐOÀN ĐỊA",
+"meaning": "Khu chung cư"
+},
+{
+"no": 1245,
+"lesson": 30,
+"word": "集団",
+"reading": "しゅうだん",
+"hanviet": "TẬP ĐOÀN",
+"meaning": "Tập thể"
+},
+{
+"no": 1246,
+"lesson": 30,
+"word": "団体",
+"reading": "だんたい",
+"hanviet": "ĐOÀN THỂ",
+"meaning": "Đoàn thể, tập thể"
+},
+{
+"no": 1247,
+"lesson": 30,
+"word": "布団",
+"reading": "ふとん",
+"hanviet": "BỐ ĐOÀN",
+"meaning": "Chăn, đệm"
+},
+{
+"no": 1248,
+"lesson": 30,
+"word": "失礼",
+"reading": "しつれい",
+"hanviet": "THẤT LỄ",
+"meaning": "Thất lễ"
+},
+{
+"no": 1249,
+"lesson": 30,
+"word": "過失",
+"reading": "かしつ",
+"hanviet": "QUÁ THẤT",
+"meaning": "Tắc trách, bất cẩn (sự lơ đễnh, thiếu chú ý)"
+},
+{
+"no": 1250,
+"lesson": 30,
+"word": "気を失う",
+"reading": "きをうしなう",
+"hanviet": "KHÍ THẤT",
+"meaning": "Bị ngất xỉu"
+},
+{
+"no": 1251,
+"lesson": 30,
+"word": "失業する",
+"reading": "しつぎょう",
+"hanviet": "THẤT NGHIỆP",
+"meaning": "Thất nghiệp"
+},
+{
+"no": 1252,
+"lesson": 30,
+"word": "失敗する",
+"reading": "しっぱいする",
+"hanviet": "THẤT BẠI",
+"meaning": "Thất bại"
+},
+{
+"no": 1253,
+"lesson": 30,
+"word": "勝敗",
+"reading": "しょうはい",
+"hanviet": "THẮNG BẠI",
+"meaning": "Thắng bại"
+},
+{
+"no": 1254,
+"lesson": 30,
+"word": "委員",
+"reading": "いいん",
+"hanviet": "ỦY VIÊN",
+"meaning": "Ủy viên"
+},
+{
+"no": 1255,
+"lesson": 30,
+"word": "委員会",
+"reading": "いいんかい",
+"hanviet": "ỦY VIÊN HỘI",
+"meaning": "Ban, ủy ban"
+},
+{
+"no": 1256,
+"lesson": 30,
+"word": "訪問する",
+"reading": "ほうもんする",
+"hanviet": "PHỎNG VẤN",
+"meaning": "Đến thăm hỏi"
+},
+{
+"no": 1257,
+"lesson": 30,
+"word": "訪ねる",
+"reading": "たずねる",
+"hanviet": "PHỎNG",
+"meaning": "Thăm, ghé thăm"
+},
+{
+"no": 1258,
+"lesson": 30,
+"word": "競技",
+"reading": "きょうぎ",
+"hanviet": "CẠNH KĨ",
+"meaning": "Cuộc thi"
+},
+{
+"no": 1259,
+"lesson": 30,
+"word": "競馬",
+"reading": "けいば",
+"hanviet": "CẠNH MÃ",
+"meaning": "Cuộc đua ngựa"
+},
+{
+"no": 1260,
+"lesson": 30,
+"word": "依頼",
+"reading": "いらい",
+"hanviet": "Y LẠI",
+"meaning": "Ỷ lại"
+},
+{
+"no": 1261,
+"lesson": 31,
+"word": "給与",
+"reading": "きゅうよ",
+"hanviet": "CẤP DỮ",
+"meaning": "Lương tổng"
+},
+{
+"no": 1262,
+"lesson": 31,
+"word": "与える",
+"reading": "あたえる",
+"hanviet": "DỮ",
+"meaning": "Gây ra, ban cho"
+},
+{
+"no": 1263,
+"lesson": 31,
+"word": "石炭",
+"reading": "せきたん",
+"hanviet": "THẠCH THÁN",
+"meaning": "Than đá"
+},
+{
+"no": 1264,
+"lesson": 31,
+"word": "炭鉱",
+"reading": "たんこう",
+"hanviet": "THÁN KHOÁNG",
+"meaning": "Mỏ khoáng sản"
+},
+{
+"no": 1265,
+"lesson": 31,
+"word": "鉱物",
+"reading": "こうぶつ",
+"hanviet": "KHOÁNG VẬT",
+"meaning": "Khoáng sản"
+},
+{
+"no": 1266,
+"lesson": 31,
+"word": "典型的",
+"reading": "てんけいてき",
+"hanviet": "ĐIỂN HÌNH ĐÍCH",
+"meaning": "Tính điển hình"
+},
+{
+"no": 1267,
+"lesson": 31,
+"word": "型",
+"reading": "かた",
+"hanviet": "HÌNH",
+"meaning": "Khuôn, kiểu mẫu"
+},
+{
+"no": 1268,
+"lesson": 31,
+"word": "目標",
+"reading": "もくひょう",
+"hanviet": "MỤC TIÊU",
+"meaning": "Mục tiêu"
+},
+{
+"no": 1269,
+"lesson": 31,
+"word": "標識",
+"reading": "ひょうしき",
+"hanviet": "TIÊU THỨC",
+"meaning": "Biển báo"
+},
+{
+"no": 1270,
+"lesson": 31,
+"word": "標準",
+"reading": "ひょうじゅん",
+"hanviet": "TIÊU CHUẨN",
+"meaning": "Tiêu chuẩn, mặc định"
+},
+{
+"no": 1271,
+"lesson": 31,
+"word": "農業",
+"reading": "のうぎょう",
+"hanviet": "NÔNG NGHIỆP",
+"meaning": "Nông nghiệp"
+},
+{
+"no": 1272,
+"lesson": 31,
+"word": "農産物",
+"reading": "のうさんぶつ",
+"hanviet": "NÔNG SẢN VẬT",
+"meaning": "Nông sản"
+},
+{
+"no": 1273,
+"lesson": 31,
+"word": "農家",
+"reading": "のうか",
+"hanviet": "NÔNG GIA",
+"meaning": "Nông dân, nông gia"
+},
+{
+"no": 1274,
+"lesson": 31,
+"word": "農薬",
+"reading": "のうやく",
+"hanviet": "NÔNG DƯỢC",
+"meaning": "Thuốc bảo vệ thực vật"
+},
+{
+"no": 1275,
+"lesson": 31,
+"word": "漁師",
+"reading": "りょうし",
+"hanviet": "NGƯ SƯ",
+"meaning": "Ngư dân"
+},
+{
+"no": 1276,
+"lesson": 31,
+"word": "漁業",
+"reading": "ぎょぎょう",
+"hanviet": "NGƯ NGHIỆP",
+"meaning": "Ngư nghiệp"
+},
+{
+"no": 1277,
+"lesson": 31,
+"word": "努める",
+"reading": "つとめる",
+"hanviet": "NỖ",
+"meaning": "Cố gắng, nỗ lực"
+},
+{
+"no": 1278,
+"lesson": 31,
+"word": "努力する",
+"reading": "どりょくする",
+"hanviet": "NỖ LỰC",
+"meaning": "Nỗ lực"
+},
+{
+"no": 1279,
+"lesson": 31,
+"word": "複雑な",
+"reading": "ふくざつな",
+"hanviet": "PHỨC TẠP",
+"meaning": "Phức tạp"
+},
+{
+"no": 1280,
+"lesson": 31,
+"word": "複数",
+"reading": "ふくすう",
+"hanviet": "PHỨC SỐ",
+"meaning": "Số nhiều, phức số"
+},
+{
+"no": 1281,
+"lesson": 31,
+"word": "制度",
+"reading": "せいど",
+"hanviet": "CHẾ ĐỘ",
+"meaning": "Chế độ, hệ thống"
+},
+{
+"no": 1282,
+"lesson": 31,
+"word": "製作する",
+"reading": "せいさくする",
+"hanviet": "CHẾ TÁC",
+"meaning": "Chế tác, sản xuất"
+},
+{
+"no": 1283,
+"lesson": 31,
+"word": "体制",
+"reading": "たいせい",
+"hanviet": "THỂ CHẾ",
+"meaning": "Quy chế, cơ chế"
+},
+{
+"no": 1284,
+"lesson": 31,
+"word": "単純な",
+"reading": "たんじゅんな",
+"hanviet": "ĐƠN THUẦN",
+"meaning": "Mộc mạc, đơn giản"
+},
+{
+"no": 1285,
+"lesson": 31,
+"word": "純水な",
+"reading": "じゅんすい",
+"hanviet": "THUẦN THỦY",
+"meaning": "Nước tinh khiết"
+},
+{
+"no": 1286,
+"lesson": 31,
+"word": "純情な",
+"reading": "じゅんじょう",
+"hanviet": "THUẦN TÌNH",
+"meaning": "Thuần khiết, trong sáng"
+},
+{
+"no": 1287,
+"lesson": 31,
+"word": "各国",
+"reading": "かっこく",
+"hanviet": "CÁC QUỐC",
+"meaning": "Các nước"
+},
+{
+"no": 1288,
+"lesson": 31,
+"word": "各々",
+"reading": "おのおの",
+"hanviet": "CÁC",
+"meaning": "Mỗi"
+},
+{
+"no": 1289,
+"lesson": 31,
+"word": "高層の",
+"reading": "こうそう",
+"hanviet": "CAO TẦNG",
+"meaning": "Cao tầng"
+},
+{
+"no": 1290,
+"lesson": 31,
+"word": "訓練",
+"reading": "くんれん",
+"hanviet": "HUẤN LUYỆN",
+"meaning": "Huấn luyện"
+},
+{
+"no": 1291,
+"lesson": 31,
+"word": "訓読み",
+"reading": "くんよみ",
+"hanviet": "HUẤN ĐỘC",
+"meaning": "Cách đọc âm Hán trong tiếng Nhật"
+},
+{
+"no": 1292,
+"lesson": 31,
+"word": "製造する",
+"reading": "せいぞう",
+"hanviet": "CHẾ TẠO",
+"meaning": "Chế tạo"
+},
+{
+"no": 1293,
+"lesson": 31,
+"word": "造る",
+"reading": "つくる",
+"hanviet": "TẠO",
+"meaning": "Tạo (dùng với đồ vật lớn và số lượng chế tạo nhiều)"
+},
+{
+"no": 1294,
+"lesson": 31,
+"word": "構造",
+"reading": "こうぞう",
+"hanviet": "CẤU TẠO",
+"meaning": "Kết cấu, cấu tạo"
+},
+{
+"no": 1295,
+"lesson": 31,
+"word": "善",
+"reading": "ぜん",
+"hanviet": "THIỆN",
+"meaning": "Việc tốt, cái thiện"
+},
+{
+"no": 1296,
+"lesson": 31,
+"word": "改善",
+"reading": "かいぜん",
+"hanviet": "CẢI THIỆN",
+"meaning": "Cải tiến, hoàn thiện"
+},
+{
+"no": 1297,
+"lesson": 31,
+"word": "一般",
+"reading": "いっぱん",
+"hanviet": "NHẤT BAN",
+"meaning": "Phổ biến"
+},
+{
+"no": 1298,
+"lesson": 31,
+"word": "船",
+"reading": "ふね",
+"hanviet": "THUYỀN",
+"meaning": "Tàu thuyền lớn"
+},
+{
+"no": 1299,
+"lesson": 31,
+"word": "船便",
+"reading": "ふなびん",
+"hanviet": "THUYỀN TIỆN",
+"meaning": "Gửi bằng đường biển"
+},
+{
+"no": 1300,
+"lesson": 31,
+"word": "完全な",
+"reading": "かんぜんな",
+"hanviet": "HOÀN TOÀN",
+"meaning": "Hoàn toàn"
+},
+{
+"no": 1301,
+"lesson": 31,
+"word": "完成する",
+"reading": "かんせいする",
+"hanviet": "HOÀN THÀNH",
+"meaning": "Hoàn thành"
+},
+{
+"no": 1302,
+"lesson": 31,
+"word": "貿易",
+"reading": "ぼうえき",
+"hanviet": "MẬU DỊCH",
+"meaning": "Thương mại"
+},
+{
+"no": 1303,
+"lesson": 31,
+"word": "革",
+"reading": "かわ",
+"hanviet": "CÁCH",
+"meaning": "Da động vật (chưa gia công)"
+},
+{
+"no": 1304,
+"lesson": 31,
+"word": "輸入する",
+"reading": "ゆにゅうする",
+"hanviet": "THÂU NHẬP",
+"meaning": "Nhập khẩu"
+},
+{
+"no": 1305,
+"lesson": 31,
+"word": "輸出する",
+"reading": "ゆしゅつ",
+"hanviet": "THÂU XUẤT",
+"meaning": "Xuất khẩu"
+},
+{
+"no": 1306,
+"lesson": 31,
+"word": "貧しい",
+"reading": "まずしい",
+"hanviet": "BẦN",
+"meaning": "Nghèo"
+},
+{
+"no": 1307,
+"lesson": 31,
+"word": "雇う",
+"reading": "やとう",
+"hanviet": "CỐ",
+"meaning": "Thuê, tuyển dụng"
+},
+{
+"no": 1308,
+"lesson": 32,
+"word": "電柱",
+"reading": "でんちゅう",
+"hanviet": "ĐIỆN TRỤ",
+"meaning": "Cột điện"
+},
+{
+"no": 1309,
+"lesson": 32,
+"word": "柱",
+"reading": "はしら",
+"hanviet": "TRỤ",
+"meaning": "Cái cột"
+},
+{
+"no": 1310,
+"lesson": 32,
+"word": "軒",
+"reading": "のき",
+"hanviet": "HIÊN",
+"meaning": "Mái hiên"
+},
+{
+"no": 1311,
+"lesson": 32,
+"word": "公害",
+"reading": "こうがい",
+"hanviet": "CÔNG HẠI",
+"meaning": "Ô nhiễm môi trường"
+},
+{
+"no": 1312,
+"lesson": 32,
+"word": "被害",
+"reading": "ひがい",
+"hanviet": "BỊ HẠI",
+"meaning": "Tổn hại, thiệt hại"
+},
+{
+"no": 1313,
+"lesson": 32,
+"word": "損",
+"reading": "そん",
+"hanviet": "TỔN",
+"meaning": "Lỗ"
+},
+{
+"no": 1314,
+"lesson": 32,
+"word": "損得",
+"reading": "そんとく",
+"hanviet": "TỔN ĐẮC",
+"meaning": "Được và mất, lỗ lãi"
+},
+{
+"no": 1315,
+"lesson": 32,
+"word": "損害",
+"reading": "そんがい",
+"hanviet": "TỔN HẠI",
+"meaning": "Tổn hại"
+},
+{
+"no": 1316,
+"lesson": 32,
+"word": "濃度",
+"reading": "のうど",
+"hanviet": "NÙNG ĐỘ",
+"meaning": "Nồng độ"
+},
+{
+"no": 1317,
+"lesson": 32,
+"word": "濃い",
+"reading": "こい",
+"hanviet": "NÙNG",
+"meaning": "Đậm, dày"
+},
+{
+"no": 1318,
+"lesson": 32,
+"word": "混乱する",
+"reading": "こんらんする",
+"hanviet": "HỖN LOẠN",
+"meaning": "Hỗn loạn"
+},
+{
+"no": 1319,
+"lesson": 32,
+"word": "乱暴な",
+"reading": "らんぼう",
+"hanviet": "LOẠN BẠO",
+"meaning": "Bạo loạn, thô lỗ"
+},
+{
+"no": 1320,
+"lesson": 32,
+"word": "応じる",
+"reading": "おうじる",
+"hanviet": "ỨNG",
+"meaning": "Đáp ứng, đăng kí"
+},
+{
+"no": 1321,
+"lesson": 32,
+"word": "応用する",
+"reading": "おうようする",
+"hanviet": "ỨNG DỤNG",
+"meaning": "Ứng dụng, áp dụng"
+},
+{
+"no": 1322,
+"lesson": 32,
+"word": "法律",
+"reading": "ほうりつ",
+"hanviet": "PHÁP LUẬT",
+"meaning": "Pháp luật"
+},
+{
+"no": 1323,
+"lesson": 32,
+"word": "規律",
+"reading": "きりつ",
+"hanviet": "QUY LUẬT",
+"meaning": "Kỉ luật"
+},
+{
+"no": 1324,
+"lesson": 32,
+"word": "賛成",
+"reading": "さんせい",
+"hanviet": "TÁN THÀNH",
+"meaning": "Tán thành"
+},
+{
+"no": 1325,
+"lesson": 32,
+"word": "総理大臣",
+"reading": "そうりだいじん",
+"hanviet": "TỔNG LÍ ĐẠI THẦN",
+"meaning": "Thủ tướng"
+},
+{
+"no": 1326,
+"lesson": 32,
+"word": "総",
+"reading": "そう",
+"hanviet": "TỔNG",
+"meaning": "Tổng thể, nói chung là"
+},
+{
+"no": 1327,
+"lesson": 32,
+"word": "大臣",
+"reading": "だいじん",
+"hanviet": "ĐẠI THẦN",
+"meaning": "Bộ trưởng"
+},
+{
+"no": 1328,
+"lesson": 32,
+"word": "明治",
+"reading": "めいじ",
+"hanviet": "MINH TRỊ",
+"meaning": "Thời đại Minh Trị"
+},
+{
+"no": 1329,
+"lesson": 32,
+"word": "自治",
+"reading": "じち",
+"hanviet": "TỰ TRỊ",
+"meaning": "Tự trị"
+},
+{
+"no": 1330,
+"lesson": 32,
+"word": "政治",
+"reading": "せいじ",
+"hanviet": "CHÁNH TRỊ",
+"meaning": "Chính trị"
+},
+{
+"no": 1331,
+"lesson": 32,
+"word": "治る",
+"reading": "なおる",
+"hanviet": "TRỊ",
+"meaning": "Khỏi, được chữa"
+},
+{
+"no": 1332,
+"lesson": 32,
+"word": "治す",
+"reading": "なおす",
+"hanviet": "TRỊ",
+"meaning": "Chữa, trị bệnh"
+},
+{
+"no": 1333,
+"lesson": 32,
+"word": "治める",
+"reading": "おさめる",
+"hanviet": "TRỊ",
+"meaning": "Cai trị"
+},
+{
+"no": 1334,
+"lesson": 32,
+"word": "経済",
+"reading": "けいざい",
+"hanviet": "KINH TẾ",
+"meaning": "Kinh tế"
+},
+{
+"no": 1335,
+"lesson": 32,
+"word": "済む",
+"reading": "すむ",
+"hanviet": "TẾ",
+"meaning": "Hoàn thành, kết thúc"
+},
+{
+"no": 1336,
+"lesson": 32,
+"word": "軍隊",
+"reading": "ぐんたい",
+"hanviet": "QUÂN ĐỘI",
+"meaning": "Quân đội"
+},
+{
+"no": 1337,
+"lesson": 32,
+"word": "兵隊",
+"reading": "へいたい",
+"hanviet": "BINH ĐỘI",
+"meaning": "Binh sĩ"
+},
+{
+"no": 1338,
+"lesson": 32,
+"word": "権利",
+"reading": "けんり",
+"hanviet": "QUYỀN LỢI",
+"meaning": "Quyền lợi"
+},
+{
+"no": 1339,
+"lesson": 32,
+"word": "郊外",
+"reading": "こうがい",
+"hanviet": "GIAO NGOẠI",
+"meaning": "Ngoại thành"
+},
+{
+"no": 1340,
+"lesson": 32,
+"word": "放送する",
+"reading": "ほうそうする",
+"hanviet": "PHÓNG TỐNG",
+"meaning": "Phát sóng"
+},
+{
+"no": 1341,
+"lesson": 32,
+"word": "解放する",
+"reading": "かいほうする",
+"hanviet": "GIẢI PHÓNG",
+"meaning": "Giải phóng"
+},
+{
+"no": 1342,
+"lesson": 32,
+"word": "開放する",
+"reading": "かいほうする",
+"hanviet": "KHAI PHÓNG",
+"meaning": "Giải phóng"
+},
+{
+"no": 1343,
+"lesson": 32,
+"word": "放れる",
+"reading": "はなれる",
+"hanviet": "PHÓNG",
+"meaning": "Thoát li, tránh ra"
+},
+{
+"no": 1344,
+"lesson": 32,
+"word": "放す",
+"reading": "はなす",
+"hanviet": "PHÓNG",
+"meaning": "Buông, buông tay"
+},
+{
+"no": 1345,
+"lesson": 32,
+"word": "政党",
+"reading": "せいとう",
+"hanviet": "CHÁNH ĐẢNG",
+"meaning": "Chính đảng"
+},
+{
+"no": 1346,
+"lesson": 32,
+"word": "毒",
+"reading": "どく",
+"hanviet": "ĐỘC",
+"meaning": "Độc, chất độc"
+},
+{
+"no": 1347,
+"lesson": 32,
+"word": "気の毒",
+"reading": "きのどく",
+"hanviet": "KHÍ ĐỘC",
+"meaning": "Đáng thương"
+},
+{
+"no": 1348,
+"lesson": 32,
+"word": "相互の",
+"reading": "そうご",
+"hanviet": "TƯƠNG HỖ",
+"meaning": "Lẫn nhau"
+},
+{
+"no": 1349,
+"lesson": 32,
+"word": "互いに",
+"reading": "たがいに",
+"hanviet": "HỖ",
+"meaning": "Lẫn nhau, cùng nhau"
+},
+{
+"no": 1350,
+"lesson": 32,
+"word": "朝刊",
+"reading": "ちょうかん",
+"hanviet": "TRIÊU KHAN",
+"meaning": "Báo sáng"
+}
+]

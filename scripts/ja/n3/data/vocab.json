@@ -822,7 +822,7 @@
 "type": "N",
 "group": "",
 "id": "n3-1B-湿度",
-"hanviet": "ĐỘ"
+"hanviet": "THẤP ĐỘ"
 },
 {
 "level": "N3",
@@ -833,7 +833,7 @@
 "type": "N",
 "group": "",
 "id": "n3-1B-湿気",
-"hanviet": "KHÍ"
+"hanviet": "THẤP KHÍ"
 },
 {
 "level": "N3",
@@ -3825,7 +3825,7 @@
 "type": "NV",
 "group": "III",
 "id": "n3-4B-渋滞",
-"hanviet": "SÁP"
+"hanviet": "SÁP TRỆ"
 },
 {
 "level": "N3",
@@ -4155,7 +4155,7 @@
 "type": "NV",
 "group": "III",
 "id": "n3-4C-選挙",
-"hanviet": "TUYỂN"
+"hanviet": "TUYỂN CỬ"
 },
 {
 "level": "N3",
@@ -5530,7 +5530,7 @@
 "type": "V",
 "group": "I",
 "id": "n3-5C-悩む",
-"hanviet": ""
+"hanviet": "NÃO"
 },
 {
 "level": "N3",
