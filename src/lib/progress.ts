@@ -16,7 +16,8 @@ export function lessonProgress(l: Lesson, cards: Map<string, Card>, flag?: Lesso
   const vocab = learned(l.words.map((w) => `v:${w.id}`))
   const grammar = flag?.grammarDone ? 1 : 0
   const writingPct = flag?.writingDone ? 1 : 0
-  const stages = [kanji, vocab, grammar, writingPct]
+  // Luyện viết không còn là chặng trong bài (chỉ có ở trang chính tiếng Nhật)
+  const stages = [kanji, vocab, grammar]
   return { kanji, vocab, grammar, writing: writingPct, done: stages.filter((x) => x >= 0.999).length }
 }
 

@@ -34,7 +34,7 @@ export default function Home() {
 
   const dueJa = due?.filter((c) => c.lang === 'ja').length ?? 0
   const prog = lesson && cards ? lessonProgress(lesson, cards, flags?.get(`ja:${lesson.key}`)) : undefined
-  const lessonPct = prog ? ((prog.kanji + prog.vocab + prog.grammar + prog.writing) / 4) * 100 : 0
+  const lessonPct = prog ? ((prog.kanji + prog.vocab + prog.grammar) / 3) * 100 : 0
 
   // tuần hiện tại (T2 → CN)
   const now = new Date()
@@ -148,7 +148,7 @@ export default function Home() {
             <div className="flex min-w-0 flex-1 flex-col gap-1.5">
               <span className="text-xs font-extrabold text-muted">日本語 · {lesson?.level}</span>
               <span className="text-[17px] font-extrabold">Bài {lesson?.number}</span>
-              <span className="text-[13px] text-muted">{prog ? `${prog.done}/4 chặng hoàn thành` : '…'}</span>
+              <span className="text-[13px] text-muted">{prog ? `${prog.done}/3 chặng hoàn thành` : '…'}</span>
               <div className="mt-1.5 flex items-center gap-2.5">
                 <div className="flex-1">
                   <Bar pct={lessonPct} />

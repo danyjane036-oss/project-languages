@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useParams } from 'react-router'
-import { ArrowDot, BackLink, Bar, Card, LANG_COLOR, PillLink, Ruby, SpeakButton } from '../components/ui'
+import { BackLink, Bar, Card, LANG_COLOR, PillLink, Ruby, SpeakButton } from '../components/ui'
 import { useCardMap, useEdits, useKnownKanji, useSetting } from '../lib/hooks'
-import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, writing, type Word } from '../lib/ja'
+import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, type Word } from '../lib/ja'
 import { lessonProgress, setLessonFlag, useCurrentLesson, useLessonFlags } from '../lib/progress'
 import { db, logActivity, setSetting } from '../lib/db'
 import { JaGrammarTab } from '../components/JaGrammar'
@@ -11,20 +11,11 @@ import { UseWords } from '../components/UseWords'
 import { kanjiTarget, type UseTarget } from '../lib/use-targets'
 
 const TABS = [
-  { id: 'kanji', name: '1 · Kanji', color: LANG_COLOR.ja },
-  { id: 'vocab', name: '2 · Từ vựng', color: LANG_COLOR.mix },
-  { id: 'grammar', name: '3 · Ngữ pháp + Đọc hiểu', color: LANG_COLOR.zh },
-  { id: 'writing', name: '4 · Luyện viết', color: LANG_COLOR.en },
+  { id: 'kanji', name: '1 · Kanji', short: 'Kanji', color: LANG_COLOR.ja },
+  { id: 'vocab', name: '2 · Từ vựng', short: 'Từ vựng', color: LANG_COLOR.mix },
+  { id: 'grammar', name: '3 · Ngữ pháp + Đọc hiểu', short: 'Ngữ pháp', color: LANG_COLOR.zh },
 ] as const
 type Tab = (typeof TABS)[number]['id']
-
-const TYPE_NAME: Record<string, string> = {
-  vj: 'Dịch Việt → Nhật',
-  jv: 'Dịch Nhật → Việt',
-  star: 'Xếp câu ★',
-  make: 'Đặt câu',
-  diary: 'Nhật ký',
-}
 
 export default function JaLesson() {
   const { level = 'N4', num = '15' } = useParams()
@@ -53,7 +44,7 @@ export default function JaLesson() {
 
   return (
     <>
-      <Card className="flex flex-col gap-5 px-8 py-7">
+      <Card className="flex flex-col gap-5 px-5 py-6 sm:px-8 sm:py-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <BackLink to="/ja">日本語 · {level}</BackLink>
           <div className="flex items-center gap-2 text-sm font-bold">
@@ -71,12 +62,11 @@ export default function JaLesson() {
         </div>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="flex flex-col gap-1">
-            <h1 className="m-0 text-[40px] font-extrabold leading-tight">
+            <h1 className="m-0 text-3xl font-extrabold leading-tight sm:text-[40px]">
               {level} · Bài {lesson.number}
             </h1>
             <span className="text-muted">
-              {lesson.kanji.length} kanji · {lesson.words.length} từ vựng · {writing.filter((w) => w.lesson === key).length} bài luyện
-              viết
+              {lesson.kanji.length} kanji · {lesson.words.length} từ vựng
             </span>
           </div>
           {current?.key === key ? (
@@ -90,18 +80,21 @@ export default function JaLesson() {
             </button>
           )}
         </div>
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-4" role="tablist">
+        <div className="grid grid-cols-3 gap-2 sm:gap-3" role="tablist" aria-label="Chặng học">
           {TABS.map((t) => (
             <button
               key={t.id}
               role="tab"
               aria-selected={tab === t.id}
               onClick={() => setTab(t.id)}
-              className={`flex flex-col gap-2 rounded-[20px] border-2 px-4 py-3 text-left ${
+              className={`flex flex-col justify-between gap-2 rounded-[20px] border-2 px-3 py-3 text-left sm:px-4 ${
                 tab === t.id ? 'border-ink bg-white' : 'border-transparent bg-sand hover:border-line'
               }`}
             >
-              <span className="text-sm font-extrabold">{t.name}</span>
+              <span className="text-sm font-extrabold">
+                <span className="sm:hidden">{t.short}</span>
+                <span className="max-sm:hidden">{t.name}</span>
+              </span>
               <Bar pct={pctOf(t.id)} color={t.color} />
               <span className="text-[11px] font-bold text-muted">{Math.round(pctOf(t.id))}%</span>
             </button>
@@ -117,16 +110,6 @@ export default function JaLesson() {
           done={!!flag?.grammarDone}
           onToggle={async (v) => {
             await setLessonFlag(`ja:${key}`, { grammarDone: v })
-            if (v) await logActivity('ja', 'lesson', 1, 10)
-          }}
-        />
-      )}
-      {tab === 'writing' && (
-        <WritingTab
-          lessonKey={key}
-          done={!!flag?.writingDone}
-          onToggle={async (v) => {
-            await setLessonFlag(`ja:${key}`, { writingDone: v })
             if (v) await logActivity('ja', 'lesson', 1, 10)
           }}
         />
@@ -179,7 +162,7 @@ function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: s
   return (
     <>
     <SubSwitch value={sub} onChange={setSub} label="Kanji: học hoặc đặt câu" n={kanji.length} />
-    <Card className="flex flex-col gap-5 px-8 py-7">
+    <Card className="flex flex-col gap-5 px-4 py-6 sm:px-8 sm:py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-col gap-1">
           <span className="lbl">Kanji của bài</span>
@@ -189,14 +172,14 @@ function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: s
         </div>
         <PillLink to={`/vocab?deck=lk:${lessonKey}`}>Flashcard kanji</PillLink>
       </div>
-      <div className="grid grid-cols-[repeat(auto-fill,minmax(190px,1fr))] gap-3">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fill,minmax(190px,1fr))]">
         {kanji.map((k) => {
           const info = kanjiDb[k]
           return (
             <Link
               key={k}
               to={`/ja/kanji/${encodeURIComponent(k)}`}
-              className={`flex gap-3 rounded-[20px] border-2 p-4 no-underline ${
+              className={`flex gap-3 rounded-[20px] border-2 p-3 no-underline max-sm:flex-col sm:p-4 ${
                 learned(k) ? 'border-transparent bg-[#FFE9ED]' : 'border-line bg-white hover:border-ink'
               }`}
             >
@@ -340,57 +323,5 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
       </div>
     </Card>
     </>
-  )
-}
-
-function DoneToggle({ done, onToggle, label }: { done: boolean; onToggle: (v: boolean) => void; label: string }) {
-  return (
-    <button
-      onClick={() => onToggle(!done)}
-      className={`inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-extrabold ${
-        done ? 'bg-mint' : 'border-2 border-ink'
-      }`}
-    >
-      <span className={`flex h-5 w-5 items-center justify-center rounded-full ${done ? 'bg-ink text-white' : 'border-2 border-ink'}`}>
-        {done ? '✓' : ''}
-      </span>
-      {label}
-    </button>
-  )
-}
-
-function WritingTab({ lessonKey, done, onToggle }: { lessonKey: string; done: boolean; onToggle: (v: boolean) => void }) {
-  const list = writing.filter((w) => w.lesson === lessonKey)
-  const counts = list.reduce<Record<string, number>>((m, w) => ((m[w.type] = (m[w.type] ?? 0) + 1), m), {})
-  return (
-    <Card className="flex flex-col gap-5 px-8 py-7">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-col gap-1">
-          <span className="lbl">Luyện viết</span>
-          <span className="text-sm text-muted">
-            {list.length
-              ? `${list.length} bài: ` + Object.entries(counts).map(([t, n]) => `${TYPE_NAME[t]} ×${n}`).join(' · ')
-              : 'Bài này chưa có bài luyện viết soạn sẵn. Bạn vẫn có thể luyện chia động từ hoặc viết nhật ký.'}
-          </span>
-        </div>
-        <PillLink to={`/ja/writing?lesson=${lessonKey}`}>{list.length ? 'Làm bài luyện viết' : 'Mở trang luyện viết'}</PillLink>
-      </div>
-      {list.length > 0 && (
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-3">
-          {list.map((w) => (
-            <Link key={w.id} to={`/ja/writing?lesson=${lessonKey}&ex=${w.id}`} className="flex flex-col gap-1 rounded-[18px] border-2 border-line bg-white p-4 no-underline hover:border-ink">
-              <span className="text-xs font-extrabold text-muted">{TYPE_NAME[w.type]}</span>
-              <span className="line-clamp-2 font-jp font-semibold">{w.prompt ?? `${w.before ?? ''} ＿ ＿ ★ ＿ ${w.after ?? ''}`}</span>
-            </Link>
-          ))}
-        </div>
-      )}
-      <div className="flex flex-wrap items-center gap-3">
-        <DoneToggle done={done} onToggle={onToggle} label="Đã xong luyện viết (+10 điểm)" />
-        <Link to="/ja/writing?mode=conj" className="inline-flex items-center gap-2 text-sm font-bold no-underline">
-          Luyện chia động từ <ArrowDot small />
-        </Link>
-      </div>
-    </Card>
   )
 }

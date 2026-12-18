@@ -18,7 +18,6 @@ const STAGES = [
   { key: 'kanji', name: 'Kanji', color: LANG_COLOR.ja },
   { key: 'vocab', name: 'Từ vựng', color: LANG_COLOR.mix },
   { key: 'grammar', name: 'Ngữ pháp + Đọc', color: LANG_COLOR.zh },
-  { key: 'writing', name: 'Luyện viết', color: LANG_COLOR.en },
 ] as const
 
 export default function JaOverview() {
@@ -31,6 +30,20 @@ export default function JaOverview() {
   const navigate = useNavigate()
   const list = lessonsOf(lv)
   const groups = kanjiGroupsOf(lv)
+  const [expanded, setExpanded] = useState(false)
+  const [groupPick, setGroupPick] = useState<string | null>(null)
+  const curNum = current?.level === lv ? current.number : undefined
+  const inGroup = (name: string, n?: number) => {
+    const [a, b] = name.split('-').map(Number)
+    return n != null && n >= a && n <= (b || a)
+  }
+  const group =
+    groups.find((g) => g.id === groupPick) ?? groups.find((g) => inGroup(g.name, curNum)) ?? groups[0]
+  // Trên điện thoại chỉ hiện 6 bài, bắt đầu từ bài đang học
+  const COLLAPSED = 6
+  const curIdx = Math.max(0, list.findIndex((l) => l.key === current?.key))
+  const winStart = Math.max(0, Math.min(curIdx, list.length - COLLAPSED))
+  const inWindow = (i: number) => i >= winStart && i < winStart + COLLAPSED
 
   const kanjiLearned = cards ? [...cards.values()].filter((c) => c.kind === 'kanji' && c.reps > 0).length : 0
   const vocabLearned = cards ? [...cards.values()].filter((c) => c.kind === 'vocab' && c.lang === 'ja' && c.reps > 0).length : 0
@@ -38,7 +51,7 @@ export default function JaOverview() {
   return (
     <>
       <div className="flex flex-wrap gap-5">
-        <Card className="flex flex-[999_1_560px] flex-col gap-5 px-9 py-8">
+        <Card className="flex flex-[999_1_560px] flex-col gap-5 px-6 py-6 sm:px-9 sm:py-8">
           <div className="flex items-center gap-4">
             <Blob color={LANG_COLOR.ja} size={72} />
             <div className="flex flex-col">
@@ -47,10 +60,10 @@ export default function JaOverview() {
             </div>
           </div>
           <p className="m-0 max-w-[620px] leading-relaxed text-[#3E3A36]">
-            Mỗi bài đi theo lộ trình <b>Kanji → Từ vựng → Ngữ pháp + Đọc hiểu → Luyện viết</b>. Không khoá chặng nào: bạn có thể nhảy
+            Mỗi bài đi theo lộ trình <b>Kanji → Từ vựng → Ngữ pháp + Đọc hiểu</b>. Không khoá chặng nào: bạn có thể nhảy
             qua lại tuỳ ý. Đang ôn lại N5 và N4 trước khi lên N3.
           </p>
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Chọn cấp độ">
+          <div className="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap" role="tablist" aria-label="Chọn cấp độ">
             {LEVELS.map((l) => (
               <button
                 key={l.id}
@@ -58,7 +71,7 @@ export default function JaOverview() {
                 aria-selected={lv === l.id}
                 disabled={l.disabled}
                 onClick={() => setLevel(l.id)}
-                className={`flex flex-col items-start rounded-[18px] border-2 px-5 py-2.5 text-left ${
+                className={`flex flex-col items-start rounded-[18px] border-2 px-3 py-2.5 text-left sm:px-5 ${
                   lv === l.id ? 'border-ink bg-ink text-white' : 'border-line bg-white'
                 } disabled:cursor-not-allowed disabled:opacity-50`}
               >
@@ -107,8 +120,8 @@ export default function JaOverview() {
         ))}
       </div>
 
-      <Card className="flex flex-col gap-5 px-8 py-7">
-        <div className="flex flex-wrap items-end justify-between gap-3">
+      <Card className="flex flex-col gap-4 px-4 py-6 sm:gap-5 sm:px-8 sm:py-7">
+        <div className="flex flex-wrap items-end justify-between gap-3 px-1 sm:px-0">
           <div className="flex flex-col gap-1">
             <span className="lbl">Lộ trình {lv}</span>
             <span className="text-xl font-extrabold">{list.length} bài</span>
@@ -121,16 +134,21 @@ export default function JaOverview() {
             ))}
           </div>
         </div>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(230px,1fr))] gap-3">
-          {list.map((l) => {
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fill,minmax(230px,1fr))]">
+          {list.map((l, i) => {
             const p = cards ? lessonProgress(l, cards, flags?.get(`ja:${l.key}`)) : undefined
             const isCur = current?.key === l.key
             return (
               <div
                 key={l.key}
-                className={`group relative flex flex-col gap-3 rounded-[22px] border-2 bg-white p-4 ${isCur ? 'border-ink' : 'border-line'}`}
+                className={`flex flex-col gap-3 rounded-[22px] border-2 bg-white p-3.5 sm:p-4 ${isCur ? 'border-ink' : 'border-line'} ${
+                  !expanded && !inWindow(i) ? 'max-sm:hidden' : ''
+                }`}
               >
-                <Link to={`/ja/lesson/${l.level}/${l.number}`} className="flex items-baseline justify-between no-underline">
+                <Link
+                  to={`/ja/lesson/${l.level}/${l.number}`}
+                  className="flex flex-col no-underline sm:flex-row sm:items-baseline sm:justify-between"
+                >
                   <span className="text-lg font-extrabold">Bài {l.number}</span>
                   <span className="text-xs font-bold text-muted">
                     {l.words.length} từ{l.kanji.length ? ` · ${l.kanji.length} kanji` : ''}
@@ -139,15 +157,15 @@ export default function JaOverview() {
                 <div className="flex flex-col gap-1.5">
                   {STAGES.map((s) => (
                     <div key={s.key} className="flex items-center gap-2">
-                      <span className="w-[92px] shrink-0 text-[11px] font-bold text-muted">{s.name}</span>
-                      <div className="flex-1">
+                      <span className="w-[92px] shrink-0 text-[11px] font-bold text-muted max-sm:hidden">{s.name}</span>
+                      <div className="flex-1" title={s.name}>
                         <Bar pct={(p?.[s.key] ?? 0) * 100} color={s.color} />
                       </div>
                     </div>
                   ))}
                 </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-extrabold">{p?.done ?? 0}/4 chặng</span>
+                <div className="flex flex-wrap items-center justify-between gap-1">
+                  <span className="text-xs font-extrabold">{p?.done ?? 0}/3 chặng</span>
                   {isCur ? (
                     <span className="rounded-full bg-sun px-2.5 py-1 text-[11px] font-extrabold">Đang học</span>
                   ) : (
@@ -166,49 +184,65 @@ export default function JaOverview() {
             )
           })}
         </div>
+        {list.length > COLLAPSED && (
+          <button
+            onClick={() => setExpanded((x) => !x)}
+            aria-expanded={expanded}
+            className="self-center rounded-full border-2 border-line px-5 py-2.5 text-sm font-bold hover:border-ink sm:hidden"
+          >
+            {expanded ? 'Thu gọn' : `Xem tất cả ${list.length} bài`}
+          </button>
+        )}
       </Card>
 
-      {groups.length > 0 && (
-        <Card className="flex flex-col gap-5 px-8 py-7">
-          <div className="flex flex-col gap-1">
+      {group && (
+        <Card className="flex flex-col gap-4 px-4 py-6 sm:px-8 sm:py-7">
+          <div className="flex flex-col gap-1 px-1 sm:px-0">
             <span className="lbl">Kanji {lv} theo nhóm</span>
             <span className="text-sm text-muted">
               {lv === 'N5'
-                ? 'Các nhóm kanji N5 trong file của bạn không trùng số bài từ vựng nên được để riêng ở đây.'
+                ? 'Các nhóm kanji N5 không trùng số bài từ vựng nên được để riêng ở đây.'
                 : 'Mỗi nhóm được chia đôi vào 2 bài tương ứng.'}{' '}
-              Bấm vào một chữ để xem chi tiết và tải ảnh bài viết tay.
+              Bấm vào một chữ để xem chi tiết.
             </span>
           </div>
-          {groups.map((g) => (
-            <div key={g.id} className="flex flex-col gap-2.5">
-              <div className="flex items-center justify-between">
-                <span className="font-extrabold">
-                  Nhóm {g.name} <span className="text-sm font-bold text-muted">· {g.kanji.length} chữ</span>
-                </span>
-                <Link to={`/vocab?deck=kg:${g.id}`} className="inline-flex items-center gap-2 text-sm font-bold no-underline">
-                  Học bằng flashcard <ArrowDot small />
+          <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 [scrollbar-width:none]" role="tablist" aria-label="Nhóm kanji">
+            {groups.map((g) => (
+              <button
+                key={g.id}
+                role="tab"
+                aria-selected={group.id === g.id}
+                onClick={() => setGroupPick(g.id)}
+                className={`flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-bold ${
+                  group.id === g.id ? 'bg-ink text-white' : 'bg-sand hover:bg-line'
+                }`}
+              >
+                Nhóm {g.name}
+                <span className={group.id === g.id ? 'text-[#bbb]' : 'text-muted'}>{g.kanji.length}</span>
+              </button>
+            ))}
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {group.kanji.map((k) => {
+              const learned = (cards?.get(`k:${k}`)?.reps ?? 0) > 0
+              return (
+                <Link
+                  key={k}
+                  to={`/ja/kanji/${encodeURIComponent(k)}`}
+                  title={`${kanjiDb[k]?.hanviet ?? ''}`}
+                  className={`flex h-14 w-14 flex-col items-center justify-center rounded-2xl border-2 no-underline ${
+                    learned ? 'border-transparent bg-pink' : 'border-line bg-white hover:border-ink'
+                  }`}
+                >
+                  <span className="font-jp text-2xl leading-none">{k}</span>
+                  <span className="mt-0.5 text-[8px] font-extrabold text-muted">{kanjiDb[k]?.hanviet}</span>
                 </Link>
-              </div>
-              <div className="flex flex-wrap gap-2">
-                {g.kanji.map((k) => {
-                  const learned = (cards?.get(`k:${k}`)?.reps ?? 0) > 0
-                  return (
-                    <Link
-                      key={k}
-                      to={`/ja/kanji/${encodeURIComponent(k)}`}
-                      title={`${kanjiDb[k]?.hanviet ?? ''}`}
-                      className={`flex h-14 w-14 flex-col items-center justify-center rounded-2xl border-2 no-underline ${
-                        learned ? 'border-transparent bg-pink' : 'border-line bg-white hover:border-ink'
-                      }`}
-                    >
-                      <span className="font-jp text-2xl leading-none">{k}</span>
-                      <span className="mt-0.5 text-[8px] font-extrabold text-muted">{kanjiDb[k]?.hanviet}</span>
-                    </Link>
-                  )
-                })}
-              </div>
-            </div>
-          ))}
+              )
+            })}
+          </div>
+          <Link to={`/vocab?deck=kg:${group.id}`} className="inline-flex items-center gap-2 self-start text-sm font-bold no-underline">
+            Học nhóm {group.name} bằng flashcard <ArrowDot small />
+          </Link>
         </Card>
       )}
 
