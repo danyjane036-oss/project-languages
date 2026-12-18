@@ -74,11 +74,20 @@ export interface ZhText {
   parts: { scene: string; lines: ZhTextLine[] }[]
 }
 
+export interface ZhReading {
+  title: string
+  vi_title: string
+  title_py: PySentence
+  sentences: { zh: string; vi: string; py: PySentence; hl: number[] }[]
+  questions: { q: string; options: string[]; answer: number; why?: string }[]
+}
+
 export interface ZhLesson {
   n: number
   level: number
   local: number // số bài trong cấp (1–15)
   text?: ZhText | null
+  reading?: ZhReading
   zh: string
   title: string
   topic: string
