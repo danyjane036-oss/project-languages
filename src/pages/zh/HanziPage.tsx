@@ -142,8 +142,27 @@ export default function HanziPage() {
   const next = lesson.chars[i + 1]
   const words = zhWords.filter((w) => w.hanzi.includes(ch))
   const jaInfo = h.ja ? jaKanji[h.ja] : undefined
-  // Chữ viết y hệt một kanji N5/N4 Elena đã học: không cần hướng dẫn viết lại
-  const learnedJa = jaKanji[ch]
+  // Chữ viết y hệt kanji tiếng Nhật: không cần hướng dẫn viết, có nút dẫn sang chữ kanji
+  const learnedJa = h.jaSame || jaKanji[ch] ? { inList: !!jaKanji[ch], level: jaKanji[ch]?.level } : undefined
+  const kanjiLink = learnedJa ? (
+    learnedJa.inList ? (
+      <Link
+        to={`/ja/kanji/${encodeURIComponent(ch)}`}
+        className="inline-flex items-center gap-2 rounded-full bg-pink py-1.5 pl-3 pr-1.5 text-sm font-bold text-[#4A2830] no-underline"
+      >
+        <span className="font-jp text-lg leading-none">{ch}</span> Kanji {learnedJa.level} <ArrowDot small />
+      </Link>
+    ) : (
+      <a
+        href={`https://jisho.org/search/${encodeURIComponent(ch)}%23kanji`}
+        target="_blank"
+        rel="noreferrer"
+        className="inline-flex items-center gap-2 rounded-full bg-pink py-1.5 pl-3 pr-3 text-sm font-bold text-[#4A2830] no-underline"
+      >
+        <span className="font-jp text-lg leading-none">{ch}</span> Kanji (Jisho) ↗
+      </a>
+    )
+  ) : null
 
   return (
     <>
@@ -183,6 +202,7 @@ export default function HanziPage() {
             {h.trad ? ` · phồn thể ${h.trad}` : ''}
             {h.radical ? ` · bộ ${h.radical}` : ''}
           </span>
+          {kanjiLink}
         </Card>
         <Card className="flex flex-[2_1_480px] flex-col gap-4 px-8 py-7">
           <div className="flex flex-wrap items-start gap-6">
@@ -207,11 +227,11 @@ export default function HanziPage() {
               {learnedJa ? (
                 <div className="flex flex-col items-start gap-2 rounded-2xl bg-paper px-4 py-3 text-sm">
                   <span>
-                    Chữ này viết giống hệt kanji <b>{learnedJa.level}</b> bạn đã học, nên không cần luyện viết lại.
+                    {learnedJa.inList
+                      ? `Chữ này viết giống hệt kanji ${learnedJa.level} bạn đã học, nên không cần luyện viết lại.`
+                      : 'Chữ này viết giống hệt kanji tiếng Nhật, nên không cần luyện viết lại. Chữ chưa có trong danh sách kanji của bạn, nút bên dưới mở trang Jisho.'}
                   </span>
-                  <Link to={`/ja/kanji/${encodeURIComponent(ch)}`} className="inline-flex items-center gap-2 font-bold no-underline">
-                    Xem cách viết bên tiếng Nhật <ArrowDot small />
-                  </Link>
+                  {kanjiLink}
                 </div>
               ) : (
                 <>
