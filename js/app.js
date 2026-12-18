@@ -165,9 +165,9 @@
             <div class="meaning">${esc(it.meaning)}</div>
             <div class="ex">${esc(it.ex)}<br><span class="small">${esc(it.exVi)}</span></div>
             ${mine.length ? `<div class="ex small">Câu của bạn: ${esc(mine[0].text)}</div>` : ""}
-          ` : `<div class="hint">Bấm vào thẻ để xem nghĩa</div>`}
+          ` : `<div class="hint">Chạm để xem nghĩa · vuốt trái/phải để chuyển thẻ</div>`}
         </div>
-        <div class="row">
+        <div class="row learn-actions">
           <button class="btn" id="prev" ${i === 0 ? "disabled" : ""}>← Trước</button>
           <span class="spacer"></span>
           <button class="btn" id="no">Chưa nhớ</button>
@@ -177,7 +177,15 @@
           <button class="btn" id="next">Sau →</button>
         </div>`;
       const step = (d) => { i = (i + d + deck.length) % deck.length; flipped = false; draw(); };
-      pane.querySelector("#flash").onclick = () => { flipped = !flipped; draw(); };
+      const fl = pane.querySelector("#flash");
+      let sx = null, swiped = false;
+      fl.addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; swiped = false; }, { passive: true });
+      fl.addEventListener("touchend", (e) => {
+        if (sx == null) return;
+        const dx = e.changedTouches[0].clientX - sx; sx = null;
+        if (Math.abs(dx) > 50) { swiped = true; step(dx < 0 ? 1 : -1); }
+      });
+      fl.onclick = () => { if (swiped) return; flipped = !flipped; draw(); };
       pane.querySelector("#prev").onclick = () => step(-1);
       pane.querySelector("#next").onclick = () => step(1);
       pane.querySelector("#yes").onclick = () => { setKnown(it.id, true); step(1); };
