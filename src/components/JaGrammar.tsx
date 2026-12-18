@@ -1,6 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react'
 import { Card, Ruby, SpeakButton } from './ui'
-import { StarButton } from './topics'
 import { setSetting } from '../lib/db'
 import { useKnownKanji, useSetting } from '../lib/hooks'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
@@ -179,7 +178,6 @@ function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: nu
           <h3 className="m-0 font-jp text-xl font-bold">{p.pattern}</h3>
           <span className="font-extrabold">→ {p.meaning}</span>
         </div>
-        <StarButton id={p.id} />
       </div>
       {p.form && (
         <div className="flex flex-col gap-1 self-start rounded-2xl bg-mint px-4 py-2.5">

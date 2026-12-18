@@ -3,7 +3,7 @@ import { Link, useLocation, useParams } from 'react-router'
 import { Blob } from '../../components/Mascot'
 import { ArrowDot, BackLink, Card, LANG_COLOR } from '../../components/ui'
 import { FuriSelect, MarkText, Quiz, StarButton } from '../../components/topics'
-import { similarGroups, starredEntry, useStars, type Level, type SimilarGroup } from '../../lib/topics'
+import { similarGroups, starredGroup, useStars, type Level, type SimilarGroup } from '../../lib/topics'
 
 const LEVELS: { id: Level; note: string; color: string }[] = [
   { id: 'N5', note: 'Trợ từ, mời rủ, thứ tự thời gian', color: LANG_COLOR.ja },
@@ -36,7 +36,7 @@ function Head({ back, children }: { back: { to: string; label: string }; childre
 function Home() {
   const stars = useStars()
   const list = stars
-    .map(starredEntry)
+    .map(starredGroup)
     .filter((x) => !!x)
     .sort((a, b) => ORDER[a.level] - ORDER[b.level])
   return (
@@ -71,33 +71,17 @@ function Home() {
           )
         })}
       </div>
-      <Card className="flex flex-col gap-3 px-4 py-6 sm:px-8">
-        <div className="flex flex-col gap-1">
-          <span className="lbl">Ngữ pháp đánh sao · {list.length}</span>
-          <span className="text-sm text-muted">
-            Những mẫu bạn thấy khó hoặc muốn học lại. Bấm nút sao ở ngữ pháp trong từng bài hoặc ở các nhóm so sánh để thêm vào đây.
-          </span>
-        </div>
-        {list.length === 0 ? (
-          <p className="m-0 rounded-2xl bg-sand px-4 py-3 text-sm text-muted">Chưa có ngữ pháp nào được đánh sao.</p>
-        ) : (
-          <div className="flex flex-col">
-            {list.map((e) => (
-              <div key={e.id} className="flex items-center gap-3 border-b border-[#ECE6DF] py-3 last:border-0">
-                <StarButton id={e.id} />
-                <Link to={e.to} className="flex min-w-0 flex-1 flex-col no-underline">
-                  <span className="font-jp text-lg font-bold">{e.pattern}</span>
-                  <span className="text-sm">{e.meaning}</span>
-                  <span className="text-xs font-bold text-muted">
-                    {e.level} · {e.where}
-                  </span>
-                </Link>
-                <ArrowDot small />
-              </div>
-            ))}
-          </div>
-        )}
+      <Card className="flex flex-col gap-1 px-6 py-5 sm:px-8">
+        <span className="lbl">Nhóm đánh sao · {list.length}</span>
+        <span className="text-sm text-muted">
+          {list.length
+            ? 'Những nhóm bạn thấy khó hoặc muốn học lại. Bấm nút sao ở đầu nhóm để bỏ.'
+            : 'Chưa có nhóm nào. Vào N5, N4 hoặc N3 rồi bấm nút sao ở đầu một nhóm (ví dụ そうだ, ようだ, らしい, みたいだ) để đưa cả nhóm ra đây.'}
+        </span>
       </Card>
+      {list.map((g) => (
+        <GroupCard key={g.id} g={g} showLevel />
+      ))}
     </>
   )
 }
@@ -144,11 +128,19 @@ function LevelView({ level }: { level: Level }) {
   )
 }
 
-function GroupCard({ g }: { g: SimilarGroup }) {
+function GroupCard({ g, showLevel }: { g: SimilarGroup; showLevel?: boolean }) {
   const [quiz, setQuiz] = useState(false)
   return (
     <Card className="flex flex-col gap-4 px-4 py-6 sm:px-8">
-      <h2 id={g.id} className="m-0 scroll-mt-4 font-jp text-2xl font-bold">{g.title}</h2>
+      <div className="flex items-start gap-3">
+        <div className="flex min-w-0 flex-1 flex-col gap-1">
+          {showLevel && <span className="lbl">{g.level}</span>}
+          <h2 id={showLevel ? undefined : g.id} className="m-0 scroll-mt-4 font-jp text-2xl font-bold">
+            {g.title}
+          </h2>
+        </div>
+        <StarButton id={`group:${g.id}`} />
+      </div>
       <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-3">
         {g.items.map((it) => (
           <div key={it.id} className="flex flex-col gap-2 rounded-[22px] border-2 border-line bg-white p-4">
@@ -162,7 +154,6 @@ function GroupCard({ g }: { g: SimilarGroup }) {
                 </span>
                 <span className="font-extrabold">→ {it.meaning}</span>
               </div>
-              <StarButton id={`sim:${it.id}`} />
             </div>
             <span className="text-sm leading-relaxed text-[#3E3A36]">{it.use}</span>
             <div className="rounded-2xl bg-sand px-3 py-2">
