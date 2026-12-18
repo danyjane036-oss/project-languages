@@ -173,12 +173,6 @@ export default function ZhOverview() {
       <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-4">
         {[
           {
-            to: "/zh/pinyin",
-            t: "Phát âm",
-            s: `${pinyinDone}/${PINYIN_LESSONS.length} bài · bảng pinyin`,
-            c: LANG_COLOR.zh,
-          },
-          {
             to: "/zh/practice",
             t: "Luyện nghe thanh điệu",
             s: "Ghi âm người thật",

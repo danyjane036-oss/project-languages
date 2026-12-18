@@ -1,0 +1,23 @@
+{
+  "16": {
+    "title": "去北京旅游",
+    "vi_title": "Đi du lịch Bắc Kinh",
+    "sentences": [
+      ["去年九月，我和妈妈去北京旅游。", "Tháng 9 năm ngoái, tôi và mẹ đi du lịch Bắc Kinh."],
+      ["我们坐飞机去，机票不贵，一个人一千块钱。", "Chúng tôi đi máy bay, vé máy bay không đắt, mỗi người một nghìn tệ."],
+      ["九月的北京不冷也不热，天气最好。", "Bắc Kinh tháng 9 không lạnh cũng không nóng, thời tiết đẹp nhất."],
+      ["我们住的酒店在火车站前面。", "Khách sạn chúng tôi ở nằm trước ga tàu hoả."],
+      ["第一天上午晴，下午阴。", "Ngày đầu tiên buổi sáng nắng, buổi chiều âm u."],
+      ["门票有点儿贵，我们觉得很好玩儿。", "Vé vào cửa hơi đắt, chúng tôi thấy rất vui."],
+      ["妈妈说，她最喜欢北京的饺子。", "Mẹ nói mẹ thích nhất sủi cảo ở Bắc Kinh."],
+      ["明年我想出国旅游，妈妈说她也要去。", "Năm sau tôi muốn đi du lịch nước ngoài, mẹ nói mẹ cũng sẽ đi."]
+    ],
+    "questions": [
+      {"q": "Hai mẹ con đi Bắc Kinh bằng gì?", "options": ["Tàu hoả", "Máy bay", "Taxi"], "answer": 1, "why": "我们坐飞机去"},
+      {"q": "Đúng hay sai: vé máy bay rất đắt.", "options": ["Đúng", "Sai"], "answer": 1, "why": "机票不贵"},
+      {"q": "Ngày đầu tiên, buổi chiều thời tiết thế nào?", "options": ["Nắng", "Âm u", "Mưa"], "answer": 1, "why": "下午阴"},
+      {"q": "Mẹ thích nhất món gì ở Bắc Kinh?", "options": ["Mì sợi", "Bánh bao", "Sủi cảo"], "answer": 2, "why": "她最喜欢北京的饺子"},
+      {"q": "Năm sau \"tôi\" muốn làm gì?", "options": ["Đi du lịch nước ngoài", "Về nhà", "Đi làm ở công ty"], "answer": 0, "why": "明年我想出国旅游"}
+    ]
+  }
+}

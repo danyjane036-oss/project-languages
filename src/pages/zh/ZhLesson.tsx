@@ -7,8 +7,9 @@ import { db, logActivity, setSetting, type WritingAttempt } from '../../lib/db'
 import { useCardMap, useSetting } from '../../lib/hooks'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
 import { review } from '../../lib/srs'
-import { hanzi, lessonName, lessonView, wordsOfLesson, zhLesson, zhLessons, type ZhExercise, type ZhLesson as Lesson, type ZhText } from '../../lib/zh'
+import { hanzi, lessonName, lessonView, wordsOfLesson, zhLesson, zhLessons, zhWordClass, type ZhExercise, type ZhWord, type ZhLesson as Lesson, type ZhText, type ZhReading } from '../../lib/zh'
 import { ZH_STAGES, zhProgress } from './ZhOverview'
+import { POS_TEXT } from '../../lib/ja'
 
 type Tab = (typeof ZH_STAGES)[number]['key']
 
@@ -96,6 +97,7 @@ export default function ZhLesson() {
       {tab === 'chars' && <CharsTab n={lesson.n} chars={lesson.chars} />}
       {tab === 'words' && <WordsTab n={lesson.n} show3={show3} />}
       {tab === 'grammar' && lesson.text && <TextCard text={lesson.text} show3={show3} />}
+      {tab === 'grammar' && lesson.reading && <ReadingCard reading={lesson.reading} show3={show3} />}
       {tab === 'grammar' && (
         <GrammarTab
           lesson={lesson}
@@ -170,6 +172,20 @@ function CharsTab({ n, chars }: { n: number; chars: string[] }) {
   )
 }
 
+/** Cột "Loại từ": ký hiệu như bên tiếng Nhật (N, V, A, Adv…), chữ theo màu loại từ. */
+function ZhClassCell({ w }: { w: ZhWord }) {
+  const cls = zhWordClass(w)
+  return (
+    <div className="order-3 col-span-2 flex flex-wrap items-baseline gap-x-1.5 text-sm font-extrabold sm:order-none sm:col-span-1 sm:flex-col">
+      {cls.map((c) => (
+        <span key={c.label} className={POS_TEXT[c.pos]}>
+          {c.label}
+        </span>
+      ))}
+    </div>
+  )
+}
+
 function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
   const words = wordsOfLesson(n, show3)
   const cards = useCardMap('vocab')
@@ -184,18 +200,28 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
         <PillLink to={`/vocab?deck=zl:${n}`}>Học flashcard</PillLink>
       </div>
       <div className="flex flex-col">
+        <div className="hidden grid-cols-[minmax(170px,1fr)_96px_minmax(180px,1.6fr)_auto] gap-x-4 border-b-2 border-line pb-2 text-xs font-extrabold text-muted sm:grid">
+          <span>Từ</span>
+          <span>Loại từ</span>
+          <span>Nghĩa</span>
+          <span>Trạng thái</span>
+        </div>
         {words.map((w) => {
           const c = cards?.get(`z:${w.id}`)
           return (
-            <div key={w.id} className="grid grid-cols-[minmax(170px,1fr)_minmax(180px,1.6fr)_auto] items-center gap-4 border-b border-[#ECE6DF] py-3">
-              <div className="flex items-center gap-3">
+            <div
+              key={w.id}
+              className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 border-b border-[#ECE6DF] py-3 sm:grid-cols-[minmax(170px,1fr)_96px_minmax(180px,1.6fr)_auto]"
+            >
+              <div className="order-1 flex items-center gap-3 sm:order-none">
                 <PlayButton word={w} />
                 <div className="flex flex-col">
                   <HanziColored hanzi={w.hanzi} num={w.num} color={toneColor} className="text-2xl font-bold" />
                   <Pinyin num={w.num} color={toneColor} className="text-sm font-bold" />
                 </div>
               </div>
-              <div className="flex flex-col gap-0.5">
+              <ZhClassCell w={w} />
+              <div className="order-4 col-span-2 flex flex-col gap-0.5 sm:order-none sm:col-span-1">
                 <span className="flex items-center gap-2 font-semibold">
                   {w.vi}
                   <VerTag v3={w.v3} not3={w.not3} />
@@ -205,7 +231,7 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
                 </span>
               </div>
               <span
-                className={`rounded-full px-2.5 py-1 text-[11px] font-extrabold ${!c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'}`}
+                className={`order-2 justify-self-end rounded-full px-2.5 py-1 text-[11px] font-extrabold sm:order-none ${!c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'}`}
               >
                 {!c || c.reps === 0 ? 'mới' : c.state === 'review' ? `ôn sau ${c.interval}n` : 'đang học'}
               </span>
@@ -281,6 +307,115 @@ function TextCard({ text, show3 }: { text: ZhText; show3: boolean }) {
         </div>
       ))}
       <span className="text-xs text-muted">Bài khoá tự soạn theo chủ đề và ngữ pháp của bài, chỉ dùng từ đã học tới bài này.</span>
+    </Card>
+  )
+}
+
+/** Đọc hiểu: đoạn văn ngắn chỉ dùng từ đã học + câu hỏi tự chấm. */
+function ReadingCard({ reading, show3 }: { reading: ZhReading; show3: boolean }) {
+  const known = useKnownHanzi()
+  const { pinyin, toneColor } = useZhPrefs()
+  const [vi, setVi] = useState(false)
+  const [picked, setPicked] = useState<Record<number, number>>({})
+  const marks = (hl: number[]) => (show3 ? hl : hl.map((m) => (m === 3 ? 0 : m)))
+  const all = reading.sentences.map((s) => s.zh).join('')
+  const answered = Object.keys(picked).length
+  const right = reading.questions.filter((q, i) => picked[i] === q.answer).length
+  return (
+    <Card className="flex flex-col gap-5 px-5 py-6 sm:px-8 sm:py-7">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-col gap-1">
+          <span className="lbl">Đọc hiểu</span>
+          <span className="text-sm text-muted">Đọc đoạn văn rồi trả lời câu hỏi bên dưới. Chỉ dùng từ đã học tới bài này.</span>
+          <span className="flex flex-wrap items-center gap-3 text-xs font-bold text-muted">
+            <span className="flex items-center gap-1.5">
+              <span className="h-3 w-5 rounded bg-sun/70" /> từ mới của bài
+            </span>
+            {show3 && (
+              <span className="flex items-center gap-1.5">
+                <span className="h-3 w-5 rounded bg-sky/70" /> từ mới phần 3.0
+              </span>
+            )}
+          </span>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <PinyinModeSelect />
+          <PlayButton text={all} label="Nghe cả đoạn (giọng máy)" />
+          <button onClick={() => setVi(!vi)} className="rounded-full border-2 border-line px-4 py-2 text-sm font-bold hover:border-ink">
+            {vi ? 'Ẩn bản dịch' : 'Xem bản dịch'}
+          </button>
+        </div>
+      </div>
+      <div className="flex flex-col gap-3 rounded-[22px] bg-paper p-5">
+        <div className="text-center">
+          <ZhSentence py={reading.title_py} mode={pinyin} known={known} color={toneColor} className="text-[24px] font-bold leading-[2.2]" />
+          {vi && <div className="text-sm text-muted">{reading.vi_title}</div>}
+        </div>
+        {vi ? (
+          reading.sentences.map((s, i) => (
+            <div key={i} className="flex flex-col">
+              <ZhSentence py={s.py} mode={pinyin} known={known} color={toneColor} marks={marks(s.hl)} className="text-[22px] leading-[2.2]" />
+              <span className="text-sm text-muted">{s.vi}</span>
+            </div>
+          ))
+        ) : (
+          <p className="m-0 text-[22px] leading-[2.2]">
+            {reading.sentences.map((s, i) => (
+              <ZhSentence key={i} py={s.py} mode={pinyin} known={known} color={toneColor} marks={marks(s.hl)} />
+            ))}
+          </p>
+        )}
+      </div>
+      <div className="flex flex-col gap-4">
+        <span className="lbl">Câu hỏi</span>
+        {reading.questions.map((q, i) => {
+          const p = picked[i]
+          const done = p != null
+          return (
+            <div key={i} className="flex flex-col gap-2">
+              <span className="font-bold">
+                {i + 1}. {q.q}
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {q.options.map((o, j) => {
+                  const st = !done
+                    ? 'border-line bg-white hover:border-ink'
+                    : j === q.answer
+                      ? 'border-transparent bg-mint'
+                      : j === p
+                        ? 'border-transparent bg-pink'
+                        : 'border-line bg-white opacity-60'
+                  return (
+                    <button
+                      key={j}
+                      disabled={done}
+                      onClick={() => setPicked((x) => ({ ...x, [i]: j }))}
+                      className={`rounded-full border-2 px-4 py-2 text-sm font-bold ${st}`}
+                    >
+                      {o}
+                    </button>
+                  )
+                })}
+              </div>
+              {done && q.why && (
+                <span className="text-sm text-muted">
+                  {p === q.answer ? 'Đúng rồi. ' : 'Chưa đúng. '}Câu trong bài: <span className="font-zh text-ink">{q.why}</span>
+                </span>
+              )}
+            </div>
+          )
+        })}
+        {answered === reading.questions.length && (
+          <div className="flex flex-wrap items-center gap-3 rounded-[20px] bg-sand px-5 py-3">
+            <span className="font-extrabold">
+              Đúng {right}/{reading.questions.length} câu{right === reading.questions.length ? ' 🎉' : ''}
+            </span>
+            <button onClick={() => setPicked({})} className="rounded-full px-3 py-1.5 text-sm font-bold hover:bg-white">
+              Làm lại
+            </button>
+          </div>
+        )}
+      </div>
     </Card>
   )
 }

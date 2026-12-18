@@ -7,7 +7,8 @@ import { HanziColored, Pinyin, PlayButton, VerTag, useZhPrefs } from '../../comp
 import { PhotoSection } from '../../components/PhotoSection'
 import { db } from '../../lib/db'
 import { previewLabel, review, type Grade } from '../../lib/srs'
-import { hanzi, lessonName, playSyllable, zhLesson, zhWords } from '../../lib/zh'
+import { hanzi, lessonName, playSyllable, zhLesson, zhWordClass, zhWords } from '../../lib/zh'
+import { POS_TEXT } from '../../lib/ja'
 import { kanji as jaKanji } from '../../lib/ja'
 
 const GRADES: { g: Grade; name: string; bg: string }[] = [
@@ -215,7 +216,14 @@ export default function HanziPage() {
             <PlayButton word={w} />
             <HanziColored hanzi={w.hanzi} num={w.num} color={toneColor} className="min-w-[90px] text-xl font-bold" />
             <Pinyin num={w.num} color={toneColor} className="min-w-[110px] text-sm font-bold" />
-            <span className="text-sm">{w.vi}</span>
+            <span className="text-sm">
+              {zhWordClass(w).map((c) => (
+                <b key={c.label} className={`mr-1.5 ${POS_TEXT[c.pos]}`}>
+                  {c.label}
+                </b>
+              ))}
+              {w.vi}
+            </span>
             <VerTag v3={w.v3} not3={w.not3} />
           </div>
         ))}
