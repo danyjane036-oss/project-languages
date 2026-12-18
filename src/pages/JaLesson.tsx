@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useParams } from 'react-router'
 import { BackLink, Bar, Card, LANG_COLOR, PillLink, Ruby, SpeakButton } from '../components/ui'
 import { useCardMap, useEdits, useKnownKanji, useSetting } from '../lib/hooks'
-import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, type Word } from '../lib/ja'
+import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, posOf, type Word } from '../lib/ja'
 import { lessonProgress, setLessonFlag, useCurrentLesson, useLessonFlags } from '../lib/progress'
 import { db, logActivity, setSetting } from '../lib/db'
 import { JaGrammarTab } from '../components/JaGrammar'
@@ -290,7 +290,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
                     <SpeakButton text={ex.ja} />
                     <div className="flex flex-col">
                       <span className="text-[17px] leading-loose">
-                        <Ruby text={ex.ja} mode={furi} known={known} highlight={w.word.replace(/[（(].*?[)）]/g, '').slice(0, 2)} />
+                        <Ruby text={ex.ja} mode={furi} known={known} highlight={w.word.replace(/[（(].*?[)）]/g, '').slice(0, 2)} highlightPos={posOf(w.id)} />
                       </span>
                       <span className="text-sm text-muted">{ex.vi}</span>
                     </div>

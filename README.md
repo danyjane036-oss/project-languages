@@ -42,6 +42,7 @@ Mỗi bài là một file trong `scripts/ja/grammar/` (`N5-01.json` … `N5-25.j
 pip install fugashi unidic-lite
 python3 scripts/build_ja_grammar.py           # tự thêm furigana, ghi src/data/ja/grammar.json
 python3 scripts/build_ja_grammar.py --check   # liệt kê từ chưa học tới bài đó (dựa trên từ vựng của mình)
+python3 scripts/build_ja_pos.py               # cần fugashi + unidic-lite; ghi src/data/ja/pos.json (loại từ để tô màu chữ)
 ```
 
 ## Nguồn dữ liệu

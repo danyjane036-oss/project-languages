@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import { parseRuby, KANJI_RE } from '../lib/ja'
+import { parseRuby, KANJI_RE, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { speak, plainText } from '../lib/speech'
 
 export function ArrowDot({ small = false }: { small?: boolean }) {
@@ -59,20 +59,23 @@ export function SpeakButton({ text, lang = 'ja-JP' }: { text: string; lang?: 'ja
 /**
  * Hiển thị câu có furigana {漢字|かな}.
  * mode "smart": chỉ hiện furigana cho chữ có kanji bạn chưa học.
- * highlight: tô một chuỗi. words: tô các từ mới (khớp trên chữ gốc, kể cả khi từ nằm qua nhiều cụm furigana).
+ * highlight: tô màu chữ một chuỗi (highlightPos: loại từ). words: tô màu chữ các từ mới theo loại từ
+ * (khớp trên chữ gốc, kể cả khi từ nằm qua nhiều cụm furigana).
  */
 export function Ruby({
   text,
   mode = 'smart',
   known,
   highlight,
+  highlightPos = 'n',
   words,
 }: {
   text: string
   mode?: 'all' | 'smart' | 'none'
   known?: Set<string>
   highlight?: string
-  words?: string[]
+  highlightPos?: Pos
+  words?: WordMark[]
 }) {
   const parts = parseRuby(text)
   const marks = words?.length ? markRanges(parts.map((p) => p.base).join(''), words) : null
@@ -85,9 +88,10 @@ export function Ruby({
         let body: ReactNode = p.base
         if (marks) {
           if (p.ruby) {
-            if (marks.slice(start, pos).some(Boolean)) body = <mark className="rounded bg-sun/70 px-0.5 text-ink">{p.base}</mark>
+            const hit = marks.slice(start, pos).find((x) => x)
+            if (hit) body = <b className={`font-extrabold ${POS_TEXT[hit]}`}>{p.base}</b>
           } else body = splitMarks(p.base, marks.slice(start, pos))
-        } else if (highlight && p.base.includes(highlight)) body = <mark className="rounded bg-sun px-0.5">{p.base}</mark>
+        } else if (highlight && p.base.includes(highlight)) body = <b className={`font-extrabold ${POS_TEXT[highlightPos]}`}>{p.base}</b>
         if (!p.ruby || mode === 'none') return <span key={i}>{body}</span>
         if (mode === 'smart' && known) {
           const ks = p.base.match(KANJI_RE) ?? []
@@ -104,20 +108,21 @@ export function Ruby({
   )
 }
 
-/** Đánh dấu từng ký tự thuộc một từ trong danh sách (ưu tiên từ dài). */
-function markRanges(plain: string, words: string[]): boolean[] {
-  const m = new Array<boolean>(plain.length).fill(false)
-  for (const w of [...words].sort((a, b) => b.length - a.length)) {
-    let i = plain.indexOf(w)
+/** Gắn loại từ cho từng ký tự thuộc một từ mới (ưu tiên từ dài). */
+function markRanges(plain: string, words: WordMark[]): (Pos | null)[] {
+  const m = new Array<Pos | null>(plain.length).fill(null)
+  for (const w of [...words].sort((a, b) => b.form.length - a.form.length)) {
+    let i = plain.indexOf(w.form)
     while (i >= 0) {
-      for (let k = i; k < i + w.length; k++) m[k] = true
-      i = plain.indexOf(w, i + w.length)
+      const free = m.slice(i, i + w.form.length).every((x) => !x)
+      if (free) for (let k = i; k < i + w.form.length; k++) m[k] = w.pos
+      i = plain.indexOf(w.form, i + w.form.length)
     }
   }
   return m
 }
 
-function splitMarks(s: string, m: boolean[]): ReactNode {
+function splitMarks(s: string, m: (Pos | null)[]): ReactNode {
   if (!m.some(Boolean)) return s
   const out: ReactNode[] = []
   let k = 0
@@ -125,7 +130,8 @@ function splitMarks(s: string, m: boolean[]): ReactNode {
     let j = k
     while (j < s.length && m[j] === m[k]) j++
     const chunk = s.slice(k, j)
-    out.push(m[k] ? <mark key={k} className="rounded bg-sun/70 px-0.5 text-ink">{chunk}</mark> : chunk)
+    const p = m[k]
+    out.push(p ? <b key={k} className={`font-extrabold ${POS_TEXT[p]}`}>{chunk}</b> : chunk)
     k = j
   }
   return out

@@ -11,6 +11,11 @@
   --color-pink: #ffb5c1;
   --color-mint: #b7e1d1;
   --color-sky: #a9d3ff;
+  /* màu chữ theo loại từ (tiếng Nhật): danh từ, động từ, tính từ, phó từ/khác */
+  --color-pos-n: #1e5a96;
+  --color-pos-v: #a3324e;
+  --color-pos-a: #276b50;
+  --color-pos-d: #8a6100;
   --font-sans: 'Nunito', 'Zen Maru Gothic', system-ui, sans-serif;
   --font-jp: 'Zen Maru Gothic', 'Nunito', sans-serif;
   --font-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;

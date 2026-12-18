@@ -3,7 +3,7 @@ import { Card, Ruby, SpeakButton } from './ui'
 import { setSetting } from '../lib/db'
 import { useKnownKanji, useSetting } from '../lib/hooks'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
-import { newWordForms } from '../lib/ja'
+import { newWordForms, POS_LABEL, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { READING_LINKS } from '../lib/links'
 
 type Furi = 'all' | 'smart' | 'none'
@@ -118,21 +118,35 @@ function DoneToggle({ done, onToggle }: { done: boolean; onToggle: (v: boolean) 
 
 function Legend() {
   return (
-    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-[#ECE6DF] py-3 text-xs font-bold text-muted">
-      <span className="inline-flex items-center gap-1.5">
-        <span className="h-3.5 w-6 rounded-full bg-mint" /> Cấu trúc
-      </span>
-      <span className="inline-flex items-center gap-1.5">
-        <span className="h-3.5 w-6 rounded-full bg-sand" /> Câu ví dụ
-      </span>
-      <span className="inline-flex items-center gap-1.5">
-        <mark className="rounded bg-sun/70 px-1 font-jp text-ink">新</mark> Từ mới của bài
-      </span>
+    <div className="flex flex-col gap-2 border-b border-[#ECE6DF] py-3 text-xs font-bold text-muted">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span className="inline-flex items-center gap-1.5">
+          <span className="h-3.5 w-6 rounded-full bg-mint" /> Cấu trúc
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="h-3.5 w-6 rounded-full bg-sand" /> Câu ví dụ
+        </span>
+      </div>
+      <PosKey />
     </div>
   )
 }
 
-/** Tô các chỗ trống trong cấu trúc (N, N1, V, Aい, Aな…) thành ô trắng để nổi lên trên nền mint. */
+/** Chú thích màu chữ theo loại từ (dùng chung cho từ mới và chỗ trống trong cấu trúc). */
+function PosKey() {
+  return (
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+      <span>Từ mới:</span>
+      {(['n', 'v', 'a', 'd'] as Pos[]).map((k) => (
+        <span key={k} className={`font-extrabold ${POS_TEXT[k]}`}>
+          {POS_LABEL[k]}
+        </span>
+      ))}
+    </div>
+  )
+}
+
+/** Chỗ trống trong cấu trúc (N, N1, V, Aい, Aな…): ô trắng, chữ theo màu loại từ. */
 function FormText({ form }: { form: string }) {
   const out: ReactNode[] = []
   const re = /(N[1-3]?|V|A[いな])(?![a-zA-Zà-ỹÀ-Ỹ])/g
@@ -141,7 +155,7 @@ function FormText({ form }: { form: string }) {
   while ((m = re.exec(form))) {
     if (m.index > last) out.push(form.slice(last, m.index))
     out.push(
-      <span key={m.index} className="mx-0.5 inline-block rounded-lg bg-white px-1.5 font-sans text-base font-extrabold leading-snug">
+      <span key={m.index} className={`mx-0.5 inline-block rounded-lg bg-white px-1.5 font-sans text-base font-extrabold leading-snug ${POS_TEXT[slotPos(m[1])]}`}>
         {m[1]}
       </span>,
     )
@@ -151,7 +165,9 @@ function FormText({ form }: { form: string }) {
   return <>{out}</>
 }
 
-function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: Furi; known?: Set<string>; words: string[] }) {
+const slotPos = (s: string): Pos => (s[0] === 'N' ? 'n' : s[0] === 'V' ? 'v' : 'a')
+
+function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: Furi; known?: Set<string>; words: WordMark[] }) {
   const [open, setOpen] = useState(false)
   const ex = p.examples[0]
   return (
@@ -215,7 +231,7 @@ function ReadingCard({
   r: NonNullable<ReturnType<typeof grammarOf>>['reading'] & object
   furi: Furi
   known?: Set<string>
-  words: string[]
+  words: WordMark[]
 }) {
   const [showVi, setShowVi] = useState(false)
   const [picked, setPicked] = useState<Record<number, number>>({})
@@ -224,8 +240,8 @@ function ReadingCard({
       <div className="flex flex-wrap items-center justify-between gap-3">
         <span className="flex flex-wrap items-center gap-3">
           <span className="lbl">Bài đọc</span>
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-muted">
-            <mark className="rounded bg-sun/70 px-1 font-jp text-ink">新</mark> Từ mới của bài
+          <span className="text-xs font-bold text-muted">
+            <PosKey />
           </span>
         </span>
         <div className="flex items-center gap-2">

@@ -5,6 +5,7 @@ import groupsRaw from '../data/ja/kanji-groups.json'
 import examplesRaw from '../data/ja/examples.json'
 import writingRaw from '../data/ja/writing.json'
 import flagsRaw from '../data/ja/flags.json'
+import posRaw from '../data/ja/pos.json'
 import { toVerb, type Verb } from './conjugate'
 import type { WordEdit } from './db'
 
@@ -181,19 +182,35 @@ export const KANJI_RE = /[一-鿿々]/g
  * Lấy chữ gốc (bỏ phần trong ngoặc, dấu 〜), thêm gốc của động từ/tính từ (食べる → 食べ) để khớp cả khi đã chia.
  * Bỏ từ chỉ gồm 1 chữ kana vì dễ khớp nhầm.
  */
-export function newWordForms(lessonKey: string): string[] {
+/** Loại từ để tô màu chữ: n danh từ, v động từ, a tính từ, d phó từ và cụm khác. */
+export type Pos = 'n' | 'v' | 'a' | 'd'
+const posMap = posRaw as Record<string, string>
+export const posOf = (id: string): Pos => {
+  const p = posMap[id]
+  return p === 'n' || p === 'v' || p === 'a' ? p : 'd'
+}
+export const POS_TEXT: Record<Pos, string> = { n: 'text-pos-n', v: 'text-pos-v', a: 'text-pos-a', d: 'text-pos-d' }
+export const POS_LABEL: Record<Pos, string> = { n: 'Danh từ', v: 'Động từ', a: 'Tính từ', d: 'Phó từ, cụm khác' }
+export interface WordMark {
+  form: string
+  pos: Pos
+}
+
+/** Các dạng chữ của từ mới trong bài (kèm loại từ), để tô màu trong câu ví dụ và bài đọc. */
+export function newWordForms(lessonKey: string): WordMark[] {
   const l = getLesson(lessonKey)
   if (!l) return []
-  const out = new Set<string>()
+  const out = new Map<string, Pos>()
   for (const w of l.words) {
+    const pos = posOf(w.id)
     for (const raw of w.word.split(/[、,，/／・]/)) {
       const v = raw.replace(/[（(].*?[)）]/g, '').replace(/「.*?」/g, '').replace(/[〜~～\s]/g, '')
       if (!v) continue
       const hasKanji = /[一-鿿々]/.test(v)
       if (!hasKanji && v.length < 2) continue
-      out.add(v)
-      if (v.length > 1 && /[るうくぐすつぬぶむいた]$/.test(v) && (hasKanji || v.length > 2)) out.add(v.slice(0, -1))
+      if (!out.has(v)) out.set(v, pos)
+      if (v.length > 1 && /[るうくぐすつぬぶむいた]$/.test(v) && (hasKanji || v.length > 2) && !out.has(v.slice(0, -1))) out.set(v.slice(0, -1), pos)
     }
   }
-  return [...out]
+  return [...out].map(([form, pos]) => ({ form, pos }))
 }
