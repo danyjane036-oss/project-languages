@@ -1,0 +1,91 @@
+// Dữ liệu tiếng Nhật N4 (cùng định dạng với jp-n5.js)
+window.JP_DATA = window.JP_DATA || {};
+window.JP_DATA.n4 = {
+  vocab: [
+    ["経験", "けいけん", "kinh nghiệm", "海外で働いた経験があります。", "Tôi có kinh nghiệm làm việc ở nước ngoài."],
+    ["準備", "じゅんび", "chuẩn bị", "旅行の準備をします。", "Tôi chuẩn bị cho chuyến du lịch."],
+    ["説明", "せつめい", "giải thích", "先生が文法を説明しました。", "Thầy giáo đã giải thích ngữ pháp."],
+    ["連絡", "れんらく", "liên lạc", "着いたら連絡してください。", "Đến nơi thì liên lạc nhé."],
+    ["予定", "よてい", "dự định, lịch", "週末の予定はありますか。", "Cuối tuần bạn có kế hoạch gì không?"],
+    ["約束", "やくそく", "lời hứa, cuộc hẹn", "友達と会う約束をしました。", "Tôi đã hẹn gặp bạn."],
+    ["急ぐ", "いそぐ", "vội, gấp", "遅れるから急ぐ。", "Sắp muộn nên phải vội."],
+    ["集める", "あつめる", "thu thập, sưu tầm", "切手を集めるのが趣味です。", "Sở thích của tôi là sưu tầm tem."],
+    ["届ける", "とどける", "giao đến, mang đến", "荷物を家まで届ける。", "Giao hàng đến tận nhà."],
+    ["調べる", "しらべる", "tra cứu, điều tra", "辞書で意味を調べる。", "Tra nghĩa bằng từ điển."],
+    ["決める", "きめる", "quyết định", "旅行の日を決める。", "Quyết định ngày đi du lịch."],
+    ["比べる", "くらべる", "so sánh", "二つの店の値段を比べる。", "So sánh giá của hai cửa hàng."],
+    ["続ける", "つづける", "tiếp tục", "日本語の勉強を続ける。", "Tiếp tục học tiếng Nhật."],
+    ["心配", "しんぱい", "lo lắng", "母はいつも私を心配しています。", "Mẹ lúc nào cũng lo cho tôi."],
+    ["安全", "あんぜん", "an toàn", "この町は安全です。", "Thị trấn này an toàn."],
+    ["危ない", "あぶない", "nguy hiểm", "道で遊ぶのは危ないです。", "Chơi ngoài đường thì nguy hiểm."],
+    ["珍しい", "めずらしい", "hiếm, lạ", "公園で珍しい鳥を見ました。", "Tôi đã thấy một con chim hiếm ở công viên."],
+    ["複雑", "ふくざつ", "phức tạp", "この問題は複雑です。", "Vấn đề này phức tạp."],
+    ["丁寧", "ていねい", "lịch sự; cẩn thận", "丁寧に字を書いてください。", "Hãy viết chữ cẩn thận."],
+    ["習慣", "しゅうかん", "thói quen, tập quán", "早く寝る習慣をつけたいです。", "Tôi muốn tạo thói quen ngủ sớm."],
+    ["景色", "けしき", "phong cảnh", "山の上から見た景色はきれいでした。", "Phong cảnh nhìn từ trên núi rất đẹp."],
+    ["会議", "かいぎ", "cuộc họp", "午後三時から会議があります。", "Từ 3 giờ chiều có cuộc họp."],
+    ["趣味", "しゅみ", "sở thích", "私の趣味は料理です。", "Sở thích của tôi là nấu ăn."],
+    ["故障", "こしょう", "hỏng hóc", "エアコンが故障しました。", "Điều hòa bị hỏng rồi."],
+    ["遠慮", "えんりょ", "ngại, khách sáo", "遠慮しないで食べてください。", "Đừng ngại, cứ ăn đi."],
+    ["贈り物", "おくりもの", "quà tặng", "誕生日の贈り物を選びます。", "Tôi chọn quà sinh nhật."],
+    ["間に合う", "まにあう", "kịp", "急げば電車に間に合う。", "Nếu nhanh lên thì kịp tàu."],
+    ["片付ける", "かたづける", "dọn dẹp", "週末に部屋を片付ける。", "Cuối tuần dọn phòng."]
+  ],
+  kanji: [
+    ["会", "カイ", "あ(う)", "HỘI: gặp, hội", "駅で友達に会います。", "Tôi gặp bạn ở ga."],
+    ["同", "ドウ", "おな(じ)", "ĐỒNG: giống nhau", "同じクラスの友達です。", "Là bạn cùng lớp."],
+    ["事", "ジ", "こと", "SỰ: việc", "仕事が忙しいです。", "Công việc bận."],
+    ["自", "ジ・シ", "みずか(ら)", "TỰ: tự mình", "自分で料理を作ります。", "Tôi tự nấu ăn."],
+    ["社", "シャ", "やしろ", "XÃ: công ty, đền", "会社は駅の近くです。", "Công ty ở gần ga."],
+    ["発", "ハツ・ホツ", "", "PHÁT: phát ra, xuất phát", "電車は九時に出発します。", "Tàu xuất phát lúc 9 giờ."],
+    ["者", "シャ", "もの", "GIẢ: người (làm gì)", "医者になりたいです。", "Tôi muốn trở thành bác sĩ."],
+    ["地", "チ・ジ", "", "ĐỊA: đất, vùng", "地図を見てください。", "Hãy xem bản đồ."],
+    ["業", "ギョウ", "わざ", "NGHIỆP: nghề, ngành", "授業は九時からです。", "Giờ học bắt đầu từ 9 giờ."],
+    ["方", "ホウ", "かた", "PHƯƠNG: phía; cách làm", "この漢字の読み方を教えてください。", "Hãy chỉ tôi cách đọc chữ Hán này."],
+    ["新", "シン", "あたら(しい)", "TÂN: mới", "新しい家に住んでいます。", "Tôi đang sống ở nhà mới."],
+    ["場", "ジョウ", "ば", "TRƯỜNG: nơi chốn", "駐車場はどこですか。", "Bãi đỗ xe ở đâu?"],
+    ["員", "イン", "", "VIÊN: thành viên, nhân viên", "父は会社員です。", "Bố tôi là nhân viên công ty."],
+    ["立", "リツ", "た(つ)", "LẬP: đứng", "ここに立ってください。", "Hãy đứng ở đây."],
+    ["開", "カイ", "あ(く)・ひら(く)", "KHAI: mở", "窓を開けてください。", "Hãy mở cửa sổ."],
+    ["問", "モン", "と(う)", "VẤN: hỏi", "この問題は難しいです。", "Câu hỏi này khó."],
+    ["代", "ダイ", "か(わる)", "ĐẠI: thay thế; thời đại; tiền phí", "今月は電気代が高いです。", "Tháng này tiền điện cao."],
+    ["明", "メイ", "あか(るい)", "MINH: sáng", "この部屋は明るいです。", "Căn phòng này sáng sủa."],
+    ["動", "ドウ", "うご(く)", "ĐỘNG: chuyển động", "時計が動きません。", "Đồng hồ không chạy."],
+    ["京", "キョウ", "", "KINH: kinh đô", "東京に住んでいます。", "Tôi sống ở Tokyo."],
+    ["世", "セイ・セ", "よ", "THẾ: thế gian, đời", "世界を旅行したいです。", "Tôi muốn du lịch khắp thế giới."]
+  ],
+  grammar: [
+    ["Thể khả năng", "Nhóm 1: Vう → Vえる（話す→話せる）／Nhóm 2: Vる → Vられる／する→できる", "Có thể làm gì.", "日本語が少し話せます。", "Tôi nói được một chút tiếng Nhật."],
+    ["〜つもりです", "Vる／Vない + つもりです", "Dự định (ý chí của người nói).", "来年、日本へ留学するつもりです。", "Năm sau tôi định đi du học Nhật."],
+    ["〜予定です", "Vる／Nの + 予定です", "Kế hoạch đã được định sẵn.", "来月、出張する予定です。", "Tháng sau tôi có lịch đi công tác."],
+    ["〜ようと思います", "V(thể ý chí) + と思います", "Tôi định làm gì.", "明日から運動しようと思います。", "Tôi định tập thể dục từ ngày mai."],
+    ["〜たら", "Vた／Adjかった／Nだった + ら", "Nếu…; khi… thì.", "雨が降ったら、行きません。", "Nếu mưa thì tôi không đi."],
+    ["〜ば", "Vば（行く→行けば）／Adjければ", "Nếu (điều kiện).", "安ければ、買います。", "Nếu rẻ thì tôi mua."],
+    ["〜と（điều kiện）", "Vる + と", "Hễ… thì (kết quả tất yếu).", "春になると、花が咲きます。", "Cứ đến xuân là hoa nở."],
+    ["〜ても", "Vて／Adjくて／Nで + も", "Dù… cũng.", "雨が降っても、行きます。", "Dù mưa tôi vẫn đi."],
+    ["〜のに", "Thể thường + のに（Nな／Adjな + のに）", "Vậy mà… (bất mãn, ngạc nhiên).", "約束したのに、彼は来なかった。", "Đã hứa rồi vậy mà anh ấy không đến."],
+    ["〜ながら", "Vます(bỏ ます) + ながら", "Vừa… vừa (cùng một người).", "音楽を聞きながら勉強します。", "Tôi vừa nghe nhạc vừa học."],
+    ["〜てしまう", "Vて + しまう", "Lỡ làm (tiếc nuối) hoặc làm xong hết.", "財布をなくしてしまいました。", "Tôi lỡ làm mất ví rồi."],
+    ["〜ておく", "Vて + おく", "Làm sẵn, chuẩn bị trước.", "旅行の前にホテルを予約しておきます。", "Đặt khách sạn trước chuyến đi."],
+    ["〜そうです（trông có vẻ）", "Vます(bỏ ます)／Adj(bỏ い, な) + そうです", "Trông có vẻ (nhìn thấy mà đoán).", "このケーキはおいしそうです。", "Bánh này trông ngon."],
+    ["〜そうです（nghe nói）", "Thể thường + そうです", "Nghe nói, truyền đạt lại.", "天気予報によると、明日は雨だそうです。", "Theo dự báo, nghe nói mai mưa."],
+    ["〜ようです／みたいです", "Thể thường + ようです（Nの／Adjな）", "Hình như (suy đoán dựa trên cảm nhận).", "誰か来たようです。", "Hình như có ai đến."],
+    ["Thể bị động", "Nhóm 1: Vう → Vあれる（言う→言われる）／Nhóm 2: Vる → Vられる", "Bị, được (ai làm gì).", "先生に褒められました。", "Tôi được thầy khen."],
+    ["Thể sai khiến", "Nhóm 1: Vう → Vあせる（行く→行かせる）／Nhóm 2: Vる → Vさせる", "Bắt, cho phép ai làm gì.", "母は弟に野菜を食べさせました。", "Mẹ bắt em trai ăn rau."],
+    ["あげる／くれる／もらう", "AはBに N をあげる／BはAに N をくれる／AはBに N をもらう", "Cho, tặng, nhận (cũng dùng với Vて).", "友達にプレゼントをもらいました。", "Tôi nhận quà từ bạn."],
+    ["〜ために", "Vる／Nの + ために", "Để (mục đích có ý chí).", "日本で働くために、日本語を勉強しています。", "Tôi học tiếng Nhật để làm việc ở Nhật."],
+    ["〜ように", "Vる／Vない + ように", "Để (cho có thể / để không).", "忘れないように、メモします。", "Ghi chú để không quên."]
+  ],
+  reading: [
+    {
+      title: "日本語の勉強",
+      jp: "私は一年前から日本語を勉強しています。最初は漢字が難しくて、何度もやめようと思いました。でも、毎日少しずつ続けたら、簡単な本が読めるようになりました。来年は日本へ留学するつもりです。",
+      vi: "Tôi học tiếng Nhật từ một năm trước. Lúc đầu chữ Hán khó nên nhiều lần tôi định bỏ. Nhưng mỗi ngày tiếp tục một chút, giờ tôi đã đọc được sách đơn giản. Năm sau tôi định đi du học Nhật."
+    },
+    {
+      title: "雨の日",
+      jp: "今朝、天気予報を見ないで出かけてしまいました。午後から雨が降り始めましたが、傘を持っていませんでした。すると、同じ会社の田中さんが傘を貸してくれました。とても助かりました。",
+      vi: "Sáng nay tôi lỡ ra ngoài mà không xem dự báo thời tiết. Từ chiều trời bắt đầu mưa nhưng tôi không mang ô. Thế là anh Tanaka cùng công ty đã cho tôi mượn ô. Thật may quá."
+    }
+  ]
+};
