@@ -1,15 +1,56 @@
 # 英花 · Eika
 
-Web học ngôn ngữ cá nhân. Hiện có tiếng Nhật N5, N4: từ vựng và kanji (thẻ học ôn ngắt quãng, điền vào câu, tự đặt câu), ngữ pháp (chỉ lưu cấu trúc, cách dùng), bài đọc, podcast.
+Trang học ngôn ngữ cá nhân (tiếng Nhật, tiếng Anh, sau này tiếng Trung).
 
-Giao diện theo quy định trong [docs/FRONTEND_GUIDE.md](docs/FRONTEND_GUIDE.md). Đọc file đó trước khi sửa giao diện.
+- Vite + React + TypeScript + Tailwind v4
+- Dữ liệu học lưu trong trình duyệt (IndexedDB qua Dexie). Nhớ dùng mục **Sao lưu** để tải file sao lưu.
+
+## Chạy
 
 ```bash
 npm install
-npm run dev     # chạy thử ở máy
-npm run build   # kiểm tra kiểu (tsc -b) và build ra dist/
+npm run dev      # http://localhost:5173
+npm run build
 ```
 
-- Dữ liệu học: `src/data/ja/n5.ts`, `n4.ts`. Không đổi `id`, vì tiến độ gắn với id.
-- Dữ liệu người dùng lưu trong trình duyệt (IndexedDB qua Dexie, database `eika`). Sao lưu ở trang Cài đặt.
-- Đăng lên Vercel (`vercel.json`), có Vercel Authentication nên chỉ chủ tài khoản mở được.
+## Cập nhật dữ liệu từ vựng
+
+Tải các file xlsx từ Drive rồi chạy:
+
+```bash
+python3 scripts/build_ja_data.py --vocab tuvung.xlsx --kanji-n5 kanji_n5.xlsx --kanji-n4 kanji_n4.xlsx \
+  --kanjidb kanji.json --hanviet hanvietData.js --out src/data/ja
+```
+
+Id từ vựng dựa trên nội dung (cấp-bài-từ) nên tiến độ không mất khi nhập lại.
+
+## Cập nhật dữ liệu tiếng Trung (HSK 1, HSK 2)
+
+```bash
+pip install pypinyin
+python3 scripts/build_zh_data.py --hsk-repo <complete-hsk-vocabulary> --hanviet hanvietData.js --kanjidb kanji-data.json \
+  --strokes <hanzi-writer-data> --audio <audio-cmn>/24k-abr --out src/data/zh --public public/zh
+```
+
+Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, `scripts/zh/hsk2-vi.tsv`; ngữ pháp + bài luyện trong `scripts/zh/lessons.json` (HSK 1), `scripts/zh/lessons2.json` (HSK 2, bài số 16–30); bài khoá trong `scripts/zh/texts1.json`, `texts2.json`. Script tự tô màu từ mới của bài trong bài khoá và báo từ chưa học (thêm `--check`).
+
+## Cập nhật ngữ pháp tiếng Nhật (N5, N4)
+
+Mỗi bài là một file trong `scripts/ja/grammar/` (`N5-01.json` … `N5-25.json`, `N4-15.json` … `N4-33.json`): mẫu ngữ pháp, giải thích, ví dụ, câu tự đặt, bài đọc và luyện tập. Sửa xong thì build lại:
+
+```bash
+pip install fugashi unidic-lite
+python3 scripts/build_ja_grammar.py           # tự thêm furigana, ghi src/data/ja/grammar.json
+python3 scripts/build_ja_grammar.py --check   # liệt kê từ chưa học tới bài đó (dựa trên từ vựng của mình)
+```
+
+## Nguồn dữ liệu
+
+- Âm On/Kun, số nét, nghĩa tiếng Anh: [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) của EDRDG (CC BY-SA 4.0), qua [kanji-data](https://github.com/davidluzgouveia/kanji-data) (MIT).
+- Âm Hán Việt: [hanviet-pinyin-words](https://www.npmjs.com/package/hanviet-pinyin-words) (MIT), có chỉnh sửa thủ công trong `scripts/hanviet-overrides.json`.
+- Danh sách từ HSK 2.0 cấp 1–2 (làm khung bài) và HSK 3.0 cấp 1–2 (đề cương 2025, phần thêm có nhãn "3.0"): [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), nghĩa tiếng Anh từ CC-CEDICT.
+- Ghi âm người thật (âm tiết + từ): [audio-cmn](https://github.com/hugolpz/audio-cmn) — giọng Chen Wang và Yue Tan, CC BY-SA.
+- Thứ tự nét: [hanzi-writer](https://github.com/chanind/hanzi-writer) (MIT) và hanzi-writer-data (Arphic Public License, dựa trên Make Me a Hanzi).
+- Phiên âm câu ví dụ: [pypinyin](https://github.com/mozillazg/python-pinyin) (MIT).
+- Ngữ pháp tiếng Nhật: thứ tự mẫu câu N4 theo giáo trình DũngMori (N4 chương 15–33); N5 theo thứ tự bài của bộ từ vựng (giống Minna no Nihongo). Giải thích, ví dụ, bài đọc và bài tập đều tự soạn, chỉ dùng từ vựng của bài đó và các bài trước. Furigana sinh bằng [fugashi](https://github.com/polm/fugashi) + UniDic-lite.
+- Bài khoá tiếng Trung: tự soạn theo chủ đề và ngữ pháp từng bài của giáo trình HSK chuẩn, không chép nguyên văn sách.

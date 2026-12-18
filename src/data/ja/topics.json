@@ -1,0 +1,1497 @@
+[
+{
+"id": "so-dem",
+"name": "Số đếm",
+"words": [
+{
+"word": "ひとつ",
+"reading": "",
+"meaning": "1 · Chung",
+"id": "so-dem-ひとつ",
+"hanviet": ""
+},
+{
+"word": "ひとり",
+"reading": "",
+"meaning": "1 · Người",
+"id": "so-dem-ひとり",
+"hanviet": ""
+},
+{
+"word": "いちまい",
+"reading": "",
+"meaning": "1 · Vật mỏng",
+"id": "so-dem-いちまい",
+"hanviet": ""
+},
+{
+"word": "いちだい",
+"reading": "",
+"meaning": "1 · Máy móc",
+"id": "so-dem-いちだい",
+"hanviet": ""
+},
+{
+"word": "いちじかん",
+"reading": "",
+"meaning": "1 · Thời gian",
+"id": "so-dem-いちじかん",
+"hanviet": ""
+},
+{
+"word": "いっこ",
+"reading": "",
+"meaning": "1 · Ｖật nhỏ, nhọn",
+"id": "so-dem-いっこ",
+"hanviet": ""
+},
+{
+"word": "いっかい",
+"reading": "",
+"meaning": "1 · Số lần, tầng",
+"id": "so-dem-いっかい",
+"hanviet": ""
+},
+{
+"word": "いっぽん",
+"reading": "",
+"meaning": "1 · Thon, dài, ô, gậy",
+"id": "so-dem-いっぽん",
+"hanviet": ""
+},
+{
+"word": "いっぴき",
+"reading": "",
+"meaning": "1 · Con vật nhỏ (pet)",
+"id": "so-dem-いっぴき",
+"hanviet": ""
+},
+{
+"word": "いっぱい",
+"reading": "",
+"meaning": "1 · Ly, cốc, chén",
+"id": "so-dem-いっぱい",
+"hanviet": ""
+},
+{
+"word": "ひとはこ",
+"reading": "",
+"meaning": "1 · Hộp, thùng",
+"id": "so-dem-ひとはこ",
+"hanviet": ""
+},
+{
+"word": "いっとう",
+"reading": "",
+"meaning": "1 · Con vật to",
+"id": "so-dem-いっとう",
+"hanviet": ""
+},
+{
+"word": "いっさつ",
+"reading": "",
+"meaning": "1 · Sách",
+"id": "so-dem-いっさつ",
+"hanviet": ""
+},
+{
+"word": "いっそく",
+"reading": "",
+"meaning": "1 · Giày, tất",
+"id": "so-dem-いっそく",
+"hanviet": ""
+},
+{
+"word": "いっけん",
+"reading": "",
+"meaning": "1 · Số nhà",
+"id": "so-dem-いっけん",
+"hanviet": ""
+},
+{
+"word": "ふたつ",
+"reading": "",
+"meaning": "2 · Chung",
+"id": "so-dem-ふたつ",
+"hanviet": ""
+},
+{
+"word": "ふたり",
+"reading": "",
+"meaning": "2 · Người",
+"id": "so-dem-ふたり",
+"hanviet": ""
+},
+{
+"word": "にまい",
+"reading": "",
+"meaning": "2 · Vật mỏng",
+"id": "so-dem-にまい",
+"hanviet": ""
+},
+{
+"word": "にだい",
+"reading": "",
+"meaning": "2 · Máy móc",
+"id": "so-dem-にだい",
+"hanviet": ""
+},
+{
+"word": "にじかん",
+"reading": "",
+"meaning": "2 · Thời gian",
+"id": "so-dem-にじかん",
+"hanviet": ""
+},
+{
+"word": "にこ",
+"reading": "",
+"meaning": "2 · Ｖật nhỏ, nhọn",
+"id": "so-dem-にこ",
+"hanviet": ""
+},
+{
+"word": "にかい",
+"reading": "",
+"meaning": "2 · Số lần, tầng",
+"id": "so-dem-にかい",
+"hanviet": ""
+},
+{
+"word": "にほん",
+"reading": "",
+"meaning": "2 · Thon, dài, ô, gậy",
+"id": "so-dem-にほん",
+"hanviet": ""
+},
+{
+"word": "にひき",
+"reading": "",
+"meaning": "2 · Con vật nhỏ (pet)",
+"id": "so-dem-にひき",
+"hanviet": ""
+},
+{
+"word": "にはい",
+"reading": "",
+"meaning": "2 · Ly, cốc, chén",
+"id": "so-dem-にはい",
+"hanviet": ""
+},
+{
+"word": "ふたはこ",
+"reading": "",
+"meaning": "2 · Hộp, thùng",
+"id": "so-dem-ふたはこ",
+"hanviet": ""
+},
+{
+"word": "にとう",
+"reading": "",
+"meaning": "2 · Con vật to",
+"id": "so-dem-にとう",
+"hanviet": ""
+},
+{
+"word": "にさつ",
+"reading": "",
+"meaning": "2 · Sách",
+"id": "so-dem-にさつ",
+"hanviet": ""
+},
+{
+"word": "にそく",
+"reading": "",
+"meaning": "2 · Giày, tất",
+"id": "so-dem-にそく",
+"hanviet": ""
+},
+{
+"word": "にけん",
+"reading": "",
+"meaning": "2 · Số nhà",
+"id": "so-dem-にけん",
+"hanviet": ""
+},
+{
+"word": "みっつ",
+"reading": "",
+"meaning": "3 · Chung",
+"id": "so-dem-みっつ",
+"hanviet": ""
+},
+{
+"word": "さんにん",
+"reading": "",
+"meaning": "3 · Người",
+"id": "so-dem-さんにん",
+"hanviet": ""
+},
+{
+"word": "さんまい",
+"reading": "",
+"meaning": "3 · Vật mỏng",
+"id": "so-dem-さんまい",
+"hanviet": ""
+},
+{
+"word": "さんだい",
+"reading": "",
+"meaning": "3 · Máy móc",
+"id": "so-dem-さんだい",
+"hanviet": ""
+},
+{
+"word": "さんじかん",
+"reading": "",
+"meaning": "3 · Thời gian",
+"id": "so-dem-さんじかん",
+"hanviet": ""
+},
+{
+"word": "さんこ",
+"reading": "",
+"meaning": "3 · Ｖật nhỏ, nhọn",
+"id": "so-dem-さんこ",
+"hanviet": ""
+},
+{
+"word": "さんかい・がい",
+"reading": "",
+"meaning": "3 · Số lần, tầng",
+"id": "so-dem-さんかい・がい",
+"hanviet": ""
+},
+{
+"word": "さんぼん",
+"reading": "",
+"meaning": "3 · Thon, dài, ô, gậy",
+"id": "so-dem-さんぼん",
+"hanviet": ""
+},
+{
+"word": "さんびき",
+"reading": "",
+"meaning": "3 · Con vật nhỏ (pet)",
+"id": "so-dem-さんびき",
+"hanviet": ""
+},
+{
+"word": "さんばい",
+"reading": "",
+"meaning": "3 · Ly, cốc, chén",
+"id": "so-dem-さんばい",
+"hanviet": ""
+},
+{
+"word": "さんばこ",
+"reading": "",
+"meaning": "3 · Hộp, thùng",
+"id": "so-dem-さんばこ",
+"hanviet": ""
+},
+{
+"word": "さんとう",
+"reading": "",
+"meaning": "3 · Con vật to",
+"id": "so-dem-さんとう",
+"hanviet": ""
+},
+{
+"word": "さんさつ",
+"reading": "",
+"meaning": "3 · Sách",
+"id": "so-dem-さんさつ",
+"hanviet": ""
+},
+{
+"word": "さんぞく",
+"reading": "",
+"meaning": "3 · Giày, tất",
+"id": "so-dem-さんぞく",
+"hanviet": ""
+},
+{
+"word": "さんげん",
+"reading": "",
+"meaning": "3 · Số nhà",
+"id": "so-dem-さんげん",
+"hanviet": ""
+},
+{
+"word": "よっつ",
+"reading": "",
+"meaning": "4 · Chung",
+"id": "so-dem-よっつ",
+"hanviet": ""
+},
+{
+"word": "よにん",
+"reading": "",
+"meaning": "4 · Người",
+"id": "so-dem-よにん",
+"hanviet": ""
+},
+{
+"word": "よんまい",
+"reading": "",
+"meaning": "4 · Vật mỏng",
+"id": "so-dem-よんまい",
+"hanviet": ""
+},
+{
+"word": "よんだい",
+"reading": "",
+"meaning": "4 · Máy móc",
+"id": "so-dem-よんだい",
+"hanviet": ""
+},
+{
+"word": "よじかん",
+"reading": "",
+"meaning": "4 · Thời gian",
+"id": "so-dem-よじかん",
+"hanviet": ""
+},
+{
+"word": "よんこ",
+"reading": "",
+"meaning": "4 · Ｖật nhỏ, nhọn",
+"id": "so-dem-よんこ",
+"hanviet": ""
+},
+{
+"word": "よんかい",
+"reading": "",
+"meaning": "4 · Số lần, tầng",
+"id": "so-dem-よんかい",
+"hanviet": ""
+},
+{
+"word": "よんほん",
+"reading": "",
+"meaning": "4 · Thon, dài, ô, gậy",
+"id": "so-dem-よんほん",
+"hanviet": ""
+},
+{
+"word": "よんひき",
+"reading": "",
+"meaning": "4 · Con vật nhỏ (pet)",
+"id": "so-dem-よんひき",
+"hanviet": ""
+},
+{
+"word": "よんはい",
+"reading": "",
+"meaning": "4 · Ly, cốc, chén",
+"id": "so-dem-よんはい",
+"hanviet": ""
+},
+{
+"word": "よんはこ",
+"reading": "",
+"meaning": "4 · Hộp, thùng",
+"id": "so-dem-よんはこ",
+"hanviet": ""
+},
+{
+"word": "よんとう",
+"reading": "",
+"meaning": "4 · Con vật to",
+"id": "so-dem-よんとう",
+"hanviet": ""
+},
+{
+"word": "よんさつ",
+"reading": "",
+"meaning": "4 · Sách",
+"id": "so-dem-よんさつ",
+"hanviet": ""
+},
+{
+"word": "よんそく",
+"reading": "",
+"meaning": "4 · Giày, tất",
+"id": "so-dem-よんそく",
+"hanviet": ""
+},
+{
+"word": "よんけん",
+"reading": "",
+"meaning": "4 · Số nhà",
+"id": "so-dem-よんけん",
+"hanviet": ""
+},
+{
+"word": "いつつ",
+"reading": "",
+"meaning": "5 · Chung",
+"id": "so-dem-いつつ",
+"hanviet": ""
+},
+{
+"word": "ごにん",
+"reading": "",
+"meaning": "5 · Người",
+"id": "so-dem-ごにん",
+"hanviet": ""
+},
+{
+"word": "ごまい",
+"reading": "",
+"meaning": "5 · Vật mỏng",
+"id": "so-dem-ごまい",
+"hanviet": ""
+},
+{
+"word": "ごだい",
+"reading": "",
+"meaning": "5 · Máy móc",
+"id": "so-dem-ごだい",
+"hanviet": ""
+},
+{
+"word": "ごじかん",
+"reading": "",
+"meaning": "5 · Thời gian",
+"id": "so-dem-ごじかん",
+"hanviet": ""
+},
+{
+"word": "ごこ",
+"reading": "",
+"meaning": "5 · Ｖật nhỏ, nhọn",
+"id": "so-dem-ごこ",
+"hanviet": ""
+},
+{
+"word": "ごかい",
+"reading": "",
+"meaning": "5 · Số lần, tầng",
+"id": "so-dem-ごかい",
+"hanviet": ""
+},
+{
+"word": "ごほん",
+"reading": "",
+"meaning": "5 · Thon, dài, ô, gậy",
+"id": "so-dem-ごほん",
+"hanviet": ""
+},
+{
+"word": "ごひき",
+"reading": "",
+"meaning": "5 · Con vật nhỏ (pet)",
+"id": "so-dem-ごひき",
+"hanviet": ""
+},
+{
+"word": "ごはい",
+"reading": "",
+"meaning": "5 · Ly, cốc, chén",
+"id": "so-dem-ごはい",
+"hanviet": ""
+},
+{
+"word": "ごはこ",
+"reading": "",
+"meaning": "5 · Hộp, thùng",
+"id": "so-dem-ごはこ",
+"hanviet": ""
+},
+{
+"word": "ごとう",
+"reading": "",
+"meaning": "5 · Con vật to",
+"id": "so-dem-ごとう",
+"hanviet": ""
+},
+{
+"word": "ごさつ",
+"reading": "",
+"meaning": "5 · Sách",
+"id": "so-dem-ごさつ",
+"hanviet": ""
+},
+{
+"word": "ごそく",
+"reading": "",
+"meaning": "5 · Giày, tất",
+"id": "so-dem-ごそく",
+"hanviet": ""
+},
+{
+"word": "ごけん",
+"reading": "",
+"meaning": "5 · Số nhà",
+"id": "so-dem-ごけん",
+"hanviet": ""
+},
+{
+"word": "むっつ",
+"reading": "",
+"meaning": "6 · Chung",
+"id": "so-dem-むっつ",
+"hanviet": ""
+},
+{
+"word": "ろくにん",
+"reading": "",
+"meaning": "6 · Người",
+"id": "so-dem-ろくにん",
+"hanviet": ""
+},
+{
+"word": "ろくまい",
+"reading": "",
+"meaning": "6 · Vật mỏng",
+"id": "so-dem-ろくまい",
+"hanviet": ""
+},
+{
+"word": "ろくだい",
+"reading": "",
+"meaning": "6 · Máy móc",
+"id": "so-dem-ろくだい",
+"hanviet": ""
+},
+{
+"word": "ろくじかん",
+"reading": "",
+"meaning": "6 · Thời gian",
+"id": "so-dem-ろくじかん",
+"hanviet": ""
+},
+{
+"word": "ろっこ",
+"reading": "",
+"meaning": "6 · Ｖật nhỏ, nhọn",
+"id": "so-dem-ろっこ",
+"hanviet": ""
+},
+{
+"word": "ろっかい",
+"reading": "",
+"meaning": "6 · Số lần, tầng",
+"id": "so-dem-ろっかい",
+"hanviet": ""
+},
+{
+"word": "ろっぽん",
+"reading": "",
+"meaning": "6 · Thon, dài, ô, gậy",
+"id": "so-dem-ろっぽん",
+"hanviet": ""
+},
+{
+"word": "ろっぴき",
+"reading": "",
+"meaning": "6 · Con vật nhỏ (pet)",
+"id": "so-dem-ろっぴき",
+"hanviet": ""
+},
+{
+"word": "ろっぱい",
+"reading": "",
+"meaning": "6 · Ly, cốc, chén",
+"id": "so-dem-ろっぱい",
+"hanviet": ""
+},
+{
+"word": "ろっぱこ",
+"reading": "",
+"meaning": "6 · Hộp, thùng",
+"id": "so-dem-ろっぱこ",
+"hanviet": ""
+},
+{
+"word": "ろくとう",
+"reading": "",
+"meaning": "6 · Con vật to",
+"id": "so-dem-ろくとう",
+"hanviet": ""
+},
+{
+"word": "ろくさつ",
+"reading": "",
+"meaning": "6 · Sách",
+"id": "so-dem-ろくさつ",
+"hanviet": ""
+},
+{
+"word": "ろくそく",
+"reading": "",
+"meaning": "6 · Giày, tất",
+"id": "so-dem-ろくそく",
+"hanviet": ""
+},
+{
+"word": "ろっけん",
+"reading": "",
+"meaning": "6 · Số nhà",
+"id": "so-dem-ろっけん",
+"hanviet": ""
+},
+{
+"word": "ななつ",
+"reading": "",
+"meaning": "7 · Chung",
+"id": "so-dem-ななつ",
+"hanviet": ""
+},
+{
+"word": "しちにん",
+"reading": "",
+"meaning": "7 · Người",
+"id": "so-dem-しちにん",
+"hanviet": ""
+},
+{
+"word": "しちまい",
+"reading": "",
+"meaning": "7 · Vật mỏng",
+"id": "so-dem-しちまい",
+"hanviet": ""
+},
+{
+"word": "しちだい",
+"reading": "",
+"meaning": "7 · Máy móc",
+"id": "so-dem-しちだい",
+"hanviet": ""
+},
+{
+"word": "しちじかん",
+"reading": "",
+"meaning": "7 · Thời gian",
+"id": "so-dem-しちじかん",
+"hanviet": ""
+},
+{
+"word": "ななこ",
+"reading": "",
+"meaning": "7 · Ｖật nhỏ, nhọn",
+"id": "so-dem-ななこ",
+"hanviet": ""
+},
+{
+"word": "ななかい",
+"reading": "",
+"meaning": "7 · Số lần, tầng",
+"id": "so-dem-ななかい",
+"hanviet": ""
+},
+{
+"word": "ななほん",
+"reading": "",
+"meaning": "7 · Thon, dài, ô, gậy",
+"id": "so-dem-ななほん",
+"hanviet": ""
+},
+{
+"word": "ななひき",
+"reading": "",
+"meaning": "7 · Con vật nhỏ (pet)",
+"id": "so-dem-ななひき",
+"hanviet": ""
+},
+{
+"word": "ななはい",
+"reading": "",
+"meaning": "7 · Ly, cốc, chén",
+"id": "so-dem-ななはい",
+"hanviet": ""
+},
+{
+"word": "ななはこ",
+"reading": "",
+"meaning": "7 · Hộp, thùng",
+"id": "so-dem-ななはこ",
+"hanviet": ""
+},
+{
+"word": "ななとう",
+"reading": "",
+"meaning": "7 · Con vật to",
+"id": "so-dem-ななとう",
+"hanviet": ""
+},
+{
+"word": "ななさつ",
+"reading": "",
+"meaning": "7 · Sách",
+"id": "so-dem-ななさつ",
+"hanviet": ""
+},
+{
+"word": "ななそく",
+"reading": "",
+"meaning": "7 · Giày, tất",
+"id": "so-dem-ななそく",
+"hanviet": ""
+},
+{
+"word": "ななけん",
+"reading": "",
+"meaning": "7 · Số nhà",
+"id": "so-dem-ななけん",
+"hanviet": ""
+},
+{
+"word": "やっつ",
+"reading": "",
+"meaning": "8 · Chung",
+"id": "so-dem-やっつ",
+"hanviet": ""
+},
+{
+"word": "はちにん",
+"reading": "",
+"meaning": "8 · Người",
+"id": "so-dem-はちにん",
+"hanviet": ""
+},
+{
+"word": "はちまい",
+"reading": "",
+"meaning": "8 · Vật mỏng",
+"id": "so-dem-はちまい",
+"hanviet": ""
+},
+{
+"word": "はちだい",
+"reading": "",
+"meaning": "8 · Máy móc",
+"id": "so-dem-はちだい",
+"hanviet": ""
+},
+{
+"word": "はちじかん",
+"reading": "",
+"meaning": "8 · Thời gian",
+"id": "so-dem-はちじかん",
+"hanviet": ""
+},
+{
+"word": "はっこ",
+"reading": "",
+"meaning": "8 · Ｖật nhỏ, nhọn",
+"id": "so-dem-はっこ",
+"hanviet": ""
+},
+{
+"word": "はっかい",
+"reading": "",
+"meaning": "8 · Số lần, tầng",
+"id": "so-dem-はっかい",
+"hanviet": ""
+},
+{
+"word": "はっぽん",
+"reading": "",
+"meaning": "8 · Thon, dài, ô, gậy",
+"id": "so-dem-はっぽん",
+"hanviet": ""
+},
+{
+"word": "はっぴき",
+"reading": "",
+"meaning": "8 · Con vật nhỏ (pet)",
+"id": "so-dem-はっぴき",
+"hanviet": ""
+},
+{
+"word": "はっぱい",
+"reading": "",
+"meaning": "8 · Ly, cốc, chén",
+"id": "so-dem-はっぱい",
+"hanviet": ""
+},
+{
+"word": "はっぱこ",
+"reading": "",
+"meaning": "8 · Hộp, thùng",
+"id": "so-dem-はっぱこ",
+"hanviet": ""
+},
+{
+"word": "はっとう",
+"reading": "",
+"meaning": "8 · Con vật to",
+"id": "so-dem-はっとう",
+"hanviet": ""
+},
+{
+"word": "はっさつ",
+"reading": "",
+"meaning": "8 · Sách",
+"id": "so-dem-はっさつ",
+"hanviet": ""
+},
+{
+"word": "はっそく",
+"reading": "",
+"meaning": "8 · Giày, tất",
+"id": "so-dem-はっそく",
+"hanviet": ""
+},
+{
+"word": "はちけん",
+"reading": "",
+"meaning": "8 · Số nhà",
+"id": "so-dem-はちけん",
+"hanviet": ""
+},
+{
+"word": "ここのつ",
+"reading": "",
+"meaning": "9 · Chung",
+"id": "so-dem-ここのつ",
+"hanviet": ""
+},
+{
+"word": "きゅうにん",
+"reading": "",
+"meaning": "9 · Người",
+"id": "so-dem-きゅうにん",
+"hanviet": ""
+},
+{
+"word": "きゅうまい",
+"reading": "",
+"meaning": "9 · Vật mỏng",
+"id": "so-dem-きゅうまい",
+"hanviet": ""
+},
+{
+"word": "きゅうだい",
+"reading": "",
+"meaning": "9 · Máy móc",
+"id": "so-dem-きゅうだい",
+"hanviet": ""
+},
+{
+"word": "くじかん",
+"reading": "",
+"meaning": "9 · Thời gian",
+"id": "so-dem-くじかん",
+"hanviet": ""
+},
+{
+"word": "きゅうこ",
+"reading": "",
+"meaning": "9 · Ｖật nhỏ, nhọn",
+"id": "so-dem-きゅうこ",
+"hanviet": ""
+},
+{
+"word": "きゅうかい",
+"reading": "",
+"meaning": "9 · Số lần, tầng",
+"id": "so-dem-きゅうかい",
+"hanviet": ""
+},
+{
+"word": "きゅうほん",
+"reading": "",
+"meaning": "9 · Thon, dài, ô, gậy",
+"id": "so-dem-きゅうほん",
+"hanviet": ""
+},
+{
+"word": "きゅうひき",
+"reading": "",
+"meaning": "9 · Con vật nhỏ (pet)",
+"id": "so-dem-きゅうひき",
+"hanviet": ""
+},
+{
+"word": "きゅうはい",
+"reading": "",
+"meaning": "9 · Ly, cốc, chén",
+"id": "so-dem-きゅうはい",
+"hanviet": ""
+},
+{
+"word": "きゅうはこ",
+"reading": "",
+"meaning": "9 · Hộp, thùng",
+"id": "so-dem-きゅうはこ",
+"hanviet": ""
+},
+{
+"word": "きゅうとう",
+"reading": "",
+"meaning": "9 · Con vật to",
+"id": "so-dem-きゅうとう",
+"hanviet": ""
+},
+{
+"word": "きゅうさつ",
+"reading": "",
+"meaning": "9 · Sách",
+"id": "so-dem-きゅうさつ",
+"hanviet": ""
+},
+{
+"word": "きゅうそく",
+"reading": "",
+"meaning": "9 · Giày, tất",
+"id": "so-dem-きゅうそく",
+"hanviet": ""
+},
+{
+"word": "きゅうけん",
+"reading": "",
+"meaning": "9 · Số nhà",
+"id": "so-dem-きゅうけん",
+"hanviet": ""
+},
+{
+"word": "とお",
+"reading": "",
+"meaning": "10 · Chung",
+"id": "so-dem-とお",
+"hanviet": ""
+},
+{
+"word": "じゅうにん",
+"reading": "",
+"meaning": "10 · Người",
+"id": "so-dem-じゅうにん",
+"hanviet": ""
+},
+{
+"word": "じゅうまい",
+"reading": "",
+"meaning": "10 · Vật mỏng",
+"id": "so-dem-じゅうまい",
+"hanviet": ""
+},
+{
+"word": "じゅうだい",
+"reading": "",
+"meaning": "10 · Máy móc",
+"id": "so-dem-じゅうだい",
+"hanviet": ""
+},
+{
+"word": "じゅうじかん",
+"reading": "",
+"meaning": "10 · Thời gian",
+"id": "so-dem-じゅうじかん",
+"hanviet": ""
+},
+{
+"word": "じゅっこ",
+"reading": "",
+"meaning": "10 · Ｖật nhỏ, nhọn",
+"id": "so-dem-じゅっこ",
+"hanviet": ""
+},
+{
+"word": "じゅっかい",
+"reading": "",
+"meaning": "10 · Số lần, tầng",
+"id": "so-dem-じゅっかい",
+"hanviet": ""
+},
+{
+"word": "じゅっぽん",
+"reading": "",
+"meaning": "10 · Thon, dài, ô, gậy",
+"id": "so-dem-じゅっぽん",
+"hanviet": ""
+},
+{
+"word": "じゅっぴき",
+"reading": "",
+"meaning": "10 · Con vật nhỏ (pet)",
+"id": "so-dem-じゅっぴき",
+"hanviet": ""
+},
+{
+"word": "じゅっぱい",
+"reading": "",
+"meaning": "10 · Ly, cốc, chén",
+"id": "so-dem-じゅっぱい",
+"hanviet": ""
+},
+{
+"word": "じゅっぱこ",
+"reading": "",
+"meaning": "10 · Hộp, thùng",
+"id": "so-dem-じゅっぱこ",
+"hanviet": ""
+},
+{
+"word": "じゅっとう",
+"reading": "",
+"meaning": "10 · Con vật to",
+"id": "so-dem-じゅっとう",
+"hanviet": ""
+},
+{
+"word": "じゅっさつ",
+"reading": "",
+"meaning": "10 · Sách",
+"id": "so-dem-じゅっさつ",
+"hanviet": ""
+},
+{
+"word": "じゅっそく",
+"reading": "",
+"meaning": "10 · Giày, tất",
+"id": "so-dem-じゅっそく",
+"hanviet": ""
+},
+{
+"word": "じゅっけん",
+"reading": "",
+"meaning": "10 · Số nhà",
+"id": "so-dem-じゅっけん",
+"hanviet": ""
+},
+{
+"word": "いくつ",
+"reading": "",
+"meaning": "? · Chung",
+"id": "so-dem-いくつ",
+"hanviet": ""
+},
+{
+"word": "なんにん",
+"reading": "",
+"meaning": "? · Người",
+"id": "so-dem-なんにん",
+"hanviet": ""
+},
+{
+"word": "なんまい",
+"reading": "",
+"meaning": "? · Vật mỏng",
+"id": "so-dem-なんまい",
+"hanviet": ""
+},
+{
+"word": "なんだい",
+"reading": "",
+"meaning": "? · Máy móc",
+"id": "so-dem-なんだい",
+"hanviet": ""
+},
+{
+"word": "なんじかん",
+"reading": "",
+"meaning": "? · Thời gian",
+"id": "so-dem-なんじかん",
+"hanviet": ""
+},
+{
+"word": "なんこ",
+"reading": "",
+"meaning": "? · Ｖật nhỏ, nhọn",
+"id": "so-dem-なんこ",
+"hanviet": ""
+},
+{
+"word": "なんかい・がい",
+"reading": "",
+"meaning": "? · Số lần, tầng",
+"id": "so-dem-なんかい・がい",
+"hanviet": ""
+},
+{
+"word": "なんぼん",
+"reading": "",
+"meaning": "? · Thon, dài, ô, gậy",
+"id": "so-dem-なんぼん",
+"hanviet": ""
+},
+{
+"word": "なんびき",
+"reading": "",
+"meaning": "? · Con vật nhỏ (pet)",
+"id": "so-dem-なんびき",
+"hanviet": ""
+},
+{
+"word": "なんばい",
+"reading": "",
+"meaning": "? · Ly, cốc, chén",
+"id": "so-dem-なんばい",
+"hanviet": ""
+},
+{
+"word": "なんはこ",
+"reading": "",
+"meaning": "? · Hộp, thùng",
+"id": "so-dem-なんはこ",
+"hanviet": ""
+},
+{
+"word": "なんとう",
+"reading": "",
+"meaning": "? · Con vật to",
+"id": "so-dem-なんとう",
+"hanviet": ""
+},
+{
+"word": "なんさつ",
+"reading": "",
+"meaning": "? · Sách",
+"id": "so-dem-なんさつ",
+"hanviet": ""
+},
+{
+"word": "なんぞく",
+"reading": "",
+"meaning": "? · Giày, tất",
+"id": "so-dem-なんぞく",
+"hanviet": ""
+},
+{
+"word": "なんげん",
+"reading": "",
+"meaning": "? · Số nhà",
+"id": "so-dem-なんげん",
+"hanviet": ""
+}
+]
+},
+{
+"id": "rau-cu",
+"name": "Rau củ, hoa quả",
+"words": [
+{
+"word": "人参",
+"reading": "にんじん",
+"meaning": "cà rốt",
+"id": "rau-cu-人参",
+"hanviet": "NHÂN TAM"
+},
+{
+"word": "もも",
+"reading": "",
+"meaning": "quả đào",
+"id": "rau-cu-もも",
+"hanviet": ""
+},
+{
+"word": "すもも",
+"reading": "",
+"meaning": "mận Hà Nội",
+"id": "rau-cu-すもも",
+"hanviet": ""
+},
+{
+"word": "ぶどう",
+"reading": "",
+"meaning": "nho",
+"id": "rau-cu-ぶどう",
+"hanviet": ""
+},
+{
+"word": "すいか",
+"reading": "",
+"meaning": "dưa hấu",
+"id": "rau-cu-すいか",
+"hanviet": ""
+},
+{
+"word": "なし / りんご",
+"reading": "",
+"meaning": "táo",
+"id": "rau-cu-なし / りんご",
+"hanviet": ""
+},
+{
+"word": "くわのみ",
+"reading": "",
+"meaning": "dâu tằm",
+"id": "rau-cu-くわのみ",
+"hanviet": ""
+},
+{
+"word": "いちご",
+"reading": "",
+"meaning": "dâu",
+"id": "rau-cu-いちご",
+"hanviet": ""
+},
+{
+"word": "ライチ",
+"reading": "",
+"meaning": "lệ chi (trái vải)",
+"id": "rau-cu-ライチ",
+"hanviet": ""
+},
+{
+"word": "トマト",
+"reading": "",
+"meaning": "tomato",
+"id": "rau-cu-トマト",
+"hanviet": ""
+},
+{
+"word": "ジャックフルーツ",
+"reading": "",
+"meaning": "Jackfruit",
+"id": "rau-cu-ジャックフルーツ",
+"hanviet": ""
+},
+{
+"word": "ランブータン",
+"reading": "",
+"meaning": "Rambutan (chôm chôm)",
+"id": "rau-cu-ランブータン",
+"hanviet": ""
+},
+{
+"word": "タマリンド",
+"reading": "",
+"meaning": "Tamarind (me)",
+"id": "rau-cu-タマリンド",
+"hanviet": ""
+},
+{
+"word": "スターフルーツ",
+"reading": "",
+"meaning": "Star fruit (khế)",
+"id": "rau-cu-スターフルーツ",
+"hanviet": ""
+},
+{
+"word": "ココナッツ",
+"reading": "",
+"meaning": "coconut (dừa)",
+"id": "rau-cu-ココナッツ",
+"hanviet": ""
+},
+{
+"word": "メロン",
+"reading": "",
+"meaning": "melon (dưa lưới)",
+"id": "rau-cu-メロン",
+"hanviet": ""
+},
+{
+"word": "グアバ",
+"reading": "",
+"meaning": "Guava (ổi)",
+"id": "rau-cu-グアバ",
+"hanviet": ""
+},
+{
+"word": "バナナ",
+"reading": "",
+"meaning": "banana",
+"id": "rau-cu-バナナ",
+"hanviet": ""
+},
+{
+"word": "マンゴスチン",
+"reading": "",
+"meaning": "Mangosteen (măng cụt)",
+"id": "rau-cu-マンゴスチン",
+"hanviet": ""
+},
+{
+"word": "ドラゴンフルーツ",
+"reading": "",
+"meaning": "Dragon fruit (thanh long)",
+"id": "rau-cu-ドラゴンフルーツ",
+"hanviet": ""
+},
+{
+"word": "マンゴ",
+"reading": "",
+"meaning": "Mango",
+"id": "rau-cu-マンゴ",
+"hanviet": ""
+},
+{
+"word": "ドリアン",
+"reading": "",
+"meaning": "durian",
+"id": "rau-cu-ドリアン",
+"hanviet": ""
+}
+]
+},
+{
+"id": "dia-diem",
+"name": "Địa Điểm",
+"words": [
+{
+"word": "ベトナム",
+"reading": "",
+"meaning": "Việt Nam",
+"id": "dia-diem-ベトナム",
+"hanviet": ""
+},
+{
+"word": "日本",
+"reading": "にほん",
+"meaning": "Nhật Bản",
+"id": "dia-diem-日本",
+"hanviet": "NHẬT BẢN"
+},
+{
+"word": "韓国",
+"reading": "かんこく",
+"meaning": "Hàn Quốc",
+"id": "dia-diem-韓国",
+"hanviet": "HÀN QUỐC"
+},
+{
+"word": "中国",
+"reading": "ちゅうごく",
+"meaning": "Trung Quốc",
+"id": "dia-diem-中国",
+"hanviet": "TRUNG QUỐC"
+},
+{
+"word": "アメリア",
+"reading": "",
+"meaning": "Mỹ",
+"id": "dia-diem-アメリア",
+"hanviet": ""
+},
+{
+"word": "イギリス",
+"reading": "",
+"meaning": "Anh",
+"id": "dia-diem-イギリス",
+"hanviet": ""
+},
+{
+"word": "インド",
+"reading": "",
+"meaning": "Ấn Độ",
+"id": "dia-diem-インド",
+"hanviet": ""
+},
+{
+"word": "タイ",
+"reading": "",
+"meaning": "Thái Lan",
+"id": "dia-diem-タイ",
+"hanviet": ""
+},
+{
+"word": "インドネシア",
+"reading": "",
+"meaning": "Indonesia",
+"id": "dia-diem-インドネシア",
+"hanviet": ""
+},
+{
+"word": "イタリア",
+"reading": "",
+"meaning": "Italia",
+"id": "dia-diem-イタリア",
+"hanviet": ""
+},
+{
+"word": "スイス",
+"reading": "",
+"meaning": "Thụy Sĩ",
+"id": "dia-diem-スイス",
+"hanviet": ""
+},
+{
+"word": "オーストラリア",
+"reading": "",
+"meaning": "Úc",
+"id": "dia-diem-オーストラリア",
+"hanviet": ""
+},
+{
+"word": "シンガポール",
+"reading": "",
+"meaning": "Singapor",
+"id": "dia-diem-シンガポール",
+"hanviet": ""
+},
+{
+"word": "ロシア",
+"reading": "",
+"meaning": "Nga",
+"id": "dia-diem-ロシア",
+"hanviet": ""
+},
+{
+"word": "ニューヨーク",
+"reading": "",
+"meaning": "New York",
+"id": "dia-diem-ニューヨーク",
+"hanviet": ""
+},
+{
+"word": "ペキン",
+"reading": "",
+"meaning": "Bắc Kinh",
+"id": "dia-diem-ペキン",
+"hanviet": ""
+},
+{
+"word": "ロンドン",
+"reading": "",
+"meaning": "Luân Đôn",
+"id": "dia-diem-ロンドン",
+"hanviet": ""
+},
+{
+"word": "バンコク",
+"reading": "",
+"meaning": "Băng Cốc",
+"id": "dia-diem-バンコク",
+"hanviet": ""
+},
+{
+"word": "ロサンゼルス",
+"reading": "",
+"meaning": "Los Angeles",
+"id": "dia-diem-ロサンゼルス",
+"hanviet": ""
+},
+{
+"word": "上海",
+"reading": "シャンハイ",
+"meaning": "Thượng Hải",
+"id": "dia-diem-上海",
+"hanviet": "THƯỢNG HẢI"
+},
+{
+"word": "たいわん",
+"reading": "",
+"meaning": "Taiwan",
+"id": "dia-diem-たいわん",
+"hanviet": ""
+},
+{
+"word": "ばんりのちょうじょう",
+"reading": "",
+"meaning": "Vạn Lý Trường Thành",
+"id": "dia-diem-ばんりのちょうじょう",
+"hanviet": ""
+},
+{
+"word": "ホワイトハウス",
+"reading": "",
+"meaning": "Nhà Trắng",
+"id": "dia-diem-ホワイトハウス",
+"hanviet": ""
+},
+{
+"word": "金閣寺",
+"reading": "きんかくじ",
+"meaning": "Chùa Gác Vàng",
+"id": "dia-diem-金閣寺",
+"hanviet": "KIM CÁC TỰ"
+}
+]
+}
+]

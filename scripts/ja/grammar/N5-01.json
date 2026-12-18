@@ -1,0 +1,58 @@
+{
+  "key": "N5:1", "title": "Giới thiệu bản thân",
+  "intro": "Câu danh từ khẳng định, phủ định, nghi vấn; も; の chỉ nơi trực thuộc.",
+  "points": [
+    {"p": "N1 は N2 です", "m": "N1 là N2", "dm": "DũngMori N5 · 1A",
+      "f": "N1 は N2 です。",
+      "x": ["Câu khẳng định có vị ngữ là danh từ: giới thiệu tên, nghề nghiệp, quốc tịch… của N1.", "は là trợ từ đánh dấu chủ đề, đọc là “wa”.", "です đặt cuối câu, làm câu lịch sự."],
+      "n": ["Khi cả hai đã biết đang nói về ai/cái gì thì bỏ 「N1 は」: （私は）学生です。"],
+      "e": [["私はリンです。", "Tôi là Linh."], ["ミラーさんは会社員です。", "Anh Miller là nhân viên công ty."], ["田中さんは先生です。", "Anh/chị Tanaka là giáo viên."]],
+      "s": [{"vi": "Giới thiệu: Tôi là du học sinh.", "w": ["留学生"], "a": ["私は留学生です。"]}, {"vi": "Anh ấy là bác sĩ.", "w": ["彼", "医者"], "a": ["彼は医者です。"]}]},
+    {"p": "N1 は N2 じゃありません／じゃないです", "m": "N1 không phải là N2", "dm": "DũngMori N5 · 1B",
+      "f": "N1 は N2 じゃありません。（＝じゃないです／ではありません）",
+      "x": ["Dạng phủ định của です.", "じゃありません và じゃないです dùng trong hội thoại; ではありません trang trọng hơn (văn viết, phát biểu)."],
+      "e": [["私は先生じゃありません。", "Tôi không phải là giáo viên."], ["サントスさんは学生じゃないです。会社員です。", "Anh Santos không phải sinh viên. Anh ấy là nhân viên công ty."]],
+      "s": [{"vi": "Tôi không phải là kỹ sư.", "w": ["インジニア"], "a": ["私はインジニアじゃありません。", "私はインジニアじゃないです。", "私はインジニアではありません。"]}]},
+    {"p": "N1 は N2 ですか", "m": "N1 có phải là N2 không?", "dm": "DũngMori N5 · 1A",
+      "f": "N1 は N2 ですか。 → はい、そうです。／いいえ、違います（N3 です）。",
+      "x": ["Thêm か vào cuối câu là thành câu hỏi, đọc lên giọng ở か. Trật tự từ không đổi.", "Trả lời: はい（、そうです）／いいえ（、違います）, hoặc nói lại danh từ đúng."],
+      "e": [["A：ワンさんは医者ですか。B：はい、医者です。", "A: Anh Wang là bác sĩ à? B: Vâng, là bác sĩ."], ["A：あの人は先生ですか。B：いいえ、違います。学生です。", "A: Người kia là thầy giáo à? B: Không phải. Là học sinh."]],
+      "s": [{"vi": "Hỏi: Chị là nhân viên ngân hàng à?", "w": ["銀行員"], "a": ["銀行員ですか。", "（あなたは）銀行員ですか。"]}]},
+    {"p": "N も", "m": "N cũng …", "dm": "DũngMori N5 · 1A",
+      "f": "N1 は N2 です。N3 も N2 です。",
+      "x": ["も thay vào chỗ của は khi N có cùng tính chất với điều vừa nói."],
+      "n": ["Câu hỏi có も mà trả lời phủ định thì dùng lại は: いいえ、ランさんは日本人じゃありません。"],
+      "e": [["私は学生です。マイさんも学生です。", "Tôi là học sinh. Mai cũng là học sinh."], ["A：田中さんも会社員ですか。B：はい、田中さんも会社員です。", "A: Anh Tanaka cũng là nhân viên công ty à? B: Vâng, anh Tanaka cũng vậy."]],
+      "s": [{"vi": "Bố tôi là giáo viên. Mẹ tôi cũng là giáo viên.", "w": ["父", "母", "教師"], "a": ["父は教師です。母も教師です。"]}]},
+    {"p": "N1 の N2 (trực thuộc)", "m": "N2 của / thuộc N1", "dm": "DũngMori N5 · 2C",
+      "f": "N1（tổ chức, nơi chốn）の N2",
+      "x": ["の nối hai danh từ; N1 cho biết N2 thuộc về đâu: trường nào, công ty nào…"],
+      "e": [["私はさくら大学の学生です。", "Tôi là sinh viên trường đại học Sakura."], ["ミラーさんはIMCの社員です。", "Anh Miller là nhân viên của công ty IMC."]],
+      "s": [{"vi": "Tôi là bác sĩ của bệnh viện Fuji.", "w": ["病院", "医者"], "a": ["私は富士病院の医者です。", "私はふじ病院の医者です。"]}]},
+    {"p": "〜さん／何歳（おいくつ）", "m": "Gọi tên lịch sự; hỏi tuổi",
+      "f": "Tên ＋ さん ／ 何歳ですか。＝おいくつですか。",
+      "x": ["さん đặt sau tên người khác để tỏ lịch sự; không dùng cho chính mình.", "Hỏi tuổi: 何歳ですか; lịch sự hơn: おいくつですか. Trả lời: 〜歳です."],
+      "e": [["A：テレサちゃんは何歳ですか。B：9歳です。", "A: Bé Teresa mấy tuổi? B: 9 tuổi."], ["私は二十歳です。", "Tôi 20 tuổi."]],
+      "s": [{"vi": "Hỏi lịch sự: Anh bao nhiêu tuổi ạ? — Tôi 28 tuổi.", "w": ["おいくつ", "〜歳"], "a": ["おいくつですか。――28歳です。"]}]}
+  ],
+  "reading": {
+    "title": "はじめまして",
+    "ja": ["はじめまして。私はグエン・リンです。ベトナム人です。", "さくら大学の留学生です。二十歳です。", "こちらは田中さんです。田中さんは日本人です。さくら大学の先生じゃありません。IMCの会社員です。", "マイさんも留学生です。マイさんもベトナム人です。どうぞよろしくお願いします。"],
+    "vi": "Rất hân hạnh. Tôi là Nguyễn Linh. Tôi là người Việt Nam. Tôi là du học sinh của trường đại học Sakura. Tôi 20 tuổi. Đây là anh Tanaka. Anh Tanaka là người Nhật. Anh ấy không phải giáo viên trường Sakura mà là nhân viên công ty IMC. Mai cũng là du học sinh. Mai cũng là người Việt Nam. Rất mong được giúp đỡ.",
+    "q": [
+      {"q": "リンさんは何歳ですか。", "o": ["二十歳です。", "十九歳です。", "二十二歳です。"], "a": 0},
+      {"q": "田中さんは先生ですか。", "o": ["はい、先生です。", "いいえ、会社員です。", "いいえ、留学生です。"], "a": 1},
+      {"q": "マイさんはどこの人ですか。", "o": ["日本人です。", "ベトナム人です。", "学生です。"], "a": 1}
+    ]
+  },
+  "drills": [
+    {"q": "私（　）学生です。", "o": ["は", "も", "の", "か"], "a": 0, "why": "は đánh dấu chủ đề câu."},
+    {"q": "ミラーさんは会社員です。サントスさん（　）会社員です。", "o": ["も", "は", "の", "か"], "a": 0, "why": "Cùng là nhân viên công ty → も (cũng)."},
+    {"q": "A：あの人は先生ですか。B：いいえ、（　）。", "o": ["違います", "そうです", "先生です", "はい"], "a": 0, "why": "Phủ định câu hỏi: いいえ、違います。"},
+    {"q": "私はさくら大学（　）学生です。", "o": ["の", "は", "も", "が"], "a": 0, "why": "の nối nơi trực thuộc với danh từ."},
+    {"q": "A：おいくつですか。B：（　）。", "o": ["28歳です", "学生です", "日本人です", "はい、そうです"], "a": 0, "why": "おいくつ = mấy tuổi (lịch sự)."},
+    {"q": "私は医者（　）。", "vi": "Tôi không phải là bác sĩ.", "o": ["じゃありません", "じゃありますか", "ですか", "もです"], "a": 0},
+    {"order": ["私は", "IMCの", "社員", "です"], "a": "私はIMCの社員です", "vi": "Tôi là nhân viên của công ty IMC."},
+    {"order": ["リンさんも", "ベトナム人", "ですか"], "a": "リンさんもベトナム人ですか", "vi": "Linh cũng là người Việt Nam à?"}
+  ]
+}

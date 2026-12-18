@@ -1,41 +1,69 @@
-import type { CardState } from "./db";
+import { db, logActivity, type Card, type Lang } from './db'
 
-// Ôn tập ngắt quãng kiểu SM-2 rút gọn.
-export type Grade = 1 | 2 | 3 | 4;
-export const GRADES: { g: Grade; label: string; color: string }[] = [
-  { g: 1, label: "Quên", color: "#FFB5C1" },
-  { g: 2, label: "Khó", color: "#F2EDE7" },
-  { g: 3, label: "Nhớ", color: "#B7E1D1" },
-  { g: 4, label: "Dễ", color: "#A9D3FF" },
-];
+export type Grade = 'again' | 'hard' | 'good' | 'easy'
 
-const DAY = 86_400_000;
-const MIN = 60_000;
+const MIN = 60_000
+const DAY = 86_400_000
 
-export function nextState(id: string, prev: CardState | undefined, g: Grade, now = Date.now()): CardState {
-  const ease0 = prev?.ease ?? 2.5;
-  const iv0 = prev?.interval ?? 0;
-  const reps = prev?.reps ?? 0;
-  let interval: number, ease = ease0, due: number;
-  if (g === 1) {
-    interval = 0; ease = Math.max(1.3, ease0 - 0.2); due = now + 10 * MIN;
-  } else if (g === 2) {
-    interval = Math.max(1, Math.round(iv0 * 1.2)); ease = Math.max(1.3, ease0 - 0.15); due = now + interval * DAY;
-  } else if (g === 3) {
-    interval = iv0 === 0 ? 1 : iv0 < 3 ? 3 : Math.round(iv0 * ease0); due = now + interval * DAY;
-  } else {
-    interval = iv0 === 0 ? 4 : Math.round(iv0 * ease0 * 1.3); ease = ease0 + 0.15; due = now + interval * DAY;
+export function newCard(id: string, lang: Lang, kind: Card['kind']): Card {
+  return { id, lang, kind, state: 'new', due: 0, interval: 0, ease: 2.5, reps: 0, lapses: 0, lastReviewed: 0 }
+}
+
+/** Thuật toán lặp lại ngắt quãng kiểu SM-2, rút gọn. */
+export function schedule(card: Card, grade: Grade, now = Date.now()): Card {
+  const c = { ...card, reps: card.reps + 1, lastReviewed: now }
+  if (grade === 'again') {
+    c.state = 'learning'
+    c.lapses += card.state === 'review' ? 1 : 0
+    c.ease = Math.max(1.3, c.ease - 0.2)
+    c.interval = 0
+    c.due = now + 5 * MIN
+    return c
   }
-  return { id, due, interval, ease, reps: g === 1 ? 0 : reps + 1, lastGrade: g, updatedAt: now };
+  if (card.state !== 'review') {
+    // thẻ mới hoặc đang học
+    const days = grade === 'hard' ? 1 : grade === 'good' ? 3 : 7
+    c.state = 'review'
+    c.interval = days
+    c.due = now + days * DAY
+    if (grade === 'easy') c.ease += 0.15
+    return c
+  }
+  let interval = card.interval
+  if (grade === 'hard') {
+    interval = Math.max(1, Math.round(interval * 1.2))
+    c.ease = Math.max(1.3, c.ease - 0.15)
+  } else if (grade === 'good') {
+    interval = Math.max(interval + 1, Math.round(interval * c.ease))
+  } else {
+    c.ease += 0.15
+    interval = Math.max(interval + 2, Math.round(interval * c.ease * 1.3))
+  }
+  c.interval = interval
+  c.due = now + interval * DAY
+  return c
 }
 
-export function whenText(ms: number, now = Date.now()) {
-  const d = ms - now;
-  if (d < 60 * MIN) return `${Math.max(1, Math.round(d / MIN))} phút`;
-  const days = Math.round(d / DAY);
-  if (days < 30) return `${days} ngày`;
-  return `${Math.round(days / 30)} tháng`;
+/** Mô tả ngắn khoảng thời gian tới lần ôn sau, để hiện trên nút. */
+export function previewLabel(card: Card | undefined, grade: Grade): string {
+  const base = card ?? newCard('x', 'ja', 'vocab')
+  const next = schedule(base, grade, 0)
+  if (next.due < DAY) return '< 10 phút'
+  const d = Math.round(next.due / DAY)
+  return d === 1 ? '1 ngày' : `${d} ngày`
 }
 
-// Đã học = đã ôn ít nhất một lần và lần cuối không chọn "Quên"
-export const isLearned = (c?: CardState) => !!c && c.reps > 0;
+const POINTS: Record<Grade, number> = { again: 0, hard: 1, good: 1, easy: 1 }
+
+export async function review(id: string, lang: Lang, kind: Card['kind'], grade: Grade) {
+  const existing = (await db.cards.get(id)) ?? newCard(id, lang, kind)
+  const wasNew = existing.state === 'new'
+  const next = schedule(existing, grade)
+  await db.cards.put(next)
+  await logActivity(lang, wasNew ? 'learn' : 'review', 1, POINTS[grade])
+  return next
+}
+
+export function isDue(card: Card | undefined, now = Date.now()) {
+  return !!card && card.state !== 'new' && card.due <= now
+}

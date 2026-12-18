@@ -1,0 +1,48 @@
+import raw from '../data/ja/grammar.json'
+
+export interface GrammarExample {
+  ja: string // có ruby {漢字|かんじ}
+  vi: string
+}
+
+export interface GrammarPoint {
+  id: string
+  pattern: string
+  meaning: string
+  form: string
+  explain: string[]
+  notes: string[]
+  dm: string // vị trí trong giáo trình DũngMori
+  examples: GrammarExample[]
+  make: { vi: string; use: string[]; answers: string[] }[]
+}
+
+export interface Drill {
+  id: string
+  type: 'mc' | 'order'
+  q?: string
+  options?: string[]
+  answer: number | string
+  why?: string
+  vi?: string
+  tokens?: string[]
+  ruby?: string
+}
+
+export interface GrammarLesson {
+  key: string
+  title: string
+  intro: string
+  points: GrammarPoint[]
+  reading: {
+    title: string
+    paragraphs: string[]
+    vi: string
+    questions: { q: string; options: string[]; answer: number; vi: string }[]
+  } | null
+  drills: Drill[]
+}
+
+export const grammarLessons = raw as GrammarLesson[]
+const byKey = new Map(grammarLessons.map((l) => [l.key, l]))
+export const grammarOf = (key: string) => byKey.get(key)

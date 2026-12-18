@@ -1,29 +1,33 @@
 {
-  "name": "eika",
+  "name": "project-languages-ca-nhan",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "lint": "oxlint",
     "preview": "vite preview"
   },
   "dependencies": {
     "dexie": "^4.4.7",
     "dexie-react-hooks": "^4.4.0",
+    "hanzi-writer": "^3.7.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.5.5",
+    "react-router": "^8.5.4",
     "wanakana": "^5.3.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.12",
-    "@types/react": "^19.3.4",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@types/wanakana": "^4.0.6",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^5.9.3",
-    "vite": "^8.4.4"
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
   }
 }

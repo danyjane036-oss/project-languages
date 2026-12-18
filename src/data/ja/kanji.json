@@ -1,0 +1,11652 @@
+{
+"一": {
+"char": "一",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "NHẤT",
+"on": [
+"いち",
+"いつ"
+],
+"kun": [
+"ひと-",
+"ひと.つ"
+],
+"strokes": 1,
+"meaningsEn": [
+"One",
+"One Radical (no.1)"
+],
+"words": [
+{
+"word": "一人で",
+"reading": "ひとりで",
+"meaning": "một mình, tự mình"
+},
+{
+"word": "一つ",
+"reading": "ひとつ",
+"meaning": "một cái, một chiếc"
+},
+{
+"word": "一日",
+"reading": "ついたち",
+"meaning": "ngày mùng 1"
+},
+{
+"word": "一生懸命",
+"reading": "いっしょうけんめい",
+"meaning": "chăm chỉ, cần cù"
+},
+{
+"word": "一人",
+"reading": "ひとり",
+"meaning": "một người"
+}
+]
+},
+"二": {
+"char": "二",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "NHỊ",
+"on": [
+"に",
+"じ"
+],
+"kun": [
+"ふた",
+"ふた.つ",
+"ふたたび"
+],
+"strokes": 2,
+"meaningsEn": [
+"Two",
+"Two Radical (no. 7)"
+],
+"words": [
+{
+"word": "二つ",
+"reading": "ふたつ",
+"meaning": "hai cái, hai chiếc"
+},
+{
+"word": "二人",
+"reading": "ふたり",
+"meaning": "hai người"
+},
+{
+"word": "二日",
+"reading": "ふつか",
+"meaning": "ngày mùng 2"
+},
+{
+"word": "二次会",
+"reading": "にじかい",
+"meaning": "bữa tiệc thứ 2"
+}
+]
+},
+"三": {
+"char": "三",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "TAM",
+"on": [
+"さん",
+"ぞう"
+],
+"kun": [
+"み",
+"み.つ",
+"みっ.つ"
+],
+"strokes": 3,
+"meaningsEn": [
+"Three"
+],
+"words": [
+{
+"word": "三日",
+"reading": "みっか",
+"meaning": "ngày mùng 3"
+},
+{
+"word": "三つ",
+"reading": "みっつ",
+"meaning": "ba cái, ba chiếc"
+},
+{
+"word": "三月",
+"reading": "さんがつ",
+"meaning": "tháng 3"
+}
+]
+},
+"四": {
+"char": "四",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "TỨ",
+"on": [
+"し"
+],
+"kun": [
+"よ",
+"よ.つ",
+"よっ.つ",
+"よん"
+],
+"strokes": 5,
+"meaningsEn": [
+"Four"
+],
+"words": [
+{
+"word": "四日",
+"reading": "よっか",
+"meaning": "ngày mùng 4"
+},
+{
+"word": "四つ",
+"reading": "よっつ",
+"meaning": "bốn cái, bốn chiếc"
+},
+{
+"word": "四月",
+"reading": "しがつ",
+"meaning": "tháng 4"
+}
+]
+},
+"五": {
+"char": "五",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "NGŨ",
+"on": [
+"ご"
+],
+"kun": [
+"いつ",
+"いつ.つ"
+],
+"strokes": 4,
+"meaningsEn": [
+"Five"
+],
+"words": [
+{
+"word": "五日",
+"reading": "いつか",
+"meaning": "ngày mùng 5"
+},
+{
+"word": "五つ",
+"reading": "いつつ",
+"meaning": "năm cái, năm chiếc"
+},
+{
+"word": "五円",
+"reading": "ごえん",
+"meaning": "5 yên"
+}
+]
+},
+"六": {
+"char": "六",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "LỤC",
+"on": [
+"ろく",
+"りく"
+],
+"kun": [
+"む",
+"む.つ",
+"むっ.つ",
+"むい"
+],
+"strokes": 4,
+"meaningsEn": [
+"Six"
+],
+"words": [
+{
+"word": "六日",
+"reading": "むいか",
+"meaning": "ngày mùng 6"
+},
+{
+"word": "六つ",
+"reading": "むっつ",
+"meaning": "sáu cái, sáu chiếc"
+}
+]
+},
+"七": {
+"char": "七",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "THẤT",
+"on": [
+"しち"
+],
+"kun": [
+"なな",
+"なな.つ",
+"なの"
+],
+"strokes": 2,
+"meaningsEn": [
+"Seven"
+],
+"words": [
+{
+"word": "七日",
+"reading": "なのか",
+"meaning": "ngày mùng 7"
+},
+{
+"word": "七つ",
+"reading": "ななつ",
+"meaning": "bảy cái, bảy chiếc"
+},
+{
+"word": "七月",
+"reading": "しちがつ",
+"meaning": "tháng 7"
+}
+]
+},
+"八": {
+"char": "八",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "BÁT",
+"on": [
+"はち"
+],
+"kun": [
+"や",
+"や.つ",
+"やっ.つ",
+"よう"
+],
+"strokes": 2,
+"meaningsEn": [
+"Eight",
+"Eight Radical (no. 12)"
+],
+"words": [
+{
+"word": "八日",
+"reading": "ようか",
+"meaning": "ngày mùng 8"
+},
+{
+"word": "八つ",
+"reading": "やっつ",
+"meaning": "tám cái, tám chiếc"
+}
+]
+},
+"九": {
+"char": "九",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "CỬU",
+"on": [
+"きゅう",
+"く"
+],
+"kun": [
+"ここの",
+"ここの.つ"
+],
+"strokes": 2,
+"meaningsEn": [
+"Nine"
+],
+"words": [
+{
+"word": "九日",
+"reading": "ここのか",
+"meaning": "ngày mùng 9"
+},
+{
+"word": "九つ",
+"reading": "ここのつ",
+"meaning": "chín cái, chín chiếc"
+},
+{
+"word": "九月",
+"reading": "くがつ",
+"meaning": "tháng 9"
+}
+]
+},
+"十": {
+"char": "十",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "THẬP",
+"on": [
+"じゅう",
+"じっ",
+"じゅっ"
+],
+"kun": [
+"とお",
+"と"
+],
+"strokes": 2,
+"meaningsEn": [
+"Ten"
+],
+"words": [
+{
+"word": "十日",
+"reading": "とおか",
+"meaning": "ngày mùng 10"
+},
+{
+"word": "十分な",
+"reading": "じゅうぶんな",
+"meaning": "đầy đủ, hoàn toàn"
+}
+]
+},
+"百": {
+"char": "百",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "BÁCH",
+"on": [
+"ひゃく",
+"びゃく"
+],
+"kun": [
+"もも"
+],
+"strokes": 6,
+"meaningsEn": [
+"Hundred"
+],
+"words": [
+{
+"word": "百",
+"reading": "ひゃく",
+"meaning": "một trăm"
+},
+{
+"word": "二百",
+"reading": "にひゃく",
+"meaning": "hai trăm"
+},
+{
+"word": "三百",
+"reading": "さんびゃく",
+"meaning": "ba trăm"
+},
+{
+"word": "六百",
+"reading": "ろっぴゃく",
+"meaning": "sáu trăm"
+},
+{
+"word": "八百",
+"reading": "はっぴゃく",
+"meaning": "tám trăm"
+}
+]
+},
+"千": {
+"char": "千",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "THIÊN",
+"on": [
+"せん"
+],
+"kun": [
+"ち"
+],
+"strokes": 3,
+"meaningsEn": [
+"Thousand"
+],
+"words": [
+{
+"word": "千",
+"reading": "せん",
+"meaning": "một nghìn"
+},
+{
+"word": "二千",
+"reading": "にせん",
+"meaning": "hai nghìn"
+},
+{
+"word": "三千",
+"reading": "さんぜん",
+"meaning": "ba nghìn"
+},
+{
+"word": "八千",
+"reading": "はっせんにち",
+"meaning": "tám nghìn"
+}
+]
+},
+"万": {
+"char": "万",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "VẠN",
+"on": [
+"まん",
+"ばん"
+],
+"kun": [
+"よろず"
+],
+"strokes": 3,
+"meaningsEn": [
+"Ten Thousand",
+"10,000"
+],
+"words": [
+{
+"word": "万",
+"reading": "まん",
+"meaning": "vạn (mười nghìn)"
+},
+{
+"word": "千万",
+"reading": "せんまん",
+"meaning": "10 triệu"
+},
+{
+"word": "万里の長城",
+"reading": "ばんりのちょうじょう",
+"meaning": "Vạn Lý Trường Thành"
+}
+]
+},
+"円": {
+"char": "円",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "VIÊN",
+"on": [
+"えん"
+],
+"kun": [
+"まる.い",
+"まる",
+"まど",
+"まど.か",
+"まろ.やか"
+],
+"strokes": 4,
+"meaningsEn": [
+"Circle",
+"Yen",
+"Round"
+],
+"words": [
+{
+"word": "円",
+"reading": "えん",
+"meaning": "yên (tiền tệ)"
+}
+]
+},
+"火": {
+"char": "火",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "HOẢ",
+"on": [
+"か"
+],
+"kun": [
+"ひ",
+"-び",
+"ほ-"
+],
+"strokes": 4,
+"meaningsEn": [
+"Fire"
+],
+"words": [
+{
+"word": "火",
+"reading": "ひ",
+"meaning": "lửa"
+},
+{
+"word": "花火",
+"reading": "はなび",
+"meaning": "pháo hoa"
+},
+{
+"word": "火にかけます",
+"reading": "ひにかけます",
+"meaning": "đun, nấu"
+},
+{
+"word": "火曜日",
+"reading": "かようび",
+"meaning": "thứ 3"
+}
+]
+},
+"水": {
+"char": "水",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "THUỶ",
+"on": [
+"すい"
+],
+"kun": [
+"みず",
+"みず-"
+],
+"strokes": 4,
+"meaningsEn": [
+"Water"
+],
+"words": [
+{
+"word": "水",
+"reading": "みず",
+"meaning": "nước"
+},
+{
+"word": "水曜日",
+"reading": "すいようび",
+"meaning": "thứ 4"
+},
+{
+"word": "水道",
+"reading": "すいどう",
+"meaning": "đường ống nước"
+},
+{
+"word": "水泳",
+"reading": "すいえい",
+"meaning": "bơi lội"
+}
+]
+},
+"木": {
+"char": "木",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "MỘC",
+"on": [
+"ぼく",
+"もく"
+],
+"kun": [
+"き",
+"こ-"
+],
+"strokes": 4,
+"meaningsEn": [
+"Tree",
+"Wood"
+],
+"words": [
+{
+"word": "木",
+"reading": "き",
+"meaning": "cái cây"
+},
+{
+"word": "木曜日",
+"reading": "もくようび",
+"meaning": "thứ 5"
+}
+]
+},
+"金": {
+"char": "金",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "KIM",
+"on": [
+"きん",
+"こん",
+"ごん"
+],
+"kun": [
+"かね",
+"かな-",
+"-がね"
+],
+"strokes": 8,
+"meaningsEn": [
+"Gold"
+],
+"words": [
+{
+"word": "お金",
+"reading": "おかね",
+"meaning": "tiền"
+},
+{
+"word": "細かいお金",
+"reading": "こまかいおかね",
+"meaning": "tiền lẻ"
+},
+{
+"word": "金曜日",
+"reading": "きんようび",
+"meaning": "thứ 6"
+},
+{
+"word": "金額",
+"reading": "きんがく",
+"meaning": "số tiền"
+},
+{
+"word": "現金",
+"reading": "げんきん",
+"meaning": "tiền mặt"
+},
+{
+"word": "罰金",
+"reading": "ばっきん",
+"meaning": "phạt tiền"
+},
+{
+"word": "貯金",
+"reading": "ちょきん",
+"meaning": "tiết kiệm tiền"
+},
+{
+"word": "金色",
+"reading": "きんいろ",
+"meaning": "màu vàng kim"
+},
+{
+"word": "賞金",
+"reading": "しょうきん",
+"meaning": "tiền thưởng"
+}
+]
+},
+"土": {
+"char": "土",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "THỔ",
+"on": [
+"ど",
+"と"
+],
+"kun": [
+"つち"
+],
+"strokes": 3,
+"meaningsEn": [
+"Soil",
+"Earth",
+"Ground",
+"Turkey"
+],
+"words": [
+{
+"word": "土曜日",
+"reading": "どようび",
+"meaning": "thứ 7"
+},
+{
+"word": "お土産",
+"reading": "おみやげ",
+"meaning": "quà quê"
+}
+]
+},
+"日": {
+"char": "日",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "NHẬT",
+"on": [
+"にち",
+"じつ"
+],
+"kun": [
+"ひ",
+"-び",
+"-か"
+],
+"strokes": 4,
+"meaningsEn": [
+"Day",
+"Sun",
+"Japan",
+"Counter For Days"
+],
+"words": [
+{
+"word": "母の日",
+"reading": "ははのひ",
+"meaning": "Ngày của Mẹ"
+},
+{
+"word": "月曜日",
+"reading": "げつようび",
+"meaning": "thứ 2"
+},
+{
+"word": "日曜日",
+"reading": "にちようび",
+"meaning": "Chủ nhật"
+},
+{
+"word": "何曜日",
+"reading": "なんようび",
+"meaning": "thứ mấy"
+},
+{
+"word": "日本",
+"reading": "にほん",
+"meaning": "Nhật Bản"
+},
+{
+"word": "日本語",
+"reading": "にほんご",
+"meaning": "tiếng Nhật"
+},
+{
+"word": "毎日",
+"reading": "まいにち",
+"meaning": "mỗi ngày, hằng ngày"
+},
+{
+"word": "～日",
+"reading": "～にち",
+"meaning": "ngày ~"
+},
+{
+"word": "日記",
+"reading": "にっき",
+"meaning": "nhật ký"
+},
+{
+"word": "平日",
+"reading": "へいじつ",
+"meaning": "ngày thường"
+},
+{
+"word": "日曜大工",
+"reading": "にちようだいく",
+"meaning": "làm mộc Chủ nhật"
+}
+]
+},
+"月": {
+"char": "月",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "NGUYỆT",
+"on": [
+"げつ",
+"がつ"
+],
+"kun": [
+"つき"
+],
+"strokes": 4,
+"meaningsEn": [
+"Month",
+"Moon"
+],
+"words": [
+{
+"word": "月",
+"reading": "つき",
+"meaning": "mặt trăng"
+},
+{
+"word": "今月",
+"reading": "こんげつ",
+"meaning": "tháng này"
+},
+{
+"word": "来月",
+"reading": "らいげつ",
+"meaning": "tháng sau"
+},
+{
+"word": "～か月",
+"reading": "～かげつ",
+"meaning": "~ tháng (bao nhiêu tháng)"
+},
+{
+"word": "～月",
+"reading": "～がつ",
+"meaning": "tháng ~ (tháng mấy)"
+},
+{
+"word": "何月",
+"reading": "なんがつ",
+"meaning": "tháng mấy"
+}
+]
+},
+"人": {
+"char": "人",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "NHÂN",
+"on": [
+"じん",
+"にん"
+],
+"kun": [
+"ひと",
+"-り",
+"-と"
+],
+"strokes": 2,
+"meaningsEn": [
+"Person"
+],
+"words": [
+{
+"word": "人",
+"reading": "ひと",
+"meaning": "con người"
+},
+{
+"word": "大人",
+"reading": "おとな",
+"meaning": "người lớn"
+},
+{
+"word": "恋人",
+"reading": "こいびと",
+"meaning": "người yêu"
+},
+{
+"word": "ペトナム人",
+"reading": "ペトナムじん",
+"meaning": "người Việt Nam"
+},
+{
+"word": "ご主人",
+"reading": "ごしゅじん",
+"meaning": "người chồng"
+},
+{
+"word": "三人",
+"reading": "さんにん",
+"meaning": "3 người"
+},
+{
+"word": "主人公",
+"reading": "しゅじんこう",
+"meaning": "nhân vật chính"
+},
+{
+"word": "人気",
+"reading": "にんき",
+"meaning": "được yêu thích"
+},
+{
+"word": "人形",
+"reading": "にんぎょう",
+"meaning": "búp bê"
+},
+{
+"word": "成人式",
+"reading": "せいじんしき",
+"meaning": "Lễ thành nhân"
+},
+{
+"word": "犯人",
+"reading": "はんにん",
+"meaning": "thủ phạm"
+},
+{
+"word": "管理人",
+"reading": "かんりにん",
+"meaning": "người quản lý"
+},
+{
+"word": "人口",
+"reading": "じんこう",
+"meaning": "dân số"
+}
+]
+},
+"先": {
+"char": "先",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "TIÊN",
+"on": [
+"せん"
+],
+"kun": [
+"さき",
+"ま.ず"
+],
+"strokes": 6,
+"meaningsEn": [
+"Before",
+"Ahead",
+"Previous",
+"Future"
+],
+"words": [
+{
+"word": "お先に",
+"reading": "おさきに",
+"meaning": "trước"
+},
+{
+"word": "先生",
+"reading": "せんせい",
+"meaning": "thầy/cô"
+},
+{
+"word": "先週",
+"reading": "せんしゅう",
+"meaning": "tuần trước"
+},
+{
+"word": "先月",
+"reading": "せんげつ",
+"meaning": "tháng trước"
+}
+]
+},
+"生": {
+"char": "生",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "SINH",
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"い.きる",
+"い.かす",
+"い.ける",
+"う.まれる",
+"うま.れる",
+"う.まれ",
+"うまれ",
+"う.む",
+"お.う",
+"は.える",
+"は.やす",
+"き",
+"なま",
+"なま-",
+"な.る",
+"な.す",
+"む.す",
+"-う"
+],
+"strokes": 5,
+"meaningsEn": [
+"Life",
+"Genuine",
+"Birth"
+],
+"words": [
+{
+"word": "生け花",
+"reading": "いけばな",
+"meaning": "cắm hoa"
+},
+{
+"word": "生まれる",
+"reading": "うまれる",
+"meaning": "được sinh ra"
+},
+{
+"word": "長生き",
+"reading": "ながいき",
+"meaning": "sống lâu"
+},
+{
+"word": "学生",
+"reading": "がくせい",
+"meaning": "học sinh"
+},
+{
+"word": "誕生日",
+"reading": "たんじょうび",
+"meaning": "ngày sinh"
+},
+{
+"word": "生活",
+"reading": "せいかつ",
+"meaning": "cuộc sống"
+},
+{
+"word": "大学生",
+"reading": "だいがくせい",
+"meaning": "sinh viên đại học"
+},
+{
+"word": "生徒",
+"reading": "せいと",
+"meaning": "học trò"
+},
+{
+"word": "小学生",
+"reading": "しょうがくせい",
+"meaning": "học sinh tiểu học"
+}
+]
+},
+"学": {
+"char": "学",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "HỌC",
+"on": [
+"がく"
+],
+"kun": [
+"まな.ぶ"
+],
+"strokes": 8,
+"meaningsEn": [
+"Study",
+"Learning",
+"Science"
+],
+"words": [
+{
+"word": "大学",
+"reading": "だいがく",
+"meaning": "đại học"
+},
+{
+"word": "学校",
+"reading": "がっこう",
+"meaning": "trường học"
+},
+{
+"word": "留学生",
+"reading": "りゅうがくせい",
+"meaning": "du học sinh"
+},
+{
+"word": "見学",
+"reading": "けんがく",
+"meaning": "kiến học"
+},
+{
+"word": "大学院",
+"reading": "だいがくいん",
+"meaning": "cao học"
+},
+{
+"word": "入学試験",
+"reading": "にゅうがくしけん",
+"meaning": "kì thi đầu vào"
+},
+{
+"word": "中学校",
+"reading": "ちゅうがっこう",
+"meaning": "trung học cơ sở"
+},
+{
+"word": "入学",
+"reading": "にゅうがく",
+"meaning": "nhập học"
+},
+{
+"word": "科学",
+"reading": "かがく",
+"meaning": "khoa học"
+},
+{
+"word": "医学",
+"reading": "いがく",
+"meaning": "y học"
+},
+{
+"word": "文学",
+"reading": "ぶんがく",
+"meaning": "văn học"
+},
+{
+"word": "医学部",
+"reading": "いがくぶ",
+"meaning": "khoa y"
+}
+]
+},
+"方": {
+"char": "方",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "PHƯƠNG",
+"on": [
+"ほう"
+],
+"kun": [
+"かた",
+"-かた",
+"-がた"
+],
+"strokes": 4,
+"meaningsEn": [
+"Direction",
+"Person",
+"Alternative"
+],
+"words": [
+{
+"word": "あの方",
+"reading": "あのかた",
+"meaning": "vị kia, ngài kia"
+},
+{
+"word": "読み方",
+"reading": "よみかた",
+"meaning": "cách đọc"
+},
+{
+"word": "～方",
+"reading": "～かた",
+"meaning": "cách ~"
+},
+{
+"word": "～の方",
+"reading": "～のほう",
+"meaning": "phía ~"
+},
+{
+"word": "方法",
+"reading": "ほうほう",
+"meaning": "phương pháp"
+}
+]
+},
+"何": {
+"char": "何",
+"level": "N5",
+"group": "n5-1-4",
+"hanviet": "HÀ",
+"on": [
+"か"
+],
+"kun": [
+"なに",
+"なん",
+"なに-",
+"なん-"
+],
+"strokes": 7,
+"meaningsEn": [
+"What"
+],
+"words": [
+{
+"word": "何時",
+"reading": "なんじ",
+"meaning": "mấy giờ"
+},
+{
+"word": "何歳",
+"reading": "なんさい",
+"meaning": "mấy tuổi"
+},
+{
+"word": "何",
+"reading": "なに/なん",
+"meaning": "cái gì"
+},
+{
+"word": "何年",
+"reading": "なんねん",
+"meaning": "năm nào"
+}
+]
+},
+"今": {
+"char": "今",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "KIM",
+"on": [
+"こん",
+"きん"
+],
+"kun": [
+"いま"
+],
+"strokes": 4,
+"meaningsEn": [
+"Now"
+],
+"words": [
+{
+"word": "今",
+"reading": "いま",
+"meaning": "bây giờ, hiện tại"
+},
+{
+"word": "たった今",
+"reading": "たったいま",
+"meaning": "vừa nãy"
+},
+{
+"word": "ただ今",
+"reading": "ただいま",
+"meaning": "ngay lúc này"
+},
+{
+"word": "今晩",
+"reading": "こんばん",
+"meaning": "tối nay"
+},
+{
+"word": "今週",
+"reading": "こんしゅう",
+"meaning": "tuần này"
+},
+{
+"word": "今月",
+"reading": "こんげつ",
+"meaning": "tháng này"
+},
+{
+"word": "今度",
+"reading": "こんど",
+"meaning": "lần này"
+},
+{
+"word": "今夜",
+"reading": "こんや",
+"meaning": "đêm nay"
+}
+]
+},
+"分": {
+"char": "分",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "PHÂN",
+"on": [
+"ぶん",
+"ふん",
+"ぶ"
+],
+"kun": [
+"わ.ける",
+"わ.け",
+"わ.かれる",
+"わ.かる",
+"わ.かつ"
+],
+"strokes": 4,
+"meaningsEn": [
+"Part",
+"Minute Of Time",
+"Segment",
+"Share"
+],
+"words": [
+{
+"word": "分かります",
+"reading": "わかります",
+"meaning": "hiểu"
+},
+{
+"word": "分けます",
+"reading": "わけます",
+"meaning": "chia"
+},
+{
+"word": "何分",
+"reading": "なんぷん",
+"meaning": "mấy phút"
+},
+{
+"word": "分",
+"reading": "ふん",
+"meaning": "phút"
+},
+{
+"word": "自分で",
+"reading": "じぶんで",
+"meaning": "tự mình"
+},
+{
+"word": "気分",
+"reading": "きぶん",
+"meaning": "tâm tình, tinh thần"
+},
+{
+"word": "十分",
+"reading": "じゅうぶん",
+"meaning": "đầy đủ, hoàn toàn"
+},
+{
+"word": "四分の一",
+"reading": "よんぶんのいち",
+"meaning": "2025-04-01 00:00:00"
+}
+]
+},
+"半": {
+"char": "半",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "BÁN",
+"on": [
+"はん"
+],
+"kun": [
+"なか.ば"
+],
+"strokes": 5,
+"meaningsEn": [
+"Half",
+"Middle",
+"Odd Number",
+"Semi-"
+],
+"words": [
+{
+"word": "半",
+"reading": "はん",
+"meaning": "một nửa, rưỡi"
+},
+{
+"word": "半分",
+"reading": "はんぶん",
+"meaning": "một nửa"
+},
+{
+"word": "半年",
+"reading": "はんとし",
+"meaning": "nửa năm"
+}
+]
+},
+"時": {
+"char": "時",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "THỜI",
+"on": [
+"じ"
+],
+"kun": [
+"とき",
+"-どき"
+],
+"strokes": 10,
+"meaningsEn": [
+"Time",
+"Hour"
+],
+"words": [
+{
+"word": "時計",
+"reading": "とけい",
+"meaning": "đồng hồ"
+},
+{
+"word": "時々",
+"reading": "ときどき",
+"meaning": "thỉnh thoảng"
+},
+{
+"word": "時",
+"reading": "じ",
+"meaning": "giờ"
+},
+{
+"word": "何時",
+"reading": "なんじ",
+"meaning": "mấy giờ"
+},
+{
+"word": "時間",
+"reading": "じかん",
+"meaning": "thời gian"
+},
+{
+"word": "時刻表",
+"reading": "じこくひょう",
+"meaning": "thời gian biểu"
+}
+]
+},
+"年": {
+"char": "年",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "NIÊN",
+"on": [
+"ねん"
+],
+"kun": [
+"とし"
+],
+"strokes": 6,
+"meaningsEn": [
+"Year",
+"Counter For Years"
+],
+"words": [
+{
+"word": "年",
+"reading": "とし",
+"meaning": "năm"
+},
+{
+"word": "来年",
+"reading": "らいねん",
+"meaning": "năm sau"
+},
+{
+"word": "去年",
+"reading": "きょねん",
+"meaning": "năm trước"
+},
+{
+"word": "一年",
+"reading": "いちねん",
+"meaning": "một năm"
+},
+{
+"word": "年賀状",
+"reading": "ねんがじょう",
+"meaning": "thiệp chúc tết"
+},
+{
+"word": "再来年",
+"reading": "さらいねん",
+"meaning": "năm sau nữa"
+}
+]
+},
+"本": {
+"char": "本",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "BẢN",
+"on": [
+"ほん"
+],
+"kun": [
+"もと"
+],
+"strokes": 5,
+"meaningsEn": [
+"Book",
+"Present",
+"Main",
+"Origin"
+],
+"words": [
+{
+"word": "日本",
+"reading": "にほん",
+"meaning": "Nhật Bản"
+},
+{
+"word": "本",
+"reading": "ほん",
+"meaning": "quyển sách"
+},
+{
+"word": "本田駅",
+"reading": "ほんだえき",
+"meaning": "nhà ga Honda"
+},
+{
+"word": "本社",
+"reading": "ほんしゃ",
+"meaning": "trụ sở chính công ty"
+},
+{
+"word": "本物",
+"reading": "ほんもの",
+"meaning": "hàng thật"
+},
+{
+"word": "一本",
+"reading": "いっぽん",
+"meaning": "một chai, 1 cây"
+},
+{
+"word": "絵本",
+"reading": "えほん",
+"meaning": "sách có tranh"
+}
+]
+},
+"休": {
+"char": "休",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "HƯU",
+"on": [
+"きゅう"
+],
+"kun": [
+"やす.む",
+"やす.まる",
+"やす.める"
+],
+"strokes": 6,
+"meaningsEn": [
+"Rest",
+"Day Off",
+"Retire",
+"Sleep"
+],
+"words": [
+{
+"word": "休みます",
+"reading": "やすみます",
+"meaning": "nghỉ, vắng mặt"
+},
+{
+"word": "昼休み",
+"reading": "ひるやすみ",
+"meaning": "nghỉ trưa"
+},
+{
+"word": "休憩します",
+"reading": "きゅうけいします",
+"meaning": "nghỉ giải lao"
+},
+{
+"word": "連休",
+"reading": "れんきゅう",
+"meaning": "kỳ nghỉ dài"
+}
+]
+},
+"帰": {
+"char": "帰",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "QUY",
+"on": [
+"き"
+],
+"kun": [
+"かえ.る",
+"かえ.す",
+"おく.る",
+"とつ.ぐ"
+],
+"strokes": 10,
+"meaningsEn": [
+"Homecoming",
+"Arrive At",
+"Lead To",
+"Result In"
+],
+"words": [
+{
+"word": "帰ります",
+"reading": "かえります",
+"meaning": "về (nhà)"
+},
+{
+"word": "お帰りなさい",
+"reading": "おかえりなさい",
+"meaning": "mừng trở về!"
+},
+{
+"word": "帰り",
+"reading": "かえり",
+"meaning": "sự trở về"
+}
+]
+},
+"行": {
+"char": "行",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "HÀNH",
+"on": [
+"こう",
+"ぎょう",
+"あん"
+],
+"kun": [
+"い.く",
+"ゆ.く",
+"-ゆ.き",
+"-ゆき",
+"-い.き",
+"-いき",
+"おこな.う",
+"おこ.なう"
+],
+"strokes": 6,
+"meaningsEn": [
+"Going",
+"Journey",
+"Carry Out",
+"Conduct"
+],
+"words": [
+{
+"word": "行きます",
+"reading": "いきます",
+"meaning": "đi"
+},
+{
+"word": "持って行きます",
+"reading": "もっていきます",
+"meaning": "mang đi theo"
+},
+{
+"word": "連れて行きます",
+"reading": "つれていきます",
+"meaning": "dẫn đi theo"
+},
+{
+"word": "行います",
+"reading": "おこないます",
+"meaning": "tổ chức, tiến hành"
+},
+{
+"word": "銀行",
+"reading": "ぎんこう",
+"meaning": "ngân hàng"
+},
+{
+"word": "急行",
+"reading": "きゅうこう",
+"meaning": "tốc hành"
+},
+{
+"word": "飛行機",
+"reading": "ひこうき",
+"meaning": "máy bay"
+},
+{
+"word": "旅行",
+"reading": "りょこう",
+"meaning": "du lịch"
+},
+{
+"word": "宇宙飛行士",
+"reading": "うちゅうひこうし",
+"meaning": "nhà du hành vũ trụ"
+},
+{
+"word": "夜行バス",
+"reading": "やこうバス",
+"meaning": "xe bus đi xuyên đêm"
+},
+{
+"word": "旅行社",
+"reading": "りょこうしゃ",
+"meaning": "công ty du lịch"
+}
+]
+},
+"来": {
+"char": "来",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "LAI",
+"on": [
+"らい",
+"たい"
+],
+"kun": [
+"く.る",
+"きた.る",
+"きた.す",
+"き.たす",
+"き.たる",
+"き",
+"こ"
+],
+"strokes": 7,
+"meaningsEn": [
+"Come",
+"Due",
+"Next",
+"Cause"
+],
+"words": [
+{
+"word": "来ます",
+"reading": "きます",
+"meaning": "đến"
+},
+{
+"word": "～から来ました",
+"reading": "～からきました",
+"meaning": "đến từ ~"
+},
+{
+"word": "持って来ます",
+"reading": "もってきます",
+"meaning": "mang đến"
+},
+{
+"word": "出来事",
+"reading": "できごと",
+"meaning": "sự kiện, việc đã diễn ra"
+},
+{
+"word": "将来",
+"reading": "しょうらい",
+"meaning": "tương lai"
+},
+{
+"word": "再来週",
+"reading": "さらいしゅう",
+"meaning": "tuần sau nữa"
+},
+{
+"word": "再来月",
+"reading": "さらいげつ",
+"meaning": "tháng sau nữa"
+}
+]
+},
+"校": {
+"char": "校",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "HIỆU",
+"on": [
+"こう",
+"きょう"
+],
+"kun": [],
+"strokes": 10,
+"meaningsEn": [
+"Exam",
+"School",
+"Printing",
+"Proof"
+],
+"words": [
+{
+"word": "学校",
+"reading": "がっこう",
+"meaning": "trường học"
+},
+{
+"word": "高校",
+"reading": "こうこう",
+"meaning": "trường THPT"
+},
+{
+"word": "小学校",
+"reading": "しょうがっこう",
+"meaning": "trường tiểu học"
+}
+]
+},
+"車": {
+"char": "車",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "XA",
+"on": [
+"しゃ"
+],
+"kun": [
+"くるま"
+],
+"strokes": 7,
+"meaningsEn": [
+"Car"
+],
+"words": [
+{
+"word": "車",
+"reading": "くるま",
+"meaning": "xe cộ"
+},
+{
+"word": "電車",
+"reading": "でんしゃ",
+"meaning": "tàu điện"
+},
+{
+"word": "自転車",
+"reading": "じてんしゃ",
+"meaning": "xe đạp"
+},
+{
+"word": "自動車",
+"reading": "じどうしゃ",
+"meaning": "xe ô tô"
+},
+{
+"word": "駐車場",
+"reading": "ちゅうしゃじょう",
+"meaning": "nơi đỗ xe"
+},
+{
+"word": "駐車違反",
+"reading": "ちゅうしゃいはん",
+"meaning": "đỗ xe trái quy định"
+},
+{
+"word": "汽車",
+"reading": "きしゃ",
+"meaning": "tàu hỏa"
+}
+]
+},
+"書": {
+"char": "書",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "THƯ",
+"on": [
+"しょ"
+],
+"kun": [
+"か.く",
+"-が.き",
+"-がき"
+],
+"strokes": 10,
+"meaningsEn": [
+"Write"
+],
+"words": [
+{
+"word": "書きます",
+"reading": "かきます",
+"meaning": "viết"
+},
+{
+"word": "辞書",
+"reading": "じしょ",
+"meaning": "từ điển"
+},
+{
+"word": "図書館",
+"reading": "としょかん",
+"meaning": "thư viện"
+},
+{
+"word": "電子辞書",
+"reading": "でんしじしょ",
+"meaning": "kim từ điển"
+},
+{
+"word": "説明書",
+"reading": "せつめいしょ",
+"meaning": "sách hướng dẫn"
+},
+{
+"word": "保証書",
+"reading": "ほしょうしょ",
+"meaning": "giấy bảo hành"
+},
+{
+"word": "領収書",
+"reading": "りょうしゅうしょ",
+"meaning": "hóa đơn, biên lai"
+}
+]
+},
+"食": {
+"char": "食",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "THỰC",
+"on": [
+"しょく",
+"じき"
+],
+"kun": [
+"く.う",
+"く.らう",
+"た.べる",
+"は.む"
+],
+"strokes": 9,
+"meaningsEn": [
+"Eat",
+"Food"
+],
+"words": [
+{
+"word": "食べます",
+"reading": "たべます",
+"meaning": "ăn"
+},
+{
+"word": "食べ物",
+"reading": "たべもの",
+"meaning": "đồ ăn"
+},
+{
+"word": "食堂",
+"reading": "しょくどう",
+"meaning": "nhà ăn"
+},
+{
+"word": "食事します",
+"reading": "しょくじします",
+"meaning": "ăn uống"
+},
+{
+"word": "定食",
+"reading": "ていしょく",
+"meaning": "phần ăn theo suất"
+},
+{
+"word": "和食",
+"reading": "わしょく",
+"meaning": "món ăn Nhật Bản"
+},
+{
+"word": "洋食",
+"reading": "ようしょく",
+"meaning": "món ăn Âu"
+}
+]
+},
+"飲": {
+"char": "飲",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "ẨM",
+"on": [
+"いん",
+"おん"
+],
+"kun": [
+"の.む",
+"-の.み"
+],
+"strokes": 12,
+"meaningsEn": [
+"Drink",
+"Smoke",
+"Take"
+],
+"words": [
+{
+"word": "飲みます",
+"reading": "のみます",
+"meaning": "uống"
+},
+{
+"word": "飲み物",
+"reading": "のみもの",
+"meaning": "đồ uống"
+},
+{
+"word": "飲み放題",
+"reading": "のみほうだい",
+"meaning": "buffet đồ uống"
+},
+{
+"word": "飲食",
+"reading": "いんしょく",
+"meaning": "ăn uống"
+}
+]
+},
+"見": {
+"char": "見",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "KIẾN",
+"on": [
+"けん"
+],
+"kun": [
+"み.る",
+"み.える",
+"み.せる"
+],
+"strokes": 7,
+"meaningsEn": [
+"See",
+"Hopes",
+"Chances",
+"Idea"
+],
+"words": [
+{
+"word": "見ます",
+"reading": "みます",
+"meaning": "xem, nhìn"
+},
+{
+"word": "見せてください",
+"reading": "みせてください",
+"meaning": "hãy cho tôi xem"
+},
+{
+"word": "お花見",
+"reading": "おはなみ",
+"meaning": "ngắm hoa anh đào"
+},
+{
+"word": "見えます",
+"reading": "みえます",
+"meaning": "nhìn thấy"
+},
+{
+"word": "夢を見ます",
+"reading": "ゆめをみます",
+"meaning": "mơ"
+},
+{
+"word": "見つけます",
+"reading": "みつけます",
+"meaning": "tìm thấy"
+},
+{
+"word": "見つかります",
+"reading": "みつかります",
+"meaning": "được tìm thấy"
+},
+{
+"word": "お見合い",
+"reading": "おみあい",
+"meaning": "buổi xem mặt"
+},
+{
+"word": "お見舞い",
+"reading": "おみまい",
+"meaning": "thăm người ốm"
+},
+{
+"word": "見学します",
+"reading": "けんがくします",
+"meaning": "kiến học, kiến giảng"
+},
+{
+"word": "意見",
+"reading": "いけん",
+"meaning": "ý kiến"
+},
+{
+"word": "発見します",
+"reading": "はっけんします",
+"meaning": "phát kiến, tìm ra"
+},
+{
+"word": "拝見します",
+"reading": "はいけんします",
+"meaning": "(khiêm nhường ngữ) xem"
+}
+]
+},
+"聞": {
+"char": "聞",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "VĂN",
+"on": [
+"ぶん",
+"もん"
+],
+"kun": [
+"き.く",
+"き.こえる"
+],
+"strokes": 14,
+"meaningsEn": [
+"Hear",
+"Ask",
+"Listen"
+],
+"words": [
+{
+"word": "聞きます",
+"reading": "ききます",
+"meaning": "nghe"
+},
+{
+"word": "聞こえます",
+"reading": "きこえます",
+"meaning": "nghe thấy"
+},
+{
+"word": "新聞",
+"reading": "しんぶん",
+"meaning": "báo"
+}
+]
+},
+"新": {
+"char": "新",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "TÂN",
+"on": [
+"しん"
+],
+"kun": [
+"あたら.しい",
+"あら.た",
+"あら-",
+"にい-"
+],
+"strokes": 13,
+"meaningsEn": [
+"New"
+],
+"words": [
+{
+"word": "新しい",
+"reading": "あたらしい",
+"meaning": "mới"
+},
+{
+"word": "新幹線",
+"reading": "しんかんせん",
+"meaning": "tàu điện Shinkanzen"
+},
+{
+"word": "新聞社",
+"reading": "しんぶんしゃ",
+"meaning": "tòa soạn báo"
+},
+{
+"word": "新年会",
+"reading": "しんねんかい",
+"meaning": "tiệc mừng năm mới"
+}
+]
+},
+"肉": {
+"char": "肉",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "NHỤC",
+"on": [
+"にく"
+],
+"kun": [
+"しし"
+],
+"strokes": 6,
+"meaningsEn": [
+"Meat"
+],
+"words": [
+{
+"word": "肉",
+"reading": "にく",
+"meaning": "thịt"
+},
+{
+"word": "豚肉",
+"reading": "ぶたにく",
+"meaning": "thịt lợn"
+},
+{
+"word": "とり肉",
+"reading": "とりにく",
+"meaning": "thịt gà"
+},
+{
+"word": "牛肉",
+"reading": "ぎゅうにく",
+"meaning": "thịt bò"
+}
+]
+},
+"魚": {
+"char": "魚",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "NGƯ",
+"on": [
+"ぎょ"
+],
+"kun": [
+"うお",
+"さかな",
+"-ざかな"
+],
+"strokes": 11,
+"meaningsEn": [
+"Fish"
+],
+"words": [
+{
+"word": "魚",
+"reading": "さかな",
+"meaning": "con cá"
+}
+]
+},
+"牛": {
+"char": "牛",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "NGƯU",
+"on": [
+"ぎゅう"
+],
+"kun": [
+"うし"
+],
+"strokes": 4,
+"meaningsEn": [
+"Cow"
+],
+"words": [
+{
+"word": "牛",
+"reading": "うし",
+"meaning": "con bò"
+},
+{
+"word": "牡牛座",
+"reading": "おうしざ",
+"meaning": "chòm sao Kim Ngưu"
+},
+{
+"word": "牛乳",
+"reading": "ぎゅうにゅう",
+"meaning": "sữa bò"
+},
+{
+"word": "牛丼",
+"reading": "ぎゅうどん",
+"meaning": "cơm thịt bò"
+}
+]
+},
+"茶": {
+"char": "茶",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "TRÀ",
+"on": [
+"ちゃ",
+"さ"
+],
+"kun": [],
+"strokes": 9,
+"meaningsEn": [
+"Tea"
+],
+"words": [
+{
+"word": "お茶",
+"reading": "おちゃ",
+"meaning": "trà xanh"
+},
+{
+"word": "紅茶",
+"reading": "こうちゃ",
+"meaning": "hồng trà"
+},
+{
+"word": "喫茶店",
+"reading": "きっさてん",
+"meaning": "quán cafe"
+},
+{
+"word": "茶色",
+"reading": "ちゃいろ",
+"meaning": "màu nâu"
+},
+{
+"word": "茶道",
+"reading": "さどう",
+"meaning": "Trà đạo"
+},
+{
+"word": "お茶をたてます",
+"reading": "おちゃをたてます",
+"meaning": "pha trà"
+}
+]
+},
+"物": {
+"char": "物",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "VẬT",
+"on": [
+"ぶつ",
+"もつ"
+],
+"kun": [
+"もの",
+"もの-"
+],
+"strokes": 8,
+"meaningsEn": [
+"Thing",
+"Object",
+"Matter"
+],
+"words": [
+{
+"word": "物",
+"reading": "もの",
+"meaning": "đồ vật"
+},
+{
+"word": "果物",
+"reading": "くだもの",
+"meaning": "hoa quả"
+},
+{
+"word": "買い物します",
+"reading": "かいものします",
+"meaning": "mua sắm"
+},
+{
+"word": "着物",
+"reading": "きもの",
+"meaning": "kimono"
+},
+{
+"word": "建物",
+"reading": "たてもの",
+"meaning": "tòa nhà"
+},
+{
+"word": "品物",
+"reading": "しなもの",
+"meaning": "hàng hóa"
+},
+{
+"word": "忘れ物",
+"reading": "わすれもの",
+"meaning": "đồ để quên"
+},
+{
+"word": "乗り物",
+"reading": "のりもの",
+"meaning": "phương tiện đi lại"
+},
+{
+"word": "洗濯物",
+"reading": "せんたくもの",
+"meaning": "đồ để giặt"
+},
+{
+"word": "荷物",
+"reading": "にもつ",
+"meaning": "hành lý"
+},
+{
+"word": "動物",
+"reading": "どうぶつ",
+"meaning": "động vật"
+},
+{
+"word": "物価",
+"reading": "ぶっか",
+"meaning": "vật giá, giá cả"
+}
+]
+},
+"花": {
+"char": "花",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "HOA",
+"on": [
+"か",
+"け"
+],
+"kun": [
+"はな"
+],
+"strokes": 7,
+"meaningsEn": [
+"Flower"
+],
+"words": [
+{
+"word": "花",
+"reading": "はな",
+"meaning": "hoa"
+},
+{
+"word": "花見",
+"reading": "はなみ",
+"meaning": "ngắm hoa anh đào"
+},
+{
+"word": "生け花",
+"reading": "いけばな",
+"meaning": "nghệ thuật cắm hoa"
+},
+{
+"word": "花火",
+"reading": "はなび",
+"meaning": "pháo hoa"
+}
+]
+},
+"買": {
+"char": "買",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "MÃI",
+"on": [
+"ばい"
+],
+"kun": [
+"か.う"
+],
+"strokes": 12,
+"meaningsEn": [
+"Buy"
+],
+"words": [
+{
+"word": "買います",
+"reading": "かいます",
+"meaning": "mua"
+}
+]
+},
+"読": {
+"char": "読",
+"level": "N5",
+"group": "n5-5-7",
+"hanviet": "ĐỘC",
+"on": [
+"どく",
+"とく",
+"とう"
+],
+"kun": [
+"よ.む",
+"-よ.み"
+],
+"strokes": 14,
+"meaningsEn": [
+"Read"
+],
+"words": [
+{
+"word": "読みます",
+"reading": "よみます",
+"meaning": "đọc"
+},
+{
+"word": "読み方",
+"reading": "よみかた",
+"meaning": "cách đọc"
+}
+]
+},
+"手": {
+"char": "手",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "THỦ",
+"on": [
+"しゅ",
+"ず"
+],
+"kun": [
+"て",
+"て-",
+"-て",
+"た-"
+],
+"strokes": 4,
+"meaningsEn": [
+"Hand"
+],
+"words": [
+{
+"word": "手帳",
+"reading": "てちょう",
+"meaning": "sổ tay"
+},
+{
+"word": "お手洗い",
+"reading": "おてあらい",
+"meaning": "nhà vệ sinh"
+},
+{
+"word": "手紙",
+"reading": "てがみ",
+"meaning": "lá thư"
+},
+{
+"word": "手",
+"reading": "て",
+"meaning": "tay"
+},
+{
+"word": "切手",
+"reading": "きって",
+"meaning": "con tem"
+},
+{
+"word": "相手",
+"reading": "あいて",
+"meaning": "đối tác, đối phương"
+},
+{
+"word": "手に入れます",
+"reading": "てにいれます",
+"meaning": "có được, đạt được"
+},
+{
+"word": "手袋",
+"reading": "てぶくろ",
+"meaning": "bao tay"
+},
+{
+"word": "上手な",
+"reading": "じょうずな",
+"meaning": "giỏi"
+},
+{
+"word": "下手な",
+"reading": "へたな",
+"meaning": "kém"
+},
+{
+"word": "歌手",
+"reading": "かしゅ",
+"meaning": "ca sĩ"
+},
+{
+"word": "運転手",
+"reading": "うんてんしゅ",
+"meaning": "người lái xe"
+}
+]
+},
+"少": {
+"char": "少",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "THIỂU",
+"on": [
+"しょう"
+],
+"kun": [
+"すく.ない",
+"すこ.し"
+],
+"strokes": 4,
+"meaningsEn": [
+"Few",
+"Little"
+],
+"words": [
+{
+"word": "少し",
+"reading": "すこし",
+"meaning": "một chút, một ít"
+},
+{
+"word": "少ない",
+"reading": "すくない",
+"meaning": "ít, không nhiều"
+},
+{
+"word": "少々お待ちください",
+"reading": "しょうしょうおまちください",
+"meaning": "xin hãy chờ một chút"
+}
+]
+},
+"間": {
+"char": "間",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "GIAN",
+"on": [
+"かん",
+"けん"
+],
+"kun": [
+"あいだ",
+"ま",
+"あい"
+],
+"strokes": 12,
+"meaningsEn": [
+"Interval",
+"Space"
+],
+"words": [
+{
+"word": "間",
+"reading": "あいだ",
+"meaning": "ở giữa"
+},
+{
+"word": "間に合います",
+"reading": "まにあいます",
+"meaning": "kịp (giờ)"
+},
+{
+"word": "昼間",
+"reading": "ひるま",
+"meaning": "thời gian ban ngày"
+},
+{
+"word": "仲間",
+"reading": "なかま",
+"meaning": "đồng nghiệp"
+},
+{
+"word": "時間",
+"reading": "じかん",
+"meaning": "thời gian"
+}
+]
+},
+"内": {
+"char": "内",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "NỘI",
+"on": [
+"ない",
+"だい"
+],
+"kun": [
+"うち"
+],
+"strokes": 4,
+"meaningsEn": [
+"Inside",
+"Within",
+"Between",
+"Among"
+],
+"words": [
+{
+"word": "内",
+"reading": "うち",
+"meaning": "nội, bên trong"
+},
+{
+"word": "家内",
+"reading": "かない",
+"meaning": "vợ (mình)"
+},
+{
+"word": "案内",
+"reading": "あんない",
+"meaning": "hướng dẫn"
+}
+]
+},
+"田": {
+"char": "田",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "ĐIỀN",
+"on": [
+"でん"
+],
+"kun": [
+"た"
+],
+"strokes": 5,
+"meaningsEn": [
+"Rice Field",
+"Rice Paddy"
+],
+"words": [
+{
+"word": "本田駅",
+"reading": "ほんだえき",
+"meaning": "nhà ga Honda"
+},
+{
+"word": "田舎",
+"reading": "いなか",
+"meaning": "vùng nông thôn"
+}
+]
+},
+"町": {
+"char": "町",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "ĐINH",
+"on": [
+"ちょう"
+],
+"kun": [
+"まち"
+],
+"strokes": 7,
+"meaningsEn": [
+"Town",
+"Village",
+"Block",
+"Street"
+],
+"words": [
+{
+"word": "町",
+"reading": "まち",
+"meaning": "con phố, thị trấn"
+}
+]
+},
+"電": {
+"char": "電",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "ĐIỆN",
+"on": [
+"でん"
+],
+"kun": [],
+"strokes": 13,
+"meaningsEn": [
+"Electricity"
+],
+"words": [
+{
+"word": "電気",
+"reading": "でんき",
+"meaning": "điện"
+},
+{
+"word": "電話",
+"reading": "でんわ",
+"meaning": "điện thoại"
+},
+{
+"word": "電車",
+"reading": "でんしゃ",
+"meaning": "tàu điện"
+},
+{
+"word": "電池",
+"reading": "でんち",
+"meaning": "cục pin"
+},
+{
+"word": "電子辞書",
+"reading": "でんしじしょ",
+"meaning": "kim từ điển"
+},
+{
+"word": "電話します",
+"reading": "でんわします",
+"meaning": "gọi điện thoại"
+},
+{
+"word": "懐中電灯",
+"reading": "かいちゅうでんとう",
+"meaning": "đèn pin"
+},
+{
+"word": "電源",
+"reading": "でんげん",
+"meaning": "nguồn điện"
+}
+]
+},
+"気": {
+"char": "気",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "KHÍ",
+"on": [
+"き",
+"け"
+],
+"kun": [
+"いき"
+],
+"strokes": 6,
+"meaningsEn": [
+"Spirit",
+"Mind",
+"Air",
+"Atmosphere"
+],
+"words": [
+{
+"word": "お元気で",
+"reading": "おげんきで",
+"meaning": "anh/chị giữ sức khỏe"
+},
+{
+"word": "天気",
+"reading": "てんき",
+"meaning": "thời tiết"
+},
+{
+"word": "病気",
+"reading": "びょうき",
+"meaning": "bị bệnh"
+},
+{
+"word": "気を付けます",
+"reading": "きをつけます",
+"meaning": "chú ý"
+},
+{
+"word": "気分",
+"reading": "きぶん",
+"meaning": "tâm tư, tinh thần"
+},
+{
+"word": "人気",
+"reading": "にんき",
+"meaning": "được yêu thích"
+},
+{
+"word": "気持ち",
+"reading": "きもち",
+"meaning": "cảm xúc, tâm trạng"
+},
+{
+"word": "気が強い",
+"reading": "きがつよい",
+"meaning": "cứng rắn, cứng cỏi"
+},
+{
+"word": "天気予報",
+"reading": "てんきよほう",
+"meaning": "dự báo thời tiết"
+},
+{
+"word": "空気",
+"reading": "くうき",
+"meaning": "không khí"
+}
+]
+},
+"山": {
+"char": "山",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "SƠN",
+"on": [
+"さん",
+"せん"
+],
+"kun": [
+"やま"
+],
+"strokes": 3,
+"meaningsEn": [
+"Mountain"
+],
+"words": [
+{
+"word": "山",
+"reading": "やま",
+"meaning": "ngọn núi"
+},
+{
+"word": "山登り",
+"reading": "やまのぼり",
+"meaning": "việc leo núi"
+},
+{
+"word": "富士山",
+"reading": "ふじさん",
+"meaning": "núi Phú Sỹ"
+}
+]
+},
+"川": {
+"char": "川",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "XUYÊN",
+"on": [
+"せん"
+],
+"kun": [
+"かわ"
+],
+"strokes": 3,
+"meaningsEn": [
+"Stream",
+"River",
+"River Or Three-stroke River Radical (no. 47)"
+],
+"words": [
+{
+"word": "川",
+"reading": "かわ",
+"meaning": "con sông"
+}
+]
+},
+"中": {
+"char": "中",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "TRUNG",
+"on": [
+"ちゅう"
+],
+"kun": [
+"なか",
+"うち",
+"あた.る"
+],
+"strokes": 4,
+"meaningsEn": [
+"In",
+"Inside",
+"Middle",
+"Mean"
+],
+"words": [
+{
+"word": "中",
+"reading": "なか",
+"meaning": "ở giữa"
+},
+{
+"word": "真ん中",
+"reading": "まんなか",
+"meaning": "chính giữa"
+},
+{
+"word": "中身",
+"reading": "なかみ",
+"meaning": "thành phần bên trong"
+},
+{
+"word": "中国",
+"reading": "ちゅうごく",
+"meaning": "Trung Quốc"
+},
+{
+"word": "使用中",
+"reading": "しようちゅう",
+"meaning": "đang sử dụng"
+},
+{
+"word": "募集中",
+"reading": "ぼしゅうちゅう",
+"meaning": "đang tuyển dụng"
+},
+{
+"word": "中学校",
+"reading": "ちゅうがっこう",
+"meaning": "trường THCS"
+},
+{
+"word": "中止",
+"reading": "ちゅうし",
+"meaning": "đình chỉ, tạm dừng, hủy"
+},
+{
+"word": "世界中",
+"reading": "せかいじゅう",
+"meaning": "vòng quanh thế giới"
+},
+{
+"word": "一年中",
+"reading": "いちねんじゅう",
+"meaning": "quanh năm"
+}
+]
+},
+"外": {
+"char": "外",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "NGOẠI",
+"on": [
+"がい",
+"げ"
+],
+"kun": [
+"そと",
+"ほか",
+"はず.す",
+"はず.れる",
+"と-"
+],
+"strokes": 5,
+"meaningsEn": [
+"Outside"
+],
+"words": [
+{
+"word": "外",
+"reading": "そと",
+"meaning": "bên ngoài"
+},
+{
+"word": "外れます",
+"reading": "はずれます",
+"meaning": "tuột ra, chệch ra"
+},
+{
+"word": "外します",
+"reading": "はずします",
+"meaning": "tháo ra, cởi ra"
+},
+{
+"word": "外国",
+"reading": "がいこく",
+"meaning": "nước ngoài"
+},
+{
+"word": "海外",
+"reading": "かいがい",
+"meaning": "hải ngoại"
+}
+]
+},
+"下": {
+"char": "下",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "HẠ",
+"on": [
+"か",
+"げ"
+],
+"kun": [
+"した",
+"しも",
+"もと",
+"さ.げる",
+"さ.がる",
+"くだ.る",
+"くだ.り",
+"くだ.す",
+"-くだ.す",
+"くだ.さる",
+"お.ろす",
+"お.りる"
+],
+"strokes": 3,
+"meaningsEn": [
+"Below",
+"Down",
+"Descend",
+"Give"
+],
+"words": [
+{
+"word": "下",
+"reading": "した",
+"meaning": "bên dưới"
+},
+{
+"word": "下着",
+"reading": "したぎ",
+"meaning": "đồ lót"
+},
+{
+"word": "靴下",
+"reading": "くつした",
+"meaning": "tất, vớ"
+},
+{
+"word": "下げます",
+"reading": "さげます",
+"meaning": "hạ xuống, giảm đi"
+},
+{
+"word": "下がります",
+"reading": "さがります",
+"meaning": "rơi, lao xuống"
+},
+{
+"word": "下ろします",
+"reading": "おろします",
+"meaning": "rút (tiền)"
+},
+{
+"word": "地下",
+"reading": "ちか",
+"meaning": "tầng hầm"
+},
+{
+"word": "地下鉄",
+"reading": "ちかてつ",
+"meaning": "tàu điện ngầm"
+},
+{
+"word": "廊下",
+"reading": "ろうか",
+"meaning": "hành lang"
+},
+{
+"word": "以下",
+"reading": "いか",
+"meaning": "dưới mức (dưới 18t,...)"
+}
+]
+},
+"上": {
+"char": "上",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "THƯỢNG",
+"on": [
+"じょう",
+"しょう",
+"しゃん"
+],
+"kun": [
+"うえ",
+"-うえ",
+"うわ-",
+"かみ",
+"あ.げる",
+"-あ.げる",
+"あ.がる",
+"-あ.がる",
+"あ.がり",
+"-あ.がり",
+"のぼ.る",
+"のぼ.り",
+"のぼ.せる",
+"のぼ.す",
+"たてまつ.る"
+],
+"strokes": 3,
+"meaningsEn": [
+"Above",
+"Up"
+],
+"words": [
+{
+"word": "上",
+"reading": "うえ",
+"meaning": "bên trên"
+},
+{
+"word": "上着",
+"reading": "うわぎ",
+"meaning": "áo khoác"
+},
+{
+"word": "上がり",
+"reading": "あがり",
+"meaning": "tăng lên"
+},
+{
+"word": "召し上がります",
+"reading": "めしあがります",
+"meaning": "ăn, uống (kính ngữ)"
+},
+{
+"word": "上げます",
+"reading": "あげます",
+"meaning": "nâng lên, đưa lên"
+},
+{
+"word": "上ります",
+"reading": "のぼります",
+"meaning": "leo, trèo (cầu thang)"
+}
+]
+},
+"登": {
+"char": "登",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "ĐĂNG",
+"on": [
+"とう",
+"と",
+"どう",
+"しょう",
+"ちょう"
+],
+"kun": [
+"のぼ.る",
+"あ.がる"
+],
+"strokes": 12,
+"meaningsEn": [
+"Ascend",
+"Climb Up"
+],
+"words": [
+{
+"word": "登ります",
+"reading": "のぼります",
+"meaning": "mọc lên (mặt trời)"
+}
+]
+},
+"屋": {
+"char": "屋",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "ỐC",
+"on": [
+"おく"
+],
+"kun": [
+"や"
+],
+"strokes": 9,
+"meaningsEn": [
+"Roof",
+"House",
+"Shop",
+"Dealer"
+],
+"words": [
+{
+"word": "屋上",
+"reading": "おくじょう",
+"meaning": "sân thượng"
+}
+]
+},
+"以": {
+"char": "以",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "DĨ",
+"on": [
+"い"
+],
+"kun": [
+"もっ.て"
+],
+"strokes": 5,
+"meaningsEn": [
+"By Means Of",
+"Because",
+"In View Of",
+"Compared With"
+],
+"words": [
+{
+"word": "以上",
+"reading": "いじょう",
+"meaning": "hơn, nhiều hơn"
+}
+]
+},
+"左": {
+"char": "左",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "TẢ",
+"on": [
+"さ",
+"しゃ"
+],
+"kun": [
+"ひだり"
+],
+"strokes": 5,
+"meaningsEn": [
+"Left"
+],
+"words": [
+{
+"word": "左",
+"reading": "ひだり",
+"meaning": "phía bên trái"
+}
+]
+},
+"右": {
+"char": "右",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "HỮU",
+"on": [
+"う",
+"ゆう"
+],
+"kun": [
+"みぎ"
+],
+"strokes": 5,
+"meaningsEn": [
+"Right"
+],
+"words": [
+{
+"word": "右",
+"reading": "みぎ",
+"meaning": "phía bên phải"
+},
+{
+"word": "左右",
+"reading": "さゆ",
+"meaning": "trái phải"
+}
+]
+},
+"大": {
+"char": "大",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "ĐẠI",
+"on": [
+"だい",
+"たい"
+],
+"kun": [
+"おお-",
+"おお.きい",
+"-おお.いに"
+],
+"strokes": 3,
+"meaningsEn": [
+"Large",
+"Big"
+],
+"words": [
+{
+"word": "大きい",
+"reading": "おおきい",
+"meaning": "to, lớn (vật hữu hình)"
+},
+{
+"word": "大きな",
+"reading": "おおきな",
+"meaning": "độ lớn (vật vô hình)"
+},
+{
+"word": "大勢の",
+"reading": "おおぜいの",
+"meaning": "quần chúng, số đông"
+},
+{
+"word": "適当な大きさに",
+"reading": "てきとうなおおきさに",
+"meaning": "độ lớn vừa phải"
+},
+{
+"word": "大人",
+"reading": "おとな",
+"meaning": "người lớn"
+},
+{
+"word": "大丈夫",
+"reading": "だいじょうぶ",
+"meaning": "không sao"
+},
+{
+"word": "お大事に",
+"reading": "おだいじに",
+"meaning": "bảo trọng nhé! (dùng khi đi thăm bệnh)"
+},
+{
+"word": "大好きな",
+"reading": "だいすきな",
+"meaning": "rất thích, yêu"
+},
+{
+"word": "大学院",
+"reading": "だいがくいん",
+"meaning": "cao học"
+},
+{
+"word": "大統領",
+"reading": "だいとうりょう",
+"meaning": "tổng thống"
+},
+{
+"word": "大変",
+"reading": "たいへん",
+"meaning": "vất vả, khó khăn"
+},
+{
+"word": "大切",
+"reading": "たいせつ",
+"meaning": "quan trọng, cần thiết"
+},
+{
+"word": "大会",
+"reading": "たいかい",
+"meaning": "đại hội"
+}
+]
+},
+"小": {
+"char": "小",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "TIỂU",
+"on": [
+"しょう"
+],
+"kun": [
+"ちい.さい",
+"こ-",
+"お-",
+"さ-"
+],
+"strokes": 3,
+"meaningsEn": [
+"Little",
+"Small"
+],
+"words": [
+{
+"word": "小さい",
+"reading": "ちいさい",
+"meaning": "nhỏ, bé (vật hữu hình)"
+},
+{
+"word": "小さな",
+"reading": "ちいさな",
+"meaning": "độ nhỏ (vật vô hình)"
+},
+{
+"word": "小説",
+"reading": "しょうせつ",
+"meaning": "tiểu thuyết"
+},
+{
+"word": "小説家",
+"reading": "しょうせつか",
+"meaning": "tiểu thuyết gia"
+},
+{
+"word": "小学生",
+"reading": "しょうがくせい",
+"meaning": "học sinh tiểu học"
+},
+{
+"word": "小学校",
+"reading": "しょうがっこう",
+"meaning": "trường tiểu học"
+},
+{
+"word": "小鳥",
+"reading": "ことり",
+"meaning": "con chim con"
+}
+]
+},
+"古": {
+"char": "古",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "CỔ",
+"on": [
+"こ"
+],
+"kun": [
+"ふる.い",
+"ふる-",
+"-ふる.す"
+],
+"strokes": 5,
+"meaningsEn": [
+"Old"
+],
+"words": [
+{
+"word": "古い",
+"reading": "ふるい",
+"meaning": "cũ, cổ"
+}
+]
+},
+"高": {
+"char": "高",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "CAO",
+"on": [
+"こう"
+],
+"kun": [
+"たか.い",
+"たか",
+"-だか",
+"たか.まる",
+"たか.める"
+],
+"strokes": 10,
+"meaningsEn": [
+"Tall",
+"High",
+"Expensive"
+],
+"words": [
+{
+"word": "高い",
+"reading": "たかい",
+"meaning": "cao"
+},
+{
+"word": "高さ",
+"reading": "たかさ",
+"meaning": "độ cao"
+},
+{
+"word": "高校",
+"reading": "こうこう",
+"meaning": "trường THPT"
+}
+]
+},
+"安": {
+"char": "安",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "AN",
+"on": [
+"あん"
+],
+"kun": [
+"やす.い",
+"やす.まる",
+"やす",
+"やす.らか"
+],
+"strokes": 6,
+"meaningsEn": [
+"Relax",
+"Cheap",
+"Low",
+"Quiet"
+],
+"words": [
+{
+"word": "安い",
+"reading": "やすい",
+"meaning": "rẻ"
+},
+{
+"word": "安心します",
+"reading": "あんしんします",
+"meaning": "an tâm, yên tâm"
+},
+{
+"word": "安全",
+"reading": "あんぜん",
+"meaning": "an toàn"
+}
+]
+},
+"多": {
+"char": "多",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "ĐA",
+"on": [
+"た"
+],
+"kun": [
+"おお.い",
+"まさ.に",
+"まさ.る"
+],
+"strokes": 6,
+"meaningsEn": [
+"Many",
+"Frequent",
+"Much"
+],
+"words": [
+{
+"word": "多い",
+"reading": "おおい",
+"meaning": "nhiều"
+},
+{
+"word": "多分",
+"reading": "たぶん",
+"meaning": "có lẽ, có thể"
+}
+]
+},
+"男": {
+"char": "男",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "NAM",
+"on": [
+"だん",
+"なん"
+],
+"kun": [
+"おとこ",
+"お"
+],
+"strokes": 7,
+"meaningsEn": [
+"Male"
+],
+"words": [
+{
+"word": "男の人",
+"reading": "おとこのひと",
+"meaning": "người con trai"
+},
+{
+"word": "男の子",
+"reading": "おとこのこ",
+"meaning": "bé trai"
+},
+{
+"word": "男性",
+"reading": "だんせい",
+"meaning": "nam giới, nam tính"
+}
+]
+},
+"女": {
+"char": "女",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "NỮ",
+"on": [
+"じょ",
+"にょ",
+"にょう"
+],
+"kun": [
+"おんな",
+"め"
+],
+"strokes": 3,
+"meaningsEn": [
+"Woman",
+"Female"
+],
+"words": [
+{
+"word": "女の人",
+"reading": "おんなのひと",
+"meaning": "người con gái"
+},
+{
+"word": "女の子",
+"reading": "おんなのこ",
+"meaning": "bé gái"
+},
+{
+"word": "彼女",
+"reading": "かのじょ",
+"meaning": "bạn gái"
+},
+{
+"word": "女性",
+"reading": "じょせい",
+"meaning": "nữ giới, nữ tính"
+}
+]
+},
+"子": {
+"char": "子",
+"level": "N5",
+"group": "n5-8-10",
+"hanviet": "TỬ",
+"on": [
+"し",
+"す",
+"つ"
+],
+"kun": [
+"こ",
+"-こ",
+"ね"
+],
+"strokes": 3,
+"meaningsEn": [
+"Child",
+"Sign Of The Rat",
+"11pm-1am",
+"First Sign Of Chinese Zodiac"
+],
+"words": [
+{
+"word": "子供",
+"reading": "こども",
+"meaning": "trẻ em"
+},
+{
+"word": "子供たち",
+"reading": "こどもたち",
+"meaning": "bọn trẻ con"
+},
+{
+"word": "息子",
+"reading": "むすこ",
+"meaning": "người con trai"
+},
+{
+"word": "お子さん",
+"reading": "おこさん",
+"meaning": "con (của người khác)"
+},
+{
+"word": "親子どんぶり",
+"reading": "おやこどんぶり",
+"meaning": "cơm thịt gà và trứng"
+},
+{
+"word": "双子",
+"reading": "ふたご",
+"meaning": "cặp sinh đôi"
+},
+{
+"word": "調子",
+"reading": "ちょうし",
+"meaning": "tình trạng, trạng thái"
+},
+{
+"word": "帽子",
+"reading": "ぼうし",
+"meaning": "cái mũ"
+},
+{
+"word": "お菓子",
+"reading": "おかし",
+"meaning": "kẹo bánh"
+},
+{
+"word": "様子",
+"reading": "ようす",
+"meaning": "bộ dạng, dáng"
+}
+]
+},
+"父": {
+"char": "父",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "PHỤ",
+"on": [
+"ふ"
+],
+"kun": [
+"ちち"
+],
+"strokes": 4,
+"meaningsEn": [
+"Father"
+],
+"words": [
+{
+"word": "父",
+"reading": "ちち",
+"meaning": "bố, cha"
+},
+{
+"word": "祖父",
+"reading": "そふ",
+"meaning": "ông"
+}
+]
+},
+"母": {
+"char": "母",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "MẪU",
+"on": [
+"ぼ"
+],
+"kun": [
+"はは",
+"も"
+],
+"strokes": 5,
+"meaningsEn": [
+"Mother"
+],
+"words": [
+{
+"word": "母",
+"reading": "はは",
+"meaning": "mẹ"
+},
+{
+"word": "母の日",
+"reading": "ははのひ",
+"meaning": "ngày của mẹ"
+},
+{
+"word": "祖母",
+"reading": "そぼ",
+"meaning": "bà"
+}
+]
+},
+"友": {
+"char": "友",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "HỮU",
+"on": [
+"ゆう"
+],
+"kun": [
+"とも"
+],
+"strokes": 4,
+"meaningsEn": [
+"Friend"
+],
+"words": [
+{
+"word": "友達",
+"reading": "ともだち",
+"meaning": "bạn bè"
+}
+]
+},
+"名": {
+"char": "名",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "DANH",
+"on": [
+"めい",
+"みょう"
+],
+"kun": [
+"な",
+"-な"
+],
+"strokes": 6,
+"meaningsEn": [
+"Name",
+"Noted",
+"Distinguished",
+"Reputation"
+],
+"words": [
+{
+"word": "名前",
+"reading": "なまえ",
+"meaning": "tên"
+},
+{
+"word": "名刺",
+"reading": "めいし",
+"meaning": "danh thiếp"
+},
+{
+"word": "有名",
+"reading": "ゆうめい",
+"meaning": "nổi tiếng"
+}
+]
+},
+"音": {
+"char": "音",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "ÂM",
+"on": [
+"おん",
+"いん",
+"-のん"
+],
+"kun": [
+"おと",
+"ね"
+],
+"strokes": 9,
+"meaningsEn": [
+"Sound",
+"Noise"
+],
+"words": [
+{
+"word": "音",
+"reading": "おと",
+"meaning": "âm thanh"
+},
+{
+"word": "音楽",
+"reading": "おんがく",
+"meaning": "âm nhạc"
+},
+{
+"word": "発音",
+"reading": "はつおん",
+"meaning": "phát âm"
+},
+{
+"word": "音楽家",
+"reading": "おんがくか",
+"meaning": "nhà soạn nhạc"
+},
+{
+"word": "録音します",
+"reading": "ろくおんします",
+"meaning": "ghi âm"
+}
+]
+},
+"字": {
+"char": "字",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "TỰ",
+"on": [
+"じ"
+],
+"kun": [
+"あざ",
+"あざな",
+"-な"
+],
+"strokes": 6,
+"meaningsEn": [
+"Character",
+"Letter",
+"Word",
+"Section Of Village"
+],
+"words": [
+{
+"word": "漢字",
+"reading": "かんじ",
+"meaning": "chữ Hán"
+},
+{
+"word": "字",
+"reading": "じ",
+"meaning": "chữ"
+},
+{
+"word": "ローマ字",
+"reading": "ローマじ",
+"meaning": "chữ phiên âm"
+},
+{
+"word": "習字",
+"reading": "しゅうじ",
+"meaning": "luyện chữ"
+}
+]
+},
+"雨": {
+"char": "雨",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "VŨ",
+"on": [
+"う"
+],
+"kun": [
+"あめ",
+"あま-",
+"-さめ"
+],
+"strokes": 8,
+"meaningsEn": [
+"Rain"
+],
+"words": [
+{
+"word": "雨",
+"reading": "あめ",
+"meaning": "mưa"
+}
+]
+},
+"寺": {
+"char": "寺",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "TỰ",
+"on": [
+"じ"
+],
+"kun": [
+"てら"
+],
+"strokes": 6,
+"meaningsEn": [
+"Buddhist Temple"
+],
+"words": [
+{
+"word": "お寺",
+"reading": "おてら",
+"meaning": "đền chùa"
+}
+]
+},
+"米": {
+"char": "米",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "MỄ",
+"on": [
+"べい",
+"まい",
+"めえとる"
+],
+"kun": [
+"こめ",
+"よね"
+],
+"strokes": 6,
+"meaningsEn": [
+"Rice",
+"Usa",
+"Metre"
+],
+"words": [
+{
+"word": "米",
+"reading": "こめ",
+"meaning": "gạo"
+}
+]
+},
+"出": {
+"char": "出",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "XUẤT",
+"on": [
+"しゅつ",
+"すい"
+],
+"kun": [
+"で.る",
+"-で",
+"だ.す",
+"-だ.す",
+"い.でる",
+"い.だす"
+],
+"strokes": 5,
+"meaningsEn": [
+"Exit",
+"Leave",
+"Go Out",
+"Come Out"
+],
+"words": [
+{
+"word": "お出かけ",
+"reading": "おでかけ",
+"meaning": "ra ngoài"
+},
+{
+"word": "出ます",
+"reading": "でます",
+"meaning": "đi ra, xuất hiện"
+},
+{
+"word": "引き出し",
+"reading": "ひきだし",
+"meaning": "ngăn kéo"
+},
+{
+"word": "出かけます",
+"reading": "でかけます",
+"meaning": "đi ra ngoài"
+},
+{
+"word": "出します",
+"reading": "だします",
+"meaning": "đưa ra, nộp"
+},
+{
+"word": "出口",
+"reading": "でぐち",
+"meaning": "cửa ra"
+},
+{
+"word": "出張します",
+"reading": "しゅっちょうします",
+"meaning": "đi công tác"
+},
+{
+"word": "出席します",
+"reading": "しゅっせきします",
+"meaning": "tham gia"
+},
+{
+"word": "輸出します",
+"reading": "ゆしゅつします",
+"meaning": "xuất khẩu"
+},
+{
+"word": "出発します",
+"reading": "しゅっぱつします",
+"meaning": "xuất phát"
+}
+]
+},
+"入": {
+"char": "入",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "NHẬP",
+"on": [
+"にゅう",
+"じゅ"
+],
+"kun": [
+"い.る",
+"-い.る",
+"-い.り",
+"い.れる",
+"-い.れ",
+"はい.る"
+],
+"strokes": 2,
+"meaningsEn": [
+"Enter",
+"Insert"
+],
+"words": [
+{
+"word": "入ります",
+"reading": "はいります",
+"meaning": "đi vào, vào"
+},
+{
+"word": "入れます",
+"reading": "いれます",
+"meaning": "cho vào"
+},
+{
+"word": "押し入れ",
+"reading": "おしいれ",
+"meaning": "nút nhấn"
+},
+{
+"word": "入口",
+"reading": "いりぐち",
+"meaning": "lối vào"
+},
+{
+"word": "立入禁止",
+"reading": "たちいりきんし",
+"meaning": "cấm vào"
+},
+{
+"word": "入力します",
+"reading": "にゅうりょくします",
+"meaning": "nhập, đưa vào"
+},
+{
+"word": "輸入します",
+"reading": "ゆにゅうします",
+"meaning": "nhập khẩu"
+},
+{
+"word": "入院します",
+"reading": "にゅういんします",
+"meaning": "nhập viện"
+},
+{
+"word": "入学します",
+"reading": "にゅうがくします",
+"meaning": "nhập học"
+}
+]
+},
+"立": {
+"char": "立",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "LẬP",
+"on": [
+"りつ",
+"りゅう",
+"りっとる"
+],
+"kun": [
+"た.つ",
+"-た.つ",
+"た.ち-",
+"た.てる",
+"-た.てる",
+"た.て-",
+"たて-",
+"-た.て",
+"-だ.て",
+"-だ.てる"
+],
+"strokes": 5,
+"meaningsEn": [
+"Stand Up",
+"Rise",
+"Set Up",
+"Erect"
+],
+"words": [
+{
+"word": "立ちます",
+"reading": "たちます",
+"meaning": "dùng"
+},
+{
+"word": "役に立ちます",
+"reading": "やくにたちます",
+"meaning": "có ích"
+},
+{
+"word": "組み立てます",
+"reading": "くみたてます",
+"meaning": "lắp ráp"
+}
+]
+},
+"言": {
+"char": "言",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "NGÔN",
+"on": [
+"げん",
+"ごん"
+],
+"kun": [
+"い.う",
+"こと"
+],
+"strokes": 7,
+"meaningsEn": [
+"Say",
+"Word"
+],
+"words": [
+{
+"word": "言います",
+"reading": "いいます",
+"meaning": "nói"
+},
+{
+"word": "言い伝え",
+"reading": "いいつたえ",
+"meaning": "truyền đạt lại"
+}
+]
+},
+"話": {
+"char": "話",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "THOẠI",
+"on": [
+"わ"
+],
+"kun": [
+"はな.す",
+"はなし"
+],
+"strokes": 13,
+"meaningsEn": [
+"Tale",
+"Talk"
+],
+"words": [
+{
+"word": "話します",
+"reading": "はなします",
+"meaning": "nói chuyện"
+},
+{
+"word": "話",
+"reading": "はなし",
+"meaning": "câu chuyện"
+}
+]
+},
+"長": {
+"char": "長",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "TRƯỜNG",
+"on": [
+"ちょう"
+],
+"kun": [
+"なが.い",
+"おさ"
+],
+"strokes": 8,
+"meaningsEn": [
+"Long",
+"Leader",
+"Superior",
+"Senior"
+],
+"words": [
+{
+"word": "長い",
+"reading": "ながい",
+"meaning": "dài"
+},
+{
+"word": "長さ",
+"reading": "ながさ",
+"meaning": "độ dài"
+},
+{
+"word": "長生き",
+"reading": "ながいき",
+"meaning": "sống lâu"
+}
+]
+},
+"説": {
+"char": "説",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "THUYẾT",
+"on": [
+"せつ",
+"ぜい"
+],
+"kun": [
+"と.く"
+],
+"strokes": 14,
+"meaningsEn": [
+"Opinion",
+"Theory",
+"Explanation",
+"Rumor"
+],
+"words": [
+{
+"word": "説明します",
+"reading": "せつめいします",
+"meaning": "giải thích"
+},
+{
+"word": "説明書",
+"reading": "せつめいしょ",
+"meaning": "sách hướng dẫn"
+}
+]
+},
+"発": {
+"char": "発",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "PHÁT",
+"on": [
+"はつ",
+"ほつ"
+],
+"kun": [
+"た.つ",
+"あば.く",
+"おこ.る",
+"つか.わす",
+"はな.つ"
+],
+"strokes": 9,
+"meaningsEn": [
+"Departure",
+"Discharge",
+"Publish",
+"Emit"
+],
+"words": [
+{
+"word": "発明します",
+"reading": "はつめいします",
+"meaning": "phát minh"
+}
+]
+},
+"暗": {
+"char": "暗",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "ÁM",
+"on": [
+"あん"
+],
+"kun": [
+"くら.い",
+"くら.む",
+"くれ.る"
+],
+"strokes": 13,
+"meaningsEn": [
+"Darkness",
+"Disappear",
+"Shade",
+"Informal"
+],
+"words": [
+{
+"word": "暗い",
+"reading": "くらい",
+"meaning": "tối"
+},
+{
+"word": "暗証番号",
+"reading": "あんしょうばんごう",
+"meaning": "mã số bảo mật"
+}
+]
+},
+"元": {
+"char": "元",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "NGUYÊN",
+"on": [
+"げん",
+"がん"
+],
+"kun": [
+"もと"
+],
+"strokes": 4,
+"meaningsEn": [
+"Beginning",
+"Former Time",
+"Origin"
+],
+"words": [
+{
+"word": "元のところ",
+"reading": "もとのところ",
+"meaning": "chỗ cũ"
+},
+{
+"word": "元気な",
+"reading": "げんきな",
+"meaning": "khỏe mạnh"
+}
+]
+},
+"好": {
+"char": "好",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "HẢO",
+"on": [
+"こう"
+],
+"kun": [
+"この.む",
+"す.く",
+"よ.い",
+"い.い"
+],
+"strokes": 6,
+"meaningsEn": [
+"Fond",
+"Pleasing",
+"Like Something"
+],
+"words": [
+{
+"word": "好きな",
+"reading": "すきな",
+"meaning": "thích"
+},
+{
+"word": "大好きな",
+"reading": "だいすきな",
+"meaning": "rất thích, yêu"
+}
+]
+},
+"足": {
+"char": "足",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "TÚC",
+"on": [
+"そく"
+],
+"kun": [
+"あし",
+"た.りる",
+"た.る",
+"た.す"
+],
+"strokes": 7,
+"meaningsEn": [
+"Leg",
+"Foot",
+"Be Sufficient",
+"Counter For Pairs Of Footwear"
+],
+"words": [
+{
+"word": "足",
+"reading": "あし",
+"meaning": "chân"
+},
+{
+"word": "足ります",
+"reading": "たります",
+"meaning": "đủ, đạt"
+}
+]
+},
+"東": {
+"char": "東",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "ĐÔNG",
+"on": [
+"とう"
+],
+"kun": [
+"ひがし"
+],
+"strokes": 8,
+"meaningsEn": [
+"East"
+],
+"words": [
+{
+"word": "東",
+"reading": "ひがし",
+"meaning": "phía Đông"
+},
+{
+"word": "東京",
+"reading": "とうきょう",
+"meaning": "Tokyo"
+}
+]
+},
+"西": {
+"char": "西",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "TÂY",
+"on": [
+"せい",
+"さい",
+"す"
+],
+"kun": [
+"にし"
+],
+"strokes": 6,
+"meaningsEn": [
+"West",
+"Spain"
+],
+"words": [
+{
+"word": "西",
+"reading": "にし",
+"meaning": "phía Tây"
+},
+{
+"word": "西洋化します",
+"reading": "せいようかします",
+"meaning": "tây hóa"
+}
+]
+},
+"南": {
+"char": "南",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "NAM",
+"on": [
+"なん",
+"な"
+],
+"kun": [
+"みなみ"
+],
+"strokes": 9,
+"meaningsEn": [
+"South"
+],
+"words": [
+{
+"word": "南",
+"reading": "みなみ",
+"meaning": "phía Nam"
+}
+]
+},
+"北": {
+"char": "北",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "BẮC",
+"on": [
+"ほく"
+],
+"kun": [
+"きた"
+],
+"strokes": 5,
+"meaningsEn": [
+"North"
+],
+"words": [
+{
+"word": "北",
+"reading": "きた",
+"meaning": "phía Bắc"
+}
+]
+},
+"夕": {
+"char": "夕",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "TỊCH",
+"on": [
+"せき"
+],
+"kun": [
+"ゆう"
+],
+"strokes": 3,
+"meaningsEn": [
+"Evening"
+],
+"words": [
+{
+"word": "夕方",
+"reading": "ゆうがた",
+"meaning": "hoàng hôn, chiều tối"
+}
+]
+},
+"石": {
+"char": "石",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "THẠCH",
+"on": [
+"せき",
+"しゃく",
+"こく"
+],
+"kun": [
+"いし"
+],
+"strokes": 5,
+"meaningsEn": [
+"Stone"
+],
+"words": [
+{
+"word": "石",
+"reading": "いし",
+"meaning": "hòn đá"
+},
+{
+"word": "石油",
+"reading": "せきゆ",
+"meaning": "dầu hỏa"
+}
+]
+},
+"体": {
+"char": "体",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "THỂ",
+"on": [
+"たい",
+"てい"
+],
+"kun": [
+"からだ",
+"かたち"
+],
+"strokes": 7,
+"meaningsEn": [
+"Body",
+"Substance",
+"Object",
+"Reality"
+],
+"words": [
+{
+"word": "体",
+"reading": "からだ",
+"meaning": "cơ thể"
+},
+{
+"word": "体がいい",
+"reading": "からだがいい",
+"meaning": "cơ thể khỏe mạnh"
+},
+{
+"word": "体育館",
+"reading": "たいいくかん",
+"meaning": "nhà thi đấu"
+},
+{
+"word": "体温計",
+"reading": "たいおんけい",
+"meaning": "nhiệt kế"
+}
+]
+},
+"目": {
+"char": "目",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "MỤC",
+"on": [
+"もく",
+"ぼく"
+],
+"kun": [
+"め",
+"-め",
+"ま-"
+],
+"strokes": 5,
+"meaningsEn": [
+"Eye",
+"Class",
+"Look",
+"Insight"
+],
+"words": [
+{
+"word": "目",
+"reading": "め",
+"meaning": "mắt"
+},
+{
+"word": "～目",
+"reading": "～め",
+"meaning": "thứ ~ (chỉ thứ tự)"
+},
+{
+"word": "目覚まし",
+"reading": "めざまし",
+"meaning": "báo thức"
+},
+{
+"word": "目指します",
+"reading": "めざします",
+"meaning": "nhắm, hướng đến"
+},
+{
+"word": "お目にかかります",
+"reading": "おめにかかります",
+"meaning": "gặp (khiêm nhường ngữ)"
+},
+{
+"word": "目的",
+"reading": "もくてき",
+"meaning": "mục tiêu"
+}
+]
+},
+"耳": {
+"char": "耳",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "NHĨ",
+"on": [
+"じ"
+],
+"kun": [
+"みみ"
+],
+"strokes": 6,
+"meaningsEn": [
+"Ear"
+],
+"words": [
+{
+"word": "耳",
+"reading": "みみ",
+"meaning": "cái tai"
+}
+]
+},
+"口": {
+"char": "口",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "KHẨU",
+"on": [
+"こう",
+"く"
+],
+"kun": [
+"くち"
+],
+"strokes": 3,
+"meaningsEn": [
+"Mouth"
+],
+"words": [
+{
+"word": "口",
+"reading": "くち",
+"meaning": "cái miệng"
+},
+{
+"word": "非常口",
+"reading": "ひじょうぐち",
+"meaning": "lối khẩn cấp"
+},
+{
+"word": "人口",
+"reading": "じんこう",
+"meaning": "dân số"
+}
+]
+},
+"鳥": {
+"char": "鳥",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "ĐIỂU",
+"on": [
+"ちょう"
+],
+"kun": [
+"とり"
+],
+"strokes": 11,
+"meaningsEn": [
+"Bird",
+"Chicken"
+],
+"words": [
+{
+"word": "鳥",
+"reading": "とり",
+"meaning": "con chim"
+}
+]
+},
+"犬": {
+"char": "犬",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "KHUYỂN",
+"on": [
+"けん"
+],
+"kun": [
+"いぬ",
+"いぬ-"
+],
+"strokes": 4,
+"meaningsEn": [
+"Dog"
+],
+"words": [
+{
+"word": "犬",
+"reading": "いぬ",
+"meaning": "con chó"
+}
+]
+},
+"竹": {
+"char": "竹",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "TRÚC",
+"on": [
+"ちく"
+],
+"kun": [
+"たけ"
+],
+"strokes": 6,
+"meaningsEn": [
+"Bamboo"
+],
+"words": [
+{
+"word": "竹",
+"reading": "たけ",
+"meaning": "cây tre"
+},
+{
+"word": "竹林",
+"reading": "ちくりん",
+"meaning": "rừng tre"
+}
+]
+},
+"貝": {
+"char": "貝",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "BỐI",
+"on": [
+"ばい"
+],
+"kun": [
+"かい"
+],
+"strokes": 7,
+"meaningsEn": [
+"Shellfish"
+],
+"words": [
+{
+"word": "貝",
+"reading": "かい",
+"meaning": "con sò"
+}
+]
+},
+"林": {
+"char": "林",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "LÂM",
+"on": [
+"りん"
+],
+"kun": [
+"はやし"
+],
+"strokes": 8,
+"meaningsEn": [
+"Grove",
+"Forest"
+],
+"words": [
+{
+"word": "林",
+"reading": "はやし",
+"meaning": "rừng thưa"
+},
+{
+"word": "森林",
+"reading": "しんりん",
+"meaning": "vùng rừng rậm"
+}
+]
+},
+"森": {
+"char": "森",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "SÂM",
+"on": [
+"しん"
+],
+"kun": [
+"もり"
+],
+"strokes": 12,
+"meaningsEn": [
+"Forest",
+"Woods"
+],
+"words": [
+{
+"word": "森",
+"reading": "もり",
+"meaning": "rừng rậm"
+}
+]
+},
+"畑": {
+"char": "畑",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "ĐIỀN",
+"on": [],
+"kun": [
+"はた",
+"はたけ",
+"-ばたけ"
+],
+"strokes": 9,
+"meaningsEn": [
+"Farm",
+"Field",
+"Garden",
+"One's Specialty"
+],
+"words": [
+{
+"word": "畑",
+"reading": "はたけ",
+"meaning": "ruộng"
+}
+]
+},
+"門": {
+"char": "門",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "MÔN",
+"on": [
+"もん"
+],
+"kun": [
+"かど",
+"と"
+],
+"strokes": 8,
+"meaningsEn": [
+"Gate",
+"Counter For Cannons"
+],
+"words": [
+{
+"word": "専門",
+"reading": "せんもん",
+"meaning": "chuyên môn"
+},
+{
+"word": "入門",
+"reading": "にゅうもん",
+"meaning": "nhập môn"
+}
+]
+},
+"岩": {
+"char": "岩",
+"level": "N5",
+"group": "n5-10-12",
+"hanviet": "NHAM",
+"on": [
+"がん"
+],
+"kun": [
+"いわ"
+],
+"strokes": 8,
+"meaningsEn": [
+"Boulder",
+"Rock",
+"Cliff"
+],
+"words": [
+{
+"word": "岩",
+"reading": "いわ",
+"meaning": "đá, tảng đá"
+}
+]
+},
+"力": {
+"char": "力",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "LỰC",
+"on": [
+"りょく",
+"りき",
+"りい"
+],
+"kun": [
+"ちから"
+],
+"strokes": 2,
+"meaningsEn": [
+"Power",
+"Strength",
+"Strong",
+"Strain"
+],
+"words": [
+{
+"word": "力",
+"reading": "ちから",
+"meaning": "sức mạnh"
+},
+{
+"word": "協力",
+"reading": "きょうりょく",
+"meaning": "hợp tác"
+}
+]
+},
+"動": {
+"char": "動",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "ĐỘNG",
+"on": [
+"どう"
+],
+"kun": [
+"うご.く",
+"うご.かす"
+],
+"strokes": 11,
+"meaningsEn": [
+"Move",
+"Motion",
+"Change",
+"Confusion"
+],
+"words": [
+{
+"word": "動きます",
+"reading": "うごきます",
+"meaning": "chuyển động"
+},
+{
+"word": "運動します",
+"reading": "うんどうします",
+"meaning": "vận động, thể dục"
+},
+{
+"word": "自動",
+"reading": "じどう",
+"meaning": "tự động"
+},
+{
+"word": "動画",
+"reading": "どうが",
+"meaning": "video, clip"
+},
+{
+"word": "動物",
+"reading": "どうぶつ",
+"meaning": "động vật"
+},
+{
+"word": "感動",
+"reading": "かんどう",
+"meaning": "cảm động, ấn tượng"
+},
+{
+"word": "不動産",
+"reading": "ふどうさん",
+"meaning": "bất động sản"
+}
+]
+},
+"働": {
+"char": "働",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "ĐỘNG",
+"on": [
+"どう"
+],
+"kun": [
+"はたら.く"
+],
+"strokes": 13,
+"meaningsEn": [
+"Work",
+"(kokuji)"
+],
+"words": [
+{
+"word": "働きます",
+"reading": "はたらきます",
+"meaning": "làm việc"
+}
+]
+},
+"知": {
+"char": "知",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "TRI",
+"on": [
+"ち"
+],
+"kun": [
+"し.る",
+"し.らせる"
+],
+"strokes": 8,
+"meaningsEn": [
+"Know",
+"Wisdom"
+],
+"words": [
+{
+"word": "知ります",
+"reading": "しります",
+"meaning": "biết"
+},
+{
+"word": "お知らせ",
+"reading": "おしらせ",
+"meaning": "thông báo"
+},
+{
+"word": "知り合い",
+"reading": "しりあい",
+"meaning": "người quen"
+},
+{
+"word": "承知",
+"reading": "しょうち",
+"meaning": "đồng ý, hiểu rõ"
+}
+]
+},
+"短": {
+"char": "短",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "ĐOẢN",
+"on": [
+"たん"
+],
+"kun": [
+"みじか.い"
+],
+"strokes": 12,
+"meaningsEn": [
+"Short",
+"Brevity",
+"Fault",
+"Defect"
+],
+"words": [
+{
+"word": "短い",
+"reading": "みじかい",
+"meaning": "ngắn"
+},
+{
+"word": "短気",
+"reading": "たんき",
+"meaning": "nóng nảy"
+}
+]
+},
+"医": {
+"char": "医",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "Y",
+"on": [
+"い"
+],
+"kun": [
+"い.やす",
+"い.する",
+"くすし"
+],
+"strokes": 7,
+"meaningsEn": [
+"Doctor",
+"Medicine"
+],
+"words": [
+{
+"word": "医者",
+"reading": "いしゃ",
+"meaning": "bác sĩ"
+},
+{
+"word": "歯医者",
+"reading": "はいしゃ",
+"meaning": "nha sĩ"
+},
+{
+"word": "医学",
+"reading": "いがく",
+"meaning": "y học"
+}
+]
+},
+"皿": {
+"char": "皿",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "MÃNH",
+"on": [
+"べい"
+],
+"kun": [
+"さら"
+],
+"strokes": 5,
+"meaningsEn": [
+"Dish",
+"A Helping",
+"Plate"
+],
+"words": [
+{
+"word": "お皿",
+"reading": "おさら",
+"meaning": "cái đĩa"
+}
+]
+},
+"血": {
+"char": "血",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "HUYẾT",
+"on": [
+"けつ"
+],
+"kun": [
+"ち"
+],
+"strokes": 6,
+"meaningsEn": [
+"Blood"
+],
+"words": [
+{
+"word": "血",
+"reading": "ち",
+"meaning": "máu"
+}
+]
+},
+"工": {
+"char": "工",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "CÔNG",
+"on": [
+"こう",
+"く",
+"ぐ"
+],
+"kun": [],
+"strokes": 3,
+"meaningsEn": [
+"Craft",
+"Construction",
+"Katakana E Radical (no. 48)"
+],
+"words": [
+{
+"word": "工事",
+"reading": "こうじ",
+"meaning": "công trình, thi công"
+},
+{
+"word": "工場",
+"reading": "こうじょう",
+"meaning": "nhà máy"
+}
+]
+},
+"空": {
+"char": "空",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "KHÔNG",
+"on": [
+"くう"
+],
+"kun": [
+"そら",
+"あ.く",
+"あ.き",
+"あ.ける",
+"から",
+"す.く",
+"す.かす",
+"むな.しい"
+],
+"strokes": 8,
+"meaningsEn": [
+"Empty",
+"Sky",
+"Void",
+"Vacant"
+],
+"words": [
+{
+"word": "空",
+"reading": "そら",
+"meaning": "bầu trời"
+},
+{
+"word": "空港",
+"reading": "くうこう",
+"meaning": "sân bay"
+},
+{
+"word": "空気",
+"reading": "くうき",
+"meaning": "không khí"
+}
+]
+},
+"試": {
+"char": "試",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "THÍ",
+"on": [
+"し"
+],
+"kun": [
+"こころ.みる",
+"ため.す"
+],
+"strokes": 13,
+"meaningsEn": [
+"Test",
+"Try",
+"Attempt",
+"Experiment"
+],
+"words": [
+{
+"word": "試験",
+"reading": "しけん",
+"meaning": "kỳ thi"
+},
+{
+"word": "試合",
+"reading": "しあい",
+"meaning": "trận đấu"
+},
+{
+"word": "試着します",
+"reading": "しちゃくします",
+"meaning": "mặc thử"
+}
+]
+},
+"計": {
+"char": "計",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "KẾ",
+"on": [
+"けい"
+],
+"kun": [
+"はか.る",
+"はか.らう"
+],
+"strokes": 9,
+"meaningsEn": [
+"Plot",
+"Plan",
+"Scheme",
+"Measure"
+],
+"words": [
+{
+"word": "時計",
+"reading": "とけい",
+"meaning": "đồng hồ"
+},
+{
+"word": "計算",
+"reading": "けいさん",
+"meaning": "tính toán"
+},
+{
+"word": "腕時計",
+"reading": "うでどけい",
+"meaning": "đồng hồ đeo tay"
+},
+{
+"word": "計画",
+"reading": "けいかく",
+"meaning": "kế hoạch"
+}
+]
+},
+"明": {
+"char": "明",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "MINH",
+"on": [
+"めい",
+"みょう",
+"みん"
+],
+"kun": [
+"あ.かり",
+"あか.るい",
+"あか.るむ",
+"あか.らむ",
+"あき.らか",
+"あ.ける",
+"-あ.け",
+"あ.く",
+"あ.くる",
+"あ.かす"
+],
+"strokes": 8,
+"meaningsEn": [
+"Bright",
+"Light"
+],
+"words": [
+{
+"word": "説明します",
+"reading": "せつめいします",
+"meaning": "giải thích"
+},
+{
+"word": "説明会",
+"reading": "せつめいかい",
+"meaning": "buổi hướng dẫn, giải thích"
+},
+{
+"word": "説明書",
+"reading": "せつめいしょ",
+"meaning": "sách hướng dẫn"
+}
+]
+},
+"心": {
+"char": "心",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "TÂM",
+"on": [
+"しん"
+],
+"kun": [
+"こころ",
+"-ごころ"
+],
+"strokes": 4,
+"meaningsEn": [
+"Heart",
+"Mind",
+"Spirit",
+"Heart Radical (no. 61)"
+],
+"words": [
+{
+"word": "安心します",
+"reading": "あんしんします",
+"meaning": "yên tâm"
+},
+{
+"word": "心配します",
+"reading": "しんぱいします",
+"meaning": "lo lắng"
+}
+]
+},
+"思": {
+"char": "思",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "TƯ",
+"on": [
+"し"
+],
+"kun": [
+"おも.う",
+"おもえら.く",
+"おぼ.す"
+],
+"strokes": 9,
+"meaningsEn": [
+"Think"
+],
+"words": [
+{
+"word": "思います",
+"reading": "おもいます",
+"meaning": "nghĩ, cảm thấy"
+},
+{
+"word": "思い出します",
+"reading": "おもいだします",
+"meaning": "nhớ ra"
+},
+{
+"word": "不思議",
+"reading": "ふしぎ",
+"meaning": "kỳ lạ, khó hiểu"
+}
+]
+},
+"性": {
+"char": "性",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "TÍNH",
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"さが"
+],
+"strokes": 8,
+"meaningsEn": [
+"Sex",
+"Gender",
+"Nature"
+],
+"words": [
+{
+"word": "女性",
+"reading": "じょせい",
+"meaning": "phụ nữ"
+},
+{
+"word": "男性",
+"reading": "だんせい",
+"meaning": "đàn ông"
+},
+{
+"word": "性格",
+"reading": "せいかく",
+"meaning": "tính cách"
+}
+]
+},
+"地": {
+"char": "地",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "ĐỊA",
+"on": [
+"ち",
+"じ"
+],
+"kun": [],
+"strokes": 6,
+"meaningsEn": [
+"Ground",
+"Earth"
+],
+"words": [
+{
+"word": "地図",
+"reading": "ちず",
+"meaning": "bản đồ"
+},
+{
+"word": "地下鉄",
+"reading": "ちかてつ",
+"meaning": "tàu điện ngầm"
+},
+{
+"word": "地面",
+"reading": "じめん",
+"meaning": "mặt đất"
+},
+{
+"word": "地震",
+"reading": "じしん",
+"meaning": "động đất"
+}
+]
+},
+"池": {
+"char": "池",
+"level": "N4",
+"group": "n4-15-16",
+"hanviet": "TRÌ",
+"on": [
+"ち"
+],
+"kun": [
+"いけ"
+],
+"strokes": 6,
+"meaningsEn": [
+"Pond",
+"Cistern",
+"Pool",
+"Reservoir"
+],
+"words": [
+{
+"word": "池",
+"reading": "いけ",
+"meaning": "ao"
+},
+{
+"word": "電池",
+"reading": "でんち",
+"meaning": "pin, cục pin"
+}
+]
+},
+"公": {
+"char": "公",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "CÔNG",
+"on": [
+"こう",
+"く"
+],
+"kun": [
+"おおやけ"
+],
+"strokes": 4,
+"meaningsEn": [
+"Public",
+"Prince",
+"Official",
+"Governmental"
+],
+"words": [
+{
+"word": "公園",
+"reading": "こうえん",
+"meaning": "công viên"
+},
+{
+"word": "主人公",
+"reading": "しゅじんこう",
+"meaning": "nhân vật chính"
+}
+]
+},
+"広": {
+"char": "広",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "QUẢNG",
+"on": [
+"こう"
+],
+"kun": [
+"ひろ.い",
+"ひろ.まる",
+"ひろ.める",
+"ひろ.がる",
+"ひろ.げる"
+],
+"strokes": 5,
+"meaningsEn": [
+"Wide",
+"Broad",
+"Spacious"
+],
+"words": [
+{
+"word": "広い",
+"reading": "ひろい",
+"meaning": "rộng"
+},
+{
+"word": "広告",
+"reading": "こうこく",
+"meaning": "quảng cáo"
+}
+]
+},
+"去": {
+"char": "去",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "KHỨ",
+"on": [
+"きょ",
+"こ"
+],
+"kun": [
+"さ.る",
+"-さ.る"
+],
+"strokes": 5,
+"meaningsEn": [
+"Gone",
+"Past",
+"Quit",
+"Leave"
+],
+"words": [
+{
+"word": "去年",
+"reading": "きょねん",
+"meaning": "năm ngoái"
+}
+]
+},
+"転": {
+"char": "転",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "CHUYỂN",
+"on": [
+"てん"
+],
+"kun": [
+"ころ.がる",
+"ころ.げる",
+"ころ.がす",
+"ころ.ぶ",
+"まろ.ぶ",
+"うたた",
+"うつ.る",
+"くる.めく"
+],
+"strokes": 11,
+"meaningsEn": [
+"Revolve",
+"Turn Around",
+"Change"
+],
+"words": [
+{
+"word": "転びます",
+"reading": "ころびます",
+"meaning": "ngã, té"
+},
+{
+"word": "運転します",
+"reading": "うんてんします",
+"meaning": "lái xe"
+},
+{
+"word": "自転車",
+"reading": "じてんしゃ",
+"meaning": "xe đạp"
+},
+{
+"word": "運転手",
+"reading": "うんてんしゅ",
+"meaning": "tài xế"
+}
+]
+},
+"遠": {
+"char": "遠",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "VIỄN",
+"on": [
+"えん",
+"おん"
+],
+"kun": [
+"とお.い"
+],
+"strokes": 13,
+"meaningsEn": [
+"Distant",
+"Far"
+],
+"words": [
+{
+"word": "遠い",
+"reading": "とおい",
+"meaning": "xa"
+}
+]
+},
+"園": {
+"char": "園",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "VIÊN",
+"on": [
+"えん"
+],
+"kun": [
+"その"
+],
+"strokes": 13,
+"meaningsEn": [
+"Park",
+"Garden",
+"Yard",
+"Farm"
+],
+"words": [
+{
+"word": "遊園地",
+"reading": "ゆうえんち",
+"meaning": "khu vui chơi"
+},
+{
+"word": "動物園",
+"reading": "どうぶつえん",
+"meaning": "sở thú"
+},
+{
+"word": "保育園",
+"reading": "ほいくえん",
+"meaning": "nhà trẻ"
+}
+]
+},
+"台": {
+"char": "台",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "ĐÀI",
+"on": [
+"だい",
+"たい"
+],
+"kun": [
+"うてな",
+"われ",
+"つかさ"
+],
+"strokes": 5,
+"meaningsEn": [
+"Pedestal",
+"A Stand",
+"Counter For Machines And Vehicles"
+],
+"words": [
+{
+"word": "台所",
+"reading": "だいどころ",
+"meaning": "nhà bếp"
+},
+{
+"word": "台風",
+"reading": "たいふう",
+"meaning": "bão"
+}
+]
+},
+"始": {
+"char": "始",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "THUỶ",
+"on": [
+"し"
+],
+"kun": [
+"はじ.める",
+"-はじ.める",
+"はじ.まる"
+],
+"strokes": 8,
+"meaningsEn": [
+"Commence",
+"Begin"
+],
+"words": [
+{
+"word": "始めます",
+"reading": "はじめます",
+"meaning": "bắt đầu (cái gì đó)"
+},
+{
+"word": "始まります",
+"reading": "はじまります",
+"meaning": "bắt đầu (tự động)"
+},
+{
+"word": "開始",
+"reading": "かいし",
+"meaning": "khởi đầu"
+}
+]
+},
+"治": {
+"char": "治",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "TRỊ",
+"on": [
+"じ",
+"ち"
+],
+"kun": [
+"おさ.める",
+"おさ.まる",
+"なお.る",
+"なお.す"
+],
+"strokes": 8,
+"meaningsEn": [
+"Reign",
+"Be At Peace",
+"Calm Down",
+"Subdue"
+],
+"words": [
+{
+"word": "治します",
+"reading": "なおします",
+"meaning": "chữa, trị"
+},
+{
+"word": "治ります",
+"reading": "なおります",
+"meaning": "khỏi (bệnh)"
+},
+{
+"word": "政治",
+"reading": "せいじ",
+"meaning": "chính trị"
+}
+]
+},
+"正": {
+"char": "正",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "CHÍNH",
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"ただ.しい",
+"ただ.す",
+"まさ",
+"まさ.に"
+],
+"strokes": 5,
+"meaningsEn": [
+"Correct",
+"Justice",
+"Righteous",
+"10**40"
+],
+"words": [
+{
+"word": "正しい",
+"reading": "ただしい",
+"meaning": "đúng, chính xác"
+},
+{
+"word": "お正月",
+"reading": "おしょうがつ",
+"meaning": "Tết"
+}
+]
+},
+"政": {
+"char": "政",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "CHÍNH",
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"まつりごと",
+"まん"
+],
+"strokes": 9,
+"meaningsEn": [
+"Politics",
+"Government"
+],
+"words": [
+{
+"word": "政治",
+"reading": "せいじ",
+"meaning": "chính trị"
+}
+]
+},
+"王": {
+"char": "王",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "VƯƠNG",
+"on": [
+"おう",
+"-のう"
+],
+"kun": [],
+"strokes": 4,
+"meaningsEn": [
+"King",
+"Rule",
+"Magnate"
+],
+"words": [
+{
+"word": "王様",
+"reading": "おうさま",
+"meaning": "nhà vua"
+}
+]
+},
+"玉": {
+"char": "玉",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "NGỌC",
+"on": [
+"ぎょく"
+],
+"kun": [
+"たま",
+"たま-",
+"-だま"
+],
+"strokes": 5,
+"meaningsEn": [
+"Jewel",
+"Ball"
+],
+"words": [
+{
+"word": "お年玉",
+"reading": "おとしだま",
+"meaning": "tiền mừng tuổi"
+},
+{
+"word": "目玉焼き",
+"reading": "めだまやき",
+"meaning": "trứng ốp la"
+}
+]
+},
+"国": {
+"char": "国",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "QUỐC",
+"on": [
+"こく"
+],
+"kun": [
+"くに"
+],
+"strokes": 8,
+"meaningsEn": [
+"Country"
+],
+"words": [
+{
+"word": "国",
+"reading": "くに",
+"meaning": "đất nước"
+},
+{
+"word": "外国",
+"reading": "がいこく",
+"meaning": "nước ngoài"
+},
+{
+"word": "外国語",
+"reading": "がいこくご",
+"meaning": "ngoại ngữ"
+},
+{
+"word": "国際",
+"reading": "こくさい",
+"meaning": "quốc tế"
+}
+]
+},
+"主": {
+"char": "主",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "CHỦ",
+"on": [
+"しゅ",
+"す",
+"しゅう"
+],
+"kun": [
+"ぬし",
+"おも",
+"あるじ"
+],
+"strokes": 5,
+"meaningsEn": [
+"Lord",
+"Chief",
+"Master",
+"Main Thing"
+],
+"words": [
+{
+"word": "飼い主",
+"reading": "かいぬし",
+"meaning": "chủ nuôi (thú cưng)"
+},
+{
+"word": "ご主人",
+"reading": "ごしゅじん",
+"meaning": "chồng (người khác)"
+},
+{
+"word": "主人公",
+"reading": "しゅじんこう",
+"meaning": "nhân vật chính"
+}
+]
+},
+"住": {
+"char": "住",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "TRÚ",
+"on": [
+"じゅう",
+"ぢゅう",
+"ちゅう"
+],
+"kun": [
+"す.む",
+"す.まう",
+"-ず.まい"
+],
+"strokes": 7,
+"meaningsEn": [
+"Dwell",
+"Reside",
+"Live",
+"Inhabit"
+],
+"words": [
+{
+"word": "住みます",
+"reading": "すみます",
+"meaning": "sống, sinh sống"
+},
+{
+"word": "住所",
+"reading": "じゅうしょ",
+"meaning": "địa chỉ"
+}
+]
+},
+"所": {
+"char": "所",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "SỞ",
+"on": [
+"しょ"
+],
+"kun": [
+"ところ",
+"-ところ",
+"どころ",
+"とこ"
+],
+"strokes": 8,
+"meaningsEn": [
+"Place",
+"Extent"
+],
+"words": [
+{
+"word": "所",
+"reading": "ところ",
+"meaning": "nơi, chỗ"
+},
+{
+"word": "台所",
+"reading": "だいどころ",
+"meaning": "nhà bếp"
+},
+{
+"word": "住所",
+"reading": "じゅうしょ",
+"meaning": "nơi ở, địa chỉ"
+},
+{
+"word": "市役所",
+"reading": "しやくしょ",
+"meaning": "tòa thị chính"
+},
+{
+"word": "近所",
+"reading": "きんじょ",
+"meaning": "hàng xóm, khu lân cận"
+}
+]
+},
+"近": {
+"char": "近",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "CẬN",
+"on": [
+"きん",
+"こん"
+],
+"kun": [
+"ちか.い"
+],
+"strokes": 7,
+"meaningsEn": [
+"Near",
+"Early",
+"Akin",
+"Tantamount"
+],
+"words": [
+{
+"word": "近い",
+"reading": "ちかい",
+"meaning": "gần"
+},
+{
+"word": "近づきます",
+"reading": "ちかづきます",
+"meaning": "đến gần, lại gần"
+},
+{
+"word": "最近",
+"reading": "さいきん",
+"meaning": "gần đây"
+}
+]
+},
+"辺": {
+"char": "辺",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "BIÊN",
+"on": [
+"へん"
+],
+"kun": [
+"あた.り",
+"ほと.り",
+"-べ"
+],
+"strokes": 5,
+"meaningsEn": [
+"Environs",
+"Boundary",
+"Border",
+"Vicinity"
+],
+"words": [
+{
+"word": "辺",
+"reading": "へん",
+"meaning": "khu vực, vùng"
+},
+{
+"word": "この辺",
+"reading": "このへん",
+"meaning": "khu vực này, vùng này"
+}
+]
+},
+"切": {
+"char": "切",
+"level": "N4",
+"group": "n4-17-18",
+"hanviet": "THIẾT",
+"on": [
+"せつ",
+"さい"
+],
+"kun": [
+"き.る",
+"-き.る",
+"き.り",
+"-き.り",
+"-ぎ.り",
+"き.れる",
+"-き.れる",
+"き.れ",
+"-き.れ",
+"-ぎ.れ"
+],
+"strokes": 4,
+"meaningsEn": [
+"Cut",
+"Cutoff",
+"Be Sharp"
+],
+"words": [
+{
+"word": "切ります",
+"reading": "きります",
+"meaning": "cắt, ngắt"
+},
+{
+"word": "切符",
+"reading": "きっぷ",
+"meaning": "vé"
+},
+{
+"word": "切手",
+"reading": "きって",
+"meaning": "con tem"
+},
+{
+"word": "締め切り",
+"reading": "しめきり",
+"meaning": "hạn chót"
+},
+{
+"word": "親切",
+"reading": "しんせつ",
+"meaning": "thân thiện, tốt bụng"
+},
+{
+"word": "大切",
+"reading": "たいせつ",
+"meaning": "quan trọng"
+}
+]
+},
+"勉": {
+"char": "勉",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "MIỄN",
+"on": [
+"べん"
+],
+"kun": [
+"つと.める"
+],
+"strokes": 10,
+"meaningsEn": [
+"Exertion",
+"Endeavour",
+"Encourage",
+"Strive"
+],
+"words": [
+{
+"word": "勉強します",
+"reading": "べんきょうします",
+"meaning": "học"
+}
+]
+},
+"晩": {
+"char": "晩",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "VÃN",
+"on": [
+"ばん"
+],
+"kun": [],
+"strokes": 12,
+"meaningsEn": [
+"Nightfall",
+"Night"
+],
+"words": [
+{
+"word": "今晩",
+"reading": "こんばん",
+"meaning": "tối nay"
+},
+{
+"word": "毎晩",
+"reading": "まいばん",
+"meaning": "hàng tối"
+},
+{
+"word": "晩ご飯",
+"reading": "ばんごはん",
+"meaning": "cơm tối"
+}
+]
+},
+"色": {
+"char": "色",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "SẮC",
+"on": [
+"しょく",
+"しき"
+],
+"kun": [
+"いろ"
+],
+"strokes": 6,
+"meaningsEn": [
+"Color"
+],
+"words": [
+{
+"word": "色",
+"reading": "いろ",
+"meaning": "màu sắc"
+},
+{
+"word": "色んな",
+"reading": "いろんな",
+"meaning": "nhiều loại"
+},
+{
+"word": "茶色",
+"reading": "ちゃいろ",
+"meaning": "màu nâu"
+},
+{
+"word": "景色",
+"reading": "けしき",
+"meaning": "phong cảnh"
+}
+]
+},
+"売": {
+"char": "売",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "MẠI",
+"on": [
+"ばい"
+],
+"kun": [
+"う.る",
+"う.れる"
+],
+"strokes": 7,
+"meaningsEn": [
+"Sell"
+],
+"words": [
+{
+"word": "発売",
+"reading": "はつばい",
+"meaning": "mở bán"
+}
+]
+},
+"黄": {
+"char": "黄",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "HOÀNG",
+"on": [
+"こう",
+"おう"
+],
+"kun": [
+"き",
+"こ-"
+],
+"strokes": 11,
+"meaningsEn": [
+"Yellow"
+],
+"words": [
+{
+"word": "黄色",
+"reading": "きいろ",
+"meaning": "màu vàng"
+},
+{
+"word": "黄色い",
+"reading": "きいろい",
+"meaning": "vàng"
+}
+]
+},
+"虫": {
+"char": "虫",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "TRÙNG",
+"on": [
+"ちゅう",
+"き"
+],
+"kun": [
+"むし"
+],
+"strokes": 6,
+"meaningsEn": [
+"Insect",
+"Bug",
+"Temper"
+],
+"words": [
+{
+"word": "虫",
+"reading": "むし",
+"meaning": "côn trùng"
+}
+]
+},
+"風": {
+"char": "風",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "PHONG",
+"on": [
+"ふう",
+"ふ"
+],
+"kun": [
+"かぜ",
+"かざ-",
+"-かぜ"
+],
+"strokes": 9,
+"meaningsEn": [
+"Wind",
+"Air",
+"Style",
+"Manner"
+],
+"words": [
+{
+"word": "風",
+"reading": "かぜ",
+"meaning": "gió"
+},
+{
+"word": "風邪",
+"reading": "かぜ",
+"meaning": "cảm cúm"
+},
+{
+"word": "台風",
+"reading": "たいふう",
+"meaning": "bão"
+}
+]
+},
+"強": {
+"char": "強",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "CƯỜNG",
+"on": [
+"きょう",
+"ごう"
+],
+"kun": [
+"つよ.い",
+"つよ.まる",
+"つよ.める",
+"し.いる",
+"こわ.い"
+],
+"strokes": 11,
+"meaningsEn": [
+"Strong"
+],
+"words": [
+{
+"word": "強い",
+"reading": "つよい",
+"meaning": "mạnh"
+},
+{
+"word": "勉強",
+"reading": "べんきょう",
+"meaning": "học tập"
+}
+]
+},
+"油": {
+"char": "油",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "DU",
+"on": [
+"ゆ",
+"ゆう"
+],
+"kun": [
+"あぶら"
+],
+"strokes": 8,
+"meaningsEn": [
+"Oil",
+"Fat"
+],
+"words": [
+{
+"word": "油",
+"reading": "あぶら",
+"meaning": "dầu"
+},
+{
+"word": "石油",
+"reading": "せきゆ",
+"meaning": "dầu mỏ"
+}
+]
+},
+"決": {
+"char": "決",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "QUYẾT",
+"on": [
+"けつ"
+],
+"kun": [
+"き.める",
+"-ぎ.め",
+"き.まる",
+"さ.く"
+],
+"strokes": 7,
+"meaningsEn": [
+"Decide",
+"Fix",
+"Agree Upon",
+"Appoint"
+],
+"words": [
+{
+"word": "決めます",
+"reading": "きめます",
+"meaning": "quyết định (tha động từ)"
+},
+{
+"word": "決まります",
+"reading": "きまります",
+"meaning": "được quyết định"
+}
+]
+},
+"漢": {
+"char": "漢",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "HÁN",
+"on": [
+"かん"
+],
+"kun": [],
+"strokes": 13,
+"meaningsEn": [
+"Sino-",
+"China"
+],
+"words": [
+{
+"word": "漢字",
+"reading": "かんじ",
+"meaning": "chữ Hán"
+}
+]
+},
+"止": {
+"char": "止",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "CHỈ",
+"on": [
+"し"
+],
+"kun": [
+"と.まる",
+"-ど.まり",
+"と.める",
+"-と.める",
+"-ど.め",
+"とど.める",
+"とど.め",
+"とど.まる",
+"や.める",
+"や.む",
+"-や.む",
+"よ.す",
+"-さ.す",
+"-さ.し"
+],
+"strokes": 4,
+"meaningsEn": [
+"Stop",
+"Halt"
+],
+"words": [
+{
+"word": "止まります",
+"reading": "とまります",
+"meaning": "dừng (xe)"
+},
+{
+"word": "止みます",
+"reading": "やみます",
+"meaning": "ngừng, tạnh (mưa)"
+},
+{
+"word": "中止",
+"reading": "ちゅうし",
+"meaning": "hủy, ngừng giữa chừng"
+}
+]
+},
+"歩": {
+"char": "歩",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "BỘ",
+"on": [
+"ほ",
+"ぶ",
+"ふ"
+],
+"kun": [
+"ある.く",
+"あゆ.む"
+],
+"strokes": 8,
+"meaningsEn": [
+"Walk",
+"Counter For Steps"
+],
+"words": [
+{
+"word": "歩きます",
+"reading": "あるきます",
+"meaning": "đi bộ"
+},
+{
+"word": "散歩します",
+"reading": "さんぽします",
+"meaning": "đi dạo"
+}
+]
+},
+"歴": {
+"char": "歴",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "LỊCH",
+"on": [
+"れき",
+"れっき"
+],
+"kun": [],
+"strokes": 14,
+"meaningsEn": [
+"Curriculum",
+"Continuation",
+"Passage Of Time"
+],
+"words": [
+{
+"word": "歴史",
+"reading": "れきし",
+"meaning": "lịch sử"
+}
+]
+},
+"使": {
+"char": "使",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "SỬ",
+"on": [
+"し"
+],
+"kun": [
+"つか.う",
+"つか.い",
+"-つか.い",
+"-づか.い"
+],
+"strokes": 8,
+"meaningsEn": [
+"Use",
+"Send On A Mission",
+"Order",
+"Messenger"
+],
+"words": [
+{
+"word": "大使館",
+"reading": "たいしかん",
+"meaning": "đại sứ quán"
+},
+{
+"word": "使います",
+"reading": "つかいます",
+"meaning": "sử dụng"
+},
+{
+"word": "使用します",
+"reading": "しようします",
+"meaning": "dùng, sử dụng"
+}
+]
+},
+"品": {
+"char": "品",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "PHẨM",
+"on": [
+"ひん",
+"ほん"
+],
+"kun": [
+"しな"
+],
+"strokes": 9,
+"meaningsEn": [
+"Goods",
+"Refinement",
+"Dignity",
+"Article"
+],
+"words": [
+{
+"word": "商品",
+"reading": "しょうひん",
+"meaning": "sản phẩm"
+},
+{
+"word": "化粧品",
+"reading": "けしょうひん",
+"meaning": "mỹ phẩm"
+}
+]
+},
+"号": {
+"char": "号",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "HIỆU",
+"on": [
+"ごう"
+],
+"kun": [
+"さけ.ぶ",
+"よびな"
+],
+"strokes": 5,
+"meaningsEn": [
+"Nickname",
+"Number",
+"Item",
+"Title"
+],
+"words": [
+{
+"word": "信号",
+"reading": "しんごう",
+"meaning": "tín hiệu, đèn giao thông"
+},
+{
+"word": "電話番号",
+"reading": "でんわばんごう",
+"meaning": "số điện thoại"
+},
+{
+"word": "暗証番号",
+"reading": "あんしょうばんごう",
+"meaning": "mật khẩu"
+}
+]
+},
+"味": {
+"char": "味",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "VỊ",
+"on": [
+"み"
+],
+"kun": [
+"あじ",
+"あじ.わう"
+],
+"strokes": 8,
+"meaningsEn": [
+"Flavor",
+"Taste"
+],
+"words": [
+{
+"word": "味",
+"reading": "あじ",
+"meaning": "vị"
+},
+{
+"word": "意味",
+"reading": "いみ",
+"meaning": "ý nghĩa"
+},
+{
+"word": "興味",
+"reading": "きょうみ",
+"meaning": "hứng thú"
+},
+{
+"word": "調味料",
+"reading": "ちょうみりょう",
+"meaning": "gia vị"
+}
+]
+},
+"研": {
+"char": "研",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "NGHIÊN",
+"on": [
+"けん"
+],
+"kun": [
+"と.ぐ"
+],
+"strokes": 9,
+"meaningsEn": [
+"Polish",
+"Study Of",
+"Sharpen"
+],
+"words": [
+{
+"word": "研究",
+"reading": "けんきゅう",
+"meaning": "nghiên cứu"
+},
+{
+"word": "研究者",
+"reading": "けんきゅうしゃ",
+"meaning": "nhà nghiên cứu"
+}
+]
+},
+"丸": {
+"char": "丸",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "HOÀN",
+"on": [
+"がん"
+],
+"kun": [
+"まる",
+"まる.める",
+"まる.い"
+],
+"strokes": 3,
+"meaningsEn": [
+"Round",
+"Full (month)",
+"Perfection",
+"-ship"
+],
+"words": [
+{
+"word": "丸",
+"reading": "まる",
+"meaning": "hình tròn"
+}
+]
+},
+"谷": {
+"char": "谷",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "CỐC",
+"on": [
+"こく"
+],
+"kun": [
+"たに",
+"きわ.まる"
+],
+"strokes": 7,
+"meaningsEn": [
+"Valley"
+],
+"words": [
+{
+"word": "谷",
+"reading": "たに",
+"meaning": "thung lũng"
+}
+]
+},
+"究": {
+"char": "究",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "CỨU",
+"on": [
+"きゅう",
+"く"
+],
+"kun": [
+"きわ.める"
+],
+"strokes": 7,
+"meaningsEn": [
+"Research",
+"Study"
+],
+"words": [
+{
+"word": "研究",
+"reading": "けんきゅう",
+"meaning": "nghiên cứu"
+},
+{
+"word": "研究者",
+"reading": "けんきゅうしゃ",
+"meaning": "nhà nghiên cứu"
+}
+]
+},
+"船": {
+"char": "船",
+"level": "N4",
+"group": "n4-19-20",
+"hanviet": "THUYỀN",
+"on": [
+"せん"
+],
+"kun": [
+"ふね",
+"ふな-"
+],
+"strokes": 11,
+"meaningsEn": [
+"Ship",
+"Boat"
+],
+"words": [
+{
+"word": "船",
+"reading": "ふね",
+"meaning": "con thuyền, tàu"
+}
+]
+},
+"里": {
+"char": "里",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "LÝ",
+"on": [
+"り"
+],
+"kun": [
+"さと"
+],
+"strokes": 7,
+"meaningsEn": [
+"Ri",
+"Village",
+"Parent's Home",
+"League"
+],
+"words": [
+{
+"word": "里芋",
+"reading": "さといも",
+"meaning": "khoai sọ"
+},
+{
+"word": "万里の長城",
+"reading": "ばんりのちょうじょう",
+"meaning": "Vạn Lý Trường Thành"
+}
+]
+},
+"理": {
+"char": "理",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "LÝ",
+"on": [
+"り"
+],
+"kun": [
+"ことわり"
+],
+"strokes": 11,
+"meaningsEn": [
+"Logic",
+"Arrangement",
+"Reason",
+"Justice"
+],
+"words": [
+{
+"word": "料理",
+"reading": "りょうり",
+"meaning": "món ăn"
+},
+{
+"word": "修理",
+"reading": "しゅうり",
+"meaning": "sửa chữa"
+}
+]
+},
+"野": {
+"char": "野",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "DÃ",
+"on": [
+"や",
+"しょ"
+],
+"kun": [
+"の",
+"の-"
+],
+"strokes": 11,
+"meaningsEn": [
+"Plains",
+"Field",
+"Rustic",
+"Civilian Life"
+],
+"words": [
+{
+"word": "野菜",
+"reading": "やさい",
+"meaning": "rau"
+},
+{
+"word": "野球",
+"reading": "やきゅう",
+"meaning": "bóng chày"
+}
+]
+},
+"若": {
+"char": "若",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "NHƯỢC",
+"on": [
+"じゃく",
+"にゃく",
+"にゃ"
+],
+"kun": [
+"わか.い",
+"わか-",
+"も.しくわ",
+"も.し",
+"も.しくは",
+"ごと.し"
+],
+"strokes": 8,
+"meaningsEn": [
+"Young",
+"If",
+"Perhaps",
+"Possibly"
+],
+"words": [
+{
+"word": "若い",
+"reading": "わかい",
+"meaning": "trẻ, trẻ trung"
+}
+]
+},
+"菜": {
+"char": "菜",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "THÁI",
+"on": [
+"さい"
+],
+"kun": [
+"な"
+],
+"strokes": 11,
+"meaningsEn": [
+"Vegetable",
+"Side Dish",
+"Greens"
+],
+"words": [
+{
+"word": "野菜",
+"reading": "やさい",
+"meaning": "rau"
+}
+]
+},
+"番": {
+"char": "番",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "PHIÊN",
+"on": [
+"ばん"
+],
+"kun": [
+"つが.い"
+],
+"strokes": 12,
+"meaningsEn": [
+"Turn",
+"Number In A Series"
+],
+"words": [
+{
+"word": "一番",
+"reading": "いちばん",
+"meaning": "số 1, nhất"
+},
+{
+"word": "交番",
+"reading": "こうばん",
+"meaning": "đồn cảnh sát"
+},
+{
+"word": "電話番号",
+"reading": "でんわばんごう",
+"meaning": "số điện thoại"
+},
+{
+"word": "番組",
+"reading": "ばんぐみ",
+"meaning": "chương trình (TV)"
+},
+{
+"word": "暗証番号",
+"reading": "あんしょうばんごう",
+"meaning": "mật khẩu"
+}
+]
+},
+"料": {
+"char": "料",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "LIỆU",
+"on": [
+"りょう"
+],
+"kun": [],
+"strokes": 10,
+"meaningsEn": [
+"Fee",
+"Materials"
+],
+"words": [
+{
+"word": "無料",
+"reading": "むりょう",
+"meaning": "miễn phí"
+},
+{
+"word": "料理します",
+"reading": "りょうりします",
+"meaning": "nấu ăn"
+},
+{
+"word": "調味料",
+"reading": "ちょうみりょう",
+"meaning": "gia vị"
+}
+]
+},
+"化": {
+"char": "化",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "HOÁ",
+"on": [
+"か",
+"け"
+],
+"kun": [
+"ば.ける",
+"ば.かす",
+"ふ.ける",
+"け.する"
+],
+"strokes": 4,
+"meaningsEn": [
+"Change",
+"Take The Form Of",
+"Influence",
+"Enchant"
+],
+"words": [
+{
+"word": "文化",
+"reading": "ぶんか",
+"meaning": "văn hóa"
+},
+{
+"word": "化粧",
+"reading": "けしょう",
+"meaning": "trang điểm"
+},
+{
+"word": "化粧品",
+"reading": "けしょうひん",
+"meaning": "mỹ phẩm"
+}
+]
+},
+"便": {
+"char": "便",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "TIỆN",
+"on": [
+"べん",
+"びん"
+],
+"kun": [
+"たよ.り"
+],
+"strokes": 9,
+"meaningsEn": [
+"Convenience",
+"Facility",
+"Excrement",
+"Feces"
+],
+"words": [
+{
+"word": "不便",
+"reading": "ふべん",
+"meaning": "bất tiện"
+},
+{
+"word": "便利",
+"reading": "べんり",
+"meaning": "tiện lợi"
+},
+{
+"word": "郵便局",
+"reading": "ゆうびんきょく",
+"meaning": "bưu điện"
+},
+{
+"word": "宅配便",
+"reading": "たくはいびん",
+"meaning": "giao hàng tận nhà"
+}
+]
+},
+"係": {
+"char": "係",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "HỆ",
+"on": [
+"けい"
+],
+"kun": [
+"かか.る",
+"かかり",
+"-がかり",
+"かか.わる"
+],
+"strokes": 9,
+"meaningsEn": [
+"Person In Charge",
+"Connection",
+"Duty",
+"Concern Oneself"
+],
+"words": [
+{
+"word": "係の人",
+"reading": "かかりのひと",
+"meaning": "người phụ trách"
+}
+]
+},
+"宿": {
+"char": "宿",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "TÚC",
+"on": [
+"しゅく"
+],
+"kun": [
+"やど",
+"やど.る",
+"やど.す"
+],
+"strokes": 11,
+"meaningsEn": [
+"Inn",
+"Lodging",
+"Relay Station",
+"Dwell"
+],
+"words": [
+{
+"word": "宿題",
+"reading": "しゅくだい",
+"meaning": "bài tập về nhà"
+}
+]
+},
+"私": {
+"char": "私",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "TƯ",
+"on": [
+"し"
+],
+"kun": [
+"わたくし",
+"わたし"
+],
+"strokes": 7,
+"meaningsEn": [
+"Private",
+"I",
+"Me"
+],
+"words": [
+{
+"word": "私",
+"reading": "わたし",
+"meaning": "tôi"
+}
+]
+},
+"利": {
+"char": "利",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "LỢI",
+"on": [
+"り"
+],
+"kun": [
+"き.く"
+],
+"strokes": 7,
+"meaningsEn": [
+"Profit",
+"Advantage",
+"Benefit"
+],
+"words": [
+{
+"word": "便利",
+"reading": "べんり",
+"meaning": "tiện lợi"
+},
+{
+"word": "利用します",
+"reading": "りようします",
+"meaning": "sử dụng, tận dụng"
+}
+]
+},
+"科": {
+"char": "科",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "KHOA",
+"on": [
+"か"
+],
+"kun": [],
+"strokes": 9,
+"meaningsEn": [
+"Department",
+"Course",
+"Section"
+],
+"words": [
+{
+"word": "科学",
+"reading": "かがく",
+"meaning": "khoa học"
+},
+{
+"word": "教科書",
+"reading": "きょうかしょ",
+"meaning": "sách giáo khoa"
+}
+]
+},
+"顔": {
+"char": "顔",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "NHAN",
+"on": [
+"がん"
+],
+"kun": [
+"かお"
+],
+"strokes": 18,
+"meaningsEn": [
+"Face",
+"Expression"
+],
+"words": [
+{
+"word": "顔",
+"reading": "かお",
+"meaning": "gương mặt"
+}
+]
+},
+"題": {
+"char": "題",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "ĐỀ",
+"on": [
+"だい"
+],
+"kun": [],
+"strokes": 18,
+"meaningsEn": [
+"Topic",
+"Subject"
+],
+"words": [
+{
+"word": "問題",
+"reading": "もんだい",
+"meaning": "vấn đề"
+},
+{
+"word": "宿題",
+"reading": "しゅくだい",
+"meaning": "bài tập về nhà"
+},
+{
+"word": "食べ放題",
+"reading": "たべほうだい",
+"meaning": "ăn thỏa thích (buffet)"
+}
+]
+},
+"速": {
+"char": "速",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "TỐC",
+"on": [
+"そく"
+],
+"kun": [
+"はや.い",
+"はや-",
+"はや.める",
+"すみ.やか"
+],
+"strokes": 10,
+"meaningsEn": [
+"Quick",
+"Fast"
+],
+"words": [
+{
+"word": "速い",
+"reading": "はやい",
+"meaning": "nhanh"
+}
+]
+},
+"週": {
+"char": "週",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "CHU",
+"on": [
+"しゅう"
+],
+"kun": [],
+"strokes": 11,
+"meaningsEn": [
+"Week"
+],
+"words": [
+{
+"word": "先週",
+"reading": "せんしゅう",
+"meaning": "tuần trước"
+},
+{
+"word": "今週",
+"reading": "こんしゅう",
+"meaning": "tuần này"
+},
+{
+"word": "来週",
+"reading": "らいしゅう",
+"meaning": "tuần sau"
+},
+{
+"word": "週末",
+"reading": "しゅうまつ",
+"meaning": "cuối tuần"
+},
+{
+"word": "再来週",
+"reading": "さらいしゅう",
+"meaning": "tuần sau nữa"
+}
+]
+},
+"通": {
+"char": "通",
+"level": "N4",
+"group": "n4-21-22",
+"hanviet": "THÔNG",
+"on": [
+"つう",
+"つ"
+],
+"kun": [
+"とお.る",
+"とお.り",
+"-とお.り",
+"-どお.り",
+"とお.す",
+"とお.し",
+"-どお.し",
+"かよ.う"
+],
+"strokes": 10,
+"meaningsEn": [
+"Traffic",
+"Pass Through",
+"Avenue",
+"Commute"
+],
+"words": [
+{
+"word": "通います",
+"reading": "かよいます",
+"meaning": "đi lại thường xuyên"
+},
+{
+"word": "交通",
+"reading": "こうつう",
+"meaning": "giao thông"
+}
+]
+},
+"夫": {
+"char": "夫",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "PHU",
+"on": [
+"ふ",
+"ふう",
+"ぶ"
+],
+"kun": [
+"おっと",
+"それ"
+],
+"strokes": 4,
+"meaningsEn": [
+"Husband",
+"Man"
+],
+"words": [
+{
+"word": "夫",
+"reading": "おっと",
+"meaning": "chồng (mình)"
+},
+{
+"word": "大丈夫",
+"reading": "だいじょうぶ",
+"meaning": "ổn, không sao"
+}
+]
+},
+"鉄": {
+"char": "鉄",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "THIẾT",
+"on": [
+"てつ"
+],
+"kun": [
+"くろがね"
+],
+"strokes": 13,
+"meaningsEn": [
+"Iron"
+],
+"words": [
+{
+"word": "地下鉄",
+"reading": "ちかてつ",
+"meaning": "tàu điện ngầm"
+}
+]
+},
+"姉": {
+"char": "姉",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "TỶ",
+"on": [
+"し"
+],
+"kun": [
+"あね",
+"はは"
+],
+"strokes": 8,
+"meaningsEn": [
+"Elder Sister"
+],
+"words": [
+{
+"word": "姉",
+"reading": "あね",
+"meaning": "chị gái"
+},
+{
+"word": "お姉さん",
+"reading": "おねえさん",
+"meaning": "chị gái (người khác)"
+},
+{
+"word": "姉妹",
+"reading": "しまい",
+"meaning": "chị em gái"
+}
+]
+},
+"妹": {
+"char": "妹",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "MUỘI",
+"on": [
+"まい"
+],
+"kun": [
+"いもうと"
+],
+"strokes": 8,
+"meaningsEn": [
+"Younger Sister"
+],
+"words": [
+{
+"word": "妹",
+"reading": "いもうと",
+"meaning": "em gái"
+},
+{
+"word": "妹さん",
+"reading": "いもうとさん",
+"meaning": "em gái (người khác)"
+}
+]
+},
+"妻": {
+"char": "妻",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "THÊ",
+"on": [
+"さい"
+],
+"kun": [
+"つま"
+],
+"strokes": 8,
+"meaningsEn": [
+"Wife",
+"Spouse"
+],
+"words": [
+{
+"word": "妻",
+"reading": "つま",
+"meaning": "vợ (mình)"
+}
+]
+},
+"天": {
+"char": "天",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "THIÊN",
+"on": [
+"てん"
+],
+"kun": [
+"あまつ",
+"あめ",
+"あま-"
+],
+"strokes": 4,
+"meaningsEn": [
+"Heavens",
+"Sky",
+"Imperial"
+],
+"words": [
+{
+"word": "天気",
+"reading": "てんき",
+"meaning": "thời tiết"
+},
+{
+"word": "天気予報",
+"reading": "てんきよほう",
+"meaning": "dự báo thời tiết"
+}
+]
+},
+"送": {
+"char": "送",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "TỐNG",
+"on": [
+"そう"
+],
+"kun": [
+"おく.る"
+],
+"strokes": 9,
+"meaningsEn": [
+"Escort",
+"Send"
+],
+"words": [
+{
+"word": "送ります",
+"reading": "おくります",
+"meaning": "gửi, tiễn"
+}
+]
+},
+"弟": {
+"char": "弟",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "ĐỆ",
+"on": [
+"てい",
+"だい",
+"で"
+],
+"kun": [
+"おとうと"
+],
+"strokes": 7,
+"meaningsEn": [
+"Younger Brother",
+"Faithful Service To Elders"
+],
+"words": [
+{
+"word": "弟",
+"reading": "おとうと",
+"meaning": "em trai"
+},
+{
+"word": "弟さん",
+"reading": "おとうとさん",
+"meaning": "em trai (người khác)"
+},
+{
+"word": "兄弟",
+"reading": "きょうだい",
+"meaning": "anh chị em"
+}
+]
+},
+"引": {
+"char": "引",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "DẪN",
+"on": [
+"いん"
+],
+"kun": [
+"ひ.く",
+"ひ.き",
+"ひ.き-",
+"-び.き",
+"ひ.ける"
+],
+"strokes": 4,
+"meaningsEn": [
+"Pull",
+"Tug",
+"Jerk",
+"Admit"
+],
+"words": [
+{
+"word": "引きます",
+"reading": "ひきます",
+"meaning": "kéo"
+},
+{
+"word": "引き出し",
+"reading": "ひきだし",
+"meaning": "ngăn kéo"
+},
+{
+"word": "引き出します",
+"reading": "ひきだします",
+"meaning": "rút (tiền)"
+},
+{
+"word": "引っ越します",
+"reading": "ひっこします",
+"meaning": "chuyển nhà"
+}
+]
+},
+"弱": {
+"char": "弱",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "NHƯỢC",
+"on": [
+"じゃく"
+],
+"kun": [
+"よわ.い",
+"よわ.る",
+"よわ.まる",
+"よわ.める"
+],
+"strokes": 10,
+"meaningsEn": [
+"Weak",
+"Frail"
+],
+"words": [
+{
+"word": "弱い",
+"reading": "よわい",
+"meaning": "yếu"
+}
+]
+},
+"者": {
+"char": "者",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "GIẢ",
+"on": [
+"しゃ"
+],
+"kun": [
+"もの"
+],
+"strokes": 8,
+"meaningsEn": [
+"Someone",
+"Person"
+],
+"words": [
+{
+"word": "医者",
+"reading": "いしゃ",
+"meaning": "bác sĩ"
+},
+{
+"word": "研究者",
+"reading": "けんきゅうしゃ",
+"meaning": "nhà nghiên cứu"
+},
+{
+"word": "歯医者",
+"reading": "はいしゃ",
+"meaning": "nha sĩ"
+}
+]
+},
+"考": {
+"char": "考",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "KHẢO",
+"on": [
+"こう"
+],
+"kun": [
+"かんが.える",
+"かんが.え"
+],
+"strokes": 6,
+"meaningsEn": [
+"Consider",
+"Think Over"
+],
+"words": [
+{
+"word": "考えます",
+"reading": "かんがえます",
+"meaning": "suy nghĩ"
+}
+]
+},
+"都": {
+"char": "都",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "ĐÔ",
+"on": [
+"と",
+"つ"
+],
+"kun": [
+"みやこ"
+],
+"strokes": 11,
+"meaningsEn": [
+"Metropolis",
+"Capital",
+"All",
+"Everything"
+],
+"words": [
+{
+"word": "都合",
+"reading": "つごう",
+"meaning": "sự thuận tiện"
+},
+{
+"word": "都会",
+"reading": "とかい",
+"meaning": "đô thị"
+}
+]
+},
+"暑": {
+"char": "暑",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "THỬ",
+"on": [
+"しょ"
+],
+"kun": [
+"あつ.い"
+],
+"strokes": 12,
+"meaningsEn": [
+"Sultry",
+"Hot",
+"Summer Heat"
+],
+"words": [
+{
+"word": "暑い",
+"reading": "あつい",
+"meaning": "nóng (thời tiết)"
+}
+]
+},
+"開": {
+"char": "開",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "KHAI",
+"on": [
+"かい"
+],
+"kun": [
+"ひら.く",
+"ひら.き",
+"-びら.き",
+"ひら.ける",
+"あ.く",
+"あ.ける"
+],
+"strokes": 12,
+"meaningsEn": [
+"Open",
+"Unfold",
+"Unseal"
+],
+"words": [
+{
+"word": "開きます",
+"reading": "あきます",
+"meaning": "(cái gì đó) mở"
+},
+{
+"word": "開けます",
+"reading": "あけます",
+"meaning": "mở (cái gì đó)"
+},
+{
+"word": "開始",
+"reading": "かいし",
+"meaning": "bắt đầu, khai mạc"
+},
+{
+"word": "開催",
+"reading": "かいさい",
+"meaning": "tổ chức, khai trương"
+}
+]
+},
+"閉": {
+"char": "閉",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "BẾ",
+"on": [
+"へい"
+],
+"kun": [
+"と.じる",
+"と.ざす",
+"し.める",
+"し.まる",
+"た.てる"
+],
+"strokes": 11,
+"meaningsEn": [
+"Closed",
+"Shut"
+],
+"words": [
+{
+"word": "閉まります",
+"reading": "しまります",
+"meaning": "(cái gì đó) đóng"
+},
+{
+"word": "閉めます",
+"reading": "しめます",
+"meaning": "đóng (cái gì đó)"
+},
+{
+"word": "閉じます",
+"reading": "とじます",
+"meaning": "đóng, nhắm (mắt)"
+}
+]
+},
+"問": {
+"char": "問",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "VẤN",
+"on": [
+"もん"
+],
+"kun": [
+"と.う",
+"と.い",
+"とん"
+],
+"strokes": 11,
+"meaningsEn": [
+"Question",
+"Ask",
+"Problem"
+],
+"words": [
+{
+"word": "問題",
+"reading": "もんだい",
+"meaning": "câu hỏi, vấn đề"
+},
+{
+"word": "質問",
+"reading": "しつもん",
+"meaning": "câu hỏi, thắc mắc"
+},
+{
+"word": "疑問",
+"reading": "ぎもん",
+"meaning": "nghi vấn"
+},
+{
+"word": "質問",
+"reading": "しつもん",
+"meaning": "câu hỏi"
+}
+]
+},
+"貸": {
+"char": "貸",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "THẢI",
+"on": [
+"たい"
+],
+"kun": [
+"か.す",
+"か.し-",
+"かし-"
+],
+"strokes": 12,
+"meaningsEn": [
+"Lend"
+],
+"words": [
+{
+"word": "貸します",
+"reading": "かします",
+"meaning": "cho mượn, cho vay"
+}
+]
+},
+"員": {
+"char": "員",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "VIÊN",
+"on": [
+"いん"
+],
+"kun": [],
+"strokes": 10,
+"meaningsEn": [
+"Employee",
+"Member",
+"Number",
+"The One In Charge"
+],
+"words": [
+{
+"word": "社員",
+"reading": "しゃいん",
+"meaning": "nhân viên công ty"
+},
+{
+"word": "店員",
+"reading": "てんいん",
+"meaning": "nhân viên cửa hàng"
+},
+{
+"word": "駅員",
+"reading": "えきいん",
+"meaning": "nhân viên nhà ga"
+},
+{
+"word": "会社員",
+"reading": "かいしゃいん",
+"meaning": "nhân viên công ty"
+},
+{
+"word": "全員",
+"reading": "ぜんいん",
+"meaning": "toàn bộ mọi người"
+}
+]
+},
+"店": {
+"char": "店",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "ĐIẾM",
+"on": [
+"てん"
+],
+"kun": [
+"みせ",
+"たな"
+],
+"strokes": 8,
+"meaningsEn": [
+"Store",
+"Shop"
+],
+"words": [
+{
+"word": "店",
+"reading": "みせ",
+"meaning": "cửa hàng"
+},
+{
+"word": "店員",
+"reading": "てんいん",
+"meaning": "nhân viên cửa hàng"
+},
+{
+"word": "店長",
+"reading": "てんちょう",
+"meaning": "quản lý cửa hàng"
+},
+{
+"word": "喫茶店",
+"reading": "きっさてん",
+"meaning": "quán nước, quán giải khát"
+}
+]
+},
+"度": {
+"char": "度",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "ĐỘ",
+"on": [
+"ど",
+"と",
+"たく"
+],
+"kun": [
+"たび",
+"-た.い"
+],
+"strokes": 9,
+"meaningsEn": [
+"Degrees",
+"Occurrence",
+"Time",
+"Counter For Occurrences"
+],
+"words": [
+{
+"word": "～度",
+"reading": "～ど",
+"meaning": "độ, lần"
+},
+{
+"word": "今度",
+"reading": "こんど",
+"meaning": "lần tới"
+},
+{
+"word": "温度",
+"reading": "おんど",
+"meaning": "nhiệt độ"
+},
+{
+"word": "支度します",
+"reading": "したくします",
+"meaning": "chuẩn bị, sửa soạn"
+},
+{
+"word": "何度も",
+"reading": "なんども",
+"meaning": "nhiều lần"
+}
+]
+},
+"黒": {
+"char": "黒",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "HẮC",
+"on": [
+"こく"
+],
+"kun": [
+"くろ",
+"くろ.ずむ",
+"くろ.い"
+],
+"strokes": 11,
+"meaningsEn": [
+"Black"
+],
+"words": [
+{
+"word": "黒",
+"reading": "くろ",
+"meaning": "màu đen"
+},
+{
+"word": "黒い",
+"reading": "くろい",
+"meaning": "đen"
+},
+{
+"word": "真っ黒",
+"reading": "まっくろ",
+"meaning": "đen thui"
+},
+{
+"word": "黒板",
+"reading": "こくばん",
+"meaning": "bảng đen"
+}
+]
+},
+"然": {
+"char": "然",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "NHIÊN",
+"on": [
+"ぜん",
+"ねん"
+],
+"kun": [
+"しか",
+"しか.り",
+"しか.し",
+"さ"
+],
+"strokes": 12,
+"meaningsEn": [
+"Sort Of Thing",
+"So",
+"If So",
+"In That Case"
+],
+"words": [
+{
+"word": "全然",
+"reading": "ぜんぜん",
+"meaning": "hoàn toàn (thường với phủ định)"
+},
+{
+"word": "自然",
+"reading": "しぜん",
+"meaning": "tự nhiên"
+}
+]
+},
+"点": {
+"char": "点",
+"level": "N4",
+"group": "n4-23-24",
+"hanviet": "ĐIỂM",
+"on": [
+"てん"
+],
+"kun": [
+"つ.ける",
+"つ.く",
+"た.てる",
+"さ.す",
+"とぼ.す",
+"とも.す",
+"ぼち"
+],
+"strokes": 9,
+"meaningsEn": [
+"Spot",
+"Point",
+"Mark",
+"Speck"
+],
+"words": [
+{
+"word": "点",
+"reading": "てん",
+"meaning": "điểm"
+},
+{
+"word": "点数",
+"reading": "てんすう",
+"meaning": "điểm số"
+},
+{
+"word": "交差点",
+"reading": "こうさてん",
+"meaning": "ngã tư"
+}
+]
+},
+"声": {
+"char": "声",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "THANH",
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"こえ",
+"こわ-"
+],
+"strokes": 7,
+"meaningsEn": [
+"Voice"
+],
+"words": [
+{
+"word": "声",
+"reading": "こえ",
+"meaning": "giọng nói"
+},
+{
+"word": "音声",
+"reading": "おんせい",
+"meaning": "âm thanh"
+}
+]
+},
+"仕": {
+"char": "仕",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "SĨ",
+"on": [
+"し",
+"じ"
+],
+"kun": [
+"つか.える"
+],
+"strokes": 5,
+"meaningsEn": [
+"Attend",
+"Doing",
+"Official",
+"Serve"
+],
+"words": [
+{
+"word": "仕事",
+"reading": "しごと",
+"meaning": "công việc"
+}
+]
+},
+"予": {
+"char": "予",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "DƯ",
+"on": [
+"よ",
+"しゃ"
+],
+"kun": [
+"あらかじ.め"
+],
+"strokes": 4,
+"meaningsEn": [
+"Beforehand",
+"Previous",
+"Myself",
+"I"
+],
+"words": [
+{
+"word": "予約します",
+"reading": "よやくします",
+"meaning": "đặt trước, hẹn trước"
+},
+{
+"word": "天気予報",
+"reading": "てんきよほう",
+"meaning": "dự báo thời tiết"
+},
+{
+"word": "予習",
+"reading": "よしゅう",
+"meaning": "học trước, chuẩn bị bài"
+},
+{
+"word": "予定",
+"reading": "よてい",
+"meaning": "dự định"
+},
+{
+"word": "予想します",
+"reading": "よそうします",
+"meaning": "dự đoán"
+}
+]
+},
+"才": {
+"char": "才",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "TÀI",
+"on": [
+"さい"
+],
+"kun": [],
+"strokes": 3,
+"meaningsEn": [
+"Genius",
+"Years Old",
+"Cubic Shaku"
+],
+"words": [
+{
+"word": "天才",
+"reading": "てんさい",
+"meaning": "thiên tài"
+},
+{
+"word": "才能",
+"reading": "さいのう",
+"meaning": "tài năng"
+}
+]
+},
+"事": {
+"char": "事",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "SỰ",
+"on": [
+"じ",
+"ず"
+],
+"kun": [
+"こと",
+"つか.う",
+"つか.える"
+],
+"strokes": 8,
+"meaningsEn": [
+"Matter",
+"Thing",
+"Fact",
+"Business"
+],
+"words": [
+{
+"word": "事務所",
+"reading": "じむしょ",
+"meaning": "văn phòng"
+},
+{
+"word": "工事します",
+"reading": "こうじします",
+"meaning": "thi công, sửa chữa"
+},
+{
+"word": "用事",
+"reading": "ようじ",
+"meaning": "việc bận"
+},
+{
+"word": "事故",
+"reading": "じこ",
+"meaning": "sự cố, tai nạn"
+},
+{
+"word": "火事",
+"reading": "かじ",
+"meaning": "hỏa hoạn"
+},
+{
+"word": "大事",
+"reading": "だいじ",
+"meaning": "quan trọng"
+}
+]
+},
+"報": {
+"char": "報",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "BÁO",
+"on": [
+"ほう"
+],
+"kun": [
+"むく.いる"
+],
+"strokes": 12,
+"meaningsEn": [
+"Report",
+"News",
+"Reward",
+"Retribution"
+],
+"words": [
+{
+"word": "報告",
+"reading": "ほうこく",
+"meaning": "báo cáo"
+}
+]
+},
+"服": {
+"char": "服",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "PHỤC",
+"on": [
+"ふく"
+],
+"kun": [],
+"strokes": 8,
+"meaningsEn": [
+"Clothing",
+"Admit",
+"Obey",
+"Discharge"
+],
+"words": [
+{
+"word": "服",
+"reading": "ふく",
+"meaning": "quần áo"
+},
+{
+"word": "制服",
+"reading": "せいふく",
+"meaning": "đồng phục"
+},
+{
+"word": "洋服",
+"reading": "ようふく",
+"meaning": "quần áo kiểu Tây"
+}
+]
+},
+"指": {
+"char": "指",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "CHỈ",
+"on": [
+"し"
+],
+"kun": [
+"ゆび",
+"さ.す",
+"-さ.し"
+],
+"strokes": 9,
+"meaningsEn": [
+"Finger",
+"Point To",
+"Indicate",
+"Put Into"
+],
+"words": [
+{
+"word": "指",
+"reading": "ゆび",
+"meaning": "ngón tay"
+},
+{
+"word": "指輪",
+"reading": "ゆびわ",
+"meaning": "nhẫn"
+}
+]
+},
+"押": {
+"char": "押",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "ÁP",
+"on": [
+"おう"
+],
+"kun": [
+"お.す",
+"お.し-",
+"お.っ-",
+"お.さえる",
+"おさ.える"
+],
+"strokes": 8,
+"meaningsEn": [
+"Push",
+"Stop",
+"Check",
+"Subdue"
+],
+"words": [
+{
+"word": "押します",
+"reading": "おします",
+"meaning": "nhấn, ấn"
+}
+]
+},
+"洋": {
+"char": "洋",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "DƯƠNG",
+"on": [
+"よう"
+],
+"kun": [],
+"strokes": 9,
+"meaningsEn": [
+"Ocean",
+"Sea",
+"Foreign",
+"Western Style"
+],
+"words": [
+{
+"word": "洋食",
+"reading": "ようしょく",
+"meaning": "đồ ăn kiểu Tây"
+}
+]
+},
+"遅": {
+"char": "遅",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "TRÌ",
+"on": [
+"ち"
+],
+"kun": [
+"おく.れる",
+"おく.らす",
+"おそ.い"
+],
+"strokes": 12,
+"meaningsEn": [
+"Slow",
+"Late",
+"Back",
+"Later"
+],
+"words": [
+{
+"word": "遅い",
+"reading": "おそい",
+"meaning": "chậm, muộn"
+},
+{
+"word": "遅れます",
+"reading": "おくれます",
+"meaning": "đến muộn"
+},
+{
+"word": "遅刻",
+"reading": "ちこく",
+"meaning": "trễ giờ"
+},
+{
+"word": "遅延",
+"reading": "ちえん",
+"meaning": "trì hoãn, chậm trễ"
+}
+]
+},
+"様": {
+"char": "様",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "DẠNG",
+"on": [
+"よう",
+"しょう"
+],
+"kun": [
+"さま",
+"さん"
+],
+"strokes": 14,
+"meaningsEn": [
+"Esq.",
+"Way",
+"Manner",
+"Situation"
+],
+"words": [
+{
+"word": "お客様",
+"reading": "おきゃくさま",
+"meaning": "quý khách"
+},
+{
+"word": "奥様",
+"reading": "おくさま",
+"meaning": "phu nhân, vợ (người khác)"
+},
+{
+"word": "様子",
+"reading": "ようす",
+"meaning": "tình hình, trạng thái"
+}
+]
+},
+"着": {
+"char": "着",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "TRƯỚC",
+"on": [
+"ちゃく",
+"じゃく"
+],
+"kun": [
+"き.る",
+"-ぎ",
+"き.せる",
+"-き.せ",
+"つ.く",
+"つ.ける"
+],
+"strokes": 12,
+"meaningsEn": [
+"Don",
+"Arrive",
+"Wear",
+"Counter For Suits Of Clothing"
+],
+"words": [
+{
+"word": "着ます",
+"reading": "きます",
+"meaning": "mặc"
+},
+{
+"word": "着物",
+"reading": "きもの",
+"meaning": "kimono"
+},
+{
+"word": "上着",
+"reading": "うわぎ",
+"meaning": "áo khoác"
+},
+{
+"word": "試着",
+"reading": "しちゃく",
+"meaning": "mặc thử"
+}
+]
+},
+"有": {
+"char": "有",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "HỮU",
+"on": [
+"ゆう",
+"う"
+],
+"kun": [
+"あ.る"
+],
+"strokes": 6,
+"meaningsEn": [
+"Possess",
+"Have",
+"Exist",
+"Happen"
+],
+"words": [
+{
+"word": "有名",
+"reading": "ゆうめい",
+"meaning": "nổi tiếng"
+},
+{
+"word": "有名人",
+"reading": "ゆうめいじん",
+"meaning": "người nổi tiếng"
+},
+{
+"word": "有休",
+"reading": "ゆうきゅう",
+"meaning": "nghỉ phép có lương"
+}
+]
+},
+"育": {
+"char": "育",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "DỤC",
+"on": [
+"いく"
+],
+"kun": [
+"そだ.つ",
+"そだ.ち",
+"そだ.てる",
+"はぐく.む"
+],
+"strokes": 8,
+"meaningsEn": [
+"Bring Up",
+"Grow Up",
+"Raise",
+"Rear"
+],
+"words": [
+{
+"word": "育ちます",
+"reading": "そだちます",
+"meaning": "lớn lên"
+},
+{
+"word": "育てます",
+"reading": "そだてます",
+"meaning": "nuôi dưỡng"
+},
+{
+"word": "教育",
+"reading": "きょういく",
+"meaning": "giáo dục"
+},
+{
+"word": "体育",
+"reading": "たいいく",
+"meaning": "thể dục"
+},
+{
+"word": "保育園",
+"reading": "ほいくえん",
+"meaning": "nhà trẻ"
+}
+]
+},
+"数": {
+"char": "数",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "SỐ",
+"on": [
+"すう",
+"す",
+"さく",
+"そく",
+"しゅ"
+],
+"kun": [
+"かず",
+"かぞ.える",
+"しばしば",
+"せ.める",
+"わずらわ.しい"
+],
+"strokes": 13,
+"meaningsEn": [
+"Number",
+"Strength",
+"Fate",
+"Law"
+],
+"words": [
+{
+"word": "数えます",
+"reading": "かぞえます",
+"meaning": "đếm"
+},
+{
+"word": "数",
+"reading": "かず",
+"meaning": "con số, số lượng"
+},
+{
+"word": "数学",
+"reading": "すうがく",
+"meaning": "môn toán"
+},
+{
+"word": "数字",
+"reading": "すうじ",
+"meaning": "chữ số"
+}
+]
+},
+"教": {
+"char": "教",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "GIÁO",
+"on": [
+"きょう"
+],
+"kun": [
+"おし.える",
+"おそ.わる"
+],
+"strokes": 11,
+"meaningsEn": [
+"Teach",
+"Faith",
+"Doctrine"
+],
+"words": [
+{
+"word": "教えます",
+"reading": "おしえます",
+"meaning": "dạy, chỉ bảo"
+},
+{
+"word": "教わります",
+"reading": "おそわります",
+"meaning": "được dạy"
+},
+{
+"word": "教師",
+"reading": "きょうし",
+"meaning": "giáo viên"
+},
+{
+"word": "教室",
+"reading": "きょうしつ",
+"meaning": "lớp học"
+},
+{
+"word": "教育",
+"reading": "きょういく",
+"meaning": "giáo dục"
+}
+]
+},
+"楽": {
+"char": "楽",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "LẠC",
+"on": [
+"がく",
+"らく",
+"ごう"
+],
+"kun": [
+"たの.しい",
+"たの.しむ",
+"この.む"
+],
+"strokes": 13,
+"meaningsEn": [
+"Music",
+"Comfort",
+"Ease"
+],
+"words": [
+{
+"word": "楽しい",
+"reading": "たのしい",
+"meaning": "vui vẻ"
+},
+{
+"word": "楽しみ",
+"reading": "たのしみ",
+"meaning": "niềm vui, sự mong đợi"
+},
+{
+"word": "楽しみます",
+"reading": "たのしみます",
+"meaning": "tận hưởng"
+},
+{
+"word": "音楽",
+"reading": "おんがく",
+"meaning": "âm nhạc"
+},
+{
+"word": "楽器",
+"reading": "がっき",
+"meaning": "nhạc cụ"
+}
+]
+},
+"薬": {
+"char": "薬",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "DƯỢC",
+"on": [
+"やく"
+],
+"kun": [
+"くすり"
+],
+"strokes": 16,
+"meaningsEn": [
+"Medicine",
+"Chemical",
+"Enamel",
+"Gunpowder"
+],
+"words": [
+{
+"word": "薬",
+"reading": "くすり",
+"meaning": "thuốc"
+},
+{
+"word": "目薬",
+"reading": "めぐすり",
+"meaning": "thuốc nhỏ mắt"
+}
+]
+},
+"記": {
+"char": "記",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "KÝ",
+"on": [
+"き"
+],
+"kun": [
+"しる.す"
+],
+"strokes": 10,
+"meaningsEn": [
+"Scribe",
+"Account",
+"Narrative"
+],
+"words": [
+{
+"word": "日記",
+"reading": "にっき",
+"meaning": "nhật ký"
+}
+]
+},
+"起": {
+"char": "起",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "KHỞI",
+"on": [
+"き"
+],
+"kun": [
+"お.きる",
+"お.こる",
+"お.こす",
+"おこ.す",
+"た.つ"
+],
+"strokes": 10,
+"meaningsEn": [
+"Rouse",
+"Wake Up",
+"Get Up"
+],
+"words": [
+{
+"word": "起きます",
+"reading": "おきます",
+"meaning": "thức dậy"
+},
+{
+"word": "起こします",
+"reading": "おこします",
+"meaning": "đánh thức"
+},
+{
+"word": "早起き",
+"reading": "はやおき",
+"meaning": "dậy sớm"
+}
+]
+},
+"港": {
+"char": "港",
+"level": "N4",
+"group": "n4-25-26",
+"hanviet": "CẢNG",
+"on": [
+"こう"
+],
+"kun": [
+"みなと"
+],
+"strokes": 12,
+"meaningsEn": [
+"Harbor"
+],
+"words": [
+{
+"word": "港",
+"reading": "みなと",
+"meaning": "cảng"
+},
+{
+"word": "空港",
+"reading": "くうこう",
+"meaning": "sân bay"
+}
+]
+},
+"赤": {
+"char": "赤",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "XÍCH",
+"on": [
+"せき",
+"しゃく"
+],
+"kun": [
+"あか",
+"あか-",
+"あか.い",
+"あか.らむ",
+"あか.らめる"
+],
+"strokes": 7,
+"meaningsEn": [
+"Red"
+],
+"words": [
+{
+"word": "赤",
+"reading": "あか",
+"meaning": "màu đỏ"
+},
+{
+"word": "赤い",
+"reading": "あかい",
+"meaning": "đỏ"
+},
+{
+"word": "赤ちゃん",
+"reading": "あかちゃん",
+"meaning": "em bé"
+}
+]
+},
+"走": {
+"char": "走",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "TẨU",
+"on": [
+"そう"
+],
+"kun": [
+"はし.る"
+],
+"strokes": 7,
+"meaningsEn": [
+"Run"
+],
+"words": [
+{
+"word": "走ります",
+"reading": "はしります",
+"meaning": "chạy"
+}
+]
+},
+"場": {
+"char": "場",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "TRƯỜNG",
+"on": [
+"じょう",
+"ちょう"
+],
+"kun": [
+"ば"
+],
+"strokes": 12,
+"meaningsEn": [
+"Location",
+"Place"
+],
+"words": [
+{
+"word": "場所",
+"reading": "ばしょ",
+"meaning": "địa điểm, nơi chốn"
+},
+{
+"word": "売り場",
+"reading": "うりば",
+"meaning": "quầy bán hàng"
+},
+{
+"word": "乗り場",
+"reading": "のりば",
+"meaning": "chỗ lên xe"
+},
+{
+"word": "駐車場",
+"reading": "ちゅうしゃじょう",
+"meaning": "bãi đỗ xe"
+},
+{
+"word": "会場",
+"reading": "かいじょう",
+"meaning": "hội trường"
+},
+{
+"word": "工場",
+"reading": "こうじょう",
+"meaning": "nhà máy"
+}
+]
+},
+"室": {
+"char": "室",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "THẤT",
+"on": [
+"しつ"
+],
+"kun": [
+"むろ"
+],
+"strokes": 9,
+"meaningsEn": [
+"Room",
+"Apartment",
+"Chamber",
+"Greenhouse"
+],
+"words": [
+{
+"word": "教室",
+"reading": "きょうしつ",
+"meaning": "phòng học"
+},
+{
+"word": "休憩室",
+"reading": "きゅうけいしつ",
+"meaning": "phòng nghỉ"
+},
+{
+"word": "会議室",
+"reading": "かいぎしつ",
+"meaning": "phòng họp"
+}
+]
+},
+"部": {
+"char": "部",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "BỘ",
+"on": [
+"ぶ"
+],
+"kun": [
+"-べ"
+],
+"strokes": 11,
+"meaningsEn": [
+"Section",
+"Bureau",
+"Dept",
+"Class"
+],
+"words": [
+{
+"word": "部屋",
+"reading": "へや",
+"meaning": "căn phòng"
+},
+{
+"word": "部長",
+"reading": "ぶちょう",
+"meaning": "trưởng ban, trưởng bộ phận"
+},
+{
+"word": "部屋",
+"reading": "へや",
+"meaning": "căn phòng"
+}
+]
+},
+"堂": {
+"char": "堂",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "ĐƯỜNG",
+"on": [
+"どう"
+],
+"kun": [],
+"strokes": 11,
+"meaningsEn": [
+"Public Chamber",
+"Hall"
+],
+"words": [
+{
+"word": "食堂",
+"reading": "しょくどう",
+"meaning": "nhà ăn"
+}
+]
+},
+"院": {
+"char": "院",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "VIỆN",
+"on": [
+"いん"
+],
+"kun": [],
+"strokes": 10,
+"meaningsEn": [
+"Inst.",
+"Institution",
+"Temple",
+"Mansion"
+],
+"words": [
+{
+"word": "病院",
+"reading": "びょういん",
+"meaning": "bệnh viện"
+},
+{
+"word": "美容院",
+"reading": "びよういん",
+"meaning": "salon làm đẹp"
+},
+{
+"word": "入院",
+"reading": "にゅういん",
+"meaning": "nhập viện"
+},
+{
+"word": "大学院",
+"reading": "だいがくいん",
+"meaning": "cao học"
+}
+]
+},
+"降": {
+"char": "降",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "GIÁNG",
+"on": [
+"こう",
+"ご"
+],
+"kun": [
+"お.りる",
+"お.ろす",
+"ふ.る",
+"ふ.り",
+"くだ.る",
+"くだ.す"
+],
+"strokes": 10,
+"meaningsEn": [
+"Descend",
+"Precipitate",
+"Fall",
+"Surrender"
+],
+"words": [
+{
+"word": "降ります",
+"reading": "おります",
+"meaning": "xuống (xe)"
+},
+{
+"word": "降ります（雨が）",
+"reading": "ふります",
+"meaning": "mưa, rơi"
+}
+]
+},
+"全": {
+"char": "全",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "TOÀN",
+"on": [
+"ぜん"
+],
+"kun": [
+"まった.く",
+"すべ.て"
+],
+"strokes": 6,
+"meaningsEn": [
+"Whole",
+"Entire",
+"All",
+"Complete"
+],
+"words": [
+{
+"word": "全部",
+"reading": "ぜんぶ",
+"meaning": "toàn bộ"
+}
+]
+},
+"反": {
+"char": "反",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "PHẢN",
+"on": [
+"はん",
+"ほん",
+"たん",
+"ほ"
+],
+"kun": [
+"そ.る",
+"そ.らす",
+"かえ.す",
+"かえ.る",
+"-かえ.る"
+],
+"strokes": 4,
+"meaningsEn": [
+"Anti-"
+],
+"words": [
+{
+"word": "反対",
+"reading": "はんたい",
+"meaning": "phản đối"
+}
+]
+},
+"原": {
+"char": "原",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "NGUYÊN",
+"on": [
+"げん"
+],
+"kun": [
+"はら"
+],
+"strokes": 10,
+"meaningsEn": [
+"Meadow",
+"Original",
+"Primitive",
+"Field"
+],
+"words": [
+{
+"word": "原因",
+"reading": "げんいん",
+"meaning": "nguyên nhân"
+}
+]
+},
+"文": {
+"char": "文",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "VĂN",
+"on": [
+"ぶん",
+"もん"
+],
+"kun": [
+"ふみ",
+"あや"
+],
+"strokes": 4,
+"meaningsEn": [
+"Sentence",
+"Literature",
+"Style",
+"Art"
+],
+"words": [
+{
+"word": "文",
+"reading": "ぶん",
+"meaning": "câu văn"
+},
+{
+"word": "作文",
+"reading": "さくぶん",
+"meaning": "bài văn"
+},
+{
+"word": "文句",
+"reading": "もんく",
+"meaning": "lời phàn nàn"
+},
+{
+"word": "論文",
+"reading": "ろんぶん",
+"meaning": "luận văn"
+}
+]
+},
+"経": {
+"char": "経",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "KINH",
+"on": [
+"けい",
+"きょう",
+"きん"
+],
+"kun": [
+"へ.る",
+"た.つ",
+"たていと",
+"はか.る",
+"のり"
+],
+"strokes": 11,
+"meaningsEn": [
+"Sutra",
+"Longitude",
+"Pass Thru",
+"Expire"
+],
+"words": [
+{
+"word": "経済",
+"reading": "けいざい",
+"meaning": "kinh tế"
+},
+{
+"word": "経験",
+"reading": "けいけん",
+"meaning": "kinh nghiệm"
+}
+]
+},
+"対": {
+"char": "対",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "ĐỐI",
+"on": [
+"たい",
+"つい"
+],
+"kun": [
+"あいて",
+"こた.える",
+"そろ.い",
+"つれあ.い",
+"なら.ぶ",
+"むか.う"
+],
+"strokes": 7,
+"meaningsEn": [
+"Vis-a-vis",
+"Opposite",
+"Even",
+"Equal"
+],
+"words": [
+{
+"word": "絶対に",
+"reading": "ぜったいに",
+"meaning": "tuyệt đối"
+},
+{
+"word": "対",
+"reading": "たい",
+"meaning": "đối (so sánh, phản đối, vs)"
+}
+]
+},
+"糸": {
+"char": "糸",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "MỊCH",
+"on": [
+"し"
+],
+"kun": [
+"いと"
+],
+"strokes": 6,
+"meaningsEn": [
+"Thread"
+],
+"words": [
+{
+"word": "糸",
+"reading": "いと",
+"meaning": "sợi chỉ"
+},
+{
+"word": "毛糸",
+"reading": "けいと",
+"meaning": "sợi len"
+}
+]
+},
+"緑": {
+"char": "緑",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "LỤC",
+"on": [
+"りょく",
+"ろく"
+],
+"kun": [
+"みどり"
+],
+"strokes": 14,
+"meaningsEn": [
+"Green"
+],
+"words": [
+{
+"word": "緑",
+"reading": "みどり",
+"meaning": "màu xanh lá cây"
+}
+]
+},
+"験": {
+"char": "験",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "NGHIỆM",
+"on": [
+"けん",
+"げん"
+],
+"kun": [
+"あかし",
+"しるし",
+"ため.す",
+"ためし"
+],
+"strokes": 18,
+"meaningsEn": [
+"Verification",
+"Effect",
+"Testing"
+],
+"words": [
+{
+"word": "経験",
+"reading": "けいけん",
+"meaning": "kinh nghiệm"
+}
+]
+},
+"済": {
+"char": "済",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "TẾ",
+"on": [
+"さい",
+"せい"
+],
+"kun": [
+"す.む",
+"-ず.み",
+"-ずみ",
+"す.まない",
+"す.ます",
+"-す.ます",
+"すく.う",
+"な.す",
+"わたし",
+"わた.る"
+],
+"strokes": 11,
+"meaningsEn": [
+"Settle (debt, Etc.)",
+"Relieve (burden)",
+"Finish",
+"Come To An End"
+],
+"words": [
+{
+"word": "経済",
+"reading": "けいざい",
+"meaning": "kinh tế"
+}
+]
+},
+"紙": {
+"char": "紙",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "CHỈ",
+"on": [
+"し"
+],
+"kun": [
+"かみ"
+],
+"strokes": 10,
+"meaningsEn": [
+"Paper"
+],
+"words": [
+{
+"word": "紙",
+"reading": "かみ",
+"meaning": "giấy"
+},
+{
+"word": "手紙",
+"reading": "てがみ",
+"meaning": "bức thư"
+},
+{
+"word": "折り紙",
+"reading": "おりがみ",
+"meaning": "giấy gấp origami"
+},
+{
+"word": "申込用紙",
+"reading": "もうしこみようし",
+"meaning": "giấy đăng ký, form điền"
+}
+]
+},
+"細": {
+"char": "細",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "TẾ",
+"on": [
+"さい"
+],
+"kun": [
+"ほそ.い",
+"ほそ.る",
+"こま.か",
+"こま.かい"
+],
+"strokes": 11,
+"meaningsEn": [
+"Dainty",
+"Get Thin",
+"Taper",
+"Slender"
+],
+"words": [
+{
+"word": "細かい",
+"reading": "こまかい",
+"meaning": "chi tiết, tỉ mỉ"
+},
+{
+"word": "細い",
+"reading": "ほそい",
+"meaning": "mảnh, thon dài"
+}
+]
+},
+"練": {
+"char": "練",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "LUYỆN",
+"on": [
+"れん"
+],
+"kun": [
+"ね.る",
+"ね.り"
+],
+"strokes": 14,
+"meaningsEn": [
+"Practice",
+"Gloss",
+"Train",
+"Drill"
+],
+"words": [
+{
+"word": "練習",
+"reading": "れんしゅう",
+"meaning": "luyện tập"
+}
+]
+},
+"羽": {
+"char": "羽",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "VŨ",
+"on": [
+"う"
+],
+"kun": [
+"は",
+"わ",
+"はね"
+],
+"strokes": 6,
+"meaningsEn": [
+"Feathers",
+"Counter For Birds, Rabbits"
+],
+"words": [
+{
+"word": "羽",
+"reading": "はね",
+"meaning": "cánh"
+}
+]
+},
+"習": {
+"char": "習",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "TẬP",
+"on": [
+"しゅう",
+"じゅ"
+],
+"kun": [
+"なら.う",
+"なら.い"
+],
+"strokes": 11,
+"meaningsEn": [
+"Learn"
+],
+"words": [
+{
+"word": "習います",
+"reading": "ならいます",
+"meaning": "học"
+},
+{
+"word": "練習します",
+"reading": "れんしゅうします",
+"meaning": "luyện tập"
+},
+{
+"word": "予習",
+"reading": "よしゅう",
+"meaning": "học trước"
+},
+{
+"word": "復習",
+"reading": "ふくしゅう",
+"meaning": "ôn tập"
+}
+]
+},
+"馬": {
+"char": "馬",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "MÃ",
+"on": [
+"ば"
+],
+"kun": [
+"うま",
+"うま-",
+"ま"
+],
+"strokes": 10,
+"meaningsEn": [
+"Horse"
+],
+"words": [
+{
+"word": "馬",
+"reading": "うま",
+"meaning": "con ngựa"
+}
+]
+},
+"駅": {
+"char": "駅",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "DỊCH",
+"on": [
+"えき"
+],
+"kun": [],
+"strokes": 14,
+"meaningsEn": [
+"Station"
+],
+"words": [
+{
+"word": "駅",
+"reading": "えき",
+"meaning": "nhà ga"
+},
+{
+"word": "駅前",
+"reading": "えきまえ",
+"meaning": "trước nhà ga"
+}
+]
+},
+"実": {
+"char": "実",
+"level": "N4",
+"group": "n4-27-28",
+"hanviet": "THỰC",
+"on": [
+"じつ",
+"しつ"
+],
+"kun": [
+"み",
+"みの.る",
+"まこと",
+"みの",
+"みち.る"
+],
+"strokes": 8,
+"meaningsEn": [
+"Reality",
+"Truth"
+],
+"words": [
+{
+"word": "実験",
+"reading": "じっけん",
+"meaning": "thực nghiệm"
+}
+]
+},
+"作": {
+"char": "作",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "TÁC",
+"on": [
+"さく",
+"さ"
+],
+"kun": [
+"つく.る",
+"つく.り",
+"-づく.り"
+],
+"strokes": 7,
+"meaningsEn": [
+"Make",
+"Production",
+"Prepare",
+"Build"
+],
+"words": [
+{
+"word": "作ります",
+"reading": "つくります",
+"meaning": "làm, chế tạo"
+},
+{
+"word": "作文",
+"reading": "さくぶん",
+"meaning": "bài văn"
+},
+{
+"word": "作業",
+"reading": "さぎょう",
+"meaning": "công việc, thao tác"
+},
+{
+"word": "作家",
+"reading": "さっか",
+"meaning": "tác giả, nhà văn"
+}
+]
+},
+"低": {
+"char": "低",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "ĐÊ",
+"on": [
+"てい"
+],
+"kun": [
+"ひく.い",
+"ひく.める",
+"ひく.まる"
+],
+"strokes": 7,
+"meaningsEn": [
+"Lower",
+"Short",
+"Humble"
+],
+"words": [
+{
+"word": "低い",
+"reading": "ひくい",
+"meaning": "thấp"
+},
+{
+"word": "最低",
+"reading": "さいてい",
+"meaning": "thấp nhất, tệ nhất"
+}
+]
+},
+"夜": {
+"char": "夜",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "DẠ",
+"on": [
+"や"
+],
+"kun": [
+"よ",
+"よる"
+],
+"strokes": 8,
+"meaningsEn": [
+"Night",
+"Evening"
+],
+"words": [
+{
+"word": "夜",
+"reading": "よる",
+"meaning": "buổi tối"
+},
+{
+"word": "今夜",
+"reading": "こんや",
+"meaning": "tối nay"
+},
+{
+"word": "夜行バス",
+"reading": "やこうバス",
+"meaning": "xe buýt đêm"
+}
+]
+},
+"家": {
+"char": "家",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "GIA",
+"on": [
+"か",
+"け"
+],
+"kun": [
+"いえ",
+"や",
+"うち"
+],
+"strokes": 10,
+"meaningsEn": [
+"House",
+"Home",
+"Family",
+"Professional"
+],
+"words": [
+{
+"word": "家",
+"reading": "いえ／うち",
+"meaning": "nhà"
+},
+{
+"word": "家族",
+"reading": "かぞく",
+"meaning": "gia đình"
+},
+{
+"word": "作家",
+"reading": "さっか",
+"meaning": "nhà văn"
+},
+{
+"word": "実家",
+"reading": "じっか",
+"meaning": "nhà bố mẹ đẻ"
+},
+{
+"word": "建築家",
+"reading": "けんちくか",
+"meaning": "kiến trúc sư"
+},
+{
+"word": "家賃",
+"reading": "やちん",
+"meaning": "tiền thuê nhà"
+}
+]
+},
+"宅": {
+"char": "宅",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "TRẠCH",
+"on": [
+"たく"
+],
+"kun": [],
+"strokes": 6,
+"meaningsEn": [
+"Home",
+"House",
+"Residence",
+"Our House"
+],
+"words": [
+{
+"word": "お宅",
+"reading": "おたく",
+"meaning": "nhà (người khác)"
+},
+{
+"word": "宅配便",
+"reading": "たくはいびん",
+"meaning": "dịch vụ giao hàng tận nhà"
+}
+]
+},
+"客": {
+"char": "客",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "KHÁCH",
+"on": [
+"きゃく",
+"かく"
+],
+"kun": [],
+"strokes": 9,
+"meaningsEn": [
+"Guest",
+"Visitor",
+"Customer",
+"Client"
+],
+"words": [
+{
+"word": "旅行客",
+"reading": "りょこうきゃく",
+"meaning": "khách du lịch"
+},
+{
+"word": "お客様",
+"reading": "おきゃくさま",
+"meaning": "quý khách"
+}
+]
+},
+"館": {
+"char": "館",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "QUÁN",
+"on": [
+"かん"
+],
+"kun": [
+"やかた",
+"たて"
+],
+"strokes": 16,
+"meaningsEn": [
+"Building",
+"Mansion",
+"Large Building",
+"Palace"
+],
+"words": [
+{
+"word": "旅館",
+"reading": "りょかん",
+"meaning": "lữ quán, nhà trọ kiểu Nhật"
+},
+{
+"word": "美術館",
+"reading": "びじゅつかん",
+"meaning": "bảo tàng mỹ thuật"
+}
+]
+},
+"特": {
+"char": "特",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "ĐẶC",
+"on": [
+"とく"
+],
+"kun": [],
+"strokes": 10,
+"meaningsEn": [
+"Special"
+],
+"words": [
+{
+"word": "特に",
+"reading": "とくに",
+"meaning": "đặc biệt là"
+},
+{
+"word": "特別",
+"reading": "とくべつ",
+"meaning": "đặc biệt"
+},
+{
+"word": "特急",
+"reading": "とっきゅう",
+"meaning": "tàu tốc hành đặc biệt"
+}
+]
+},
+"持": {
+"char": "持",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "TRÌ",
+"on": [
+"じ"
+],
+"kun": [
+"も.つ",
+"-も.ち",
+"も.てる"
+],
+"strokes": 9,
+"meaningsEn": [
+"Hold",
+"Have"
+],
+"words": [
+{
+"word": "持ちます",
+"reading": "もちます",
+"meaning": "cầm, nắm, mang"
+},
+{
+"word": "持ち運び",
+"reading": "もちはこび",
+"meaning": "mang theo, vận chuyển"
+},
+{
+"word": "気持ち",
+"reading": "きもち",
+"meaning": "cảm xúc, tâm trạng"
+},
+{
+"word": "お金持ち",
+"reading": "おかねもち",
+"meaning": "người giàu có"
+}
+]
+},
+"急": {
+"char": "急",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "CẤP",
+"on": [
+"きゅう"
+],
+"kun": [
+"いそ.ぐ",
+"いそ.ぎ",
+"せ.く"
+],
+"strokes": 9,
+"meaningsEn": [
+"Hurry",
+"Emergency",
+"Sudden",
+"Steep"
+],
+"words": [
+{
+"word": "急ぎます",
+"reading": "いそぎます",
+"meaning": "khẩn trương, vội vàng"
+},
+{
+"word": "急行",
+"reading": "きゅうこう",
+"meaning": "tàu tốc hành"
+},
+{
+"word": "急に",
+"reading": "きゅうに",
+"meaning": "đột nhiên"
+},
+{
+"word": "救急車",
+"reading": "きゅうきゅうしゃ",
+"meaning": "xe cấp cứu"
+}
+]
+},
+"当": {
+"char": "当",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "ĐƯƠNG",
+"on": [
+"とう"
+],
+"kun": [
+"あ.たる",
+"あ.たり",
+"あ.てる",
+"あ.て",
+"まさ.に",
+"まさ.にべし"
+],
+"strokes": 6,
+"meaningsEn": [
+"Hit",
+"Right",
+"Appropriate",
+"Himself"
+],
+"words": [
+{
+"word": "当たります",
+"reading": "あたります",
+"meaning": "trúng, va chạm"
+},
+{
+"word": "本当",
+"reading": "ほんとう",
+"meaning": "sự thật, thật sự"
+},
+{
+"word": "お弁当",
+"reading": "おべんとう",
+"meaning": "cơm hộp"
+}
+]
+},
+"答": {
+"char": "答",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "ĐÁP",
+"on": [
+"とう"
+],
+"kun": [
+"こた.える",
+"こた.え"
+],
+"strokes": 12,
+"meaningsEn": [
+"Solution",
+"Answer"
+],
+"words": [
+{
+"word": "答え",
+"reading": "こたえ",
+"meaning": "câu trả lời"
+},
+{
+"word": "答えます",
+"reading": "こたえます",
+"meaning": "trả lời"
+},
+{
+"word": "解答",
+"reading": "かいとう",
+"meaning": "đáp án"
+}
+]
+},
+"映": {
+"char": "映",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "ÁNH",
+"on": [
+"えい"
+],
+"kun": [
+"うつ.る",
+"うつ.す",
+"は.える",
+"-ば.え"
+],
+"strokes": 9,
+"meaningsEn": [
+"Reflect",
+"Reflection",
+"Projection"
+],
+"words": [
+{
+"word": "映画",
+"reading": "えいが",
+"meaning": "phim"
+},
+{
+"word": "映画館",
+"reading": "えいがかん",
+"meaning": "rạp chiếu phim"
+}
+]
+},
+"英": {
+"char": "英",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "ANH",
+"on": [
+"えい"
+],
+"kun": [
+"はなぶさ"
+],
+"strokes": 8,
+"meaningsEn": [
+"England",
+"English",
+"Hero",
+"Outstanding"
+],
+"words": [
+{
+"word": "英語",
+"reading": "えいご",
+"meaning": "tiếng Anh"
+}
+]
+},
+"青": {
+"char": "青",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "THANH",
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"あお",
+"あお-",
+"あお.い"
+],
+"strokes": 8,
+"meaningsEn": [
+"Blue",
+"Green"
+],
+"words": [
+{
+"word": "青",
+"reading": "あお",
+"meaning": "màu xanh da trời"
+},
+{
+"word": "青い",
+"reading": "あおい",
+"meaning": "xanh da trời"
+}
+]
+},
+"晴": {
+"char": "晴",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "TÌNH",
+"on": [
+"せい"
+],
+"kun": [
+"は.れる",
+"は.れ",
+"は.れ-",
+"-ば.れ",
+"は.らす"
+],
+"strokes": 12,
+"meaningsEn": [
+"Clear Up"
+],
+"words": [
+{
+"word": "晴れ",
+"reading": "はれ",
+"meaning": "trời quang, nắng"
+},
+{
+"word": "晴れます",
+"reading": "はれます",
+"meaning": "quang, tạnh (trời)"
+}
+]
+},
+"静": {
+"char": "静",
+"level": "N4",
+"group": "n4-29-30",
+"hanviet": "TĨNH",
+"on": [
+"せい",
+"じょう"
+],
+"kun": [
+"しず-",
+"しず.か",
+"しず.まる",
+"しず.める"
+],
+"strokes": 14,
+"meaningsEn": [
+"Quiet"
+],
+"words": [
+{
+"word": "静か",
+"reading": "しずか",
+"meaning": "yên tĩnh"
+}
+]
+},
+"市": {
+"char": "市",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "THỊ",
+"on": [
+"し"
+],
+"kun": [
+"いち"
+],
+"strokes": 5,
+"meaningsEn": [
+"Market",
+"City",
+"Town"
+],
+"words": [
+{
+"word": "市",
+"reading": "し",
+"meaning": "thành phố"
+},
+{
+"word": "市役所",
+"reading": "しやくしょ",
+"meaning": "tòa thị chính"
+}
+]
+},
+"世": {
+"char": "世",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "THẾ",
+"on": [
+"せい",
+"せ",
+"そう"
+],
+"kun": [
+"よ"
+],
+"strokes": 5,
+"meaningsEn": [
+"Generation",
+"World",
+"Society",
+"Public"
+],
+"words": [
+{
+"word": "世界",
+"reading": "せかい",
+"meaning": "thế giới"
+},
+{
+"word": "世界中",
+"reading": "せかいじゅう",
+"meaning": "toàn thế giới"
+},
+{
+"word": "世話します",
+"reading": "せわします",
+"meaning": "chăm sóc, giúp đỡ"
+}
+]
+},
+"写": {
+"char": "写",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "TẢ",
+"on": [
+"しゃ",
+"じゃ"
+],
+"kun": [
+"うつ.す",
+"うつ.る",
+"うつ-",
+"うつ.し"
+],
+"strokes": 5,
+"meaningsEn": [
+"Copy",
+"Be Photographed",
+"Describe"
+],
+"words": [
+{
+"word": "写します",
+"reading": "うつします",
+"meaning": "chụp, sao chép"
+},
+{
+"word": "写真",
+"reading": "しゃしん",
+"meaning": "bức ảnh"
+}
+]
+},
+"葉": {
+"char": "葉",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "DIỆP",
+"on": [
+"よう"
+],
+"kun": [
+"は"
+],
+"strokes": 12,
+"meaningsEn": [
+"Leaf",
+"Plane",
+"Lobe",
+"Needle"
+],
+"words": [
+{
+"word": "千葉県",
+"reading": "ちばけん",
+"meaning": "tỉnh Chiba"
+}
+]
+},
+"真": {
+"char": "真",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "CHÂN",
+"on": [
+"しん"
+],
+"kun": [
+"ま",
+"ま-",
+"まこと"
+],
+"strokes": 10,
+"meaningsEn": [
+"True",
+"Reality",
+"Buddhist Sect"
+],
+"words": [
+{
+"word": "真ん中",
+"reading": "まんなか",
+"meaning": "chính giữa"
+},
+{
+"word": "真っ暗",
+"reading": "まっくら",
+"meaning": "tối om"
+},
+{
+"word": "真面目",
+"reading": "まじめ",
+"meaning": "nghiêm túc, chăm chỉ"
+}
+]
+},
+"置": {
+"char": "置",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "TRÍ",
+"on": [
+"ち"
+],
+"kun": [
+"お.く",
+"-お.き"
+],
+"strokes": 13,
+"meaningsEn": [
+"Placement",
+"Put",
+"Set",
+"Deposit"
+],
+"words": [
+{
+"word": "置きます",
+"reading": "おきます",
+"meaning": "đặt, để"
+}
+]
+},
+"眠": {
+"char": "眠",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "MIÊN",
+"on": [
+"みん"
+],
+"kun": [
+"ねむ.る",
+"ねむ.い"
+],
+"strokes": 10,
+"meaningsEn": [
+"Sleep",
+"Die",
+"Sleepy"
+],
+"words": [
+{
+"word": "眠い",
+"reading": "ねむい",
+"meaning": "buồn ngủ"
+},
+{
+"word": "眠ります",
+"reading": "ねむります",
+"meaning": "ngủ"
+},
+{
+"word": "睡眠",
+"reading": "すいみん",
+"meaning": "giấc ngủ"
+}
+]
+},
+"冬": {
+"char": "冬",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "ĐÔNG",
+"on": [
+"とう"
+],
+"kun": [
+"ふゆ"
+],
+"strokes": 5,
+"meaningsEn": [
+"Winter"
+],
+"words": [
+{
+"word": "冬",
+"reading": "ふゆ",
+"meaning": "mùa đông"
+},
+{
+"word": "冬休み",
+"reading": "ふゆやすみ",
+"meaning": "kỳ nghỉ đông"
+}
+]
+},
+"終": {
+"char": "終",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "CHUNG",
+"on": [
+"しゅう"
+],
+"kun": [
+"お.わる",
+"-お.わる",
+"おわ.る",
+"お.える",
+"つい",
+"つい.に"
+],
+"strokes": 11,
+"meaningsEn": [
+"End",
+"Finish"
+],
+"words": [
+{
+"word": "終わります",
+"reading": "おわります",
+"meaning": "kết thúc"
+}
+]
+},
+"寒": {
+"char": "寒",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "HÀN",
+"on": [
+"かん"
+],
+"kun": [
+"さむ.い"
+],
+"strokes": 12,
+"meaningsEn": [
+"Cold"
+],
+"words": [
+{
+"word": "寒い",
+"reading": "さむい",
+"meaning": "lạnh"
+}
+]
+},
+"夏": {
+"char": "夏",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "HẠ",
+"on": [
+"か",
+"が",
+"げ"
+],
+"kun": [
+"なつ"
+],
+"strokes": 10,
+"meaningsEn": [
+"Summer"
+],
+"words": [
+{
+"word": "夏",
+"reading": "なつ",
+"meaning": "mùa hè"
+},
+{
+"word": "夏休み",
+"reading": "なつやすみ",
+"meaning": "kỳ nghỉ hè"
+}
+]
+},
+"道": {
+"char": "道",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "ĐẠO",
+"on": [
+"どう",
+"とう"
+],
+"kun": [
+"みち",
+"いう"
+],
+"strokes": 12,
+"meaningsEn": [
+"Road-way",
+"Street",
+"District",
+"Journey"
+],
+"words": [
+{
+"word": "道",
+"reading": "みち",
+"meaning": "con đường"
+},
+{
+"word": "道路",
+"reading": "どうろ",
+"meaning": "đường sá"
+},
+{
+"word": "道具",
+"reading": "どうぐ",
+"meaning": "dụng cụ"
+},
+{
+"word": "水道",
+"reading": "すいどう",
+"meaning": "nước máy"
+},
+{
+"word": "茶道",
+"reading": "さどう",
+"meaning": "trà đạo"
+}
+]
+},
+"春": {
+"char": "春",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "XUÂN",
+"on": [
+"しゅん"
+],
+"kun": [
+"はる"
+],
+"strokes": 9,
+"meaningsEn": [
+"Springtime",
+"Spring (season)"
+],
+"words": [
+{
+"word": "春",
+"reading": "はる",
+"meaning": "mùa xuân"
+}
+]
+},
+"昼": {
+"char": "昼",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "TRÚ",
+"on": [
+"ちゅう"
+],
+"kun": [
+"ひる"
+],
+"strokes": 9,
+"meaningsEn": [
+"Daytime",
+"Noon"
+],
+"words": [
+{
+"word": "昼",
+"reading": "ひる",
+"meaning": "buổi trưa"
+},
+{
+"word": "昼ご飯",
+"reading": "ひるごはん",
+"meaning": "bữa trưa"
+},
+{
+"word": "昼寝",
+"reading": "ひるね",
+"meaning": "ngủ trưa"
+}
+]
+},
+"星": {
+"char": "星",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "TINH",
+"on": [
+"せい",
+"しょう"
+],
+"kun": [
+"ほし",
+"-ぼし"
+],
+"strokes": 9,
+"meaningsEn": [
+"Star",
+"Spot",
+"Dot",
+"Mark"
+],
+"words": [
+{
+"word": "星",
+"reading": "ほし",
+"meaning": "ngôi sao"
+}
+]
+},
+"村": {
+"char": "村",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "THÔN",
+"on": [
+"そん"
+],
+"kun": [
+"むら"
+],
+"strokes": 7,
+"meaningsEn": [
+"Village",
+"Town"
+],
+"words": [
+{
+"word": "村",
+"reading": "むら",
+"meaning": "thôn, làng"
+}
+]
+},
+"阪": {
+"char": "阪",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "PHẢN",
+"on": [
+"はん"
+],
+"kun": [
+"さか"
+],
+"strokes": 7,
+"meaningsEn": [
+"Heights",
+"Slope"
+],
+"words": [
+{
+"word": "大阪府",
+"reading": "おおさかふ",
+"meaning": "phủ Osaka"
+}
+]
+},
+"区": {
+"char": "区",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "KHU",
+"on": [
+"く",
+"おう",
+"こう"
+],
+"kun": [],
+"strokes": 4,
+"meaningsEn": [
+"Ward",
+"District"
+],
+"words": [
+{
+"word": "区",
+"reading": "く",
+"meaning": "quận"
+}
+]
+},
+"図": {
+"char": "図",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "ĐỒ",
+"on": [
+"ず",
+"と"
+],
+"kun": [
+"え",
+"はか.る"
+],
+"strokes": 7,
+"meaningsEn": [
+"Map",
+"Drawing",
+"Plan",
+"Extraordinary"
+],
+"words": [
+{
+"word": "図",
+"reading": "ず",
+"meaning": "hình vẽ, biểu đồ"
+},
+{
+"word": "地図",
+"reading": "ちず",
+"meaning": "bản đồ"
+},
+{
+"word": "図書館",
+"reading": "としょかん",
+"meaning": "thư viện"
+}
+]
+},
+"進": {
+"char": "進",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "TIẾN",
+"on": [
+"しん"
+],
+"kun": [
+"すす.む",
+"すす.める"
+],
+"strokes": 11,
+"meaningsEn": [
+"Advance",
+"Proceed",
+"Progress",
+"Promote"
+],
+"words": [
+{
+"word": "進みます",
+"reading": "すすみます",
+"meaning": "tiến lên, phát triển"
+},
+{
+"word": "進学",
+"reading": "しんがく",
+"meaning": "học lên (cấp học cao hơn)"
+}
+]
+},
+"集": {
+"char": "集",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "TẬP",
+"on": [
+"しゅう"
+],
+"kun": [
+"あつ.まる",
+"あつ.める",
+"つど.う"
+],
+"strokes": 12,
+"meaningsEn": [
+"Gather",
+"Meet",
+"Congregate",
+"Swarm"
+],
+"words": [
+{
+"word": "集まります",
+"reading": "あつまります",
+"meaning": "tập trung, tụ họp"
+},
+{
+"word": "集めます",
+"reading": "あつめます",
+"meaning": "sưu tầm, thu thập"
+}
+]
+},
+"曜": {
+"char": "曜",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "DIỆU",
+"on": [
+"よう"
+],
+"kun": [],
+"strokes": 18,
+"meaningsEn": [
+"Weekday"
+],
+"words": [
+{
+"word": "何曜日",
+"reading": "なんようび",
+"meaning": "thứ mấy"
+},
+{
+"word": "水曜日",
+"reading": "すいようび",
+"meaning": "thứ Tư"
+}
+]
+},
+"業": {
+"char": "業",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "NGHIỆP",
+"on": [
+"ぎょう",
+"ごう"
+],
+"kun": [
+"わざ"
+],
+"strokes": 13,
+"meaningsEn": [
+"Business",
+"Vocation",
+"Arts",
+"Performance"
+],
+"words": [
+{
+"word": "営業します",
+"reading": "えいぎょうします",
+"meaning": "kinh doanh"
+},
+{
+"word": "授業",
+"reading": "じゅぎょう",
+"meaning": "tiết học, buổi học"
+},
+{
+"word": "卒業します",
+"reading": "そつぎょうします",
+"meaning": "tốt nghiệp"
+},
+{
+"word": "作業",
+"reading": "さぎょう",
+"meaning": "công việc, thao tác"
+},
+{
+"word": "残業",
+"reading": "ざんぎょう",
+"meaning": "tăng ca"
+}
+]
+},
+"麦": {
+"char": "麦",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "MẠCH",
+"on": [
+"ばく"
+],
+"kun": [
+"むぎ"
+],
+"strokes": 7,
+"meaningsEn": [
+"Barley",
+"Wheat"
+],
+"words": [
+{
+"word": "麦",
+"reading": "むぎ",
+"meaning": "lúa mì"
+}
+]
+},
+"乗": {
+"char": "乗",
+"level": "N4",
+"group": "n4-31-33",
+"hanviet": "THỪA",
+"on": [
+"じょう",
+"しょう"
+],
+"kun": [
+"の.る",
+"-の.り",
+"の.せる"
+],
+"strokes": 9,
+"meaningsEn": [
+"Ride",
+"Power",
+"Multiplication",
+"Record"
+],
+"words": [
+{
+"word": "乗ります",
+"reading": "のります",
+"meaning": "lên (xe, tàu)"
+},
+{
+"word": "乗り換えます",
+"reading": "のりかえます",
+"meaning": "chuyển tàu, đổi xe"
+},
+{
+"word": "乗り場",
+"reading": "のりば",
+"meaning": "điểm lên xe"
+}
+]
+}
+}

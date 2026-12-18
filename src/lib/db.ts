@@ -1,92 +1,120 @@
-import Dexie, { type EntityTable } from "dexie";
+import Dexie, { type EntityTable } from 'dexie'
 
-// Trạng thái ôn tập của một từ/chữ. id trùng id trong src/data (KHÔNG đổi).
-export interface CardState {
-  id: string;
-  due: number; // thời điểm ôn tiếp (ms)
-  interval: number; // số ngày
-  ease: number;
-  reps: number;
-  lastGrade: number; // 1 Quên · 2 Khó · 3 Nhớ · 4 Dễ
-  updatedAt: number;
+export type Lang = 'ja' | 'en' | 'zh'
+
+/** Thẻ ôn tập (lặp lại ngắt quãng). id: "v:<vocabId>" | "k:<kanji>" | "w:<exerciseId>" */
+export interface Card {
+  id: string
+  lang: Lang
+  kind: 'vocab' | 'kanji' | 'writing'
+  state: 'new' | 'learning' | 'review'
+  due: number
+  interval: number // ngày
+  ease: number
+  reps: number
+  lapses: number
+  lastReviewed: number
+  starred?: boolean
 }
 
-export type SentenceGrade = "right" | "close" | "wrong";
-export interface Sentence {
-  id?: number;
-  itemId: string; // id từ/chữ
-  text: string;
-  grade?: SentenceGrade;
-  createdAt: number;
-}
-
-export interface GrammarNote {
-  id?: number;
-  level: string;
-  pattern: string;
-  structure: string;
-  usage: string;
-  ex: string;
-  exVi: string;
-  createdAt: number;
-}
-
-export interface Podcast {
-  id?: number;
-  title: string;
-  url: string;
-  note: string;
-  createdAt: number;
-}
-
+/** Mỗi lần học được ghi lại để tính chuỗi ngày, điểm và nhật ký năm. */
 export interface Activity {
-  day: string; // YYYY-MM-DD theo giờ máy
-  count: number;
+  id?: number
+  date: string // YYYY-MM-DD (giờ máy)
+  lang: Lang
+  kind: 'review' | 'learn' | 'writing' | 'listening' | 'photo' | 'lesson'
+  amount: number
+  points: number
+  at: number
 }
 
-export const db = new Dexie("eika") as Dexie & {
-  cards: EntityTable<CardState, "id">;
-  sentences: EntityTable<Sentence, "id">;
-  grammarNotes: EntityTable<GrammarNote, "id">;
-  podcasts: EntityTable<Podcast, "id">;
-  activity: EntityTable<Activity, "day">;
-};
+export interface Photo {
+  id?: number
+  kanji: string
+  blob: Blob
+  createdAt: number
+}
+
+export interface WritingAttempt {
+  id?: number
+  exerciseId: string
+  answer: string
+  grade: 'ok' | 'mid' | 'bad'
+  at: number
+}
+
+export interface Video {
+  id?: number
+  videoId: string
+  url: string
+  title: string
+  channel: string
+  level: string
+  status: 'new' | 'watching' | 'done'
+  notes: string
+  words: { word: string; reading: string; meaning: string }[]
+  listens: number
+  addedAt: number
+}
+
+export interface LessonFlag {
+  id: string // "ja:N4:21"
+  grammarDone?: boolean
+  writingDone?: boolean
+}
+
+/** Sửa từ vựng của riêng bạn (ghi đè dữ liệu gốc từ file). */
+export interface WordEdit {
+  id: string
+  word?: string
+  reading?: string
+  meaning?: string
+  group?: string
+}
+
+export interface Setting {
+  key: string
+  value: unknown
+}
+
+export const db = new Dexie('eika') as Dexie & {
+  cards: EntityTable<Card, 'id'>
+  activity: EntityTable<Activity, 'id'>
+  photos: EntityTable<Photo, 'id'>
+  writing: EntityTable<WritingAttempt, 'id'>
+  videos: EntityTable<Video, 'id'>
+  lessons: EntityTable<LessonFlag, 'id'>
+  edits: EntityTable<WordEdit, 'id'>
+  settings: EntityTable<Setting, 'key'>
+}
 
 db.version(1).stores({
-  cards: "id, due",
-  sentences: "++id, itemId, createdAt",
-  grammarNotes: "++id, level",
-  podcasts: "++id, createdAt",
-  activity: "day",
-});
+  cards: 'id, lang, kind, state, due',
+  activity: '++id, date, lang, kind',
+  photos: '++id, kanji, createdAt',
+  writing: '++id, exerciseId, at',
+  videos: '++id, videoId, channel, addedAt',
+  lessons: 'id',
+  edits: 'id',
+  settings: 'key',
+})
 
-export function today(d = new Date()) {
-  const p = (n: number) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+export function todayKey(d = new Date()): string {
+  const y = d.getFullYear()
+  const m = String(d.getMonth() + 1).padStart(2, '0')
+  const day = String(d.getDate()).padStart(2, '0')
+  return `${y}-${m}-${day}`
 }
 
-export async function logActivity() {
-  const day = today();
-  const row = await db.activity.get(day);
-  await db.activity.put({ day, count: (row?.count ?? 0) + 1 });
+export async function logActivity(lang: Lang, kind: Activity['kind'], amount: number, points: number) {
+  await db.activity.add({ date: todayKey(), lang, kind, amount, points, at: Date.now() })
 }
 
-// Sao lưu / khôi phục toàn bộ dữ liệu
-const TABLES = ["cards", "sentences", "grammarNotes", "podcasts", "activity"] as const;
-
-export async function exportAll() {
-  const out: Record<string, unknown[]> = {};
-  for (const t of TABLES) out[t] = await db.table(t).toArray();
-  return { app: "eika", version: 1, exportedAt: new Date().toISOString(), data: out };
+export async function getSetting<T>(key: string, fallback: T): Promise<T> {
+  const s = await db.settings.get(key)
+  return (s?.value as T) ?? fallback
 }
 
-export async function importAll(json: unknown) {
-  const j = json as { app?: string; data?: Record<string, unknown[]> };
-  if (j?.app !== "eika" || !j.data) throw new Error("File không phải bản sao lưu của Eika.");
-  await db.transaction("rw", TABLES.map((t) => db.table(t)), async () => {
-    for (const t of TABLES) {
-      await db.table(t).clear();
-      if (Array.isArray(j.data![t])) await db.table(t).bulkPut(j.data![t]);
-    }
-  });
+export async function setSetting(key: string, value: unknown) {
+  await db.settings.put({ key, value })
 }

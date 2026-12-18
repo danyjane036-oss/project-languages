@@ -1,0 +1,361 @@
+#!/usr/bin/env python3
+"""Tạo dữ liệu tiếng Trung (HSK 1, HSK 2) cho trang 英花.
+
+Khung bài theo HSK 2.0 (mỗi cấp 15 bài); từ/ngữ pháp chỉ có ở HSK 3.0 cùng cấp được gắn nhãn "3.0".
+Bài khoá (texts*.json) tự soạn, chỉ dùng từ đã học; từ mới của bài được tô màu.
+
+Chạy:
+    python3 scripts/build_zh_data.py --hsk-repo <complete-hsk-vocabulary> --hanviet hanvietData.js \
+        --kanjidb kanji-data.json --strokes <thư mục hanzi-writer-data> \
+        --audio <thư mục audio-cmn/24k-abr> --out src/data/zh --public public/zh
+
+Nguồn:
+- complete-hsk-vocabulary: drkameleon/complete-hsk-vocabulary (MIT) — complete.json + wordlists/exclusive/{old,newest}/{1,2}.json
+- hanvietData.js: gói npm hanviet-pinyin-words (MIT)
+- kanji-data.json: davidluzgouveia/kanji-data (MIT; dữ liệu KANJIDIC2 của EDRDG, CC BY-SA 4.0)
+- hanzi-writer-data (Arphic Public License) — dữ liệu thứ tự nét
+- hugolpz/audio-cmn (CC BY-SA) — ghi âm người thật
+- scripts/zh/hsk{1,2}-vi.tsv, lessons*.json, texts*.json: nghĩa tiếng Việt, chia bài, ngữ pháp, bài khoá (tự soạn)
+- pypinyin (MIT): phiên âm cho câu ví dụ
+"""
+import argparse
+import importlib.util
+import json
+import re
+import shutil
+from pathlib import Path
+
+from pypinyin import Style, pinyin
+
+HERE = Path(__file__).parent
+TONE_MARKS = {"a": "āáǎà", "e": "ēéěè", "i": "īíǐì", "o": "ōóǒò", "u": "ūúǔù", "ü": "ǖǘǚǜ"}
+# phồn thể chuẩn cho vài chữ mà dữ liệu chọn sai dạng
+TRAD_FIX = {"和": "和", "岁": "歲", "听": "聽", "里": "裡", "家": "家", "几": "幾", "只": "只", "后": "後"}
+# phồn thể -> chữ Nhật (bổ sung cho bảng SHINJITAI của script tiếng Nhật)
+JA_EXTRA = {"兩": "両", "錢": "銭", "歲": "歳", "沒": "没", "雞": "鶏", "聽": "聴", "麵": "麺", "歡": "歓", "條": "条",
+            "鐘": "鐘", "後": "後", "裡": "裏", "幾": "幾", "飯": "飯", "腦": "脳", "邊": "辺", "樣": "様", "東": "東"}
+HAN = re.compile(r"[一-鿿]")
+ERHUA = {"这儿", "那儿", "哪儿", "点儿", "会儿", "玩儿", "条儿", "孩儿", "块儿", "边儿", "事儿", "空儿"}
+
+
+def mark(syl: str) -> str:
+    """ni3 -> nǐ ; nü3 -> nǚ ; r5 -> r"""
+    m = re.fullmatch(r"([a-zü]+)([1-5])", syl, re.I)
+    if not m:
+        return syl
+    s, t = m.group(1).replace("v", "ü"), int(m.group(2))
+    if t == 5:
+        return s
+    low = s.lower()
+    if "a" in low:
+        i = low.index("a")
+    elif "e" in low:
+        i = low.index("e")
+    elif "ou" in low:
+        i = low.index("o")
+    else:
+        i = max(low.rfind(v) for v in "iouü")
+    return s[:i] + TONE_MARKS[low[i]][t - 1] + s[i + 1 :]
+
+
+def word_pinyin(num: str) -> str:
+    """Ghép pinyin kiểu từ điển: 'zhong1 guo2' -> 'zhōngguó'; 'yi1 dian3 r5' -> 'yīdiǎnr'."""
+    out = ""
+    for i, s in enumerate(num.split()):
+        m = mark(s)
+        if i and s[0] in "aoe" and s != "r5":
+            out += "'"
+        out += m
+    return out
+
+
+def char_syllables(word: str, num: str) -> list[str]:
+    """Pinyin số cho từng chữ trong từ. 儿 hoá: 'zher4' (这儿) hoặc 'r5' (一点儿)."""
+    syl = num.split()
+    out: list[str] = []
+    i = 0
+    j = 0
+    while j < len(word):
+        tok = syl[i] if i < len(syl) else ""
+        nxt = word[j + 1] if j + 1 < len(word) else ""
+        if nxt == "儿" and len(syl) < len(word) and re.fullmatch(r"[a-zü]+r[1-5]", tok) and not tok.startswith("er"):
+            out += [re.sub(r"r([1-5])$", r"\1", tok), "er5"]
+            i += 1
+            j += 2
+            continue
+        out.append("er5" if word[j] == "儿" and tok == "r5" else tok)
+        i += 1
+        j += 1
+    return out
+
+
+def load_hanviet(path: Path) -> dict:
+    txt = path.read_text(encoding="utf-8")
+    return json.loads(txt[txt.index("{") : txt.rindex("}") + 1])
+
+
+def hv_of(ch: str, trad: str, syl: str, hv: dict, overrides: dict) -> str:
+    if ch in overrides:
+        return overrides[ch]
+    key = syl.replace("ü", "v") if syl else ""
+    for c in (ch, trad):
+        d = hv.get(c)
+        if not d:
+            continue
+        for k in (key, key[:-1] + "1", key[:-1] + "2", key[:-1] + "3", key[:-1] + "4"):
+            if d.get(k):
+                return d[k][0].upper()
+        for v in d.values():
+            if v:
+                return v[0].upper()
+    return ""
+
+
+def load_shinjitai() -> dict:
+    spec = importlib.util.spec_from_file_location("ja", HERE / "build_ja_data.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)  # type: ignore
+    # SHINJITAI: chữ Nhật -> chữ phồn thể. Đảo lại.
+    return {v: k for k, v in mod.SHINJITAI.items()}
+
+
+def sentence(zh: str) -> list[list[str]]:
+    """Trả về [[chữ, pinyin], ...] để hiện pinyin trên từng chữ."""
+    py = pinyin(zh, style=Style.TONE, heteronym=False, errors=lambda s: list(s))
+    out = []
+    for i, (ch, p) in enumerate(zip(zh, py)):
+        tone = p[0] if HAN.match(ch) else ""
+        # 儿 hoá: 这儿, 一点儿, 好玩儿… đọc là "r", không phải "ér"
+        if ch == "儿" and i and any(zh[max(0, i - len(w) + 1) : i + 1] == w for w in ERHUA):
+            tone = "r"
+        out.append([ch, tone])
+    return out
+
+
+LEVELS = [
+    # cấp, file nghĩa, file bài, file bài khoá, bài bắt đầu (số toàn cục), tiền tố id
+    (1, "hsk1-vi.tsv", "lessons.json", "texts1.json", 0, "zh1-"),
+    (2, "hsk2-vi.tsv", "lessons2.json", "texts2.json", 15, "zh2-"),
+]
+HAN_ONLY = re.compile(r"^[一-鿿]+$")
+
+
+def segment(text: str, dic: set, rank) -> list[str]:
+    """Tách từ: ít đoạn nhất; hoà thì ưu tiên từ đã học sớm hơn (rank nhỏ)."""
+    n = len(text)
+    best: list = [None] * (n + 1)
+    best[n] = (0, 0, [])
+    for i in range(n - 1, -1, -1):
+        cands = []
+        for L in range(1, min(6, n - i) + 1):
+            w = text[i : i + L]
+            if L > 1 and w not in dic:
+                continue
+            nxt = best[i + L]
+            cands.append((nxt[0] + 1, nxt[1] + rank(w), [w] + nxt[2]))
+        best[i] = min(cands, key=lambda c: (c[0], c[1]))
+    return best[0][2]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hsk-repo", required=True, help="thư mục complete-hsk-vocabulary")
+    ap.add_argument("--hanviet", required=True)
+    ap.add_argument("--kanjidb", required=True)
+    ap.add_argument("--strokes", required=True)
+    ap.add_argument("--audio", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--public", required=True)
+    ap.add_argument("--check", action="store_true", help="liệt kê từ chưa học trong bài khoá")
+    a = ap.parse_args()
+
+    repo = Path(a.hsk_repo)
+    excl = repo / "wordlists" / "exclusive"
+    all_words = {x["simplified"] for x in json.load(open(repo / "complete.json", encoding="utf-8"))}
+    hsk: dict = {}
+    for lv, *_ in LEVELS:
+        for kind in ("old", "newest"):
+            for x in json.load(open(excl / kind / f"{lv}.json", encoding="utf-8")):
+                hsk.setdefault(x["simplified"], x)
+    hv = load_hanviet(Path(a.hanviet))
+    overrides = json.loads((HERE / "zh" / "hanviet-overrides.json").read_text(encoding="utf-8"))
+    jp_all = {k for k, v in json.load(open(a.kanjidb, encoding="utf-8")).items() if v.get("grade") or v.get("jlpt_new")}
+    jp_from_trad = load_shinjitai()
+    strokes_dir = Path(a.strokes)
+    audio = Path(a.audio)
+    out = Path(a.out)
+    pub = Path(a.public)
+    out.mkdir(parents=True, exist_ok=True)
+    for sub in ("strokes", "audio/syl", "audio/words"):
+        (pub / sub).mkdir(parents=True, exist_ok=True)
+
+    words, chars, lessons = [], {}, []
+    norm = lambda s: re.sub(r"\s+", "", s.lower().replace("ü", "u:").replace("v", "u:"))
+    for lv, tsv, lfile, tfile, off, prefix in LEVELS:
+        old = {x["simplified"] for x in json.load(open(excl / "old" / f"{lv}.json", encoding="utf-8"))}
+        new = {x["simplified"] for x in json.load(open(excl / "newest" / f"{lv}.json", encoding="utf-8"))}
+        rows = [
+            l.rstrip("\n").split("\t")
+            for l in (HERE / "zh" / tsv).read_text(encoding="utf-8").splitlines()
+            if l and not l.startswith("#")
+        ]
+        for w, num, vi, lesson, ver in rows:
+            if (ver == "2") != (w in old):
+                raise SystemExit(f"Cột bản sai cho {w}: {ver}")
+            src = hsk.get(w)
+            if not src:
+                raise SystemExit(f"Không có trong danh sách HSK: {w}")
+            # chọn dạng có pinyin khớp (bỏ qua các dạng là họ, nghĩa cổ…)
+            form = next(
+                (f for f in src["forms"] if norm(f["transcriptions"]["numeric"]) == norm(num)),
+                None,
+            ) or next((f for f in src["forms"] if f["transcriptions"]["numeric"][:1].islower()), src["forms"][0])
+            trad = form["traditional"] if len(form["traditional"]) == len(w) else w
+            syls = char_syllables(w, num)
+            gl = int(lesson) + off
+            has_audio = (audio / "hsk" / f"cmn-{w}.mp3").exists()
+            if has_audio:
+                shutil.copy(audio / "hsk" / f"cmn-{w}.mp3", pub / "audio" / "words" / f"{w}.mp3")
+            hv_word = []
+            for i, ch in enumerate(w):
+                t = TRAD_FIX.get(ch, trad[i])
+                syl = syls[i] if i < len(syls) else ""
+                h = hv_of(ch, t, syl, hv, overrides)
+                hv_word.append(h)
+                if ch not in chars:
+                    ja = next((c for c in (ch, jp_from_trad.get(t, ""), JA_EXTRA.get(t, ""), t) if c and c in jp_all), "")
+                    chars[ch] = {
+                        "char": ch,
+                        "trad": t if t != ch else "",
+                        "pinyin": mark(syl) if syl else "",
+                        "num": syl,
+                        "hanviet": h,
+                        "ja": ja,
+                        "jaSame": ja == ch,
+                        "words": [],
+                        "lesson": gl,
+                        "level": lv,
+                        "v3": True,
+                    }
+                chars[ch]["words"].append(w)
+                if ver == "2" and chars[ch]["level"] == lv:
+                    chars[ch]["v3"] = False  # chữ Hán có trong ít nhất một từ HSK 2.0 của bài
+            words.append(
+                {
+                    "id": f"{prefix}{w}",
+                    "hanzi": w,
+                    "trad": trad if trad != w else "",
+                    "pinyin": word_pinyin(num),
+                    "num": num,
+                    "vi": vi,
+                    "en": form["meanings"][:2],
+                    "pos": src.get("pos", []),
+                    "classifiers": form.get("classifiers", []),
+                    "hanviet": " ".join(h for h in hv_word if h),
+                    "lesson": gl,
+                    "level": lv,
+                    "audio": has_audio,
+                    "v3": ver == "3",
+                    "not3": w not in new and ver == "2",
+                    "order": len(words),
+                }
+            )
+
+        # bài học
+        texts = json.loads((HERE / "zh" / tfile).read_text(encoding="utf-8"))
+        for L in json.loads((HERE / "zh" / lfile).read_text(encoding="utf-8")):
+            L["level"] = lv
+            L["local"] = L["n"] - off
+            for g in L["grammar"]:
+                g["examples"] = [{"zh": zh, "vi": vi, "py": sentence(zh)} for zh, vi in g["examples"]]
+            for i, e in enumerate(L["exercises"]):
+                e["id"] = f"hsk{lv}-{L['n']}-{i + 1}"
+                if e["type"] == "order":
+                    e["py"] = sentence(e["answer"])
+                if e["type"] == "zv":
+                    e["py"] = sentence(e["prompt"])
+                if e["type"] == "vz":
+                    e["py"] = sentence(e["answers"][0])
+            L["text"] = texts.get(str(L["n"]))
+            lessons.append(L)
+
+    # từ đã học theo bài (để tách từ + kiểm tra bài khoá)
+    first = {}
+    for w in words:
+        first.setdefault(w["hanzi"], w)
+    dic = all_words | set(first) | NAMES
+    rank = lambda w: first[w]["lesson"] if w in first else (50 if w in NAMES or len(w) == 1 else 99)
+    problems = []
+    for L in lessons:
+        n = L["n"]
+        for g in L["grammar"]:
+            pass
+        T = L["text"]
+        if not T:
+            continue
+        T["title_py"] = sentence(T["title"])
+        for part in T["parts"]:
+            new_lines = []
+            for sp, zh, vi in part["lines"]:
+                hl = []
+                for tok in segment(zh, dic, rank) if True else []:
+                    pieces = []
+                    w = first.get(tok)
+                    mark_ = 0
+                    if w and w["lesson"] == n:
+                        mark_ = 3 if w["v3"] else 2
+                    elif HAN_ONLY.match(tok) and tok not in NAMES and (not w or w["lesson"] > n):
+                        if not (len(tok) > 1 and all(c in first and first[c]["lesson"] <= n for c in tok)):
+                            problems.append((n, tok))
+                    hl += [mark_] * len(tok)
+                new_lines.append({"sp": sp, "zh": zh, "vi": vi, "py": sentence(zh), "hl": hl})
+            part["lines"] = new_lines
+
+    # dữ liệu nét chữ + số nét
+    for ch, c in chars.items():
+        f = strokes_dir / f"{ch}.json"
+        if f.exists():
+            shutil.copy(f, pub / "strokes" / f"{ch}.json")
+            c["strokes"] = len(json.loads(f.read_text(encoding="utf-8"))["strokes"])
+        else:
+            c["strokes"] = None
+        if ch in hsk and len(ch) == 1:
+            c["radical"] = hsk[ch].get("radical", "")
+
+    # âm tiết: chép toàn bộ (dùng cho bảng pinyin + luyện thanh)
+    syl_list = []
+    for f in sorted((audio / "syllabs").glob("cmn-*.mp3")):
+        name = f.stem[4:]
+        if name.startswith("_"):
+            continue  # âm đặc biệt (hm, hng…)
+        shutil.copy(f, pub / "audio" / "syl" / f"{name}.mp3")
+        syl_list.append(name)
+
+    for L in lessons:
+        L["words"] = [w["id"] for w in sorted(words, key=lambda w: w["v3"]) if w["lesson"] == L["n"]]
+        L["chars"] = [c for c, v in sorted(chars.items(), key=lambda kv: kv[1]["v3"]) if v["lesson"] == L["n"]]
+
+    (out / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=0), encoding="utf-8")
+    (out / "hanzi.json").write_text(json.dumps(chars, ensure_ascii=False, indent=0), encoding="utf-8")
+    (out / "lessons.json").write_text(json.dumps(lessons, ensure_ascii=False, indent=0), encoding="utf-8")
+    (out / "syllables.json").write_text(json.dumps(syl_list, ensure_ascii=False), encoding="utf-8")
+    for lv, *_ in LEVELS:
+        ws = [w for w in words if w["level"] == lv]
+        v3w = sum(w["v3"] for w in ws)
+        print(f"HSK {lv}: từ {len(ws)} (2.0: {len(ws) - v3w}, chỉ 3.0: {v3w}) · chữ mới {sum(c['level'] == lv for c in chars.values())}"
+              f" · bài {sum(L['level'] == lv for L in lessons)} · bài khoá {sum(bool(L['text']) and L['level'] == lv for L in lessons)}")
+    print(f"âm tiết {len(syl_list)} · thiếu ghi âm từ: {''.join(w['hanzi'] for w in words if not w['audio'])}")
+    print(f"thiếu nét: {[c for c, v in chars.items() if v['strokes'] is None]} · thiếu Hán Việt: {[c for c, v in chars.items() if not v['hanviet']]}")
+    if a.check or problems:
+        seen = {}
+        for n, t in problems:
+            seen.setdefault(n, []).append(t)
+        for n in sorted(seen):
+            print(f"  bài {n}: từ chưa học trong bài khoá → {' '.join(dict.fromkeys(seen[n]))}")
+
+
+NAMES = {"李月", "王方", "大卫", "王", "李", "张"}
+
+
+if __name__ == "__main__":
+    main()

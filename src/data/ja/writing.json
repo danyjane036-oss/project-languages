@@ -1,0 +1,268 @@
+[
+ {
+  "id": "n4-21-vj-1",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "vj",
+  "prompt": "Buổi sáng đi dạo trong công viên thì rất dễ chịu.",
+  "hints": [
+   "散歩する",
+   "気持ちがいい",
+   "Vるのは〜です"
+  ],
+  "answers": [
+   "朝、公園を散歩するのは気持ちがいいです。",
+   "朝、公園を散歩するのは気持ちいいです。"
+  ],
+  "notes": [
+   "Vるのは〜: biến động từ thành danh từ để làm chủ đề câu.",
+   "公園を散歩する: trợ từ を chỉ nơi đi qua (không dùng で).",
+   "気持ちがいい: dễ chịu (cảm giác), khác 楽しい (vui)."
+  ]
+ },
+ {
+  "id": "n4-21-vj-2",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "vj",
+  "prompt": "Em gái tôi vẽ tranh giỏi.",
+  "hints": [
+   "絵をかく",
+   "上手",
+   "Vるのが上手です"
+  ],
+  "answers": [
+   "妹は絵をかくのが上手です。",
+   "妹は絵を描くのが上手です。"
+  ],
+  "notes": [
+   "Vるのが上手／下手／好き／嫌い: dùng のが, không dùng のを.",
+   "妹 (em gái mình). Nói em gái người khác: 妹さん."
+  ]
+ },
+ {
+  "id": "n4-21-vj-3",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "vj",
+  "prompt": "Tôi quên mua sữa mất rồi.",
+  "hints": [
+   "牛乳",
+   "忘れる",
+   "Vるのを忘れました"
+  ],
+  "answers": [
+   "牛乳を買うのを忘れました。",
+   "牛乳を買うのを忘れてしまいました。"
+  ],
+  "notes": [
+   "Vるのを忘れる: quên làm V.",
+   "〜てしまいました nhấn mạnh sự tiếc nuối (\"mất rồi\")."
+  ]
+ },
+ {
+  "id": "n4-21-vj-4",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "vj",
+  "prompt": "Bạn có biết anh Tanaka sẽ chuyển nhà đến Osaka không?",
+  "hints": [
+   "引っ越す",
+   "知っていますか",
+   "Vるのを知っていますか"
+  ],
+  "answers": [
+   "田中さんが大阪に引っ越すのを知っていますか。",
+   "田中さんが大阪へ引っ越すのを知っていますか。"
+  ],
+  "notes": [
+   "Trong mệnh đề danh từ hoá, chủ ngữ dùng が (田中さんが), không dùng は.",
+   "知っていますか: hỏi \"có biết không\" (không dùng 知りますか)."
+  ]
+ },
+ {
+  "id": "n4-21-vj-5",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "vj",
+  "prompt": "Thứ tôi muốn nhất bây giờ là thời gian.",
+  "hints": [
+   "一番",
+   "ほしい",
+   "〜のは〜です"
+  ],
+  "answers": [
+   "今一番ほしいのは時間です。",
+   "今、一番ほしいのは時間です。"
+  ],
+  "notes": [
+   "Aい + のは: danh từ hoá tính từ (ほしいの = thứ muốn có).",
+   "Cấu trúc nhấn mạnh: 〜のは Nです (điều ~ chính là N)."
+  ]
+ },
+ {
+  "id": "n4-21-jv-1",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "jv",
+  "prompt": "{外国語|がいこくご}を{勉強|べんきょう}するのは{楽|たの}しいです。",
+  "answers": [
+   "Học ngoại ngữ thì rất vui."
+  ],
+  "notes": [
+   "Vるのは + tính từ: việc làm V thì như thế nào."
+  ]
+ },
+ {
+  "id": "n4-21-jv-2",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "jv",
+  "prompt": "{子|こ}どもたちが{公園|こうえん}で{遊|あそ}んでいるのが{見|み}えます。",
+  "answers": [
+   "Có thể nhìn thấy bọn trẻ đang chơi ở công viên."
+  ],
+  "notes": [
+   "〜のが見える／聞こえる: nhìn thấy / nghe thấy sự việc đang xảy ra."
+  ]
+ },
+ {
+  "id": "n4-21-jv-3",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "jv",
+  "prompt": "{私|わたし}が{日本語|にほんご}を{勉強|べんきょう}しているのは、{日本|にほん}で{働|はたら}きたいからです。",
+  "answers": [
+   "Lý do tôi học tiếng Nhật là vì tôi muốn làm việc ở Nhật."
+  ],
+  "notes": [
+   "〜のは〜からです: nhấn mạnh lý do."
+  ]
+ },
+ {
+  "id": "n4-21-st-1",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "star",
+  "before": "私は",
+  "after": "が好きです。",
+  "slots": 4,
+  "star": 3,
+  "options": [
+   "見る",
+   "の",
+   "映画を",
+   "家で"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answers": [
+   "私は家で映画を見るのが好きです。"
+  ],
+  "notes": [
+   "Tôi thích xem phim ở nhà. Thứ tự: 家で → 映画を → 見る → の."
+  ]
+ },
+ {
+  "id": "n4-21-st-2",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "star",
+  "before": "弟は",
+  "after": "忘れました。",
+  "slots": 4,
+  "star": 3,
+  "options": [
+   "宿題を",
+   "出す",
+   "の",
+   "を"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "answers": [
+   "弟は宿題を出すのを忘れました。"
+  ],
+  "notes": [
+   "Em trai tôi quên nộp bài tập. Thứ tự: 宿題を → 出す → の → を."
+  ]
+ },
+ {
+  "id": "n4-21-st-3",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "star",
+  "before": "",
+  "after": "はベトナムです。",
+  "slots": 4,
+  "star": 3,
+  "options": [
+   "生まれた",
+   "私",
+   "の",
+   "が"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answers": [
+   "私が生まれたのはベトナムです。"
+  ],
+  "notes": [
+   "Nơi tôi sinh ra là Việt Nam. Thứ tự: 私 → が → 生まれた → の."
+  ]
+ },
+ {
+  "id": "n4-21-dat-1",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "make",
+  "prompt": "Viết 1–2 câu về sở thích của bạn, dùng 〜のが好きです.",
+  "answers": [
+   "私は休みの日にカフェで本を読むのが好きです。",
+   "料理を作るのが好きですが、片付けるのは嫌いです。"
+  ],
+  "notes": [
+   "Nhớ: Vる (thể từ điển) + のが好きです.",
+   "Có thể so sánh: 〜のは好きですが、〜のは嫌いです."
+  ]
+ },
+ {
+  "id": "n4-21-dat-2",
+  "lesson": "N4:21",
+  "grammar": "Vる＋のは／のが／のを (danh từ hoá động từ)",
+  "type": "make",
+  "prompt": "Viết 1 câu về một việc bạn đã quên làm, dùng 〜のを忘れました.",
+  "answers": [
+   "昨日、友達に電話するのを忘れました。",
+   "傘を持ってくるのを忘れました。"
+  ],
+  "notes": [
+   "Vるのを忘れる (quên làm). Khác với Nを忘れる (quên đồ vật)."
+  ]
+ },
+ {
+  "id": "diary",
+  "lesson": "",
+  "grammar": "Nhật ký 日記",
+  "type": "diary",
+  "prompt": "Hôm nay bạn đã làm gì? Viết 2–3 câu bằng tiếng Nhật.",
+  "answers": [
+   "今日は朝から日本語を勉強しました。午後は友達とカフェへ行きました。とても楽しかったです。"
+  ],
+  "notes": [
+   "Gợi ý: dùng thể quá khứ 〜ました, nối câu bằng 〜て, kết bằng cảm nghĩ (楽しかったです)."
+  ]
+ }
+]

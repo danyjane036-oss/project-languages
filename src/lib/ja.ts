@@ -1,0 +1,177 @@
+import vocabRaw from '../data/ja/vocab.json'
+import topicsRaw from '../data/ja/topics.json'
+import kanjiRaw from '../data/ja/kanji.json'
+import groupsRaw from '../data/ja/kanji-groups.json'
+import examplesRaw from '../data/ja/examples.json'
+import writingRaw from '../data/ja/writing.json'
+import flagsRaw from '../data/ja/flags.json'
+import { toVerb, type Verb } from './conjugate'
+import type { WordEdit } from './db'
+
+export type Level = 'N5' | 'N4' | 'N3'
+
+export interface Word {
+  id: string
+  level: string
+  lesson: string
+  word: string
+  reading: string
+  meaning: string
+  type: string
+  group: string
+  hanviet: string
+}
+
+export interface KanjiInfo {
+  char: string
+  level: string
+  group: string
+  hanviet: string
+  on: string[]
+  kun: string[]
+  strokes: number | null
+  meaningsEn: string[]
+  words: { word: string; reading: string; meaning: string }[]
+}
+
+export interface KanjiGroup {
+  id: string
+  level: string
+  name: string
+  kanji: string[]
+}
+
+export interface Example {
+  ja: string
+  vi: string
+}
+
+export interface WritingExercise {
+  id: string
+  lesson: string
+  grammar: string
+  type: 'vj' | 'jv' | 'star' | 'make' | 'diary'
+  prompt?: string
+  hints?: string[]
+  answers: string[]
+  notes: string[]
+  before?: string
+  after?: string
+  slots?: number
+  star?: number
+  options?: string[]
+  order?: number[]
+}
+
+export interface Flag {
+  field: 'word' | 'reading' | 'meaning'
+  suggest: string
+  note: string
+}
+
+export const vocab = vocabRaw as Word[]
+export const topics = topicsRaw as { id: string; name: string; words: Omit<Word, 'level' | 'lesson' | 'type' | 'group'>[] }[]
+export const kanji = kanjiRaw as Record<string, KanjiInfo>
+export const kanjiGroups = groupsRaw as KanjiGroup[]
+export const examples = examplesRaw as Record<string, Example>
+export const writing = writingRaw as WritingExercise[]
+export const flags = flagsRaw as Record<string, Flag>
+
+/** Số bài (15A → 15). */
+export const lessonNumber = (lesson: string) => parseInt(lesson, 10)
+
+export interface Lesson {
+  key: string // "N4:21"
+  level: string
+  number: number
+  words: Word[]
+  kanji: string[]
+}
+
+function buildLessons(): Lesson[] {
+  const map = new Map<string, Lesson>()
+  for (const w of vocab) {
+    const n = lessonNumber(w.lesson)
+    if (Number.isNaN(n)) continue
+    const key = `${w.level}:${n}`
+    if (!map.has(key)) map.set(key, { key, level: w.level, number: n, words: [], kanji: [] })
+    map.get(key)!.words.push(w)
+  }
+  // Kanji N4: nhóm "15-16" gắn với bài 15 và 16 (chia đôi danh sách chữ).
+  for (const g of kanjiGroups) {
+    if (g.level !== 'N4') continue
+    const [a, b] = g.name.split('-').map((x) => parseInt(x, 10))
+    const nums: number[] = []
+    for (let i = a; i <= b; i++) nums.push(i)
+    const per = Math.ceil(g.kanji.length / nums.length)
+    nums.forEach((n, i) => {
+      const l = map.get(`N4:${n}`)
+      if (l) l.kanji.push(...g.kanji.slice(i * per, (i + 1) * per))
+    })
+  }
+  return [...map.values()].sort((x, y) => (x.level === y.level ? x.number - y.number : x.level < y.level ? 1 : -1))
+}
+
+export const lessons = buildLessons()
+
+export const lessonsOf = (level: string) => lessons.filter((l) => l.level === level)
+export const getLesson = (key: string) => lessons.find((l) => l.key === key)
+
+export const kanjiGroupsOf = (level: string) => kanjiGroups.filter((g) => g.level === level)
+
+/** Ví dụ của một từ: khớp nguyên chữ trong file, hoặc chữ đã làm sạch. */
+export function exampleOf(word: string): Example | undefined {
+  return examples[word] ?? examples[word.replace(/[（(].*?[)）]/g, '').replace(/「.*?」/g, '')]
+}
+
+/** Các câu ví dụ có chứa một chữ kanji. */
+export function examplesWithKanji(ch: string, limit = 3): (Example & { word: string })[] {
+  const out: (Example & { word: string })[] = []
+  for (const [word, ex] of Object.entries(examples)) {
+    if (word.includes(ch)) out.push({ word, ...ex })
+    if (out.length >= limit) break
+  }
+  return out
+}
+
+/** Áp dụng các chỉnh sửa của bạn lên từ gốc. */
+export function applyEdit<T extends { id: string; word: string; reading: string; meaning: string }>(
+  w: T,
+  edits: Map<string, WordEdit>,
+): T {
+  const e = edits.get(w.id)
+  return e ? { ...w, ...Object.fromEntries(Object.entries(e).filter(([k, v]) => k !== 'id' && v)) } : w
+}
+
+export function verbsUpTo(level: string, maxLesson?: number): (Verb & { meaning: string; id: string })[] {
+  const out: (Verb & { meaning: string; id: string })[] = []
+  const seen = new Set<string>()
+  for (const w of vocab) {
+    if (!/[VＶ]/.test(w.type)) continue
+    if (/すします/.test(w.word)) continue
+    if (level === 'N5' && w.level !== 'N5') continue
+    if (maxLesson && w.level === level && lessonNumber(w.lesson) > maxLesson) continue
+    const v = toVerb(w.word, w.reading, w.group)
+    if (!v || seen.has(v.word) || v.word === 'ある') continue
+    seen.add(v.word)
+    out.push({ ...v, meaning: w.meaning, id: w.id })
+  }
+  return out
+}
+
+/** Chia chuỗi có furigana {漢字|かな} thành các phần để hiển thị. */
+export function parseRuby(s: string): { base: string; ruby?: string }[] {
+  const parts: { base: string; ruby?: string }[] = []
+  const re = /\{([^|}]+)\|([^}]+)\}/g
+  let last = 0
+  let m: RegExpExecArray | null
+  while ((m = re.exec(s))) {
+    if (m.index > last) parts.push({ base: s.slice(last, m.index) })
+    parts.push({ base: m[1], ruby: m[2] })
+    last = m.index + m[0].length
+  }
+  if (last < s.length) parts.push({ base: s.slice(last) })
+  return parts
+}
+
+export const KANJI_RE = /[一-鿿々]/g

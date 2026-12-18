@@ -1,0 +1,6908 @@
+{
+"你": {
+"char": "你",
+"trad": "",
+"pinyin": "nǐ",
+"num": "ni3",
+"hanviet": "NHĨ",
+"ja": "",
+"jaSame": false,
+"words": [
+"你",
+"你们"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "亻"
+},
+"好": {
+"char": "好",
+"trad": "",
+"pinyin": "hǎo",
+"num": "hao3",
+"hanviet": "HẢO",
+"ja": "好",
+"jaSame": true,
+"words": [
+"好",
+"好吃",
+"好玩儿",
+"好看",
+"好听",
+"不好意思",
+"爱好"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "女"
+},
+"对": {
+"char": "对",
+"trad": "對",
+"pinyin": "duì",
+"num": "dui4",
+"hanviet": "ĐỐI",
+"ja": "対",
+"jaSame": false,
+"words": [
+"对不起",
+"对"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "寸"
+},
+"不": {
+"char": "不",
+"trad": "",
+"pinyin": "bu",
+"num": "bu5",
+"hanviet": "BẤT",
+"ja": "不",
+"jaSame": true,
+"words": [
+"对不起",
+"不客气",
+"不",
+"不要",
+"不好意思",
+"不错"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "一"
+},
+"起": {
+"char": "起",
+"trad": "",
+"pinyin": "qǐ",
+"num": "qi3",
+"hanviet": "KHỞI",
+"ja": "起",
+"jaSame": true,
+"words": [
+"对不起",
+"起床",
+"一起",
+"起来"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 10
+},
+"没": {
+"char": "没",
+"trad": "沒",
+"pinyin": "méi",
+"num": "mei2",
+"hanviet": "MỘT",
+"ja": "没",
+"jaSame": true,
+"words": [
+"没关系",
+"没有",
+"没",
+"没意思"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "氵"
+},
+"关": {
+"char": "关",
+"trad": "關",
+"pinyin": "guān",
+"num": "guan1",
+"hanviet": "QUAN",
+"ja": "関",
+"jaSame": false,
+"words": [
+"没关系"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"系": {
+"char": "系",
+"trad": "係",
+"pinyin": "xi",
+"num": "xi5",
+"hanviet": "HỆ",
+"ja": "系",
+"jaSame": true,
+"words": [
+"没关系"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 7
+},
+"您": {
+"char": "您",
+"trad": "",
+"pinyin": "nín",
+"num": "nin2",
+"hanviet": "NÂM",
+"ja": "",
+"jaSame": false,
+"words": [
+"您"
+],
+"lesson": 1,
+"level": 1,
+"v3": true,
+"strokes": 11,
+"radical": "心"
+},
+"们": {
+"char": "们",
+"trad": "們",
+"pinyin": "men",
+"num": "men5",
+"hanviet": "MÔN",
+"ja": "",
+"jaSame": false,
+"words": [
+"你们",
+"们",
+"他们",
+"她们",
+"它们",
+"我们"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "亻"
+},
+"大": {
+"char": "大",
+"trad": "",
+"pinyin": "dà",
+"num": "da4",
+"hanviet": "ĐẠI",
+"ja": "大",
+"jaSame": true,
+"words": [
+"大家",
+"大",
+"大学生",
+"大学"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "大"
+},
+"家": {
+"char": "家",
+"trad": "",
+"pinyin": "jiā",
+"num": "jia1",
+"hanviet": "GIA",
+"ja": "家",
+"jaSame": true,
+"words": [
+"大家",
+"家",
+"家人"
+],
+"lesson": 1,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "宀"
+},
+"再": {
+"char": "再",
+"trad": "",
+"pinyin": "zài",
+"num": "zai4",
+"hanviet": "TÁI",
+"ja": "再",
+"jaSame": true,
+"words": [
+"再见",
+"再"
+],
+"lesson": 2,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "冂"
+},
+"见": {
+"char": "见",
+"trad": "見",
+"pinyin": "jiàn",
+"num": "jian4",
+"hanviet": "KIẾN",
+"ja": "見",
+"jaSame": false,
+"words": [
+"再见",
+"见",
+"听见",
+"看见"
+],
+"lesson": 2,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "见"
+},
+"谢": {
+"char": "谢",
+"trad": "謝",
+"pinyin": "xiè",
+"num": "xie4",
+"hanviet": "TẠ",
+"ja": "謝",
+"jaSame": false,
+"words": [
+"谢谢",
+"谢谢"
+],
+"lesson": 2,
+"level": 1,
+"v3": false,
+"strokes": 12
+},
+"客": {
+"char": "客",
+"trad": "",
+"pinyin": "kè",
+"num": "ke4",
+"hanviet": "KHÁCH",
+"ja": "客",
+"jaSame": true,
+"words": [
+"不客气"
+],
+"lesson": 2,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"气": {
+"char": "气",
+"trad": "氣",
+"pinyin": "qi",
+"num": "qi5",
+"hanviet": "KHÍ",
+"ja": "気",
+"jaSame": false,
+"words": [
+"不客气",
+"天气"
+],
+"lesson": 2,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"我": {
+"char": "我",
+"trad": "",
+"pinyin": "wǒ",
+"num": "wo3",
+"hanviet": "NGÃ",
+"ja": "我",
+"jaSame": true,
+"words": [
+"我",
+"我们"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "戈"
+},
+"叫": {
+"char": "叫",
+"trad": "",
+"pinyin": "jiào",
+"num": "jiao4",
+"hanviet": "KHIẾU",
+"ja": "叫",
+"jaSame": true,
+"words": [
+"叫"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "口"
+},
+"名": {
+"char": "名",
+"trad": "",
+"pinyin": "míng",
+"num": "ming2",
+"hanviet": "DANH",
+"ja": "名",
+"jaSame": true,
+"words": [
+"名字",
+"姓名",
+"名"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "口"
+},
+"字": {
+"char": "字",
+"trad": "",
+"pinyin": "zi",
+"num": "zi5",
+"hanviet": "TỰ",
+"ja": "字",
+"jaSame": true,
+"words": [
+"名字",
+"字",
+"汉字"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "子"
+},
+"什": {
+"char": "什",
+"trad": "",
+"pinyin": "shén",
+"num": "shen2",
+"hanviet": "THẬP",
+"ja": "",
+"jaSame": false,
+"words": [
+"什么",
+"为什么"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"么": {
+"char": "么",
+"trad": "麼",
+"pinyin": "me",
+"num": "me5",
+"hanviet": "MA",
+"ja": "",
+"jaSame": false,
+"words": [
+"什么",
+"怎么",
+"怎么样",
+"为什么",
+"那么",
+"这么"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 3
+},
+"是": {
+"char": "是",
+"trad": "",
+"pinyin": "shì",
+"num": "shi4",
+"hanviet": "THỊ",
+"ja": "是",
+"jaSame": true,
+"words": [
+"是",
+"还是",
+"但是"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "日"
+},
+"吗": {
+"char": "吗",
+"trad": "嗎",
+"pinyin": "ma",
+"num": "ma5",
+"hanviet": "MA",
+"ja": "",
+"jaSame": false,
+"words": [
+"吗"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "口"
+},
+"人": {
+"char": "人",
+"trad": "",
+"pinyin": "rén",
+"num": "ren2",
+"hanviet": "NHÂN",
+"ja": "人",
+"jaSame": true,
+"words": [
+"人",
+"家人",
+"男人",
+"女人"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "人"
+},
+"中": {
+"char": "中",
+"trad": "",
+"pinyin": "zhōng",
+"num": "zhong1",
+"hanviet": "TRUNG",
+"ja": "中",
+"jaSame": true,
+"words": [
+"中国",
+"中文",
+"中午",
+"中学",
+"中学生",
+"高中"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"国": {
+"char": "国",
+"trad": "國",
+"pinyin": "guó",
+"num": "guo2",
+"hanviet": "QUỐC",
+"ja": "国",
+"jaSame": true,
+"words": [
+"中国",
+"国",
+"出国",
+"外国"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "囗"
+},
+"老": {
+"char": "老",
+"trad": "",
+"pinyin": "lǎo",
+"num": "lao3",
+"hanviet": "LÃO",
+"ja": "老",
+"jaSame": true,
+"words": [
+"老师"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"师": {
+"char": "师",
+"trad": "師",
+"pinyin": "shī",
+"num": "shi1",
+"hanviet": "SƯ",
+"ja": "師",
+"jaSame": false,
+"words": [
+"老师"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"学": {
+"char": "学",
+"trad": "學",
+"pinyin": "xué",
+"num": "xue2",
+"hanviet": "HỌC",
+"ja": "学",
+"jaSame": true,
+"words": [
+"学生",
+"同学",
+"学",
+"学校",
+"学习",
+"小学",
+"中学",
+"小学生",
+"中学生",
+"大学生",
+"上学",
+"大学",
+"开学"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "子"
+},
+"生": {
+"char": "生",
+"trad": "",
+"pinyin": "sheng",
+"num": "sheng5",
+"hanviet": "SINH",
+"ja": "生",
+"jaSame": true,
+"words": [
+"学生",
+"医生",
+"生病",
+"小学生",
+"中学生",
+"大学生",
+"先生",
+"生日"
+],
+"lesson": 3,
+"level": 1,
+"v3": false,
+"strokes": 5
+},
+"他": {
+"char": "他",
+"trad": "",
+"pinyin": "tā",
+"num": "ta1",
+"hanviet": "THA",
+"ja": "他",
+"jaSame": true,
+"words": [
+"他",
+"他们"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "亻"
+},
+"她": {
+"char": "她",
+"trad": "",
+"pinyin": "tā",
+"num": "ta1",
+"hanviet": "THA",
+"ja": "",
+"jaSame": false,
+"words": [
+"她",
+"她们"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "女"
+},
+"呢": {
+"char": "呢",
+"trad": "",
+"pinyin": "ne",
+"num": "ne5",
+"hanviet": "NI",
+"ja": "",
+"jaSame": false,
+"words": [
+"呢"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "口"
+},
+"谁": {
+"char": "谁",
+"trad": "誰",
+"pinyin": "shéi",
+"num": "shei2",
+"hanviet": "THUỲ",
+"ja": "誰",
+"jaSame": false,
+"words": [
+"谁"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "讠"
+},
+"汉": {
+"char": "汉",
+"trad": "漢",
+"pinyin": "hàn",
+"num": "han4",
+"hanviet": "HÁN",
+"ja": "漢",
+"jaSame": false,
+"words": [
+"汉语",
+"汉字"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 5
+},
+"语": {
+"char": "语",
+"trad": "語",
+"pinyin": "yǔ",
+"num": "yu3",
+"hanviet": "NGỮ",
+"ja": "語",
+"jaSame": false,
+"words": [
+"汉语"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"的": {
+"char": "的",
+"trad": "",
+"pinyin": "de",
+"num": "de5",
+"hanviet": "ĐÍCH",
+"ja": "的",
+"jaSame": true,
+"words": [
+"的",
+"有的"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "白"
+},
+"朋": {
+"char": "朋",
+"trad": "",
+"pinyin": "péng",
+"num": "peng2",
+"hanviet": "BẰNG",
+"ja": "朋",
+"jaSame": true,
+"words": [
+"朋友",
+"小朋友",
+"男朋友",
+"女朋友"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"友": {
+"char": "友",
+"trad": "",
+"pinyin": "you",
+"num": "you5",
+"hanviet": "HỮU",
+"ja": "友",
+"jaSame": true,
+"words": [
+"朋友",
+"小朋友",
+"男朋友",
+"女朋友"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"同": {
+"char": "同",
+"trad": "",
+"pinyin": "tóng",
+"num": "tong2",
+"hanviet": "ĐỒNG",
+"ja": "同",
+"jaSame": true,
+"words": [
+"同学"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"哪": {
+"char": "哪",
+"trad": "",
+"pinyin": "nǎ",
+"num": "na3",
+"hanviet": "NA",
+"ja": "",
+"jaSame": false,
+"words": [
+"哪",
+"哪儿",
+"哪里",
+"哪些"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "口"
+},
+"它": {
+"char": "它",
+"trad": "",
+"pinyin": "tā",
+"num": "ta1",
+"hanviet": "THA",
+"ja": "",
+"jaSame": false,
+"words": [
+"它",
+"它们"
+],
+"lesson": 4,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "宀"
+},
+"小": {
+"char": "小",
+"trad": "",
+"pinyin": "xiǎo",
+"num": "xiao3",
+"hanviet": "TIỂU",
+"ja": "小",
+"jaSame": true,
+"words": [
+"小朋友",
+"小",
+"小时",
+"小姐",
+"小学",
+"小学生",
+"小孩儿",
+"小时候",
+"从小"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "小"
+},
+"男": {
+"char": "男",
+"trad": "",
+"pinyin": "nán",
+"num": "nan2",
+"hanviet": "NAM",
+"ja": "男",
+"jaSame": true,
+"words": [
+"男",
+"男朋友",
+"男人",
+"男孩儿"
+],
+"lesson": 4,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "田"
+},
+"女": {
+"char": "女",
+"trad": "",
+"pinyin": "nǚ",
+"num": "nü3",
+"hanviet": "NỮ",
+"ja": "女",
+"jaSame": true,
+"words": [
+"女",
+"女朋友",
+"女儿",
+"女士",
+"女人",
+"女孩儿"
+],
+"lesson": 4,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "女"
+},
+"一": {
+"char": "一",
+"trad": "",
+"pinyin": "yī",
+"num": "yi1",
+"hanviet": "NHẤT",
+"ja": "一",
+"jaSame": true,
+"words": [
+"一",
+"一些",
+"一半",
+"一点儿",
+"一会儿",
+"一起",
+"第一"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 1,
+"radical": "一"
+},
+"二": {
+"char": "二",
+"trad": "",
+"pinyin": "èr",
+"num": "er4",
+"hanviet": "NHỊ",
+"ja": "二",
+"jaSame": true,
+"words": [
+"二"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "二"
+},
+"三": {
+"char": "三",
+"trad": "",
+"pinyin": "sān",
+"num": "san1",
+"hanviet": "TAM",
+"ja": "三",
+"jaSame": true,
+"words": [
+"三"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "一"
+},
+"四": {
+"char": "四",
+"trad": "",
+"pinyin": "sì",
+"num": "si4",
+"hanviet": "TỨ",
+"ja": "四",
+"jaSame": true,
+"words": [
+"四"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "囗"
+},
+"五": {
+"char": "五",
+"trad": "",
+"pinyin": "wǔ",
+"num": "wu3",
+"hanviet": "NGŨ",
+"ja": "五",
+"jaSame": true,
+"words": [
+"五"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "二"
+},
+"六": {
+"char": "六",
+"trad": "",
+"pinyin": "liù",
+"num": "liu4",
+"hanviet": "LỤC",
+"ja": "六",
+"jaSame": true,
+"words": [
+"六"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "八"
+},
+"七": {
+"char": "七",
+"trad": "",
+"pinyin": "qī",
+"num": "qi1",
+"hanviet": "THẤT",
+"ja": "七",
+"jaSame": true,
+"words": [
+"七"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "一"
+},
+"八": {
+"char": "八",
+"trad": "",
+"pinyin": "bā",
+"num": "ba1",
+"hanviet": "BÁT",
+"ja": "八",
+"jaSame": true,
+"words": [
+"八"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "八"
+},
+"九": {
+"char": "九",
+"trad": "",
+"pinyin": "jiǔ",
+"num": "jiu3",
+"hanviet": "CỬU",
+"ja": "九",
+"jaSame": true,
+"words": [
+"九"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "乙"
+},
+"十": {
+"char": "十",
+"trad": "",
+"pinyin": "shí",
+"num": "shi2",
+"hanviet": "THẬP",
+"ja": "十",
+"jaSame": true,
+"words": [
+"十"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "十"
+},
+"零": {
+"char": "零",
+"trad": "",
+"pinyin": "líng",
+"num": "ling2",
+"hanviet": "LINH",
+"ja": "零",
+"jaSame": true,
+"words": [
+"零"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 13,
+"radical": "雨"
+},
+"几": {
+"char": "几",
+"trad": "幾",
+"pinyin": "jǐ",
+"num": "ji3",
+"hanviet": "CƠ",
+"ja": "幾",
+"jaSame": false,
+"words": [
+"几"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "几"
+},
+"岁": {
+"char": "岁",
+"trad": "歲",
+"pinyin": "suì",
+"num": "sui4",
+"hanviet": "TUẾ",
+"ja": "歳",
+"jaSame": false,
+"words": [
+"岁"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "山"
+},
+"儿": {
+"char": "儿",
+"trad": "兒",
+"pinyin": "ér",
+"num": "er2",
+"hanviet": "NHI",
+"ja": "児",
+"jaSame": false,
+"words": [
+"女儿",
+"面条儿",
+"儿子",
+"这儿",
+"那儿",
+"哪儿",
+"好玩儿",
+"一点儿",
+"有点儿",
+"一会儿",
+"小孩儿",
+"男孩儿",
+"女孩儿"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2
+},
+"有": {
+"char": "有",
+"trad": "",
+"pinyin": "yǒu",
+"num": "you3",
+"hanviet": "HỮU",
+"ja": "有",
+"jaSame": true,
+"words": [
+"有",
+"没有",
+"有的",
+"有些",
+"有点儿",
+"有时",
+"有意思"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "月"
+},
+"多": {
+"char": "多",
+"trad": "",
+"pinyin": "duō",
+"num": "duo1",
+"hanviet": "ĐA",
+"ja": "多",
+"jaSame": true,
+"words": [
+"多",
+"多少"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "夕"
+},
+"了": {
+"char": "了",
+"trad": "",
+"pinyin": "le",
+"num": "le5",
+"hanviet": "LIỄU",
+"ja": "了",
+"jaSame": true,
+"words": [
+"了"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 2,
+"radical": "亅"
+},
+"百": {
+"char": "百",
+"trad": "",
+"pinyin": "bǎi",
+"num": "bai3",
+"hanviet": "BÁCH",
+"ja": "百",
+"jaSame": true,
+"words": [
+"百"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 6,
+"radical": "白"
+},
+"千": {
+"char": "千",
+"trad": "",
+"pinyin": "qiān",
+"num": "qian1",
+"hanviet": "THIÊN",
+"ja": "千",
+"jaSame": true,
+"words": [
+"千"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 3,
+"radical": "十"
+},
+"两": {
+"char": "两",
+"trad": "兩",
+"pinyin": "liǎng",
+"num": "liang3",
+"hanviet": "LƯỠNG",
+"ja": "両",
+"jaSame": false,
+"words": [
+"两"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "一"
+},
+"第": {
+"char": "第",
+"trad": "",
+"pinyin": "dì",
+"num": "di4",
+"hanviet": "ĐỆ",
+"ja": "第",
+"jaSame": true,
+"words": [
+"第",
+"第一"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 11,
+"radical": "⺮"
+},
+"哥": {
+"char": "哥",
+"trad": "",
+"pinyin": "gē",
+"num": "ge1",
+"hanviet": "CA",
+"ja": "",
+"jaSame": false,
+"words": [
+"哥哥",
+"哥哥"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 10
+},
+"姐": {
+"char": "姐",
+"trad": "",
+"pinyin": "jiě",
+"num": "jie3",
+"hanviet": "TỶ",
+"ja": "",
+"jaSame": false,
+"words": [
+"姐姐",
+"姐姐",
+"小姐"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"弟": {
+"char": "弟",
+"trad": "",
+"pinyin": "dì",
+"num": "di4",
+"hanviet": "ĐỆ",
+"ja": "弟",
+"jaSame": true,
+"words": [
+"弟弟",
+"弟弟"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 7
+},
+"妹": {
+"char": "妹",
+"trad": "",
+"pinyin": "mèi",
+"num": "mei4",
+"hanviet": "MUỘI",
+"ja": "妹",
+"jaSame": true,
+"words": [
+"妹妹",
+"妹妹"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 8
+},
+"孩": {
+"char": "孩",
+"trad": "",
+"pinyin": "hái",
+"num": "hai2",
+"hanviet": "HÀI",
+"ja": "",
+"jaSame": false,
+"words": [
+"孩子",
+"小孩儿",
+"男孩儿",
+"女孩儿"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 9
+},
+"子": {
+"char": "子",
+"trad": "",
+"pinyin": "zi",
+"num": "zi5",
+"hanviet": "TỬ",
+"ja": "子",
+"jaSame": true,
+"words": [
+"孩子",
+"杯子",
+"包子",
+"饺子",
+"儿子",
+"椅子",
+"桌子",
+"妻子",
+"裤子",
+"本子",
+"个子"
+],
+"lesson": 5,
+"level": 1,
+"v3": false,
+"strokes": 3
+},
+"口": {
+"char": "口",
+"trad": "",
+"pinyin": "kǒu",
+"num": "kou3",
+"hanviet": "KHẨU",
+"ja": "口",
+"jaSame": true,
+"words": [
+"口",
+"门口"
+],
+"lesson": 5,
+"level": 1,
+"v3": true,
+"strokes": 3,
+"radical": "口"
+},
+"妈": {
+"char": "妈",
+"trad": "媽",
+"pinyin": "mā",
+"num": "ma1",
+"hanviet": "MÁ",
+"ja": "",
+"jaSame": false,
+"words": [
+"妈妈",
+"妈妈"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"很": {
+"char": "很",
+"trad": "",
+"pinyin": "hěn",
+"num": "hen3",
+"hanviet": "NGẬN",
+"ja": "",
+"jaSame": false,
+"words": [
+"很"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "彳"
+},
+"菜": {
+"char": "菜",
+"trad": "",
+"pinyin": "cài",
+"num": "cai4",
+"hanviet": "THÁI",
+"ja": "菜",
+"jaSame": true,
+"words": [
+"菜"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 11,
+"radical": "艹"
+},
+"读": {
+"char": "读",
+"trad": "讀",
+"pinyin": "dú",
+"num": "du2",
+"hanviet": "ĐỘC",
+"ja": "読",
+"jaSame": false,
+"words": [
+"读",
+"读书"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "讠"
+},
+"写": {
+"char": "写",
+"trad": "寫",
+"pinyin": "xiě",
+"num": "xie3",
+"hanviet": "TẢ",
+"ja": "写",
+"jaSame": true,
+"words": [
+"写"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "冖"
+},
+"说": {
+"char": "说",
+"trad": "說",
+"pinyin": "shuō",
+"num": "shuo1",
+"hanviet": "THUYẾT",
+"ja": "説",
+"jaSame": false,
+"words": [
+"说话",
+"说"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "讠"
+},
+"话": {
+"char": "话",
+"trad": "話",
+"pinyin": "huà",
+"num": "hua4",
+"hanviet": "THOẠI",
+"ja": "話",
+"jaSame": false,
+"words": [
+"说话",
+"打电话",
+"电话"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"会": {
+"char": "会",
+"trad": "會",
+"pinyin": "huì",
+"num": "hui4",
+"hanviet": "HỘI",
+"ja": "会",
+"jaSame": true,
+"words": [
+"会",
+"一会儿"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "人"
+},
+"做": {
+"char": "做",
+"trad": "",
+"pinyin": "zuò",
+"num": "zuo4",
+"hanviet": "TỐ",
+"ja": "",
+"jaSame": false,
+"words": [
+"做",
+"做饭"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 11,
+"radical": "亻"
+},
+"怎": {
+"char": "怎",
+"trad": "",
+"pinyin": "zěn",
+"num": "zen3",
+"hanviet": "CHẨM",
+"ja": "",
+"jaSame": false,
+"words": [
+"怎么",
+"怎么样"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"文": {
+"char": "文",
+"trad": "",
+"pinyin": "wén",
+"num": "wen2",
+"hanviet": "VĂN",
+"ja": "文",
+"jaSame": true,
+"words": [
+"中文"
+],
+"lesson": 6,
+"level": 1,
+"v3": true,
+"strokes": 4
+},
+"唱": {
+"char": "唱",
+"trad": "",
+"pinyin": "chàng",
+"num": "chang4",
+"hanviet": "XƯỚNG",
+"ja": "唱",
+"jaSame": true,
+"words": [
+"唱",
+"唱歌"
+],
+"lesson": 6,
+"level": 1,
+"v3": true,
+"strokes": 11,
+"radical": "口"
+},
+"歌": {
+"char": "歌",
+"trad": "",
+"pinyin": "gē",
+"num": "ge1",
+"hanviet": "CA",
+"ja": "歌",
+"jaSame": true,
+"words": [
+"歌",
+"唱歌"
+],
+"lesson": 6,
+"level": 1,
+"v3": true,
+"strokes": 14,
+"radical": "欠"
+},
+"也": {
+"char": "也",
+"trad": "",
+"pinyin": "yě",
+"num": "ye3",
+"hanviet": "DÃ",
+"ja": "也",
+"jaSame": true,
+"words": [
+"也"
+],
+"lesson": 6,
+"level": 1,
+"v3": true,
+"strokes": 3,
+"radical": "乚"
+},
+"非": {
+"char": "非",
+"trad": "",
+"pinyin": "fēi",
+"num": "fei1",
+"hanviet": "PHI",
+"ja": "非",
+"jaSame": true,
+"words": [
+"非常"
+],
+"lesson": 6,
+"level": 1,
+"v3": true,
+"strokes": 8
+},
+"常": {
+"char": "常",
+"trad": "",
+"pinyin": "cháng",
+"num": "chang2",
+"hanviet": "THƯỜNG",
+"ja": "常",
+"jaSame": true,
+"words": [
+"非常",
+"经常"
+],
+"lesson": 6,
+"level": 1,
+"v3": true,
+"strokes": 11
+},
+"真": {
+"char": "真",
+"trad": "",
+"pinyin": "zhēn",
+"num": "zhen1",
+"hanviet": "CHÂN",
+"ja": "真",
+"jaSame": true,
+"words": [
+"真"
+],
+"lesson": 6,
+"level": 1,
+"v3": true,
+"strokes": 10,
+"radical": "目"
+},
+"饭": {
+"char": "饭",
+"trad": "飯",
+"pinyin": "fàn",
+"num": "fan4",
+"hanviet": "PHẠN",
+"ja": "飯",
+"jaSame": false,
+"words": [
+"做饭",
+"米饭",
+"饭",
+"早饭",
+"午饭",
+"晚饭",
+"饭店",
+"饭馆"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "饣"
+},
+"吃": {
+"char": "吃",
+"trad": "",
+"pinyin": "chī",
+"num": "chi1",
+"hanviet": "CẬT",
+"ja": "",
+"jaSame": false,
+"words": [
+"好吃",
+"吃"
+],
+"lesson": 6,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "口"
+},
+"请": {
+"char": "请",
+"trad": "請",
+"pinyin": "qǐng",
+"num": "qing3",
+"hanviet": "THỈNH",
+"ja": "請",
+"jaSame": false,
+"words": [
+"请",
+"请问"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "讠"
+},
+"今": {
+"char": "今",
+"trad": "",
+"pinyin": "jīn",
+"num": "jin1",
+"hanviet": "KIM",
+"ja": "今",
+"jaSame": true,
+"words": [
+"今天",
+"今年"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"天": {
+"char": "天",
+"trad": "",
+"pinyin": "tiān",
+"num": "tian1",
+"hanviet": "THIÊN",
+"ja": "天",
+"jaSame": true,
+"words": [
+"今天",
+"明天",
+"昨天",
+"天",
+"星期天",
+"白天",
+"天气"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "大"
+},
+"明": {
+"char": "明",
+"trad": "",
+"pinyin": "míng",
+"num": "ming2",
+"hanviet": "MINH",
+"ja": "明",
+"jaSame": true,
+"words": [
+"明天",
+"明年"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"昨": {
+"char": "昨",
+"trad": "",
+"pinyin": "zuó",
+"num": "zuo2",
+"hanviet": "TẠC",
+"ja": "昨",
+"jaSame": true,
+"words": [
+"昨天"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"月": {
+"char": "月",
+"trad": "",
+"pinyin": "yuè",
+"num": "yue4",
+"hanviet": "NGUYỆT",
+"ja": "月",
+"jaSame": true,
+"words": [
+"月"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "月"
+},
+"日": {
+"char": "日",
+"trad": "",
+"pinyin": "rì",
+"num": "ri4",
+"hanviet": "NHẬT",
+"ja": "日",
+"jaSame": true,
+"words": [
+"日",
+"星期日",
+"生日"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "日"
+},
+"星": {
+"char": "星",
+"trad": "",
+"pinyin": "xīng",
+"num": "xing1",
+"hanviet": "TINH",
+"ja": "星",
+"jaSame": true,
+"words": [
+"星期",
+"星期日",
+"星期天"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"期": {
+"char": "期",
+"trad": "",
+"pinyin": "qī",
+"num": "qi1",
+"hanviet": "KÌ",
+"ja": "期",
+"jaSame": true,
+"words": [
+"星期",
+"星期日",
+"星期天"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 12
+},
+"校": {
+"char": "校",
+"trad": "",
+"pinyin": "xiào",
+"num": "xiao4",
+"hanviet": "HIỆU",
+"ja": "校",
+"jaSame": true,
+"words": [
+"学校"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 10
+},
+"书": {
+"char": "书",
+"trad": "書",
+"pinyin": "shū",
+"num": "shu1",
+"hanviet": "THƯ",
+"ja": "書",
+"jaSame": false,
+"words": [
+"书",
+"书店",
+"读书",
+"书包"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "丨"
+},
+"去": {
+"char": "去",
+"trad": "",
+"pinyin": "qù",
+"num": "qu4",
+"hanviet": "KHỨ",
+"ja": "去",
+"jaSame": true,
+"words": [
+"去",
+"去年",
+"过去",
+"上去",
+"下去",
+"进去",
+"出去",
+"回去"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "厶"
+},
+"看": {
+"char": "看",
+"trad": "",
+"pinyin": "kàn",
+"num": "kan4",
+"hanviet": "KHÁN",
+"ja": "看",
+"jaSame": true,
+"words": [
+"看",
+"看病",
+"好看",
+"看见"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "目"
+},
+"问": {
+"char": "问",
+"trad": "問",
+"pinyin": "wèn",
+"num": "wen4",
+"hanviet": "VẤN",
+"ja": "問",
+"jaSame": false,
+"words": [
+"请问",
+"问",
+"问题"
+],
+"lesson": 7,
+"level": 1,
+"v3": true,
+"strokes": 6,
+"radical": "门"
+},
+"年": {
+"char": "年",
+"trad": "",
+"pinyin": "nián",
+"num": "nian2",
+"hanviet": "NIÊN",
+"ja": "年",
+"jaSame": true,
+"words": [
+"今年",
+"明年",
+"去年",
+"年",
+"过年"
+],
+"lesson": 7,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "干"
+},
+"号": {
+"char": "号",
+"trad": "號",
+"pinyin": "hào",
+"num": "hao4",
+"hanviet": "HIỆU",
+"ja": "号",
+"jaSame": true,
+"words": [
+"号"
+],
+"lesson": 7,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "口"
+},
+"少": {
+"char": "少",
+"trad": "",
+"pinyin": "shao",
+"num": "shao5",
+"hanviet": "THIỂU",
+"ja": "少",
+"jaSame": true,
+"words": [
+"多少",
+"少"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "小"
+},
+"个": {
+"char": "个",
+"trad": "個",
+"pinyin": "gè",
+"num": "ge4",
+"hanviet": "CÁ",
+"ja": "個",
+"jaSame": false,
+"words": [
+"个",
+"个子"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "丨"
+},
+"下": {
+"char": "下",
+"trad": "",
+"pinyin": "xià",
+"num": "xia4",
+"hanviet": "HẠ",
+"ja": "下",
+"jaSame": true,
+"words": [
+"下午",
+"下",
+"下班",
+"下雨",
+"下课",
+"下面",
+"下来",
+"下去"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "一"
+},
+"午": {
+"char": "午",
+"trad": "",
+"pinyin": "wǔ",
+"num": "wu3",
+"hanviet": "NGỌ",
+"ja": "午",
+"jaSame": true,
+"words": [
+"下午",
+"午饭",
+"中午",
+"上午"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"喝": {
+"char": "喝",
+"trad": "",
+"pinyin": "hē",
+"num": "he1",
+"hanviet": "HÁT",
+"ja": "喝",
+"jaSame": true,
+"words": [
+"喝"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 12,
+"radical": "口"
+},
+"米": {
+"char": "米",
+"trad": "",
+"pinyin": "mǐ",
+"num": "mi3",
+"hanviet": "MỄ",
+"ja": "米",
+"jaSame": true,
+"words": [
+"米饭"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"茶": {
+"char": "茶",
+"trad": "",
+"pinyin": "chá",
+"num": "cha2",
+"hanviet": "TRÀ",
+"ja": "茶",
+"jaSame": true,
+"words": [
+"茶",
+"红茶",
+"绿茶",
+"奶茶"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "艹"
+},
+"杯": {
+"char": "杯",
+"trad": "",
+"pinyin": "bēi",
+"num": "bei1",
+"hanviet": "BÔI",
+"ja": "杯",
+"jaSame": true,
+"words": [
+"杯子"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"买": {
+"char": "买",
+"trad": "買",
+"pinyin": "mǎi",
+"num": "mai3",
+"hanviet": "MÃI",
+"ja": "買",
+"jaSame": false,
+"words": [
+"买"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "大"
+},
+"钱": {
+"char": "钱",
+"trad": "錢",
+"pinyin": "qián",
+"num": "qian2",
+"hanviet": "TIỀN",
+"ja": "銭",
+"jaSame": false,
+"words": [
+"钱"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "钅"
+},
+"块": {
+"char": "块",
+"trad": "塊",
+"pinyin": "kuài",
+"num": "kuai4",
+"hanviet": "KHỐI",
+"ja": "塊",
+"jaSame": false,
+"words": [
+"块"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "土"
+},
+"商": {
+"char": "商",
+"trad": "",
+"pinyin": "shāng",
+"num": "shang1",
+"hanviet": "THƯƠNG",
+"ja": "商",
+"jaSame": true,
+"words": [
+"商店",
+"商场"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 11
+},
+"店": {
+"char": "店",
+"trad": "",
+"pinyin": "diàn",
+"num": "dian4",
+"hanviet": "ĐIẾM",
+"ja": "店",
+"jaSame": true,
+"words": [
+"商店",
+"店",
+"书店",
+"饭店",
+"酒店",
+"药店"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "广"
+},
+"这": {
+"char": "这",
+"trad": "這",
+"pinyin": "zhè",
+"num": "zhe4",
+"hanviet": "GIÁ",
+"ja": "這",
+"jaSame": false,
+"words": [
+"这",
+"这儿",
+"这里",
+"这边",
+"这些",
+"这么",
+"这样"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "辶"
+},
+"那": {
+"char": "那",
+"trad": "",
+"pinyin": "nà",
+"num": "na4",
+"hanviet": "NA",
+"ja": "那",
+"jaSame": true,
+"words": [
+"那",
+"那儿",
+"那里",
+"那边",
+"那些",
+"那么",
+"那样"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "阝"
+},
+"想": {
+"char": "想",
+"trad": "",
+"pinyin": "xiǎng",
+"num": "xiang3",
+"hanviet": "TƯỞNG",
+"ja": "想",
+"jaSame": true,
+"words": [
+"想"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 13,
+"radical": "心"
+},
+"牛": {
+"char": "牛",
+"trad": "",
+"pinyin": "niú",
+"num": "niu2",
+"hanviet": "NGƯU",
+"ja": "牛",
+"jaSame": true,
+"words": [
+"牛奶"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 4
+},
+"奶": {
+"char": "奶",
+"trad": "",
+"pinyin": "nǎi",
+"num": "nai3",
+"hanviet": "NÃI",
+"ja": "",
+"jaSame": false,
+"words": [
+"牛奶",
+"奶奶",
+"奶奶",
+"奶茶"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 5
+},
+"面": {
+"char": "面",
+"trad": "麵",
+"pinyin": "miàn",
+"num": "mian4",
+"hanviet": "DIỆN",
+"ja": "面",
+"jaSame": true,
+"words": [
+"面包",
+"面条儿",
+"前面",
+"后面",
+"上面",
+"下面",
+"里面",
+"外面",
+"面"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "面"
+},
+"包": {
+"char": "包",
+"trad": "",
+"pinyin": "bāo",
+"num": "bao1",
+"hanviet": "BAO",
+"ja": "包",
+"jaSame": true,
+"words": [
+"面包",
+"包子",
+"包",
+"书包"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "勹"
+},
+"条": {
+"char": "条",
+"trad": "條",
+"pinyin": "tiáo",
+"num": "tiao2",
+"hanviet": "ĐIỀU",
+"ja": "条",
+"jaSame": true,
+"words": [
+"面条儿",
+"条"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "木"
+},
+"饺": {
+"char": "饺",
+"trad": "餃",
+"pinyin": "jiǎo",
+"num": "jiao3",
+"hanviet": "CẢO",
+"ja": "",
+"jaSame": false,
+"words": [
+"饺子"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 9
+},
+"鸡": {
+"char": "鸡",
+"trad": "雞",
+"pinyin": "jī",
+"num": "ji1",
+"hanviet": "KÊ",
+"ja": "鶏",
+"jaSame": false,
+"words": [
+"鸡蛋"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 7
+},
+"蛋": {
+"char": "蛋",
+"trad": "",
+"pinyin": "dàn",
+"num": "dan4",
+"hanviet": "ĐẢN",
+"ja": "",
+"jaSame": false,
+"words": [
+"鸡蛋"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 11
+},
+"早": {
+"char": "早",
+"trad": "",
+"pinyin": "zǎo",
+"num": "zao3",
+"hanviet": "TẢO",
+"ja": "早",
+"jaSame": true,
+"words": [
+"早饭",
+"早上",
+"早"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 6,
+"radical": "日"
+},
+"晚": {
+"char": "晚",
+"trad": "",
+"pinyin": "wǎn",
+"num": "wan3",
+"hanviet": "VÃN",
+"ja": "晚",
+"jaSame": true,
+"words": [
+"晚饭",
+"晚上",
+"晚"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 11,
+"radical": "日"
+},
+"元": {
+"char": "元",
+"trad": "",
+"pinyin": "yuán",
+"num": "yuan2",
+"hanviet": "NGUYÊN",
+"ja": "元",
+"jaSame": true,
+"words": [
+"元"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 4,
+"radical": "儿"
+},
+"要": {
+"char": "要",
+"trad": "",
+"pinyin": "yào",
+"num": "yao4",
+"hanviet": "YẾU",
+"ja": "要",
+"jaSame": true,
+"words": [
+"要",
+"不要",
+"快要"
+],
+"lesson": 8,
+"level": 1,
+"v3": true,
+"strokes": 9,
+"radical": "覀"
+},
+"些": {
+"char": "些",
+"trad": "",
+"pinyin": "xiē",
+"num": "xie1",
+"hanviet": "TA",
+"ja": "些",
+"jaSame": true,
+"words": [
+"一些",
+"有些",
+"些",
+"这些",
+"那些",
+"哪些"
+],
+"lesson": 8,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "二"
+},
+"爸": {
+"char": "爸",
+"trad": "",
+"pinyin": "bà",
+"num": "ba4",
+"hanviet": "BA",
+"ja": "",
+"jaSame": false,
+"words": [
+"爸爸",
+"爸爸"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"狗": {
+"char": "狗",
+"trad": "",
+"pinyin": "gǒu",
+"num": "gou3",
+"hanviet": "CẨU",
+"ja": "",
+"jaSame": false,
+"words": [
+"狗"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "犭"
+},
+"猫": {
+"char": "猫",
+"trad": "貓",
+"pinyin": "māo",
+"num": "mao1",
+"hanviet": "MIÊU",
+"ja": "猫",
+"jaSame": true,
+"words": [
+"猫"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 11,
+"radical": "犭"
+},
+"在": {
+"char": "在",
+"trad": "",
+"pinyin": "zài",
+"num": "zai4",
+"hanviet": "TẠI",
+"ja": "在",
+"jaSame": true,
+"words": [
+"在",
+"现在",
+"正在"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "土"
+},
+"工": {
+"char": "工",
+"trad": "",
+"pinyin": "gōng",
+"num": "gong1",
+"hanviet": "CÔNG",
+"ja": "工",
+"jaSame": true,
+"words": [
+"工作"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 3
+},
+"作": {
+"char": "作",
+"trad": "",
+"pinyin": "zuò",
+"num": "zuo4",
+"hanviet": "TÁC",
+"ja": "作",
+"jaSame": true,
+"words": [
+"工作"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 7
+},
+"椅": {
+"char": "椅",
+"trad": "",
+"pinyin": "yǐ",
+"num": "yi3",
+"hanviet": "Ỷ",
+"ja": "椅",
+"jaSame": true,
+"words": [
+"椅子"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 12
+},
+"医": {
+"char": "医",
+"trad": "醫",
+"pinyin": "yī",
+"num": "yi1",
+"hanviet": "Y",
+"ja": "医",
+"jaSame": true,
+"words": [
+"医生",
+"医院"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 7
+},
+"院": {
+"char": "院",
+"trad": "",
+"pinyin": "yuàn",
+"num": "yuan4",
+"hanviet": "VIỆN",
+"ja": "院",
+"jaSame": true,
+"words": [
+"医院",
+"电影院"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"超": {
+"char": "超",
+"trad": "",
+"pinyin": "chāo",
+"num": "chao1",
+"hanviet": "SIÊU",
+"ja": "超",
+"jaSame": true,
+"words": [
+"超市"
+],
+"lesson": 9,
+"level": 1,
+"v3": true,
+"strokes": 12
+},
+"市": {
+"char": "市",
+"trad": "",
+"pinyin": "shì",
+"num": "shi4",
+"hanviet": "THỊ",
+"ja": "市",
+"jaSame": true,
+"words": [
+"超市"
+],
+"lesson": 9,
+"level": 1,
+"v3": true,
+"strokes": 5
+},
+"里": {
+"char": "里",
+"trad": "裡",
+"pinyin": "li",
+"num": "li5",
+"hanviet": "LÍ",
+"ja": "里",
+"jaSame": true,
+"words": [
+"这里",
+"那里",
+"哪里",
+"里",
+"里面"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "里"
+},
+"边": {
+"char": "边",
+"trad": "邊",
+"pinyin": "biān",
+"num": "bian1",
+"hanviet": "BIÊN",
+"ja": "辺",
+"jaSame": false,
+"words": [
+"这边",
+"那边",
+"边",
+"外边",
+"左边",
+"右边",
+"旁边"
+],
+"lesson": 9,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "辶"
+},
+"上": {
+"char": "上",
+"trad": "",
+"pinyin": "shàng",
+"num": "shang4",
+"hanviet": "THƯỢNG",
+"ja": "上",
+"jaSame": true,
+"words": [
+"上班",
+"上",
+"早上",
+"晚上",
+"上午",
+"上学",
+"上课",
+"上面",
+"路上",
+"上来",
+"上去",
+"上网",
+"网上"
+],
+"lesson": 9,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "一"
+},
+"班": {
+"char": "班",
+"trad": "",
+"pinyin": "bān",
+"num": "ban1",
+"hanviet": "BAN",
+"ja": "班",
+"jaSame": true,
+"words": [
+"上班",
+"下班",
+"班"
+],
+"lesson": 9,
+"level": 1,
+"v3": true,
+"strokes": 10,
+"radical": "王"
+},
+"公": {
+"char": "公",
+"trad": "",
+"pinyin": "gōng",
+"num": "gong1",
+"hanviet": "CÔNG",
+"ja": "公",
+"jaSame": true,
+"words": [
+"公司",
+"公斤",
+"公共汽车",
+"公交车"
+],
+"lesson": 9,
+"level": 1,
+"v3": true,
+"strokes": 4
+},
+"司": {
+"char": "司",
+"trad": "",
+"pinyin": "sī",
+"num": "si1",
+"hanviet": "TI",
+"ja": "司",
+"jaSame": true,
+"words": [
+"公司"
+],
+"lesson": 9,
+"level": 1,
+"v3": true,
+"strokes": 5
+},
+"和": {
+"char": "和",
+"trad": "",
+"pinyin": "hé",
+"num": "he2",
+"hanviet": "HOÀ",
+"ja": "和",
+"jaSame": true,
+"words": [
+"和"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "口"
+},
+"本": {
+"char": "本",
+"trad": "",
+"pinyin": "běn",
+"num": "ben3",
+"hanviet": "BẢN",
+"ja": "本",
+"jaSame": true,
+"words": [
+"本",
+"本子"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "木"
+},
+"坐": {
+"char": "坐",
+"trad": "",
+"pinyin": "zuò",
+"num": "zuo4",
+"hanviet": "TOẠ",
+"ja": "坐",
+"jaSame": true,
+"words": [
+"坐"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "土"
+},
+"电": {
+"char": "电",
+"trad": "電",
+"pinyin": "diàn",
+"num": "dian4",
+"hanviet": "ĐIỆN",
+"ja": "電",
+"jaSame": false,
+"words": [
+"电脑",
+"电影",
+"电影院",
+"电视",
+"打电话",
+"电话"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 5
+},
+"脑": {
+"char": "脑",
+"trad": "腦",
+"pinyin": "nǎo",
+"num": "nao3",
+"hanviet": "NÃO",
+"ja": "脳",
+"jaSame": false,
+"words": [
+"电脑"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 10
+},
+"桌": {
+"char": "桌",
+"trad": "",
+"pinyin": "zhuō",
+"num": "zhuo1",
+"hanviet": "TRÁC",
+"ja": "",
+"jaSame": false,
+"words": [
+"桌子"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 10
+},
+"能": {
+"char": "能",
+"trad": "",
+"pinyin": "néng",
+"num": "neng2",
+"hanviet": "NĂNG",
+"ja": "能",
+"jaSame": true,
+"words": [
+"能",
+"可能"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "⺼"
+},
+"前": {
+"char": "前",
+"trad": "",
+"pinyin": "qián",
+"num": "qian2",
+"hanviet": "TIỀN",
+"ja": "前",
+"jaSame": true,
+"words": [
+"前面",
+"前"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "刂"
+},
+"后": {
+"char": "后",
+"trad": "後",
+"pinyin": "hòu",
+"num": "hou4",
+"hanviet": "HẬU",
+"ja": "后",
+"jaSame": true,
+"words": [
+"后面",
+"后"
+],
+"lesson": 10,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "口"
+},
+"外": {
+"char": "外",
+"trad": "",
+"pinyin": "wài",
+"num": "wai4",
+"hanviet": "NGOẠI",
+"ja": "外",
+"jaSame": true,
+"words": [
+"外",
+"外边",
+"外国",
+"外面"
+],
+"lesson": 10,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "夕"
+},
+"房": {
+"char": "房",
+"trad": "",
+"pinyin": "fáng",
+"num": "fang2",
+"hanviet": "PHÒNG",
+"ja": "房",
+"jaSame": true,
+"words": [
+"房间"
+],
+"lesson": 10,
+"level": 1,
+"v3": true,
+"strokes": 8
+},
+"间": {
+"char": "间",
+"trad": "間",
+"pinyin": "jiān",
+"num": "jian1",
+"hanviet": "GIAN",
+"ja": "間",
+"jaSame": false,
+"words": [
+"房间",
+"时间",
+"洗手间",
+"间"
+],
+"lesson": 10,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "门"
+},
+"可": {
+"char": "可",
+"trad": "",
+"pinyin": "kě",
+"num": "ke3",
+"hanviet": "KHẢ",
+"ja": "可",
+"jaSame": true,
+"words": [
+"可以",
+"可能"
+],
+"lesson": 10,
+"level": 1,
+"v3": true,
+"strokes": 5
+},
+"以": {
+"char": "以",
+"trad": "",
+"pinyin": "yǐ",
+"num": "yi3",
+"hanviet": "DĨ",
+"ja": "以",
+"jaSame": true,
+"words": [
+"可以",
+"所以"
+],
+"lesson": 10,
+"level": 1,
+"v3": true,
+"strokes": 4
+},
+"现": {
+"char": "现",
+"trad": "現",
+"pinyin": "xiàn",
+"num": "xian4",
+"hanviet": "HIỆN",
+"ja": "現",
+"jaSame": false,
+"words": [
+"现在"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"时": {
+"char": "时",
+"trad": "時",
+"pinyin": "shí",
+"num": "shi2",
+"hanviet": "THỜI",
+"ja": "時",
+"jaSame": false,
+"words": [
+"时候",
+"时间",
+"小时",
+"有时",
+"小时候",
+"时"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "日"
+},
+"候": {
+"char": "候",
+"trad": "",
+"pinyin": "hou",
+"num": "hou5",
+"hanviet": "HẬU",
+"ja": "候",
+"jaSame": true,
+"words": [
+"时候",
+"小时候"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 10
+},
+"点": {
+"char": "点",
+"trad": "點",
+"pinyin": "diǎn",
+"num": "dian3",
+"hanviet": "ĐIỂM",
+"ja": "点",
+"jaSame": true,
+"words": [
+"点",
+"一点儿",
+"有点儿"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 9,
+"radical": "灬"
+},
+"住": {
+"char": "住",
+"trad": "",
+"pinyin": "zhù",
+"num": "zhu4",
+"hanviet": "TRÚ",
+"ja": "住",
+"jaSame": true,
+"words": [
+"住"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "亻"
+},
+"回": {
+"char": "回",
+"trad": "",
+"pinyin": "huí",
+"num": "hui2",
+"hanviet": "HỒI",
+"ja": "回",
+"jaSame": true,
+"words": [
+"回",
+"回答",
+"回来",
+"回去"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 6,
+"radical": "囗"
+},
+"影": {
+"char": "影",
+"trad": "",
+"pinyin": "yǐng",
+"num": "ying3",
+"hanviet": "ẢNH",
+"ja": "影",
+"jaSame": true,
+"words": [
+"电影",
+"电影院"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 15
+},
+"北": {
+"char": "北",
+"trad": "",
+"pinyin": "běi",
+"num": "bei3",
+"hanviet": "BẮC",
+"ja": "北",
+"jaSame": true,
+"words": [
+"北京"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 5
+},
+"京": {
+"char": "京",
+"trad": "",
+"pinyin": "jīng",
+"num": "jing1",
+"hanviet": "KINH",
+"ja": "京",
+"jaSame": true,
+"words": [
+"北京"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"分": {
+"char": "分",
+"trad": "",
+"pinyin": "fēn",
+"num": "fen1",
+"hanviet": "PHÂN",
+"ja": "分",
+"jaSame": true,
+"words": [
+"分",
+"分钟"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "刀"
+},
+"半": {
+"char": "半",
+"trad": "",
+"pinyin": "bàn",
+"num": "ban4",
+"hanviet": "BÁN",
+"ja": "半",
+"jaSame": true,
+"words": [
+"半",
+"一半"
+],
+"lesson": 11,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "十"
+},
+"白": {
+"char": "白",
+"trad": "",
+"pinyin": "bái",
+"num": "bai2",
+"hanviet": "BẠCH",
+"ja": "白",
+"jaSame": true,
+"words": [
+"白天",
+"白",
+"白色"
+],
+"lesson": 11,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "白"
+},
+"床": {
+"char": "床",
+"trad": "",
+"pinyin": "chuáng",
+"num": "chuang2",
+"hanviet": "SÀNG",
+"ja": "床",
+"jaSame": true,
+"words": [
+"起床",
+"床"
+],
+"lesson": 11,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "广"
+},
+"睡": {
+"char": "睡",
+"trad": "",
+"pinyin": "shuì",
+"num": "shui4",
+"hanviet": "THUỴ",
+"ja": "睡",
+"jaSame": true,
+"words": [
+"睡",
+"睡觉"
+],
+"lesson": 11,
+"level": 1,
+"v3": false,
+"strokes": 13,
+"radical": "目"
+},
+"休": {
+"char": "休",
+"trad": "",
+"pinyin": "xiū",
+"num": "xiu1",
+"hanviet": "HƯU",
+"ja": "休",
+"jaSame": true,
+"words": [
+"休息"
+],
+"lesson": 11,
+"level": 1,
+"v3": true,
+"strokes": 6
+},
+"息": {
+"char": "息",
+"trad": "",
+"pinyin": "xi",
+"num": "xi5",
+"hanviet": "TỨC",
+"ja": "息",
+"jaSame": true,
+"words": [
+"休息"
+],
+"lesson": 11,
+"level": 1,
+"v3": true,
+"strokes": 10
+},
+"爱": {
+"char": "爱",
+"trad": "愛",
+"pinyin": "ài",
+"num": "ai4",
+"hanviet": "ÁI",
+"ja": "愛",
+"jaSame": false,
+"words": [
+"爱",
+"爱好"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "爫"
+},
+"太": {
+"char": "太",
+"trad": "",
+"pinyin": "tài",
+"num": "tai4",
+"hanviet": "THÁI",
+"ja": "太",
+"jaSame": true,
+"words": [
+"太"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "大"
+},
+"水": {
+"char": "水",
+"trad": "",
+"pinyin": "shuǐ",
+"num": "shui3",
+"hanviet": "THUỶ",
+"ja": "水",
+"jaSame": true,
+"words": [
+"水",
+"水果"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "水"
+},
+"果": {
+"char": "果",
+"trad": "",
+"pinyin": "guǒ",
+"num": "guo3",
+"hanviet": "QUẢ",
+"ja": "果",
+"jaSame": true,
+"words": [
+"水果",
+"苹果"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"来": {
+"char": "来",
+"trad": "來",
+"pinyin": "lái",
+"num": "lai2",
+"hanviet": "LAI",
+"ja": "来",
+"jaSame": true,
+"words": [
+"来",
+"过来",
+"上来",
+"下来",
+"进来",
+"出来",
+"回来",
+"起来"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "木"
+},
+"冷": {
+"char": "冷",
+"trad": "",
+"pinyin": "lěng",
+"num": "leng3",
+"hanviet": "LÃNH",
+"ja": "冷",
+"jaSame": true,
+"words": [
+"冷"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "冫"
+},
+"热": {
+"char": "热",
+"trad": "熱",
+"pinyin": "rè",
+"num": "re4",
+"hanviet": "NHIỆT",
+"ja": "熱",
+"jaSame": false,
+"words": [
+"热"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "灬"
+},
+"雨": {
+"char": "雨",
+"trad": "",
+"pinyin": "yǔ",
+"num": "yu3",
+"hanviet": "VŨ",
+"ja": "雨",
+"jaSame": true,
+"words": [
+"下雨",
+"雨"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 8,
+"radical": "雨"
+},
+"样": {
+"char": "样",
+"trad": "樣",
+"pinyin": "yàng",
+"num": "yang4",
+"hanviet": "DẠNG",
+"ja": "様",
+"jaSame": false,
+"words": [
+"怎么样",
+"那样",
+"这样"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 10
+},
+"雪": {
+"char": "雪",
+"trad": "",
+"pinyin": "xuě",
+"num": "xue3",
+"hanviet": "TUYẾT",
+"ja": "雪",
+"jaSame": true,
+"words": [
+"雪"
+],
+"lesson": 12,
+"level": 1,
+"v3": true,
+"strokes": 11,
+"radical": "雨"
+},
+"病": {
+"char": "病",
+"trad": "",
+"pinyin": "bìng",
+"num": "bing4",
+"hanviet": "BỆNH",
+"ja": "病",
+"jaSame": true,
+"words": [
+"病",
+"生病",
+"看病"
+],
+"lesson": 12,
+"level": 1,
+"v3": true,
+"strokes": 10,
+"radical": "疒"
+},
+"觉": {
+"char": "觉",
+"trad": "覺",
+"pinyin": "jué",
+"num": "jue2",
+"hanviet": "GIÁC",
+"ja": "",
+"jaSame": false,
+"words": [
+"觉得",
+"睡觉"
+],
+"lesson": 12,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"得": {
+"char": "得",
+"trad": "",
+"pinyin": "de",
+"num": "de5",
+"hanviet": "ĐẮC",
+"ja": "得",
+"jaSame": true,
+"words": [
+"觉得",
+"记得",
+"得"
+],
+"lesson": 12,
+"level": 1,
+"v3": true,
+"strokes": 11,
+"radical": "彳"
+},
+"忙": {
+"char": "忙",
+"trad": "",
+"pinyin": "máng",
+"num": "mang2",
+"hanviet": "MANG",
+"ja": "忙",
+"jaSame": true,
+"words": [
+"忙",
+"帮忙"
+],
+"lesson": 12,
+"level": 1,
+"v3": true,
+"strokes": 6,
+"radical": "忄"
+},
+"喂": {
+"char": "喂",
+"trad": "",
+"pinyin": "wèi",
+"num": "wei4",
+"hanviet": "UY",
+"ja": "",
+"jaSame": false,
+"words": [
+"喂"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 12,
+"radical": "口"
+},
+"喜": {
+"char": "喜",
+"trad": "",
+"pinyin": "xǐ",
+"num": "xi3",
+"hanviet": "HỶ",
+"ja": "喜",
+"jaSame": true,
+"words": [
+"喜欢"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 12
+},
+"欢": {
+"char": "欢",
+"trad": "歡",
+"pinyin": "huan",
+"num": "huan5",
+"hanviet": "HOAN",
+"ja": "歓",
+"jaSame": false,
+"words": [
+"喜欢",
+"欢迎"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"习": {
+"char": "习",
+"trad": "習",
+"pinyin": "xí",
+"num": "xi2",
+"hanviet": "TẬP",
+"ja": "習",
+"jaSame": false,
+"words": [
+"学习"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 3
+},
+"视": {
+"char": "视",
+"trad": "視",
+"pinyin": "shì",
+"num": "shi4",
+"hanviet": "THỊ",
+"ja": "視",
+"jaSame": false,
+"words": [
+"电视"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"打": {
+"char": "打",
+"trad": "",
+"pinyin": "dǎ",
+"num": "da3",
+"hanviet": "ĐẢ",
+"ja": "打",
+"jaSame": true,
+"words": [
+"打电话",
+"打车",
+"打开",
+"打篮球",
+"打"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "扌"
+},
+"玩": {
+"char": "玩",
+"trad": "",
+"pinyin": "wán",
+"num": "wan2",
+"hanviet": "NGOẠN",
+"ja": "玩",
+"jaSame": true,
+"words": [
+"玩",
+"好玩儿"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 8,
+"radical": "王"
+},
+"课": {
+"char": "课",
+"trad": "課",
+"pinyin": "kè",
+"num": "ke4",
+"hanviet": "KHOÁ",
+"ja": "課",
+"jaSame": false,
+"words": [
+"上课",
+"下课",
+"课"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 10,
+"radical": "讠"
+},
+"题": {
+"char": "题",
+"trad": "題",
+"pinyin": "tí",
+"num": "ti2",
+"hanviet": "ĐỀ",
+"ja": "題",
+"jaSame": false,
+"words": [
+"问题",
+"题"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 15,
+"radical": "页"
+},
+"听": {
+"char": "听",
+"trad": "聽",
+"pinyin": "tīng",
+"num": "ting1",
+"hanviet": "THÍNH",
+"ja": "聴",
+"jaSame": false,
+"words": [
+"听见",
+"好听",
+"听"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 7,
+"radical": "口"
+},
+"手": {
+"char": "手",
+"trad": "",
+"pinyin": "shǒu",
+"num": "shou3",
+"hanviet": "THỦ",
+"ja": "手",
+"jaSame": true,
+"words": [
+"手机",
+"手",
+"洗手间",
+"手表"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 4,
+"radical": "手"
+},
+"机": {
+"char": "机",
+"trad": "機",
+"pinyin": "jī",
+"num": "ji1",
+"hanviet": "CƠ",
+"ja": "机",
+"jaSame": true,
+"words": [
+"手机",
+"飞机",
+"机场",
+"机票"
+],
+"lesson": 13,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"知": {
+"char": "知",
+"trad": "",
+"pinyin": "zhī",
+"num": "zhi1",
+"hanviet": "TRI",
+"ja": "知",
+"jaSame": true,
+"words": [
+"知道"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 8
+},
+"道": {
+"char": "道",
+"trad": "",
+"pinyin": "dào",
+"num": "dao4",
+"hanviet": "ĐẠO",
+"ja": "道",
+"jaSame": true,
+"words": [
+"知道"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 12
+},
+"找": {
+"char": "找",
+"trad": "",
+"pinyin": "zhǎo",
+"num": "zhao3",
+"hanviet": "TRẢO",
+"ja": "",
+"jaSame": false,
+"words": [
+"找"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "扌"
+},
+"给": {
+"char": "给",
+"trad": "給",
+"pinyin": "gěi",
+"num": "gei3",
+"hanviet": "CẤP",
+"ja": "給",
+"jaSame": false,
+"words": [
+"给"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 9,
+"radical": "纟"
+},
+"事": {
+"char": "事",
+"trad": "",
+"pinyin": "shì",
+"num": "shi4",
+"hanviet": "SỰ",
+"ja": "事",
+"jaSame": true,
+"words": [
+"事",
+"事情"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 8,
+"radical": "亅"
+},
+"正": {
+"char": "正",
+"trad": "",
+"pinyin": "zhèng",
+"num": "zheng4",
+"hanviet": "CHÍNH",
+"ja": "正",
+"jaSame": true,
+"words": [
+"正在",
+"正"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "止"
+},
+"吧": {
+"char": "吧",
+"trad": "",
+"pinyin": "ba",
+"num": "ba5",
+"hanviet": "BA",
+"ja": "",
+"jaSame": false,
+"words": [
+"吧"
+],
+"lesson": 13,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "口"
+},
+"先": {
+"char": "先",
+"trad": "",
+"pinyin": "xiān",
+"num": "xian1",
+"hanviet": "TIÊN",
+"ja": "先",
+"jaSame": true,
+"words": [
+"先生"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"都": {
+"char": "都",
+"trad": "",
+"pinyin": "dōu",
+"num": "dou1",
+"hanviet": "ĐÔ",
+"ja": "都",
+"jaSame": true,
+"words": [
+"都"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "阝"
+},
+"钟": {
+"char": "钟",
+"trad": "鐘",
+"pinyin": "zhōng",
+"num": "zhong1",
+"hanviet": "CHUNG",
+"ja": "鐘",
+"jaSame": false,
+"words": [
+"分钟"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"苹": {
+"char": "苹",
+"trad": "蘋",
+"pinyin": "píng",
+"num": "ping2",
+"hanviet": "BÌNH",
+"ja": "",
+"jaSame": false,
+"words": [
+"苹果"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"东": {
+"char": "东",
+"trad": "東",
+"pinyin": "dōng",
+"num": "dong1",
+"hanviet": "ĐÔNG",
+"ja": "東",
+"jaSame": false,
+"words": [
+"东西"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 5
+},
+"西": {
+"char": "西",
+"trad": "",
+"pinyin": "xi",
+"num": "xi5",
+"hanviet": "TÂY",
+"ja": "西",
+"jaSame": true,
+"words": [
+"东西",
+"西瓜"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"衣": {
+"char": "衣",
+"trad": "",
+"pinyin": "yī",
+"num": "yi1",
+"hanviet": "Y",
+"ja": "衣",
+"jaSame": true,
+"words": [
+"衣服"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"服": {
+"char": "服",
+"trad": "",
+"pinyin": "fu",
+"num": "fu5",
+"hanviet": "PHỤC",
+"ja": "服",
+"jaSame": true,
+"words": [
+"衣服",
+"舒服",
+"服务员"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 8
+},
+"开": {
+"char": "开",
+"trad": "開",
+"pinyin": "kāi",
+"num": "kai1",
+"hanviet": "KHAI",
+"ja": "開",
+"jaSame": false,
+"words": [
+"开",
+"开车",
+"开学",
+"打开",
+"开始"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "廾"
+},
+"漂": {
+"char": "漂",
+"trad": "",
+"pinyin": "piào",
+"num": "piao4",
+"hanviet": "PHIẾU",
+"ja": "漂",
+"jaSame": true,
+"words": [
+"漂亮"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 14
+},
+"亮": {
+"char": "亮",
+"trad": "",
+"pinyin": "liang",
+"num": "liang5",
+"hanviet": "LƯỢNG",
+"ja": "亮",
+"jaSame": true,
+"words": [
+"漂亮"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 9
+},
+"士": {
+"char": "士",
+"trad": "",
+"pinyin": "shì",
+"num": "shi4",
+"hanviet": "SĨ",
+"ja": "士",
+"jaSame": true,
+"words": [
+"女士"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 3
+},
+"卖": {
+"char": "卖",
+"trad": "賣",
+"pinyin": "mài",
+"num": "mai4",
+"hanviet": "MẠI",
+"ja": "売",
+"jaSame": false,
+"words": [
+"卖"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 8,
+"radical": "十"
+},
+"贵": {
+"char": "贵",
+"trad": "貴",
+"pinyin": "guì",
+"num": "gui4",
+"hanviet": "QUÝ",
+"ja": "貴",
+"jaSame": false,
+"words": [
+"贵"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 9,
+"radical": "贝"
+},
+"便": {
+"char": "便",
+"trad": "",
+"pinyin": "pián",
+"num": "pian2",
+"hanviet": "TIỆN",
+"ja": "便",
+"jaSame": true,
+"words": [
+"便宜"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 9
+},
+"宜": {
+"char": "宜",
+"trad": "",
+"pinyin": "yi",
+"num": "yi5",
+"hanviet": "NGHI",
+"ja": "宜",
+"jaSame": true,
+"words": [
+"便宜"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 8
+},
+"穿": {
+"char": "穿",
+"trad": "",
+"pinyin": "chuān",
+"num": "chuan1",
+"hanviet": "XUYÊN",
+"ja": "穿",
+"jaSame": true,
+"words": [
+"穿"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 9,
+"radical": "穴"
+},
+"件": {
+"char": "件",
+"trad": "",
+"pinyin": "jiàn",
+"num": "jian4",
+"hanviet": "KIỆN",
+"ja": "件",
+"jaSame": true,
+"words": [
+"件"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 6,
+"radical": "亻"
+},
+"车": {
+"char": "车",
+"trad": "車",
+"pinyin": "chē",
+"num": "che1",
+"hanviet": "XA",
+"ja": "車",
+"jaSame": false,
+"words": [
+"开车",
+"车",
+"出租车",
+"火车站",
+"火车",
+"车站",
+"公共汽车",
+"公交车",
+"打车",
+"自行车"
+],
+"lesson": 14,
+"level": 1,
+"v3": false,
+"strokes": 4,
+"radical": "车"
+},
+"新": {
+"char": "新",
+"trad": "",
+"pinyin": "xīn",
+"num": "xin1",
+"hanviet": "TÂN",
+"ja": "新",
+"jaSame": true,
+"words": [
+"新"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 13,
+"radical": "斤"
+},
+"还": {
+"char": "还",
+"trad": "還",
+"pinyin": "hái",
+"num": "hai2",
+"hanviet": "HOÀN",
+"ja": "還",
+"jaSame": false,
+"words": [
+"还",
+"还是"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 7,
+"radical": "辶"
+},
+"只": {
+"char": "只",
+"trad": "",
+"pinyin": "zhǐ",
+"num": "zhi3",
+"hanviet": "CHỈ",
+"ja": "只",
+"jaSame": true,
+"words": [
+"只"
+],
+"lesson": 14,
+"level": 1,
+"v3": true,
+"strokes": 5,
+"radical": "口"
+},
+"认": {
+"char": "认",
+"trad": "認",
+"pinyin": "rèn",
+"num": "ren4",
+"hanviet": "NHẬN",
+"ja": "認",
+"jaSame": false,
+"words": [
+"认识"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"识": {
+"char": "识",
+"trad": "識",
+"pinyin": "shi",
+"num": "shi5",
+"hanviet": "THỨC",
+"ja": "識",
+"jaSame": false,
+"words": [
+"认识"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 7
+},
+"高": {
+"char": "高",
+"trad": "",
+"pinyin": "gāo",
+"num": "gao1",
+"hanviet": "CAO",
+"ja": "高",
+"jaSame": true,
+"words": [
+"高兴",
+"高中",
+"高"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "高"
+},
+"兴": {
+"char": "兴",
+"trad": "興",
+"pinyin": "xìng",
+"num": "xing4",
+"hanviet": "HỨNG",
+"ja": "興",
+"jaSame": false,
+"words": [
+"高兴"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 6
+},
+"出": {
+"char": "出",
+"trad": "",
+"pinyin": "chū",
+"num": "chu1",
+"hanviet": "XUẤT",
+"ja": "出",
+"jaSame": true,
+"words": [
+"出租车",
+"出国",
+"出",
+"出门",
+"出来",
+"出去"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 5,
+"radical": "凵"
+},
+"租": {
+"char": "租",
+"trad": "",
+"pinyin": "zū",
+"num": "zu1",
+"hanviet": "TÔ",
+"ja": "租",
+"jaSame": true,
+"words": [
+"出租车"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 10
+},
+"飞": {
+"char": "飞",
+"trad": "飛",
+"pinyin": "fēi",
+"num": "fei1",
+"hanviet": "PHI",
+"ja": "飛",
+"jaSame": false,
+"words": [
+"飞机",
+"飞"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 3,
+"radical": "飞"
+},
+"馆": {
+"char": "馆",
+"trad": "館",
+"pinyin": "guǎn",
+"num": "guan3",
+"hanviet": "QUÁN",
+"ja": "館",
+"jaSame": false,
+"words": [
+"饭馆"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 11
+},
+"火": {
+"char": "火",
+"trad": "",
+"pinyin": "huǒ",
+"num": "huo3",
+"hanviet": "HOẢ",
+"ja": "火",
+"jaSame": true,
+"words": [
+"火车站",
+"火车"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 4
+},
+"站": {
+"char": "站",
+"trad": "",
+"pinyin": "zhàn",
+"num": "zhan4",
+"hanviet": "TRẠM",
+"ja": "",
+"jaSame": false,
+"words": [
+"火车站",
+"车站",
+"站"
+],
+"lesson": 15,
+"level": 1,
+"v3": false,
+"strokes": 10,
+"radical": "立"
+},
+"到": {
+"char": "到",
+"trad": "",
+"pinyin": "dào",
+"num": "dao4",
+"hanviet": "ĐÁO",
+"ja": "到",
+"jaSame": true,
+"words": [
+"到"
+],
+"lesson": 15,
+"level": 1,
+"v3": true,
+"strokes": 8,
+"radical": "刂"
+},
+"旅": {
+"char": "旅",
+"trad": "",
+"pinyin": "lǚ",
+"num": "lü3",
+"hanviet": "LỮ",
+"ja": "旅",
+"jaSame": true,
+"words": [
+"旅游"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 10
+},
+"游": {
+"char": "游",
+"trad": "遊",
+"pinyin": "yóu",
+"num": "you2",
+"hanviet": "DU",
+"ja": "遊",
+"jaSame": false,
+"words": [
+"旅游",
+"游泳",
+"游"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 12,
+"radical": "氵"
+},
+"最": {
+"char": "最",
+"trad": "㝡",
+"pinyin": "zuì",
+"num": "zui4",
+"hanviet": "TỐI",
+"ja": "最",
+"jaSame": true,
+"words": [
+"最"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 12,
+"radical": "曰"
+},
+"晴": {
+"char": "晴",
+"trad": "",
+"pinyin": "qíng",
+"num": "qing2",
+"hanviet": "TÌNH",
+"ja": "晴",
+"jaSame": true,
+"words": [
+"晴"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 12,
+"radical": "日"
+},
+"阴": {
+"char": "阴",
+"trad": "陰",
+"pinyin": "yīn",
+"num": "yin1",
+"hanviet": "ÂM",
+"ja": "陰",
+"jaSame": false,
+"words": [
+"阴"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 6,
+"radical": "阝"
+},
+"场": {
+"char": "场",
+"trad": "場",
+"pinyin": "chǎng",
+"num": "chang3",
+"hanviet": "TRƯỜNG",
+"ja": "場",
+"jaSame": false,
+"words": [
+"机场",
+"商场"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 6
+},
+"票": {
+"char": "票",
+"trad": "",
+"pinyin": "piào",
+"num": "piao4",
+"hanviet": "PHIẾU",
+"ja": "票",
+"jaSame": true,
+"words": [
+"机票",
+"票",
+"门票"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 11,
+"radical": "示"
+},
+"门": {
+"char": "门",
+"trad": "門",
+"pinyin": "mén",
+"num": "men2",
+"hanviet": "MÔN",
+"ja": "門",
+"jaSame": false,
+"words": [
+"门票",
+"门",
+"门口",
+"出门"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 3,
+"radical": "门"
+},
+"酒": {
+"char": "酒",
+"trad": "",
+"pinyin": "jiǔ",
+"num": "jiu3",
+"hanviet": "TỬU",
+"ja": "酒",
+"jaSame": true,
+"words": [
+"酒店"
+],
+"lesson": 16,
+"level": 2,
+"v3": true,
+"strokes": 10
+},
+"船": {
+"char": "船",
+"trad": "舩",
+"pinyin": "chuán",
+"num": "chuan2",
+"hanviet": "THUYỀN",
+"ja": "船",
+"jaSame": true,
+"words": [
+"船"
+],
+"lesson": 16,
+"level": 2,
+"v3": false,
+"strokes": 11,
+"radical": "舟"
+},
+"万": {
+"char": "万",
+"trad": "萬",
+"pinyin": "wàn",
+"num": "wan4",
+"hanviet": "MẶC",
+"ja": "万",
+"jaSame": true,
+"words": [
+"万"
+],
+"lesson": 16,
+"level": 2,
+"v3": true,
+"strokes": 3,
+"radical": "一"
+},
+"身": {
+"char": "身",
+"trad": "",
+"pinyin": "shēn",
+"num": "shen1",
+"hanviet": "THÂN",
+"ja": "身",
+"jaSame": true,
+"words": [
+"身体"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"体": {
+"char": "体",
+"trad": "體",
+"pinyin": "tǐ",
+"num": "ti3",
+"hanviet": "THỂ",
+"ja": "体",
+"jaSame": true,
+"words": [
+"身体"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"运": {
+"char": "运",
+"trad": "運",
+"pinyin": "yùn",
+"num": "yun4",
+"hanviet": "VẬN",
+"ja": "運",
+"jaSame": false,
+"words": [
+"运动"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"动": {
+"char": "动",
+"trad": "動",
+"pinyin": "dòng",
+"num": "dong4",
+"hanviet": "ĐỘNG",
+"ja": "動",
+"jaSame": false,
+"words": [
+"运动",
+"动"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 6,
+"radical": "力"
+},
+"跑": {
+"char": "跑",
+"trad": "",
+"pinyin": "pǎo",
+"num": "pao3",
+"hanviet": "BÀO",
+"ja": "",
+"jaSame": false,
+"words": [
+"跑步",
+"跑"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 12,
+"radical": "足"
+},
+"步": {
+"char": "步",
+"trad": "",
+"pinyin": "bù",
+"num": "bu4",
+"hanviet": "BỘ",
+"ja": "步",
+"jaSame": true,
+"words": [
+"跑步"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"每": {
+"char": "每",
+"trad": "",
+"pinyin": "měi",
+"num": "mei3",
+"hanviet": "MỖI",
+"ja": "每",
+"jaSame": true,
+"words": [
+"每"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "母"
+},
+"经": {
+"char": "经",
+"trad": "經",
+"pinyin": "jīng",
+"num": "jing1",
+"hanviet": "KINH",
+"ja": "経",
+"jaSame": false,
+"words": [
+"经常",
+"已经"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"药": {
+"char": "药",
+"trad": "葯",
+"pinyin": "yào",
+"num": "yao4",
+"hanviet": "DƯỢC",
+"ja": "",
+"jaSame": false,
+"words": [
+"药",
+"药店"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 9,
+"radical": "艹"
+},
+"疼": {
+"char": "疼",
+"trad": "",
+"pinyin": "téng",
+"num": "teng2",
+"hanviet": "ĐÔNG",
+"ja": "",
+"jaSame": false,
+"words": [
+"疼"
+],
+"lesson": 17,
+"level": 2,
+"v3": true,
+"strokes": 10,
+"radical": "疒"
+},
+"舒": {
+"char": "舒",
+"trad": "",
+"pinyin": "shū",
+"num": "shu1",
+"hanviet": "THƯ",
+"ja": "",
+"jaSame": false,
+"words": [
+"舒服"
+],
+"lesson": 17,
+"level": 2,
+"v3": true,
+"strokes": 12
+},
+"头": {
+"char": "头",
+"trad": "頭",
+"pinyin": "tóu",
+"num": "tou2",
+"hanviet": "ĐẦU",
+"ja": "頭",
+"jaSame": false,
+"words": [
+"头"
+],
+"lesson": 17,
+"level": 2,
+"v3": true,
+"strokes": 5,
+"radical": "大"
+},
+"累": {
+"char": "累",
+"trad": "",
+"pinyin": "lèi",
+"num": "lei4",
+"hanviet": "LUỴ",
+"ja": "累",
+"jaSame": true,
+"words": [
+"累"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 11,
+"radical": "糸"
+},
+"洗": {
+"char": "洗",
+"trad": "",
+"pinyin": "xǐ",
+"num": "xi3",
+"hanviet": "TẨY",
+"ja": "洗",
+"jaSame": true,
+"words": [
+"洗",
+"洗手间"
+],
+"lesson": 17,
+"level": 2,
+"v3": false,
+"strokes": 9,
+"radical": "氵"
+},
+"左": {
+"char": "左",
+"trad": "",
+"pinyin": "zuǒ",
+"num": "zuo3",
+"hanviet": "TẢ",
+"ja": "左",
+"jaSame": true,
+"words": [
+"左边",
+"左"
+],
+"lesson": 18,
+"level": 2,
+"v3": false,
+"strokes": 5,
+"radical": "工"
+},
+"右": {
+"char": "右",
+"trad": "",
+"pinyin": "yòu",
+"num": "you4",
+"hanviet": "HỮU",
+"ja": "右",
+"jaSame": true,
+"words": [
+"右边",
+"右"
+],
+"lesson": 18,
+"level": 2,
+"v3": false,
+"strokes": 5,
+"radical": "口"
+},
+"旁": {
+"char": "旁",
+"trad": "",
+"pinyin": "páng",
+"num": "pang2",
+"hanviet": "BÀNG",
+"ja": "",
+"jaSame": false,
+"words": [
+"旁边"
+],
+"lesson": 18,
+"level": 2,
+"v3": false,
+"strokes": 10
+},
+"色": {
+"char": "色",
+"trad": "",
+"pinyin": "sè",
+"num": "se4",
+"hanviet": "SẮC",
+"ja": "色",
+"jaSame": true,
+"words": [
+"白色",
+"黑色",
+"红色",
+"绿色",
+"颜色"
+],
+"lesson": 18,
+"level": 2,
+"v3": false,
+"strokes": 6
+},
+"黑": {
+"char": "黑",
+"trad": "",
+"pinyin": "hēi",
+"num": "hei1",
+"hanviet": "HẮC",
+"ja": "黑",
+"jaSame": true,
+"words": [
+"黑",
+"黑色"
+],
+"lesson": 18,
+"level": 2,
+"v3": false,
+"strokes": 12,
+"radical": "黑"
+},
+"红": {
+"char": "红",
+"trad": "紅",
+"pinyin": "hóng",
+"num": "hong2",
+"hanviet": "HỒNG",
+"ja": "紅",
+"jaSame": false,
+"words": [
+"红",
+"红色",
+"红茶"
+],
+"lesson": 18,
+"level": 2,
+"v3": false,
+"strokes": 6,
+"radical": "纟"
+},
+"绿": {
+"char": "绿",
+"trad": "綠",
+"pinyin": "lǜ",
+"num": "lü4",
+"hanviet": "LỤC",
+"ja": "緑",
+"jaSame": false,
+"words": [
+"绿色",
+"绿茶"
+],
+"lesson": 18,
+"level": 2,
+"v3": true,
+"strokes": 11
+},
+"颜": {
+"char": "颜",
+"trad": "顏",
+"pinyin": "yán",
+"num": "yan2",
+"hanviet": "NHAN",
+"ja": "顔",
+"jaSame": false,
+"words": [
+"颜色"
+],
+"lesson": 18,
+"level": 2,
+"v3": false,
+"strokes": 15
+},
+"介": {
+"char": "介",
+"trad": "",
+"pinyin": "jiè",
+"num": "jie4",
+"hanviet": "GIỚI",
+"ja": "介",
+"jaSame": true,
+"words": [
+"介绍"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 4
+},
+"绍": {
+"char": "绍",
+"trad": "紹",
+"pinyin": "shào",
+"num": "shao4",
+"hanviet": "THIỆU",
+"ja": "紹",
+"jaSame": false,
+"words": [
+"介绍"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"帮": {
+"char": "帮",
+"trad": "幫",
+"pinyin": "bāng",
+"num": "bang1",
+"hanviet": "BANG",
+"ja": "",
+"jaSame": false,
+"words": [
+"帮助",
+"帮",
+"帮忙"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 9,
+"radical": "巾"
+},
+"助": {
+"char": "助",
+"trad": "",
+"pinyin": "zhù",
+"num": "zhu4",
+"hanviet": "TRỢ",
+"ja": "助",
+"jaSame": true,
+"words": [
+"帮助"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"告": {
+"char": "告",
+"trad": "",
+"pinyin": "gào",
+"num": "gao4",
+"hanviet": "CÁO",
+"ja": "告",
+"jaSame": true,
+"words": [
+"告诉"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"诉": {
+"char": "诉",
+"trad": "訴",
+"pinyin": "su",
+"num": "su5",
+"hanviet": "TỐ",
+"ja": "訴",
+"jaSame": false,
+"words": [
+"告诉"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"迎": {
+"char": "迎",
+"trad": "",
+"pinyin": "yíng",
+"num": "ying2",
+"hanviet": "NGHÊNH",
+"ja": "迎",
+"jaSame": true,
+"words": [
+"欢迎"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"姓": {
+"char": "姓",
+"trad": "",
+"pinyin": "xìng",
+"num": "xing4",
+"hanviet": "TÍNH",
+"ja": "姓",
+"jaSame": true,
+"words": [
+"姓",
+"姓名"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 8,
+"radical": "女"
+},
+"丈": {
+"char": "丈",
+"trad": "",
+"pinyin": "zhàng",
+"num": "zhang4",
+"hanviet": "TRƯỢNG",
+"ja": "丈",
+"jaSame": true,
+"words": [
+"丈夫"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 3
+},
+"夫": {
+"char": "夫",
+"trad": "",
+"pinyin": "fu",
+"num": "fu5",
+"hanviet": "PHU",
+"ja": "夫",
+"jaSame": true,
+"words": [
+"丈夫"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 4
+},
+"妻": {
+"char": "妻",
+"trad": "",
+"pinyin": "qī",
+"num": "qi1",
+"hanviet": "THÊ",
+"ja": "妻",
+"jaSame": true,
+"words": [
+"妻子"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"爷": {
+"char": "爷",
+"trad": "爺",
+"pinyin": "yé",
+"num": "ye2",
+"hanviet": "GIA",
+"ja": "",
+"jaSame": false,
+"words": [
+"爷爷",
+"爷爷"
+],
+"lesson": 19,
+"level": 2,
+"v3": true,
+"strokes": 6
+},
+"自": {
+"char": "自",
+"trad": "",
+"pinyin": "zì",
+"num": "zi4",
+"hanviet": "TỰ",
+"ja": "自",
+"jaSame": true,
+"words": [
+"自己",
+"自行车"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 6
+},
+"己": {
+"char": "己",
+"trad": "",
+"pinyin": "jǐ",
+"num": "ji3",
+"hanviet": "KỶ",
+"ja": "己",
+"jaSame": true,
+"words": [
+"自己"
+],
+"lesson": 19,
+"level": 2,
+"v3": true,
+"strokes": 3
+},
+"务": {
+"char": "务",
+"trad": "務",
+"pinyin": "wù",
+"num": "wu4",
+"hanviet": "VỤ",
+"ja": "務",
+"jaSame": false,
+"words": [
+"服务员"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 5
+},
+"员": {
+"char": "员",
+"trad": "員",
+"pinyin": "yuán",
+"num": "yuan2",
+"hanviet": "VIÊN",
+"ja": "員",
+"jaSame": false,
+"words": [
+"服务员"
+],
+"lesson": 19,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"就": {
+"char": "就",
+"trad": "",
+"pinyin": "jiù",
+"num": "jiu4",
+"hanviet": "TỰU",
+"ja": "就",
+"jaSame": true,
+"words": [
+"就"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 12,
+"radical": "尢"
+},
+"裤": {
+"char": "裤",
+"trad": "袴",
+"pinyin": "kù",
+"num": "ku4",
+"hanviet": "KHỐ",
+"ja": "袴",
+"jaSame": false,
+"words": [
+"裤子"
+],
+"lesson": 20,
+"level": 2,
+"v3": true,
+"strokes": 12
+},
+"张": {
+"char": "张",
+"trad": "張",
+"pinyin": "zhāng",
+"num": "zhang1",
+"hanviet": "TRƯƠNG",
+"ja": "張",
+"jaSame": false,
+"words": [
+"张"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "弓"
+},
+"鱼": {
+"char": "鱼",
+"trad": "魚",
+"pinyin": "yú",
+"num": "yu2",
+"hanviet": "NGƯ",
+"ja": "魚",
+"jaSame": false,
+"words": [
+"鱼"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 8,
+"radical": "鱼"
+},
+"羊": {
+"char": "羊",
+"trad": "",
+"pinyin": "yáng",
+"num": "yang2",
+"hanviet": "DƯƠNG",
+"ja": "羊",
+"jaSame": true,
+"words": [
+"羊肉"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 6
+},
+"肉": {
+"char": "肉",
+"trad": "",
+"pinyin": "ròu",
+"num": "rou4",
+"hanviet": "NHỤC",
+"ja": "肉",
+"jaSame": true,
+"words": [
+"羊肉",
+"肉"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 6,
+"radical": "肉"
+},
+"瓜": {
+"char": "瓜",
+"trad": "",
+"pinyin": "guā",
+"num": "gua1",
+"hanviet": "QUA",
+"ja": "瓜",
+"jaSame": true,
+"words": [
+"西瓜"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 5
+},
+"咖": {
+"char": "咖",
+"trad": "",
+"pinyin": "kā",
+"num": "ka1",
+"hanviet": "CA",
+"ja": "",
+"jaSame": false,
+"words": [
+"咖啡"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"啡": {
+"char": "啡",
+"trad": "",
+"pinyin": "fēi",
+"num": "fei1",
+"hanviet": "PHÊ",
+"ja": "",
+"jaSame": false,
+"words": [
+"咖啡"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 11
+},
+"斤": {
+"char": "斤",
+"trad": "",
+"pinyin": "jīn",
+"num": "jin1",
+"hanviet": "CÂN",
+"ja": "斤",
+"jaSame": true,
+"words": [
+"公斤"
+],
+"lesson": 20,
+"level": 2,
+"v3": false,
+"strokes": 4
+},
+"因": {
+"char": "因",
+"trad": "",
+"pinyin": "yīn",
+"num": "yin1",
+"hanviet": "NHÂN",
+"ja": "因",
+"jaSame": true,
+"words": [
+"因为"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 6
+},
+"为": {
+"char": "为",
+"trad": "為",
+"pinyin": "wèi",
+"num": "wei4",
+"hanviet": "VỊ",
+"ja": "為",
+"jaSame": false,
+"words": [
+"因为",
+"为什么",
+"为"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 4,
+"radical": "丶"
+},
+"所": {
+"char": "所",
+"trad": "",
+"pinyin": "suǒ",
+"num": "suo3",
+"hanviet": "SỞ",
+"ja": "所",
+"jaSame": true,
+"words": [
+"所以"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"但": {
+"char": "但",
+"trad": "",
+"pinyin": "dàn",
+"num": "dan4",
+"hanviet": "ĐÃN",
+"ja": "但",
+"jaSame": true,
+"words": [
+"但是",
+"但"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "亻"
+},
+"虽": {
+"char": "虽",
+"trad": "雖",
+"pinyin": "suī",
+"num": "sui1",
+"hanviet": "TUY",
+"ja": "",
+"jaSame": false,
+"words": [
+"虽然"
+],
+"lesson": 21,
+"level": 2,
+"v3": true,
+"strokes": 9
+},
+"然": {
+"char": "然",
+"trad": "",
+"pinyin": "rán",
+"num": "ran2",
+"hanviet": "NHIÊN",
+"ja": "然",
+"jaSame": true,
+"words": [
+"虽然"
+],
+"lesson": 21,
+"level": 2,
+"v3": true,
+"strokes": 12
+},
+"意": {
+"char": "意",
+"trad": "",
+"pinyin": "yì",
+"num": "yi4",
+"hanviet": "Ý",
+"ja": "意",
+"jaSame": true,
+"words": [
+"意思",
+"有意思",
+"没意思",
+"不好意思"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 13
+},
+"思": {
+"char": "思",
+"trad": "",
+"pinyin": "si",
+"num": "si5",
+"hanviet": "TƯ",
+"ja": "思",
+"jaSame": true,
+"words": [
+"意思",
+"有意思",
+"没意思",
+"不好意思"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 9
+},
+"笑": {
+"char": "笑",
+"trad": "咲",
+"pinyin": "xiào",
+"num": "xiao4",
+"hanviet": "TIẾU",
+"ja": "笑",
+"jaSame": true,
+"words": [
+"笑"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 10,
+"radical": "⺮"
+},
+"啊": {
+"char": "啊",
+"trad": "",
+"pinyin": "a",
+"num": "a5",
+"hanviet": "A",
+"ja": "",
+"jaSame": false,
+"words": [
+"啊"
+],
+"lesson": 21,
+"level": 2,
+"v3": true,
+"strokes": 10,
+"radical": "口"
+},
+"情": {
+"char": "情",
+"trad": "",
+"pinyin": "qing",
+"num": "qing5",
+"hanviet": "TÌNH",
+"ja": "情",
+"jaSame": true,
+"words": [
+"事情"
+],
+"lesson": 21,
+"level": 2,
+"v3": false,
+"strokes": 11
+},
+"离": {
+"char": "离",
+"trad": "離",
+"pinyin": "lí",
+"num": "li2",
+"hanviet": "LY",
+"ja": "離",
+"jaSame": false,
+"words": [
+"离"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 10,
+"radical": "禸"
+},
+"远": {
+"char": "远",
+"trad": "遠",
+"pinyin": "yuǎn",
+"num": "yuan3",
+"hanviet": "VIỄN",
+"ja": "遠",
+"jaSame": false,
+"words": [
+"远"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "辶"
+},
+"近": {
+"char": "近",
+"trad": "",
+"pinyin": "jìn",
+"num": "jin4",
+"hanviet": "CẬN",
+"ja": "近",
+"jaSame": true,
+"words": [
+"近"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "辶"
+},
+"路": {
+"char": "路",
+"trad": "",
+"pinyin": "lù",
+"num": "lu4",
+"hanviet": "LỘ",
+"ja": "路",
+"jaSame": true,
+"words": [
+"路",
+"走路",
+"路上"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 13,
+"radical": "足"
+},
+"走": {
+"char": "走",
+"trad": "",
+"pinyin": "zǒu",
+"num": "zou3",
+"hanviet": "TẨU",
+"ja": "走",
+"jaSame": true,
+"words": [
+"走",
+"走路"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "走"
+},
+"从": {
+"char": "从",
+"trad": "",
+"pinyin": "cóng",
+"num": "cong2",
+"hanviet": "TÒNG",
+"ja": "",
+"jaSame": false,
+"words": [
+"从",
+"从小"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 4,
+"radical": "人"
+},
+"往": {
+"char": "往",
+"trad": "",
+"pinyin": "wǎng",
+"num": "wang3",
+"hanviet": "VÃNG",
+"ja": "往",
+"jaSame": true,
+"words": [
+"往"
+],
+"lesson": 22,
+"level": 2,
+"v3": true,
+"strokes": 8,
+"radical": "彳"
+},
+"向": {
+"char": "向",
+"trad": "",
+"pinyin": "xiàng",
+"num": "xiang4",
+"hanviet": "HƯỚNG",
+"ja": "向",
+"jaSame": true,
+"words": [
+"向"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 6,
+"radical": "口"
+},
+"共": {
+"char": "共",
+"trad": "",
+"pinyin": "gòng",
+"num": "gong4",
+"hanviet": "CỘNG",
+"ja": "共",
+"jaSame": true,
+"words": [
+"公共汽车"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 6
+},
+"汽": {
+"char": "汽",
+"trad": "",
+"pinyin": "qì",
+"num": "qi4",
+"hanviet": "KHÍ",
+"ja": "汽",
+"jaSame": true,
+"words": [
+"公共汽车"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"交": {
+"char": "交",
+"trad": "",
+"pinyin": "jiāo",
+"num": "jiao1",
+"hanviet": "GIAO",
+"ja": "交",
+"jaSame": true,
+"words": [
+"公交车"
+],
+"lesson": 22,
+"level": 2,
+"v3": true,
+"strokes": 6
+},
+"地": {
+"char": "地",
+"trad": "",
+"pinyin": "dì",
+"num": "di4",
+"hanviet": "ĐỊA",
+"ja": "地",
+"jaSame": true,
+"words": [
+"地铁",
+"地"
+],
+"lesson": 22,
+"level": 2,
+"v3": true,
+"strokes": 6,
+"radical": "土"
+},
+"铁": {
+"char": "铁",
+"trad": "鐵",
+"pinyin": "tiě",
+"num": "tie3",
+"hanviet": "THIẾT",
+"ja": "鉄",
+"jaSame": false,
+"words": [
+"地铁"
+],
+"lesson": 22,
+"level": 2,
+"v3": true,
+"strokes": 10
+},
+"行": {
+"char": "行",
+"trad": "",
+"pinyin": "xíng",
+"num": "xing2",
+"hanviet": "HÀNH",
+"ja": "行",
+"jaSame": true,
+"words": [
+"自行车"
+],
+"lesson": 22,
+"level": 2,
+"v3": false,
+"strokes": 6
+},
+"让": {
+"char": "让",
+"trad": "讓",
+"pinyin": "ràng",
+"num": "rang4",
+"hanviet": "NHƯỢNG",
+"ja": "譲",
+"jaSame": false,
+"words": [
+"让"
+],
+"lesson": 23,
+"level": 2,
+"v3": false,
+"strokes": 5,
+"radical": "讠"
+},
+"等": {
+"char": "等",
+"trad": "",
+"pinyin": "děng",
+"num": "deng3",
+"hanviet": "ĐẲNG",
+"ja": "等",
+"jaSame": true,
+"words": [
+"等"
+],
+"lesson": 23,
+"level": 2,
+"v3": true,
+"strokes": 12,
+"radical": "⺮"
+},
+"准": {
+"char": "准",
+"trad": "準",
+"pinyin": "zhǔn",
+"num": "zhun3",
+"hanviet": "CHUẨN",
+"ja": "准",
+"jaSame": true,
+"words": [
+"准备"
+],
+"lesson": 23,
+"level": 2,
+"v3": false,
+"strokes": 10
+},
+"备": {
+"char": "备",
+"trad": "備",
+"pinyin": "bèi",
+"num": "bei4",
+"hanviet": "BỊ",
+"ja": "備",
+"jaSame": false,
+"words": [
+"准备"
+],
+"lesson": 23,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"希": {
+"char": "希",
+"trad": "",
+"pinyin": "xī",
+"num": "xi1",
+"hanviet": "HY",
+"ja": "希",
+"jaSame": true,
+"words": [
+"希望"
+],
+"lesson": 23,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"望": {
+"char": "望",
+"trad": "",
+"pinyin": "wàng",
+"num": "wang4",
+"hanviet": "VỌNG",
+"ja": "望",
+"jaSame": true,
+"words": [
+"希望"
+],
+"lesson": 23,
+"level": 2,
+"v3": false,
+"strokes": 11
+},
+"送": {
+"char": "送",
+"trad": "",
+"pinyin": "sòng",
+"num": "song4",
+"hanviet": "TỐNG",
+"ja": "送",
+"jaSame": true,
+"words": [
+"送"
+],
+"lesson": 23,
+"level": 2,
+"v3": false,
+"strokes": 9,
+"radical": "辶"
+},
+"进": {
+"char": "进",
+"trad": "進",
+"pinyin": "jìn",
+"num": "jin4",
+"hanviet": "TIẾN",
+"ja": "進",
+"jaSame": false,
+"words": [
+"进",
+"进来",
+"进去"
+],
+"lesson": 23,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "辶"
+},
+"考": {
+"char": "考",
+"trad": "",
+"pinyin": "kǎo",
+"num": "kao3",
+"hanviet": "KHẢO",
+"ja": "考",
+"jaSame": true,
+"words": [
+"考试",
+"考"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 6,
+"radical": "耂"
+},
+"试": {
+"char": "试",
+"trad": "試",
+"pinyin": "shì",
+"num": "shi4",
+"hanviet": "THÍ",
+"ja": "試",
+"jaSame": false,
+"words": [
+"考试"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"完": {
+"char": "完",
+"trad": "",
+"pinyin": "wán",
+"num": "wan2",
+"hanviet": "HOÀN",
+"ja": "完",
+"jaSame": true,
+"words": [
+"完"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "宀"
+},
+"懂": {
+"char": "懂",
+"trad": "",
+"pinyin": "dǒng",
+"num": "dong3",
+"hanviet": "ĐỔNG",
+"ja": "",
+"jaSame": false,
+"words": [
+"懂"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 15,
+"radical": "忄"
+},
+"错": {
+"char": "错",
+"trad": "錯",
+"pinyin": "cuò",
+"num": "cuo4",
+"hanviet": "THÁC",
+"ja": "錯",
+"jaSame": false,
+"words": [
+"错",
+"不错"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 13,
+"radical": "钅"
+},
+"答": {
+"char": "答",
+"trad": "",
+"pinyin": "dá",
+"num": "da2",
+"hanviet": "ĐÁP",
+"ja": "答",
+"jaSame": true,
+"words": [
+"回答"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 12
+},
+"教": {
+"char": "教",
+"trad": "",
+"pinyin": "jiào",
+"num": "jiao4",
+"hanviet": "GIÁO",
+"ja": "教",
+"jaSame": true,
+"words": [
+"教室",
+"教"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 11,
+"radical": "攵"
+},
+"室": {
+"char": "室",
+"trad": "",
+"pinyin": "shì",
+"num": "shi4",
+"hanviet": "THẤT",
+"ja": "室",
+"jaSame": true,
+"words": [
+"教室"
+],
+"lesson": 24,
+"level": 2,
+"v3": false,
+"strokes": 9
+},
+"词": {
+"char": "词",
+"trad": "䛐",
+"pinyin": "cí",
+"num": "ci2",
+"hanviet": "TỪ",
+"ja": "",
+"jaSame": false,
+"words": [
+"词"
+],
+"lesson": 24,
+"level": 2,
+"v3": true,
+"strokes": 7,
+"radical": "讠"
+},
+"笔": {
+"char": "笔",
+"trad": "筆",
+"pinyin": "bǐ",
+"num": "bi3",
+"hanviet": "BÚT",
+"ja": "筆",
+"jaSame": false,
+"words": [
+"笔"
+],
+"lesson": 24,
+"level": 2,
+"v3": true,
+"strokes": 10,
+"radical": "⺮"
+},
+"别": {
+"char": "别",
+"trad": "別",
+"pinyin": "bié",
+"num": "bie2",
+"hanviet": "BIỆT",
+"ja": "別",
+"jaSame": false,
+"words": [
+"别"
+],
+"lesson": 25,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "刂"
+},
+"楼": {
+"char": "楼",
+"trad": "樓",
+"pinyin": "lóu",
+"num": "lou2",
+"hanviet": "LÂU",
+"ja": "楼",
+"jaSame": true,
+"words": [
+"楼"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 13,
+"radical": "木"
+},
+"报": {
+"char": "报",
+"trad": "報",
+"pinyin": "bào",
+"num": "bao4",
+"hanviet": "BÁO",
+"ja": "報",
+"jaSame": false,
+"words": [
+"报纸"
+],
+"lesson": 25,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"纸": {
+"char": "纸",
+"trad": "紙",
+"pinyin": "zhǐ",
+"num": "zhi3",
+"hanviet": "CHỈ",
+"ja": "紙",
+"jaSame": false,
+"words": [
+"报纸"
+],
+"lesson": 25,
+"level": 2,
+"v3": false,
+"strokes": 7
+},
+"表": {
+"char": "表",
+"trad": "錶",
+"pinyin": "biǎo",
+"num": "biao3",
+"hanviet": "BIỂU",
+"ja": "表",
+"jaSame": true,
+"words": [
+"手表"
+],
+"lesson": 25,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"坏": {
+"char": "坏",
+"trad": "壞",
+"pinyin": "huài",
+"num": "huai4",
+"hanviet": "HOẠI",
+"ja": "壊",
+"jaSame": false,
+"words": [
+"坏"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 7,
+"radical": "土"
+},
+"拿": {
+"char": "拿",
+"trad": "㧱",
+"pinyin": "ná",
+"num": "na2",
+"hanviet": "NÃ",
+"ja": "",
+"jaSame": false,
+"words": [
+"拿"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 10,
+"radical": "手"
+},
+"记": {
+"char": "记",
+"trad": "記",
+"pinyin": "jì",
+"num": "ji4",
+"hanviet": "KÝ",
+"ja": "記",
+"jaSame": false,
+"words": [
+"记得"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 5
+},
+"忘": {
+"char": "忘",
+"trad": "",
+"pinyin": "wàng",
+"num": "wang4",
+"hanviet": "VONG",
+"ja": "忘",
+"jaSame": true,
+"words": [
+"忘"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 7,
+"radical": "心"
+},
+"花": {
+"char": "花",
+"trad": "",
+"pinyin": "huā",
+"num": "hua1",
+"hanviet": "HOA",
+"ja": "花",
+"jaSame": true,
+"words": [
+"花"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 7,
+"radical": "艹"
+},
+"画": {
+"char": "画",
+"trad": "畫",
+"pinyin": "huà",
+"num": "hua4",
+"hanviet": "HOẠ",
+"ja": "画",
+"jaSame": true,
+"words": [
+"画"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 8,
+"radical": "田"
+},
+"鸟": {
+"char": "鸟",
+"trad": "鳥",
+"pinyin": "niǎo",
+"num": "niao3",
+"hanviet": "ĐIỂU",
+"ja": "鳥",
+"jaSame": false,
+"words": [
+"鸟"
+],
+"lesson": 25,
+"level": 2,
+"v3": true,
+"strokes": 5,
+"radical": "鸟"
+},
+"比": {
+"char": "比",
+"trad": "",
+"pinyin": "bǐ",
+"num": "bi3",
+"hanviet": "TỶ",
+"ja": "比",
+"jaSame": true,
+"words": [
+"比"
+],
+"lesson": 26,
+"level": 2,
+"v3": false,
+"strokes": 4,
+"radical": "比"
+},
+"长": {
+"char": "长",
+"trad": "長",
+"pinyin": "cháng",
+"num": "chang2",
+"hanviet": "TRƯỜNG",
+"ja": "長",
+"jaSame": false,
+"words": [
+"长"
+],
+"lesson": 26,
+"level": 2,
+"v3": false,
+"strokes": 4,
+"radical": "长"
+},
+"快": {
+"char": "快",
+"trad": "",
+"pinyin": "kuài",
+"num": "kuai4",
+"hanviet": "KHOÁI",
+"ja": "快",
+"jaSame": true,
+"words": [
+"快",
+"快要",
+"快乐"
+],
+"lesson": 26,
+"level": 2,
+"v3": false,
+"strokes": 7,
+"radical": "忄"
+},
+"慢": {
+"char": "慢",
+"trad": "",
+"pinyin": "màn",
+"num": "man4",
+"hanviet": "MẠN",
+"ja": "慢",
+"jaSame": true,
+"words": [
+"慢"
+],
+"lesson": 26,
+"level": 2,
+"v3": false,
+"strokes": 14,
+"radical": "忄"
+},
+"跳": {
+"char": "跳",
+"trad": "",
+"pinyin": "tiào",
+"num": "tiao4",
+"hanviet": "KHIÊU",
+"ja": "跳",
+"jaSame": true,
+"words": [
+"跳舞"
+],
+"lesson": 27,
+"level": 2,
+"v3": false,
+"strokes": 13
+},
+"舞": {
+"char": "舞",
+"trad": "",
+"pinyin": "wǔ",
+"num": "wu3",
+"hanviet": "VŨ",
+"ja": "舞",
+"jaSame": true,
+"words": [
+"跳舞"
+],
+"lesson": 27,
+"level": 2,
+"v3": false,
+"strokes": 14
+},
+"篮": {
+"char": "篮",
+"trad": "籃",
+"pinyin": "lán",
+"num": "lan2",
+"hanviet": "LAM",
+"ja": "",
+"jaSame": false,
+"words": [
+"打篮球",
+"篮球"
+],
+"lesson": 27,
+"level": 2,
+"v3": false,
+"strokes": 16
+},
+"球": {
+"char": "球",
+"trad": "",
+"pinyin": "qiú",
+"num": "qiu2",
+"hanviet": "CẦU",
+"ja": "球",
+"jaSame": true,
+"words": [
+"打篮球",
+"篮球",
+"足球",
+"球"
+],
+"lesson": 27,
+"level": 2,
+"v3": false,
+"strokes": 11,
+"radical": "王"
+},
+"踢": {
+"char": "踢",
+"trad": "",
+"pinyin": "tī",
+"num": "ti1",
+"hanviet": "THÍCH",
+"ja": "",
+"jaSame": false,
+"words": [
+"踢"
+],
+"lesson": 27,
+"level": 2,
+"v3": false,
+"strokes": 15,
+"radical": "足"
+},
+"足": {
+"char": "足",
+"trad": "",
+"pinyin": "zú",
+"num": "zu2",
+"hanviet": "TÚC",
+"ja": "足",
+"jaSame": true,
+"words": [
+"足球"
+],
+"lesson": 27,
+"level": 2,
+"v3": true,
+"strokes": 7
+},
+"泳": {
+"char": "泳",
+"trad": "",
+"pinyin": "yǒng",
+"num": "yong3",
+"hanviet": "VỊNH",
+"ja": "泳",
+"jaSame": true,
+"words": [
+"游泳"
+],
+"lesson": 27,
+"level": 2,
+"v3": false,
+"strokes": 8
+},
+"着": {
+"char": "着",
+"trad": "著",
+"pinyin": "zhe",
+"num": "zhe5",
+"hanviet": "TRƯỚC",
+"ja": "着",
+"jaSame": true,
+"words": [
+"着"
+],
+"lesson": 28,
+"level": 2,
+"v3": false,
+"strokes": 11,
+"radical": "目"
+},
+"眼": {
+"char": "眼",
+"trad": "",
+"pinyin": "yǎn",
+"num": "yan3",
+"hanviet": "NHÃN",
+"ja": "眼",
+"jaSame": true,
+"words": [
+"眼睛"
+],
+"lesson": 28,
+"level": 2,
+"v3": false,
+"strokes": 11
+},
+"睛": {
+"char": "睛",
+"trad": "",
+"pinyin": "jing",
+"num": "jing5",
+"hanviet": "TÌNH",
+"ja": "",
+"jaSame": false,
+"words": [
+"眼睛"
+],
+"lesson": 28,
+"level": 2,
+"v3": false,
+"strokes": 13
+},
+"位": {
+"char": "位",
+"trad": "",
+"pinyin": "wèi",
+"num": "wei4",
+"hanviet": "VỊ",
+"ja": "位",
+"jaSame": true,
+"words": [
+"位"
+],
+"lesson": 28,
+"level": 2,
+"v3": true,
+"strokes": 7,
+"radical": "亻"
+},
+"跟": {
+"char": "跟",
+"trad": "",
+"pinyin": "gēn",
+"num": "gen1",
+"hanviet": "CÂN",
+"ja": "",
+"jaSame": false,
+"words": [
+"跟"
+],
+"lesson": 28,
+"level": 2,
+"v3": true,
+"strokes": 13,
+"radical": "足"
+},
+"过": {
+"char": "过",
+"trad": "過",
+"pinyin": "guò",
+"num": "guo4",
+"hanviet": "QUÁ",
+"ja": "過",
+"jaSame": false,
+"words": [
+"过来",
+"过去",
+"过",
+"过年"
+],
+"lesson": 28,
+"level": 2,
+"v3": true,
+"strokes": 6,
+"radical": "辶"
+},
+"次": {
+"char": "次",
+"trad": "",
+"pinyin": "cì",
+"num": "ci4",
+"hanviet": "THỨ",
+"ja": "次",
+"jaSame": true,
+"words": [
+"次"
+],
+"lesson": 29,
+"level": 2,
+"v3": false,
+"strokes": 6,
+"radical": "欠"
+},
+"已": {
+"char": "已",
+"trad": "",
+"pinyin": "yǐ",
+"num": "yi3",
+"hanviet": "DĨ",
+"ja": "已",
+"jaSame": true,
+"words": [
+"已经"
+],
+"lesson": 29,
+"level": 2,
+"v3": false,
+"strokes": 3
+},
+"网": {
+"char": "网",
+"trad": "網",
+"pinyin": "wǎng",
+"num": "wang3",
+"hanviet": "VÕNG",
+"ja": "網",
+"jaSame": false,
+"words": [
+"上网",
+"网上"
+],
+"lesson": 29,
+"level": 2,
+"v3": true,
+"strokes": 6
+},
+"周": {
+"char": "周",
+"trad": "",
+"pinyin": "zhōu",
+"num": "zhou1",
+"hanviet": "CHU",
+"ja": "周",
+"jaSame": true,
+"words": [
+"周"
+],
+"lesson": 29,
+"level": 2,
+"v3": true,
+"strokes": 8,
+"radical": "口"
+},
+"乐": {
+"char": "乐",
+"trad": "樂",
+"pinyin": "lè",
+"num": "le4",
+"hanviet": "LẠC",
+"ja": "楽",
+"jaSame": false,
+"words": [
+"快乐"
+],
+"lesson": 30,
+"level": 2,
+"v3": false,
+"strokes": 5
+},
+"始": {
+"char": "始",
+"trad": "",
+"pinyin": "shǐ",
+"num": "shi3",
+"hanviet": "THUỶ",
+"ja": "始",
+"jaSame": true,
+"words": [
+"开始"
+],
+"lesson": 30,
+"level": 2,
+"v3": false,
+"strokes": 8
+}
+}

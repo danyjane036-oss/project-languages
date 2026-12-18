@@ -1,0 +1,266 @@
+import { speak } from './speech'
+import wordsRaw from '../data/zh/words.json'
+import hanziRaw from '../data/zh/hanzi.json'
+import lessonsRaw from '../data/zh/lessons.json'
+import sylRaw from '../data/zh/syllables.json'
+
+export interface ZhWord {
+  id: string
+  hanzi: string
+  trad: string
+  pinyin: string // có dấu: zhōngguó
+  num: string // số: zhong1 guo2
+  vi: string
+  en: string[]
+  pos: string[]
+  classifiers: string[]
+  hanviet: string
+  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30
+  level: number
+  audio: boolean
+  order: number
+  v3: boolean // chỉ có ở HSK 3.0 cùng cấp (không có trong danh sách HSK 2.0)
+  not3: boolean // từ HSK 2.0 không còn ở HSK 3.0 cùng cấp
+}
+
+export interface Hanzi {
+  char: string
+  trad: string
+  pinyin: string
+  num: string
+  hanviet: string
+  ja: string // chữ kanji tiếng Nhật tương ứng (nếu có)
+  jaSame: boolean
+  words: string[]
+  lesson: number
+  level: number
+  strokes: number | null
+  radical?: string
+  v3: boolean // chỉ xuất hiện trong từ HSK 3.0
+}
+
+export type PySentence = [string, string][] // [chữ, pinyin]
+
+export interface ZhExample {
+  zh: string
+  vi: string
+  py: PySentence
+}
+
+export interface ZhExercise {
+  id: string
+  type: 'order' | 'vz' | 'zv'
+  tokens?: string[]
+  answer?: string
+  vi?: string
+  prompt?: string
+  answers?: string[]
+  note?: string
+  py?: PySentence
+  v3?: boolean
+}
+
+export interface ZhTextLine {
+  sp: string
+  zh: string
+  vi: string
+  py: PySentence
+  hl: number[] // theo từng chữ: 2 = từ mới HSK 2.0 của bài, 3 = từ mới chỉ có ở 3.0, 0 = không
+}
+
+export interface ZhText {
+  title: string
+  title_py: PySentence
+  parts: { scene: string; lines: ZhTextLine[] }[]
+}
+
+export interface ZhLesson {
+  n: number
+  level: number
+  local: number // số bài trong cấp (1–15)
+  text?: ZhText | null
+  zh: string
+  title: string
+  topic: string
+  grammar: { pattern: string; explain: string; examples: ZhExample[]; v3?: boolean }[]
+  exercises: ZhExercise[]
+  words: string[]
+  chars: string[]
+}
+
+export const zhWords = wordsRaw as ZhWord[]
+export const hanzi = hanziRaw as Record<string, Hanzi>
+export const zhLessons = lessonsRaw as unknown as ZhLesson[]
+export const syllables = new Set(sylRaw as string[])
+
+const wordById = new Map(zhWords.map((w) => [w.id, w]))
+export const zhWord = (id: string) => wordById.get(id)
+export const zhLesson = (n: number) => zhLessons.find((l) => l.n === n)
+export const ZH_LEVELS = [...new Set(zhLessons.map((l) => l.level))]
+/** "HSK 2 · Bài 3" cho bài số toàn cục 18. */
+export const lessonName = (n: number) => {
+  const l = zhLesson(n)
+  return l ? `HSK ${l.level} · Bài ${l.local}` : `Bài ${n}`
+}
+export const wordsOfLesson = (n: number, show3 = true) => zhWords.filter((w) => w.lesson === n && (show3 || !w.v3))
+
+/** Bài học sau khi lọc: tắt "Hiện nội dung 3.0" thì chỉ còn phần HSK 2.0. */
+export function lessonView(l: ZhLesson, show3: boolean): ZhLesson {
+  if (show3) return l
+  return {
+    ...l,
+    words: l.words.filter((id) => !wordById.get(id)?.v3),
+    chars: l.chars.filter((c) => !hanzi[c]?.v3),
+    grammar: l.grammar.filter((g) => !g.v3),
+    exercises: l.exercises.filter((e) => !e.v3),
+  }
+}
+
+/* ───────── Pinyin ───────── */
+
+const MARKS: Record<string, string> = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', ü: 'ǖǘǚǜ' }
+
+/** ma3 → mǎ ; lv4 → lǜ ; ma5/ma → ma */
+export function mark(syl: string): string {
+  const m = syl.match(/^([a-zü]+?)([1-5])?$/i)
+  if (!m) return syl
+  const s = m[1].replace(/v/g, 'ü')
+  const t = Number(m[2] ?? 5)
+  if (t === 5) return s
+  const low = s.toLowerCase()
+  let i: number
+  if (low.includes('a')) i = low.indexOf('a')
+  else if (low.includes('e')) i = low.indexOf('e')
+  else if (low.includes('ou')) i = low.indexOf('o')
+  else i = Math.max(...['i', 'o', 'u', 'ü'].map((v) => low.lastIndexOf(v)))
+  return s.slice(0, i) + MARKS[low[i]][t - 1] + s.slice(i + 1)
+}
+
+/** Bỏ dấu, trả về dạng số: nǐhǎo → ni3hao3 (dùng để so đáp án). */
+export function toNumeric(py: string): string {
+  const out: string[] = []
+  for (const raw of py.toLowerCase().replace(/[''·\s]/g, ' ').split(' ')) {
+    if (!raw) continue
+    let tone = 0
+    let s = ''
+    for (const ch of raw.normalize('NFC')) {
+      let found = false
+      for (const [base, marks] of Object.entries(MARKS)) {
+        const k = marks.indexOf(ch)
+        if (k >= 0) {
+          s += base
+          tone = k + 1
+          found = true
+          break
+        }
+      }
+      if (!found) {
+        if (/[1-5]/.test(ch)) {
+          s += ch
+          tone = -1
+        } else s += ch
+      }
+    }
+    out.push(tone > 0 ? s + tone : s)
+  }
+  return out.join('')
+}
+
+/** Chuẩn hoá để so sánh: bỏ khoảng trắng, v→ü, bỏ số 5 (thanh nhẹ). */
+export function normPinyin(s: string): string {
+  return toNumeric(s)
+    .replace(/u:/g, 'ü')
+    .replace(/v/g, 'ü')
+    .replace(/5/g, '')
+    .replace(/[^a-zü1-4]/g, '')
+}
+
+export function checkPinyin(answer: string, num: string): boolean {
+  const raw = answer.normalize('NFC').trim().toLowerCase().replace(/[\s'’·]/g, '')
+  if (/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(raw)) {
+    // gõ có dấu: so với pinyin có dấu của đáp án
+    const want = num
+      .split(/\s+/)
+      .map((x) => (x === 'r5' ? 'r' : mark(x)))
+      .join('')
+      .normalize('NFC')
+    return raw.replace(/v/g, 'ü') === want
+  }
+  const a = normPinyin(raw)
+  return a === normPinyin(num) || a === normPinyin(num.replace(/(\w)r5/, '$1r'))
+}
+
+/** Thanh của một âm tiết dạng số. */
+export const toneOf = (syl: string) => Number(syl.match(/([1-5])$/)?.[1] ?? 5)
+
+export const TONE_COLOR: Record<number, string> = {
+  1: '#D9455F',
+  2: '#D98A00',
+  3: '#2E9A6E',
+  4: '#3F6FD1',
+  5: '#8A847E',
+}
+
+export const TONE_NAME: Record<number, string> = {
+  1: 'Thanh 1 (ngang, cao)',
+  2: 'Thanh 2 (đi lên)',
+  3: 'Thanh 3 (xuống rồi lên)',
+  4: 'Thanh 4 (đi xuống mạnh)',
+  5: 'Thanh nhẹ',
+}
+
+/** Tách pinyin có dấu thành âm tiết + thanh (dùng để tô màu). */
+export function syllablesOf(num: string): { text: string; tone: number }[] {
+  return num
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((s) => ({ text: s === 'r5' ? 'r' : mark(s), tone: toneOf(s) }))
+}
+
+/* ───────── Âm thanh (ghi âm người thật) ───────── */
+
+let current: HTMLAudioElement | null = null
+let queueToken = 0
+
+function playUrl(url: string): Promise<boolean> {
+  return new Promise((res) => {
+    current?.pause()
+    const a = new Audio(url)
+    current = a
+    a.onended = () => res(true)
+    a.onerror = () => res(false)
+    a.play().catch(() => res(false))
+  })
+}
+
+const sylFile = (syl: string) => syl.replace(/ü/g, 'v').replace(/u:/g, 'v')
+
+/** Có file ghi âm cho âm tiết này không (thanh 1–4). */
+export const hasSyllable = (syl: string) => syllables.has(sylFile(syl))
+
+export function playSyllable(syl: string) {
+  queueToken++
+  if (hasSyllable(syl)) return playUrl(`/zh/audio/syl/${sylFile(syl)}.mp3`)
+  speakZh(mark(syl))
+  return Promise.resolve(true)
+}
+
+/** Đọc một từ: ưu tiên ghi âm cả từ, nếu không có thì ghép ghi âm từng âm tiết, cuối cùng mới dùng giọng máy. */
+export async function playWord(w: { hanzi: string; num: string; audio?: boolean }) {
+  const token = ++queueToken
+  if (w.audio && (await playUrl(`/zh/audio/words/${encodeURIComponent(w.hanzi)}.mp3`))) return
+  const syls = w.num.split(/\s+/)
+  if (syls.every((s) => hasSyllable(s))) {
+    for (const s of syls) {
+      if (token !== queueToken) return
+      await playUrl(`/zh/audio/syl/${sylFile(s)}.mp3`)
+    }
+    return
+  }
+  speakZh(w.hanzi)
+}
+
+/** Câu dài: dùng giọng đọc của trình duyệt (chưa có ghi âm người thật cho câu). */
+export function speakZh(text: string, rate = 0.8) {
+  speak(text, 'zh-CN', rate)
+}

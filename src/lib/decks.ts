@@ -1,0 +1,290 @@
+import { db, getSetting, type Card } from './db'
+import { applyEdit, exampleOf, getLesson, kanji as kanjiDb, kanjiGroups, lessons, topics, vocab, type Example } from './ja'
+import type { WordEdit } from './db'
+import { hanzi, lessonView, wordsOfLesson, zhLesson, zhWord, zhWords, type ZhWord } from './zh'
+
+/* ───────── Tiếng Trung ───────── */
+
+function zhWordItem(w: ZhWord): Item {
+  return {
+    cardId: `z:${w.id}`,
+    lang: 'zh',
+    kind: 'vocab',
+    front: w.hanzi,
+    reading: w.pinyin,
+    readings: [w.num],
+    num: w.num,
+    audio: w.audio,
+    meaning: w.vi,
+    hanviet: w.hanviet,
+    sub: [w.trad && `phồn thể ${w.trad}`, w.classifiers.length ? `lượng từ ${w.classifiers.join('、')}` : '', `HSK 1 · bài ${w.lesson}`].filter(Boolean).join(' · '),
+    v3: w.v3,
+    not3: w.not3,
+  }
+}
+
+function hanziItem(ch: string): Item | undefined {
+  const h = hanzi[ch]
+  if (!h) return undefined
+  return {
+    cardId: `h:${ch}`,
+    lang: 'zh',
+    kind: 'kanji',
+    front: ch,
+    reading: h.pinyin,
+    readings: [h.num],
+    num: h.num,
+    meaning: zhWords
+      .filter((w) => w.hanzi.includes(ch))
+      .slice(0, 3)
+      .map((w) => `${w.hanzi} (${w.vi})`)
+      .join(' · '),
+    hanviet: h.hanviet,
+    sub: h.ja ? (h.jaSame ? `= kanji ${h.ja}` : `kanji tiếng Nhật: ${h.ja}`) : '',
+    v3: h.v3,
+  }
+}
+
+function zhItemFromCardId(id: string): Item | undefined {
+  if (id.startsWith('h:')) return hanziItem(id.slice(2))
+  const w = zhWord(id.slice(2))
+  return w ? zhWordItem(w) : undefined
+}
+
+
+/** Một thẻ flashcard hiển thị được (từ vựng hoặc kanji). */
+export interface Item {
+  cardId: string
+  lang: 'ja' | 'zh'
+  kind: 'vocab' | 'kanji'
+  /** Tiếng Trung: pinyin dạng số (zhong1 guo2) + có ghi âm cả từ hay không */
+  num?: string
+  audio?: boolean
+  front: string // chữ hiển thị (kanji / từ)
+  reading: string // cách đọc chuẩn (kana); với kanji: âm On/Kun đầu tiên
+  readings: string[] // các cách đọc chấp nhận khi gõ
+  meaning: string
+  hanviet: string
+  sub?: string // dòng phụ (loại từ, On/Kun…)
+  example?: Example
+  /** Tiếng Trung: chỉ có ở HSK 3.0 / từ HSK 2.0 không còn ở 3.0 cấp 1 */
+  v3?: boolean
+  not3?: boolean
+}
+
+export interface DeckInfo {
+  id: string
+  name: string
+  group: string
+  count: number
+}
+
+const cleanReading = (s: string) =>
+  s
+    .replace(/[（(].*?[)）]/g, '')
+    .replace(/「.*?」/g, '')
+    .replace(/[～〜~\s・.\-]/g, '')
+    .trim()
+
+function vocabItem(w: (typeof vocab)[number], edits: Map<string, WordEdit>): Item {
+  const e = applyEdit(w, edits)
+  const reading = e.reading && !/[a-z]/i.test(e.reading) ? e.reading : e.word
+  return {
+    cardId: `v:${w.id}`,
+    lang: 'ja',
+    kind: 'vocab',
+    front: e.word,
+    reading,
+    readings: reading.split(/[/／、,]/).map(cleanReading).filter(Boolean),
+    meaning: e.meaning,
+    hanviet: e.hanviet,
+    sub: [e.type, e.group && `nhóm ${e.group}`, `${w.level} · bài ${w.lesson}`].filter(Boolean).join(' · '),
+    example: exampleOf(w.word),
+  }
+}
+
+function kanjiItem(ch: string): Item | undefined {
+  const k = kanjiDb[ch]
+  if (!k) return undefined
+  const readings = [...k.on, ...k.kun].map((r) => cleanReading(r.split('.')[0])).filter(Boolean)
+  return {
+    cardId: `k:${ch}`,
+    lang: 'ja',
+    kind: 'kanji',
+    front: ch,
+    reading: k.on[0] ?? k.kun[0]?.replace(/[.-]/g, '') ?? '',
+    readings,
+    meaning: k.words
+      .slice(0, 3)
+      .map((w) => `${w.word} (${w.meaning})`)
+      .join(' · '),
+    hanviet: k.hanviet,
+    sub: `On: ${k.on.join('、') || '—'}   Kun: ${k.kun.join('、') || '—'}`,
+  }
+}
+
+function topicItems(id: string, edits: Map<string, WordEdit>): Item[] {
+  const t = topics.find((x) => x.id === id)
+  if (!t) return []
+  return t.words.map((w) => {
+    const e = applyEdit(w, edits)
+    const reading = e.reading || e.word
+    return {
+      cardId: `v:${w.id}`,
+      lang: 'ja' as const,
+      kind: 'vocab' as const,
+      front: e.word,
+      reading,
+      readings: [cleanReading(reading)],
+      meaning: e.meaning,
+      hanviet: e.hanviet,
+      sub: t.name,
+    }
+  })
+}
+
+const byId = new Map(vocab.map((w) => [w.id, w]))
+
+/** Tìm thẻ hiển thị từ id thẻ (dùng cho bộ "đến hạn" và "đánh dấu sao"). */
+export function itemFromCardId(id: string, edits: Map<string, WordEdit>): Item | undefined {
+  if (id.startsWith('k:')) return kanjiItem(id.slice(2))
+  if (!id.startsWith('v:')) return undefined
+  const wid = id.slice(2)
+  const w = byId.get(wid)
+  if (w) return vocabItem(w, edits)
+  for (const t of topics) {
+    if (wid.startsWith(t.id + '-')) return topicItems(t.id, edits).find((i) => i.cardId === id)
+  }
+  return undefined
+}
+
+export async function videoWordItems(): Promise<Item[]> {
+  const vids = await db.videos.toArray()
+  const out: Item[] = []
+  const seen = new Set<string>()
+  for (const v of vids)
+    for (const w of v.words) {
+      if (seen.has(w.word)) continue
+      seen.add(w.word)
+      const reading = w.reading || w.word
+      out.push({
+        cardId: `v:vid-${w.word}`,
+        lang: 'ja',
+        kind: 'vocab',
+        front: w.word,
+        reading,
+        readings: [cleanReading(reading)],
+        meaning: w.meaning,
+        hanviet: '',
+        sub: `Từ video · ${v.title || v.channel}`,
+      })
+    }
+  return out
+}
+
+/** Lấy danh sách thẻ của một bộ. */
+export async function loadDeck(deck: string, edits: Map<string, WordEdit>, cards: Map<string, Card>): Promise<Item[]> {
+  const [kind, ...rest] = deck.split(':')
+  const arg = rest.join(':')
+  const now = Date.now()
+  switch (kind) {
+    case 'zl':
+      return wordsOfLesson(Number(arg), await getSetting('zh.show3', true)).map(zhWordItem)
+    case 'zc': {
+      const l = zhLesson(Number(arg))
+      return (l ? lessonView(l, await getSetting('zh.show3', true)).chars : []).map(hanziItem).filter((x): x is Item => !!x)
+    }
+    case 'zstar':
+    case 'zdue':
+      return [...cards.values()]
+        .filter((c) => c.lang === 'zh' && c.kind !== 'writing' && (kind === 'zstar' ? c.starred : c.state !== 'new' && c.due <= now))
+        .sort((a, b) => a.due - b.due)
+        .map((c) => zhItemFromCardId(c.id))
+        .filter((x): x is Item => !!x)
+    case 'l':
+      return (getLesson(arg)?.words ?? []).map((w) => vocabItem(w, edits))
+    case 'lk':
+      return (getLesson(arg)?.kanji ?? []).map(kanjiItem).filter((x): x is Item => !!x)
+    case 'kg':
+      return (kanjiGroups.find((g) => g.id === arg)?.kanji ?? []).map(kanjiItem).filter((x): x is Item => !!x)
+    case 't':
+      return topicItems(arg, edits)
+    case 'video':
+      return videoWordItems()
+    case 'star':
+      return [...cards.values()]
+        .filter((c) => c.starred)
+        .map((c) => itemFromCardId(c.id, edits))
+        .filter((x): x is Item => !!x)
+    case 'due':
+    default: {
+      const vids = new Map((await videoWordItems()).map((i) => [i.cardId, i]))
+      return [...cards.values()]
+        .filter((c) => c.lang === 'ja' && c.state !== 'new' && c.due <= now)
+        .sort((a, b) => a.due - b.due)
+        .map((c) => vids.get(c.id) ?? itemFromCardId(c.id, edits))
+        .filter((x): x is Item => !!x)
+    }
+  }
+}
+
+export function deckName(deck: string): string {
+  const [kind, ...rest] = deck.split(':')
+  const arg = rest.join(':')
+  switch (kind) {
+    case 'zl':
+      return `HSK 1 · Bài ${arg} · Từ vựng`
+    case 'zc':
+      return `HSK 1 · Bài ${arg} · Chữ Hán`
+    case 'zdue':
+      return 'Tiếng Trung · thẻ đến hạn'
+    case 'zstar':
+      return 'Tiếng Trung · đánh dấu sao'
+    case 'l':
+      return `Từ vựng ${arg.replace(':', ' · Bài ')}`
+    case 'lk':
+      return `Kanji ${arg.replace(':', ' · Bài ')}`
+    case 'kg': {
+      const g = kanjiGroups.find((x) => x.id === arg)
+      return `Kanji ${g?.level} · nhóm ${g?.name}`
+    }
+    case 't':
+      return topics.find((t) => t.id === arg)?.name ?? 'Chủ đề'
+    case 'video':
+      return 'Từ lưu từ video'
+    case 'star':
+      return 'Thẻ đánh dấu sao'
+    default:
+      return 'Thẻ đến hạn ôn'
+  }
+}
+
+export function zhDecks(show3 = true): DeckInfo[] {
+  const out: DeckInfo[] = []
+  const ns = [...new Set(zhWords.map((w) => w.lesson))].sort((a, b) => a - b)
+  for (const n of ns) {
+    const l = zhLesson(n)
+    out.push({ id: `zl:${n}`, name: `Bài ${l?.local ?? n} · ${l?.title ?? ''}`, group: `HSK ${l?.level ?? 1} · Từ vựng`, count: wordsOfLesson(n, show3).length })
+  }
+  for (const n of ns) {
+    const l = zhLesson(n)
+    const chars = l ? lessonView(l, show3).chars : []
+    if (chars.length) out.push({ id: `zc:${n}`, name: `Bài ${l!.local} · ${l!.title}`, group: `HSK ${l!.level} · Chữ Hán`, count: chars.length })
+  }
+  return out
+}
+
+export function allDecks(): DeckInfo[] {
+  const out: DeckInfo[] = []
+  for (const l of lessons) {
+    out.push({ id: `l:${l.key}`, name: `Bài ${l.number}`, group: `Từ vựng ${l.level}`, count: l.words.length })
+  }
+  for (const l of lessons) {
+    if (l.kanji.length) out.push({ id: `lk:${l.key}`, name: `Bài ${l.number}`, group: `Kanji ${l.level} theo bài`, count: l.kanji.length })
+  }
+  for (const g of kanjiGroups) {
+    if (g.level === 'N5') out.push({ id: `kg:${g.id}`, name: `Nhóm ${g.name}`, group: 'Kanji N5 theo nhóm', count: g.kanji.length })
+  }
+  for (const t of topics) out.push({ id: `t:${t.id}`, name: t.name, group: 'Chủ đề', count: t.words.length })
+  return out
+}

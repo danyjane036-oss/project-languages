@@ -1,0 +1,285 @@
+[
+  {
+    "n": 1, "zh": "你好", "title": "Xin chào", "topic": "Chào hỏi, xin lỗi",
+    "grammar": [
+      {"pattern": "你好 / 您好", "explain": "Câu chào dùng mọi lúc. 您 là dạng lịch sự của 你, dùng với người lớn tuổi, khách, thầy cô. Đáp lại bằng chính câu đó.",
+        "examples": [["你好！", "Xin chào!"], ["老师，您好！", "Em chào thầy/cô ạ!"]]},
+      {"pattern": "对不起 — 没关系", "explain": "对不起 = xin lỗi; đáp lại 没关系 = không sao.",
+        "examples": [["对不起！", "Xin lỗi!"], ["没关系。", "Không sao."]]},
+      {"pattern": "Đại từ + 们 (số nhiều)", "v3": true, "explain": "Thêm 们 sau đại từ chỉ người để chỉ số nhiều: 你们 các bạn, 我们 chúng tôi. 大家 = mọi người.",
+        "examples": [["你们好！", "Chào các bạn!"], ["大家好！", "Chào mọi người!"]]}
+    ],
+    "exercises": [
+      {"type": "zv", "prompt": "你好！", "answers": ["Xin chào!"]},
+      {"type": "vz", "prompt": "Xin lỗi! — Không sao.", "answers": ["对不起！——没关系。"]},
+      {"type": "vz", "prompt": "Chào các bạn!", "answers": ["你们好！"], "v3": true}
+    ]
+  },
+  {
+    "n": 2, "zh": "谢谢你", "title": "Cảm ơn bạn", "topic": "Cảm ơn, tạm biệt, phủ định 不",
+    "grammar": [
+      {"pattern": "谢谢 — 不客气 / 不谢", "explain": "谢谢 = cảm ơn. Đáp lại: 不客气 (đừng khách sáo) hoặc 不谢.",
+        "examples": [["谢谢你！", "Cảm ơn bạn!"], ["不客气。", "Không có gì."]]},
+      {"pattern": "再见", "explain": "Tạm biệt (gặp lại sau).",
+        "examples": [["再见！", "Tạm biệt!"]]},
+      {"pattern": "不 + động từ / tính từ", "explain": "不 đứng trước động từ/tính từ để phủ định. Trước thanh 4, 不 đọc thành thanh 2 (bú): 不是 bú shì, 不客气 bú kèqi.",
+        "examples": [["不谢。", "Không cần cảm ơn."], ["对不对？——对。", "Đúng không? — Đúng."]]}
+    ],
+    "exercises": [
+      {"type": "vz", "prompt": "Cảm ơn bạn! — Không có gì.", "answers": ["谢谢你！——不客气。"]},
+      {"type": "zv", "prompt": "再见！", "answers": ["Tạm biệt!"]},
+      {"type": "zv", "prompt": "对不起。——没关系。", "answers": ["Xin lỗi. — Không sao."]}
+    ]
+  },
+  {
+    "n": 3, "zh": "你叫什么名字", "title": "Bạn tên là gì?", "topic": "Tên, nghề nghiệp, quốc tịch",
+    "grammar": [
+      {"pattern": "A 是 B", "explain": "是 = là, nối hai danh từ. Phủ định: 不是.",
+        "examples": [["我是学生。", "Tôi là học sinh."], ["他不是老师。", "Anh ấy không phải giáo viên."]]},
+      {"pattern": "Câu hỏi với 吗", "explain": "Thêm 吗 vào cuối câu trần thuật để thành câu hỏi có/không. Trật tự từ giữ nguyên.",
+        "examples": [["你是中国人吗？", "Bạn là người Trung Quốc à?"], ["你是老师吗？", "Bạn là giáo viên phải không?"]]},
+      {"pattern": "Câu hỏi với 什么", "explain": "什么 = gì, cái gì. Đặt ở đúng chỗ của thông tin muốn hỏi, không đảo lên đầu câu như tiếng Anh.",
+        "examples": [["你叫什么名字？", "Bạn tên là gì?"], ["我叫李月。", "Tôi tên là Lý Nguyệt."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["叫", "名字", "你", "什么"], "answer": "你叫什么名字", "vi": "Bạn tên là gì?"},
+      {"type": "vz", "prompt": "Bạn là học sinh à?", "answers": ["你是学生吗？"]},
+      {"type": "vz", "prompt": "Tôi không phải người Trung Quốc.", "answers": ["我不是中国人。"]},
+      {"type": "zv", "prompt": "她是老师吗？", "answers": ["Cô ấy là giáo viên à?"]}
+    ]
+  },
+  {
+    "n": 4, "zh": "她是我的汉语老师", "title": "Cô ấy là cô giáo tiếng Hán của tôi", "topic": "Giới thiệu người khác, sở hữu, hỏi ai / nước nào",
+    "grammar": [
+      {"pattern": "A 的 B (sở hữu)", "explain": "的 nối người sở hữu với vật: 我的书 sách của tôi. Với người thân/quan hệ gần thường bỏ 的: 我妈妈, 我朋友.",
+        "examples": [["她是我的汉语老师。", "Cô ấy là cô giáo tiếng Hán của tôi."], ["这是我朋友。", "Đây là bạn tôi."]]},
+      {"pattern": "Câu hỏi với 谁 / 哪", "explain": "谁 = ai. 哪 + 国 = nước nào. Đặt vào chỗ thông tin cần hỏi.",
+        "examples": [["她是谁？", "Cô ấy là ai?"], ["你是哪国人？", "Bạn là người nước nào?"]]},
+      {"pattern": "…呢？(hỏi lại)", "explain": "Danh từ/đại từ + 呢 để hỏi lại cùng câu hỏi vừa nói: 你呢？= Còn bạn thì sao?",
+        "examples": [["我是中国人，你呢？", "Tôi là người Trung Quốc, còn bạn?"]]},
+      {"pattern": "男 / 女 + danh từ", "v3": true, "explain": "男 nam, 女 nữ đứng trước danh từ: 男朋友 bạn trai, 女朋友 bạn gái, 男老师 thầy giáo.",
+        "examples": [["他是我男朋友。", "Anh ấy là bạn trai tôi."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["是", "他", "同学", "我的"], "answer": "他是我的同学", "vi": "Anh ấy là bạn học của tôi."},
+      {"type": "vz", "prompt": "Bạn là người nước nào?", "answers": ["你是哪国人？"]},
+      {"type": "vz", "prompt": "Tôi là học sinh, còn bạn?", "answers": ["我是学生，你呢？"]},
+      {"type": "zv", "prompt": "他们是谁？", "answers": ["Họ là ai?"], "v3": true}
+    ]
+  },
+  {
+    "n": 5, "zh": "她女儿今年二十岁", "title": "Con gái cô ấy năm nay 20 tuổi", "topic": "Gia đình, số đếm, tuổi",
+    "grammar": [
+      {"pattern": "Số đếm 0–99", "explain": "Ghép như tiếng Việt: 十一 = 11, 二十 = 20, 二十五 = 25, 九十九 = 99. 零 = 0.",
+        "examples": [["我今年二十岁。", "Năm nay tôi 20 tuổi."]]},
+      {"pattern": "几 + lượng từ … ？", "explain": "几 hỏi số lượng nhỏ (thường dưới 10) và luôn đi với lượng từ: 几口人, 几岁.",
+        "examples": [["你家有几口人？", "Nhà bạn có mấy người?"], ["你女儿几岁了？", "Con gái bạn mấy tuổi rồi?"]]},
+      {"pattern": "多大？(hỏi tuổi người lớn)", "explain": "Hỏi tuổi người trẻ hoặc ngang hàng: 你多大？Hỏi trẻ em dùng 几岁.",
+        "examples": [["你今年多大？", "Năm nay bạn bao nhiêu tuổi?"]]},
+      {"pattern": "有 (có)", "explain": "有 = có. Phủ định chỉ dùng 没有, không nói 不有.",
+        "examples": [["我有一个女儿。", "Tôi có một con gái."]]},
+      {"pattern": "两 và 二; 第 + số", "v3": true, "explain": "Trước lượng từ dùng 两 chứ không dùng 二: 两个人. Số thứ tự: 第一 thứ nhất. Số lớn: 百 trăm, 千 nghìn.",
+        "examples": [["我有两个姐姐。", "Tôi có hai chị gái."], ["第一课", "Bài thứ nhất"]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["家", "人", "几口", "有", "你"], "answer": "你家有几口人", "vi": "Nhà bạn có mấy người?"},
+      {"type": "vz", "prompt": "Năm nay tôi 25 tuổi.", "answers": ["我今年二十五岁。"]},
+      {"type": "vz", "prompt": "Bạn bao nhiêu tuổi? (hỏi người lớn)", "answers": ["你多大？", "你今年多大？"]},
+      {"type": "vz", "prompt": "Tôi có hai em trai.", "answers": ["我有两个弟弟。"], "v3": true}
+    ]
+  },
+  {
+    "n": 6, "zh": "我会说汉语", "title": "Tôi biết nói tiếng Hán", "topic": "Khả năng, món ăn, viết chữ",
+    "grammar": [
+      {"pattern": "会 + động từ", "explain": "会 = biết (làm gì đó nhờ học mới biết): 会说汉语, 会做菜. Phủ định: 不会.",
+        "examples": [["我会说汉语。", "Tôi biết nói tiếng Hán."], ["妈妈会做中国菜。", "Mẹ biết nấu món Trung Quốc."]]},
+      {"pattern": "Chủ ngữ + 很 + tính từ", "explain": "Câu có vị ngữ là tính từ không dùng 是. Thường thêm 很 (vốn nghĩa là rất, ở đây gần như chỉ để câu tròn).",
+        "examples": [["中国菜很好吃。", "Món Trung Quốc rất ngon."]]},
+      {"pattern": "怎么 + động từ", "explain": "怎么 = thế nào, làm sao (hỏi cách làm).",
+        "examples": [["这个字怎么写？", "Chữ này viết thế nào?"], ["这个字怎么读？", "Chữ này đọc thế nào?"]]},
+      {"pattern": "也 / 非常 / 真", "v3": true, "explain": "也 = cũng, đứng trước động từ. 非常 = rất, vô cùng (mạnh hơn 很). 真 = thật là.",
+        "examples": [["我也会说汉语。", "Tôi cũng biết nói tiếng Hán."], ["你的汉字真好看！", "Chữ Hán của bạn đẹp thật!"]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["会", "汉语", "我", "说"], "answer": "我会说汉语", "vi": "Tôi biết nói tiếng Hán."},
+      {"type": "vz", "prompt": "Chữ này viết thế nào?", "answers": ["这个字怎么写？"]},
+      {"type": "vz", "prompt": "Mẹ tôi không biết nấu món Trung Quốc.", "answers": ["我妈妈不会做中国菜。"]},
+      {"type": "vz", "prompt": "Tôi cũng biết hát.", "answers": ["我也会唱歌。"], "v3": true}
+    ]
+  },
+  {
+    "n": 7, "zh": "今天几号", "title": "Hôm nay ngày mấy?", "topic": "Ngày, tháng, thứ; đi đâu làm gì",
+    "grammar": [
+      {"pattern": "… 月 … 日/号 星期…", "explain": "Thứ tự từ lớn đến nhỏ: tháng → ngày → thứ. Văn nói dùng 号, văn viết dùng 日. Thứ: 星期一 … 星期六, chủ nhật 星期日/星期天.",
+        "examples": [["今天九月一号，星期三。", "Hôm nay mùng 1 tháng 9, thứ Tư."]]},
+      {"pattern": "Câu vị ngữ danh từ", "explain": "Khi nói ngày tháng, tuổi, giá tiền có thể bỏ 是: 今天星期几？",
+        "examples": [["明天星期几？", "Ngày mai thứ mấy?"], ["昨天八号。", "Hôm qua ngày 8."]]},
+      {"pattern": "去 + nơi chốn + động từ", "explain": "Đi đến đâu để làm gì: 去学校看书 = đến trường đọc sách.",
+        "examples": [["我去学校看书。", "Tôi đến trường đọc sách."]]},
+      {"pattern": "今年 / 明年 / 去年", "v3": true, "explain": "Năm nay / năm sau / năm ngoái — giống cách nói 今天 / 明天 / 昨天.",
+        "examples": [["我明年去中国。", "Năm sau tôi đi Trung Quốc."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["几", "今天", "号"], "answer": "今天几号", "vi": "Hôm nay ngày mấy?"},
+      {"type": "vz", "prompt": "Ngày mai thứ mấy?", "answers": ["明天星期几？"]},
+      {"type": "vz", "prompt": "Tôi đến trường đọc sách.", "answers": ["我去学校看书。"]},
+      {"type": "zv", "prompt": "请问，今天几月几号？", "answers": ["Xin hỏi, hôm nay ngày mấy tháng mấy?"], "v3": true}
+    ]
+  },
+  {
+    "n": 8, "zh": "我想喝茶", "title": "Tôi muốn uống trà", "topic": "Ăn uống, mua đồ, giá tiền",
+    "grammar": [
+      {"pattern": "想 + động từ", "explain": "想 = muốn. Phủ định: 不想.",
+        "examples": [["我想喝茶。", "Tôi muốn uống trà."], ["你想吃什么？", "Bạn muốn ăn gì?"]]},
+      {"pattern": "多少 và 几", "explain": "几 cho số nhỏ, cần lượng từ. 多少 cho số lớn hoặc không biết trước, có thể bỏ lượng từ.",
+        "examples": [["这个杯子多少钱？", "Cái cốc này bao nhiêu tiền?"]]},
+      {"pattern": "Số + 个 + danh từ; 这 / 那", "explain": "Giữa số và danh từ phải có lượng từ; 个 là lượng từ chung. 这 = này, 那 = kia: 这个, 那个.",
+        "examples": [["我买一个杯子。", "Tôi mua một cái cốc."], ["那个二十八块。", "Cái kia 28 tệ."]]},
+      {"pattern": "要 / 不要", "v3": true, "explain": "要 = muốn, cần (dứt khoát hơn 想), cũng dùng khi gọi món. 不要 + động từ = đừng.",
+        "examples": [["我要一个包子。", "Cho tôi một cái bánh bao."], ["不要喝水。", "Đừng uống nước."]]},
+      {"pattern": "A 还是 B？", "v3": true, "explain": "Câu hỏi lựa chọn: A hay B?",
+        "examples": [["你喝茶还是喝水？", "Bạn uống trà hay nước?"]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["喝", "想", "你", "什么"], "answer": "你想喝什么", "vi": "Bạn muốn uống gì?"},
+      {"type": "vz", "prompt": "Cái cốc này bao nhiêu tiền?", "answers": ["这个杯子多少钱？"]},
+      {"type": "vz", "prompt": "Chiều nay tôi muốn đi cửa hàng mua đồ.", "answers": ["今天下午我想去商店买东西。", "我今天下午想去商店买东西。"]},
+      {"type": "vz", "prompt": "Tôi muốn ăn sủi cảo.", "answers": ["我想吃饺子。", "我要吃饺子。"], "v3": true}
+    ]
+  },
+  {
+    "n": 9, "zh": "你儿子在哪儿工作", "title": "Con trai bạn làm việc ở đâu?", "topic": "Nơi chốn, nghề nghiệp, 在",
+    "grammar": [
+      {"pattern": "A 在 + nơi chốn", "explain": "在 là động từ = ở: 猫在椅子下面.",
+        "examples": [["小猫在哪儿？", "Con mèo ở đâu?"], ["我的书在那儿。", "Sách của tôi ở đằng kia."]]},
+      {"pattern": "在 + nơi chốn + động từ", "explain": "在 là giới từ, đặt trước động từ chỉ nơi xảy ra hành động.",
+        "examples": [["我儿子在医院工作。", "Con trai tôi làm việc ở bệnh viện."]]},
+      {"pattern": "哪儿 / 那儿 / 这儿", "explain": "哪儿 ở đâu, 那儿 ở đó, 这儿 ở đây (cách nói miền Bắc có 儿). Dạng tương đương: 哪里, 那里, 这里.",
+        "examples": [["你在哪儿工作？", "Bạn làm việc ở đâu?"]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["在", "工作", "哪儿", "你儿子"], "answer": "你儿子在哪儿工作", "vi": "Con trai bạn làm việc ở đâu?"},
+      {"type": "vz", "prompt": "Bố tôi là bác sĩ, làm việc ở bệnh viện.", "answers": ["我爸爸是医生，在医院工作。"]},
+      {"type": "vz", "prompt": "Con chó ở dưới cái ghế.", "answers": ["小狗在椅子下面。", "狗在椅子下面。"]},
+      {"type": "zv", "prompt": "她在公司上班。", "answers": ["Cô ấy đi làm ở công ty."], "v3": true}
+    ]
+  },
+  {
+    "n": 10, "zh": "我能坐这儿吗", "title": "Tôi ngồi đây được không?", "topic": "Vị trí đồ vật, 有 chỉ tồn tại, xin phép",
+    "grammar": [
+      {"pattern": "Nơi chốn + 有 + vật", "explain": "Ở đâu đó có cái gì: 桌子上有一个电脑. Phủ định: 没有.",
+        "examples": [["桌子上有一本书。", "Trên bàn có một quyển sách."], ["杯子里没有水。", "Trong cốc không có nước."]]},
+      {"pattern": "Danh từ + 上 / 里 / 前面 / 后面", "explain": "Từ chỉ phương hướng đứng sau danh từ: 桌子上 trên bàn, 杯子里 trong cốc, 学校前面 trước trường.",
+        "examples": [["电脑在桌子上。", "Máy tính ở trên bàn."]]},
+      {"pattern": "A 和 B", "explain": "和 = và, chỉ nối danh từ/đại từ (không nối hai câu).",
+        "examples": [["我和朋友去商店。", "Tôi và bạn đi cửa hàng."]]},
+      {"pattern": "能 + động từ (xin phép, có thể)", "explain": "能 = có thể (đủ điều kiện, được phép). 我能…吗？= Tôi … được không?",
+        "examples": [["我能坐这儿吗？", "Tôi ngồi đây được không?"]]},
+      {"pattern": "可以 + động từ", "v3": true, "explain": "可以 = có thể, được phép. Xin phép dùng 可以 rất tự nhiên: 可以吗？",
+        "examples": [["我可以坐这儿吗？——可以。", "Tôi ngồi đây được không? — Được."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["坐", "能", "吗", "这儿", "我"], "answer": "我能坐这儿吗", "vi": "Tôi ngồi đây được không?"},
+      {"type": "vz", "prompt": "Trên bàn có một cái máy tính và một quyển sách.", "answers": ["桌子上有一个电脑和一本书。"]},
+      {"type": "vz", "prompt": "Trước trường có một cửa hàng.", "answers": ["学校前面有一个商店。"]},
+      {"type": "vz", "prompt": "Tôi xem một chút được không?", "answers": ["我可以看看吗？"], "v3": true}
+    ]
+  },
+  {
+    "n": 11, "zh": "现在几点", "title": "Bây giờ mấy giờ?", "topic": "Giờ giấc, thời gian trong ngày",
+    "grammar": [
+      {"pattern": "… 点 … 分", "explain": "Nói giờ: 八点 8 giờ, 八点十分 8 giờ 10. Hỏi: 现在几点？",
+        "examples": [["现在几点？", "Bây giờ mấy giờ?"], ["现在十点十分。", "Bây giờ 10 giờ 10."]]},
+      {"pattern": "Thời gian + động từ", "explain": "Từ chỉ thời gian đứng trước động từ (trước hoặc sau chủ ngữ), không đặt cuối câu.",
+        "examples": [["我中午十二点吃饭。", "12 giờ trưa tôi ăn cơm."]]},
+      {"pattern": "… 的时候", "explain": "Khi …, lúc …",
+        "examples": [["你什么时候回家？", "Khi nào bạn về nhà?"]]},
+      {"pattern": "半 / 小时 / 分钟", "v3": true, "explain": "半 = rưỡi: 七点半. Khoảng thời gian (bao lâu) đứng sau động từ: 睡八个小时 ngủ 8 tiếng.",
+        "examples": [["我早上七点半起床。", "Tôi dậy lúc 7 giờ rưỡi sáng."], ["我每天睡八个小时。", "Mỗi ngày tôi ngủ 8 tiếng."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["几点", "现在"], "answer": "现在几点", "vi": "Bây giờ mấy giờ?"},
+      {"type": "vz", "prompt": "Khi nào bạn về Bắc Kinh?", "answers": ["你什么时候回北京？"]},
+      {"type": "vz", "prompt": "3 giờ chiều tôi đi xem phim.", "answers": ["我下午三点去看电影。", "下午三点我去看电影。"]},
+      {"type": "vz", "prompt": "Tôi dậy lúc 6 giờ rưỡi.", "answers": ["我六点半起床。"], "v3": true}
+    ]
+  },
+  {
+    "n": 12, "zh": "明天天气怎么样", "title": "Ngày mai thời tiết thế nào?", "topic": "Thời tiết, sức khoẻ",
+    "grammar": [
+      {"pattern": "… 怎么样？", "explain": "怎么样 = thế nào (hỏi tình trạng, ý kiến).",
+        "examples": [["明天天气怎么样？", "Ngày mai thời tiết thế nào?"], ["你身体怎么样？", "Sức khoẻ bạn thế nào?"]]},
+      {"pattern": "太 + tính từ + 了", "explain": "太…了 = quá …: 太热了 nóng quá.",
+        "examples": [["今天太冷了！", "Hôm nay lạnh quá!"]]},
+      {"pattern": "会 + động từ (dự đoán)", "explain": "会 còn có nghĩa là sẽ (khả năng xảy ra): 明天会下雨 ngày mai sẽ mưa.",
+        "examples": [["明天会下雨吗？", "Ngày mai có mưa không?"]]},
+      {"pattern": "觉得 + nhận xét", "v3": true, "explain": "觉得 = thấy, cảm thấy (nêu cảm nhận/ý kiến).",
+        "examples": [["我觉得今天不太冷。", "Tôi thấy hôm nay không lạnh lắm."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["天气", "怎么样", "明天"], "answer": "明天天气怎么样", "vi": "Ngày mai thời tiết thế nào?"},
+      {"type": "vz", "prompt": "Hôm nay nóng quá!", "answers": ["今天太热了！"]},
+      {"type": "vz", "prompt": "Ngày mai sẽ mưa.", "answers": ["明天会下雨。"]},
+      {"type": "vz", "prompt": "Tôi bị ốm, phải đi khám bệnh.", "answers": ["我生病了，要去看病。"], "v3": true}
+    ]
+  },
+  {
+    "n": 13, "zh": "他在学做中国菜呢", "title": "Anh ấy đang học nấu món Trung Quốc", "topic": "Việc đang làm, gọi điện, sở thích",
+    "grammar": [
+      {"pattern": "在 + động từ (+ 呢)", "explain": "Diễn tả hành động đang diễn ra: 他在看电视呢. Có thể chỉ dùng 呢 ở cuối câu.",
+        "examples": [["他在学做中国菜呢。", "Anh ấy đang học nấu món Trung Quốc."], ["你在做什么呢？", "Bạn đang làm gì đấy?"]]},
+      {"pattern": "喂，…", "explain": "喂 (wéi) = A lô, dùng khi nghe/gọi điện thoại.",
+        "examples": [["喂，你好！", "A lô, xin chào!"]]},
+      {"pattern": "喜欢 + động từ / danh từ", "explain": "喜欢 = thích.",
+        "examples": [["我喜欢看电视。", "Tôi thích xem ti vi."]]},
+      {"pattern": "正在 + động từ; câu với 吧", "v3": true, "explain": "正在 nhấn mạnh 'đúng lúc này đang'. 吧 cuối câu: rủ rê/đề nghị (…nhé) hoặc đoán (…phải không).",
+        "examples": [["我正在上课。", "Tôi đang học trên lớp."], ["我们去玩吧！", "Mình đi chơi đi!"]]},
+      {"pattern": "给 + người + động từ", "v3": true, "explain": "给 = cho, đến (đối tượng nhận hành động): 给妈妈打电话 gọi điện cho mẹ.",
+        "examples": [["我给你打电话。", "Tôi gọi điện cho bạn."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["在", "呢", "他", "睡觉"], "answer": "他在睡觉呢", "vi": "Anh ấy đang ngủ."},
+      {"type": "vz", "prompt": "A lô, bạn đang làm gì đấy?", "answers": ["喂，你在做什么呢？", "喂，你在干什么呢？"]},
+      {"type": "vz", "prompt": "Buổi sáng tôi học tiếng Hán.", "answers": ["我上午学习汉语。", "上午我学习汉语。"]},
+      {"type": "vz", "prompt": "Tối nay tôi gọi điện cho bạn nhé.", "answers": ["今天晚上我给你打电话吧。", "我今天晚上给你打电话吧。"], "v3": true}
+    ]
+  },
+  {
+    "n": 14, "zh": "她买了不少衣服", "title": "Cô ấy đã mua khá nhiều quần áo", "topic": "Mua sắm, việc đã làm, 都",
+    "grammar": [
+      {"pattern": "Động từ + 了 (đã xong)", "explain": "了 sau động từ: hành động đã hoàn thành. Phủ định dùng 没(有) + động từ, bỏ 了.",
+        "examples": [["她买了很多衣服。", "Cô ấy đã mua nhiều quần áo."], ["我没买东西。", "Tôi không mua gì."]]},
+      {"pattern": "都 (đều, tất cả)", "explain": "都 đứng sau chủ ngữ số nhiều, trước động từ: 我们都是学生.",
+        "examples": [["这些衣服都很漂亮。", "Những bộ quần áo này đều rất đẹp."]]},
+      {"pattern": "看见 (động từ + kết quả)", "explain": "看 = nhìn, xem; 看见 = nhìn thấy (có kết quả). Phủ định: 没看见.",
+        "examples": [["你看见我的苹果了吗？", "Bạn có thấy quả táo của tôi không?"]]},
+      {"pattern": "有点儿 + tính từ / tính từ + 一点儿", "v3": true, "explain": "有点儿 + tính từ: hơi … (thường ý không hài lòng): 有点儿贵. Tính từ + 一点儿: … hơn một chút (so sánh, đề nghị): 便宜一点儿.",
+        "examples": [["这件衣服有点儿贵。", "Cái áo này hơi đắt."], ["能便宜一点儿吗？", "Rẻ hơn chút được không?"]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["买", "了", "东西", "她", "很多"], "answer": "她买了很多东西", "vi": "Cô ấy đã mua nhiều đồ."},
+      {"type": "vz", "prompt": "Bạn có nhìn thấy anh Vương không?", "answers": ["你看见王先生了吗？"]},
+      {"type": "vz", "prompt": "Chúng tôi đều là học sinh.", "answers": ["我们都是学生。"]},
+      {"type": "vz", "prompt": "Cái áo này hơi đắt, rẻ hơn chút được không?", "answers": ["这件衣服有点儿贵，能便宜一点儿吗？", "这件衣服有点儿贵，可以便宜一点儿吗？"], "v3": true}
+    ]
+  },
+  {
+    "n": 15, "zh": "我是坐飞机来的", "title": "Tôi đến bằng máy bay", "topic": "Nhấn mạnh thời gian, nơi chốn, cách thức",
+    "grammar": [
+      {"pattern": "是 … 的", "explain": "Nhấn mạnh thời gian / nơi chốn / cách thức của việc đã xảy ra: 我是坐飞机来的. 是 có thể bỏ trong câu khẳng định.",
+        "examples": [["我是坐飞机来的。", "Tôi đến bằng máy bay."], ["你是什么时候来北京的？", "Bạn đến Bắc Kinh lúc nào?"]]},
+      {"pattern": "Năm: đọc từng chữ số", "explain": "2026年 đọc là 二零二六年 (từng chữ số).",
+        "examples": [["我是二零二四年认识他的。", "Tôi quen anh ấy năm 2024."]]},
+      {"pattern": "坐 + phương tiện + 来/去", "explain": "Đi bằng phương tiện gì: 坐出租车去, 坐飞机来.",
+        "examples": [["我们坐出租车去饭馆吧。", "Chúng ta đi taxi đến quán ăn nhé."]]},
+      {"pattern": "到 + nơi chốn", "v3": true, "explain": "到 = đến, tới. 坐火车到北京 đi tàu đến Bắc Kinh.",
+        "examples": [["我明天到北京。", "Ngày mai tôi đến Bắc Kinh."]]}
+    ],
+    "exercises": [
+      {"type": "order", "tokens": ["坐", "是", "来的", "飞机", "我"], "answer": "我是坐飞机来的", "vi": "Tôi đến bằng máy bay."},
+      {"type": "vz", "prompt": "Bạn đến lúc nào?", "answers": ["你是什么时候来的？"]},
+      {"type": "vz", "prompt": "Rất vui được quen bạn.", "answers": ["认识你很高兴。", "很高兴认识你。"]},
+      {"type": "vz", "prompt": "Tôi đi tàu hoả đến Bắc Kinh.", "answers": ["我坐火车到北京。", "我是坐火车到北京的。"], "v3": true}
+    ]
+  }
+]

@@ -1,0 +1,782 @@
+{
+ "1": {
+  "title": "你好！",
+  "parts": [
+   {
+    "scene": "Ở lớp học",
+    "lines": [
+     [
+      "A",
+      "你好！",
+      "Chào bạn!"
+     ],
+     [
+      "B",
+      "你好！",
+      "Chào bạn!"
+     ],
+     [
+      "A",
+      "大家好！",
+      "Chào mọi người!"
+     ],
+     [
+      "B",
+      "你们好！",
+      "Chào các bạn!"
+     ]
+    ]
+   },
+   {
+    "scene": "Va phải nhau",
+    "lines": [
+     [
+      "A",
+      "对不起！",
+      "Xin lỗi!"
+     ],
+     [
+      "B",
+      "没关系。",
+      "Không sao."
+     ]
+    ]
+   }
+  ]
+ },
+ "2": {
+  "title": "谢谢你",
+  "parts": [
+   {
+    "scene": "Nhận đồ",
+    "lines": [
+     [
+      "A",
+      "谢谢！",
+      "Cảm ơn!"
+     ],
+     [
+      "B",
+      "不客气。",
+      "Không có gì."
+     ]
+    ]
+   },
+   {
+    "scene": "Va phải nhau",
+    "lines": [
+     [
+      "A",
+      "对不起！",
+      "Xin lỗi!"
+     ],
+     [
+      "B",
+      "没关系。再见！",
+      "Không sao. Tạm biệt!"
+     ],
+     [
+      "A",
+      "再见！",
+      "Tạm biệt!"
+     ]
+    ]
+   }
+  ]
+ },
+ "3": {
+  "title": "你叫什么名字",
+  "parts": [
+   {
+    "scene": "Làm quen",
+    "lines": [
+     [
+      "A",
+      "你好！我叫李月。你叫什么名字？",
+      "Chào bạn! Mình tên Lý Nguyệt. Bạn tên gì?"
+     ],
+     [
+      "B",
+      "我叫王方。",
+      "Mình tên Vương Phương."
+     ],
+     [
+      "A",
+      "你是老师吗？",
+      "Bạn là giáo viên à?"
+     ],
+     [
+      "B",
+      "我不是老师，我是学生。",
+      "Mình không phải giáo viên, mình là học sinh."
+     ]
+    ]
+   },
+   {
+    "scene": "Hỏi quốc tịch",
+    "lines": [
+     [
+      "A",
+      "你是中国人吗？",
+      "Bạn là người Trung Quốc à?"
+     ],
+     [
+      "B",
+      "我不是中国人。",
+      "Mình không phải người Trung Quốc."
+     ]
+    ]
+   }
+  ]
+ },
+ "4": {
+  "title": "她是我的汉语老师",
+  "parts": [
+   {
+    "scene": "Xem ảnh",
+    "lines": [
+     [
+      "A",
+      "她是谁？",
+      "Cô ấy là ai?"
+     ],
+     [
+      "B",
+      "她是我的汉语老师，她叫李月。",
+      "Cô ấy là cô giáo tiếng Hán của mình, tên là Lý Nguyệt."
+     ],
+     [
+      "A",
+      "她是哪国人？",
+      "Cô ấy là người nước nào?"
+     ],
+     [
+      "B",
+      "她是中国人。",
+      "Cô ấy là người Trung Quốc."
+     ]
+    ]
+   },
+   {
+    "scene": "Bạn học",
+    "lines": [
+     [
+      "A",
+      "他是你的同学吗？",
+      "Anh ấy là bạn học của bạn à?"
+     ],
+     [
+      "B",
+      "不是，他是我男朋友。你呢？",
+      "Không, anh ấy là bạn trai mình. Còn bạn?"
+     ],
+     [
+      "A",
+      "她们是我的朋友。",
+      "Các cô ấy là bạn của mình."
+     ]
+    ]
+   }
+  ]
+ },
+ "5": {
+  "title": "她女儿二十岁了",
+  "parts": [
+   {
+    "scene": "Hỏi về gia đình",
+    "lines": [
+     [
+      "A",
+      "你家有几口人？",
+      "Nhà bạn có mấy người?"
+     ],
+     [
+      "B",
+      "我家有五口人。",
+      "Nhà mình có năm người."
+     ],
+     [
+      "A",
+      "你有姐姐吗？",
+      "Bạn có chị gái không?"
+     ],
+     [
+      "B",
+      "有。",
+      "Có."
+     ],
+     [
+      "A",
+      "你姐姐多大了？",
+      "Chị bạn bao nhiêu tuổi rồi?"
+     ],
+     [
+      "B",
+      "她二十六岁了。",
+      "Chị ấy 26 tuổi rồi."
+     ]
+    ]
+   },
+   {
+    "scene": "Hỏi tuổi",
+    "lines": [
+     [
+      "A",
+      "李老师有孩子吗？",
+      "Cô Lý có con không?"
+     ],
+     [
+      "B",
+      "有，她有女儿。",
+      "Có, cô ấy có con gái."
+     ],
+     [
+      "A",
+      "她女儿多大了？",
+      "Con gái cô ấy bao nhiêu tuổi rồi?"
+     ],
+     [
+      "B",
+      "她女儿二十岁了。",
+      "Con gái cô ấy 20 tuổi rồi."
+     ]
+    ]
+   }
+  ]
+ },
+ "6": {
+  "title": "我会说汉语",
+  "parts": [
+   {
+    "scene": "Hỏi khả năng",
+    "lines": [
+     [
+      "A",
+      "你会说汉语吗？",
+      "Bạn biết nói tiếng Hán không?"
+     ],
+     [
+      "B",
+      "会，我会说汉语。",
+      "Biết, mình biết nói tiếng Hán."
+     ],
+     [
+      "A",
+      "你会写汉字吗？",
+      "Bạn biết viết chữ Hán không?"
+     ],
+     [
+      "B",
+      "我会写，也会读。",
+      "Mình biết viết, cũng biết đọc."
+     ]
+    ]
+   },
+   {
+    "scene": "Món Trung Quốc",
+    "lines": [
+     [
+      "A",
+      "你妈妈会做中国菜吗？",
+      "Mẹ bạn biết nấu món Trung Quốc không?"
+     ],
+     [
+      "B",
+      "会，她做的菜非常好吃。",
+      "Biết, món mẹ nấu rất ngon."
+     ],
+     [
+      "A",
+      "“王”字怎么写？",
+      "Chữ “Vương” viết thế nào?"
+     ],
+     [
+      "B",
+      "我也不会写。",
+      "Mình cũng không biết viết."
+     ]
+    ]
+   }
+  ]
+ },
+ "7": {
+  "title": "今天几号",
+  "parts": [
+   {
+    "scene": "Hỏi ngày",
+    "lines": [
+     [
+      "A",
+      "请问，今天几号？",
+      "Xin hỏi, hôm nay ngày mấy?"
+     ],
+     [
+      "B",
+      "今天九月一号。",
+      "Hôm nay mùng 1 tháng 9."
+     ],
+     [
+      "A",
+      "今天星期几？",
+      "Hôm nay thứ mấy?"
+     ],
+     [
+      "B",
+      "星期三。",
+      "Thứ tư."
+     ]
+    ]
+   },
+   {
+    "scene": "Kế hoạch ngày mai",
+    "lines": [
+     [
+      "A",
+      "明天你去学校吗？",
+      "Mai bạn có đến trường không?"
+     ],
+     [
+      "B",
+      "去，我去学校看书。你呢？",
+      "Có, mình đến trường đọc sách. Còn bạn?"
+     ],
+     [
+      "A",
+      "我也去。",
+      "Mình cũng đi."
+     ]
+    ]
+   }
+  ]
+ },
+ "8": {
+  "title": "我想喝茶",
+  "parts": [
+   {
+    "scene": "Gọi đồ uống",
+    "lines": [
+     [
+      "A",
+      "你想喝什么？",
+      "Bạn muốn uống gì?"
+     ],
+     [
+      "B",
+      "我想喝茶。",
+      "Mình muốn uống trà."
+     ],
+     [
+      "A",
+      "你想吃什么？米饭还是面条儿？",
+      "Bạn muốn ăn gì? Cơm hay mì?"
+     ],
+     [
+      "B",
+      "我要一些饺子。",
+      "Mình muốn một ít sủi cảo."
+     ]
+    ]
+   },
+   {
+    "scene": "Mua cốc",
+    "lines": [
+     [
+      "A",
+      "这个杯子多少钱？",
+      "Cái cốc này bao nhiêu tiền?"
+     ],
+     [
+      "B",
+      "二十八块。",
+      "28 tệ."
+     ],
+     [
+      "A",
+      "那个呢？",
+      "Còn cái kia?"
+     ],
+     [
+      "B",
+      "那个十块。",
+      "Cái kia 10 tệ."
+     ],
+     [
+      "A",
+      "我买那个。",
+      "Tôi mua cái kia."
+     ]
+    ]
+   }
+  ]
+ },
+ "9": {
+  "title": "你儿子在哪儿工作",
+  "parts": [
+   {
+    "scene": "Hỏi chỗ làm",
+    "lines": [
+     [
+      "A",
+      "你儿子在哪儿工作？",
+      "Con trai bạn làm việc ở đâu?"
+     ],
+     [
+      "B",
+      "他在医院工作，他是医生。",
+      "Nó làm ở bệnh viện, nó là bác sĩ."
+     ],
+     [
+      "A",
+      "你女儿呢？",
+      "Còn con gái bạn?"
+     ],
+     [
+      "B",
+      "她在一个小公司工作。",
+      "Nó làm ở một công ty nhỏ."
+     ]
+    ]
+   },
+   {
+    "scene": "Tìm con mèo",
+    "lines": [
+     [
+      "A",
+      "我的猫在哪儿？",
+      "Con mèo của mình đâu rồi?"
+     ],
+     [
+      "B",
+      "你的猫在椅子下。",
+      "Mèo của bạn ở dưới ghế."
+     ],
+     [
+      "A",
+      "小狗呢？",
+      "Còn chú chó con?"
+     ],
+     [
+      "B",
+      "小狗在那儿。",
+      "Chó con ở đằng kia."
+     ]
+    ]
+   }
+  ]
+ },
+ "10": {
+  "title": "我能坐这儿吗",
+  "parts": [
+   {
+    "scene": "Ở thư viện",
+    "lines": [
+     [
+      "A",
+      "这儿有人吗？",
+      "Ở đây có người ngồi chưa?"
+     ],
+     [
+      "B",
+      "没有。",
+      "Chưa có."
+     ],
+     [
+      "A",
+      "我能坐这儿吗？",
+      "Tôi ngồi đây được không?"
+     ],
+     [
+      "B",
+      "可以，请坐。",
+      "Được, mời ngồi."
+     ]
+    ]
+   },
+   {
+    "scene": "Trên bàn có gì",
+    "lines": [
+     [
+      "A",
+      "桌子上有什么？",
+      "Trên bàn có gì?"
+     ],
+     [
+      "B",
+      "桌子上有一个电脑和一本书。",
+      "Trên bàn có một cái máy tính và một quyển sách."
+     ],
+     [
+      "A",
+      "杯子在哪儿？",
+      "Cái cốc ở đâu?"
+     ],
+     [
+      "B",
+      "杯子在电脑前面。",
+      "Cái cốc ở trước máy tính."
+     ]
+    ]
+   }
+  ]
+ },
+ "11": {
+  "title": "现在几点",
+  "parts": [
+   {
+    "scene": "Hỏi giờ",
+    "lines": [
+     [
+      "A",
+      "现在几点？",
+      "Bây giờ mấy giờ?"
+     ],
+     [
+      "B",
+      "现在十点十分。",
+      "Bây giờ 10 giờ 10 phút."
+     ],
+     [
+      "A",
+      "中午几点吃饭？",
+      "Trưa mấy giờ ăn cơm?"
+     ],
+     [
+      "B",
+      "十二点吃饭。",
+      "12 giờ ăn cơm."
+     ]
+    ]
+   },
+   {
+    "scene": "Hẹn xem phim",
+    "lines": [
+     [
+      "A",
+      "你什么时候回家？",
+      "Khi nào bạn về nhà?"
+     ],
+     [
+      "B",
+      "下午五点半。",
+      "5 giờ rưỡi chiều."
+     ],
+     [
+      "A",
+      "我们晚上去看电影，好吗？",
+      "Tối chúng ta đi xem phim nhé?"
+     ],
+     [
+      "B",
+      "好，我们七点去。",
+      "Được, 7 giờ chúng mình đi."
+     ]
+    ]
+   }
+  ]
+ },
+ "12": {
+  "title": "明天天气怎么样",
+  "parts": [
+   {
+    "scene": "Thời tiết",
+    "lines": [
+     [
+      "A",
+      "明天天气怎么样？",
+      "Ngày mai thời tiết thế nào?"
+     ],
+     [
+      "B",
+      "明天会下雨，很冷。",
+      "Mai trời sẽ mưa, rất lạnh."
+     ],
+     [
+      "A",
+      "北京的天气怎么样？",
+      "Thời tiết Bắc Kinh thế nào?"
+     ],
+     [
+      "B",
+      "太热了！",
+      "Nóng quá!"
+     ]
+    ]
+   },
+   {
+    "scene": "Bị ốm",
+    "lines": [
+     [
+      "A",
+      "你怎么了？",
+      "Bạn sao vậy?"
+     ],
+     [
+      "B",
+      "我生病了，我觉得很冷。",
+      "Mình ốm rồi, mình thấy rất lạnh."
+     ],
+     [
+      "A",
+      "你多喝水，明天去医院看病。",
+      "Bạn uống nhiều nước, mai đi bệnh viện khám nhé."
+     ]
+    ]
+   }
+  ]
+ },
+ "13": {
+  "title": "他在学做中国菜呢",
+  "parts": [
+   {
+    "scene": "Gọi điện",
+    "lines": [
+     [
+      "A",
+      "喂，你在做什么呢？",
+      "A lô, bạn đang làm gì đấy?"
+     ],
+     [
+      "B",
+      "我在看电视呢。你呢？",
+      "Mình đang xem tivi. Còn bạn?"
+     ],
+     [
+      "A",
+      "我在学习呢。大卫在家吗？",
+      "Mình đang học. David có nhà không?"
+     ],
+     [
+      "B",
+      "他在学做中国菜呢。",
+      "Anh ấy đang học nấu món Trung Quốc."
+     ]
+    ]
+   },
+   {
+    "scene": "Sở thích",
+    "lines": [
+     [
+      "A",
+      "你喜欢看电影吗？",
+      "Bạn thích xem phim không?"
+     ],
+     [
+      "B",
+      "喜欢。我也喜欢看书。",
+      "Thích. Mình cũng thích đọc sách."
+     ],
+     [
+      "A",
+      "明天上午我给你打电话吧。",
+      "Sáng mai mình gọi điện cho bạn nhé."
+     ]
+    ]
+   }
+  ]
+ },
+ "14": {
+  "title": "她买了不少衣服",
+  "parts": [
+   {
+    "scene": "Đi mua sắm",
+    "lines": [
+     [
+      "A",
+      "昨天上午你去哪儿了？",
+      "Sáng hôm qua bạn đi đâu?"
+     ],
+     [
+      "B",
+      "我去商店买东西了。",
+      "Mình đi cửa hàng mua đồ."
+     ],
+     [
+      "A",
+      "你买什么了？",
+      "Bạn mua gì?"
+     ],
+     [
+      "B",
+      "我买了一些苹果和一件衣服。",
+      "Mình mua ít táo và một bộ quần áo."
+     ]
+    ]
+   },
+   {
+    "scene": "Khen quần áo",
+    "lines": [
+     [
+      "A",
+      "你看见王小姐了吗？",
+      "Bạn có thấy cô Vương không?"
+     ],
+     [
+      "B",
+      "看见了，她买了不少衣服。",
+      "Thấy rồi, cô ấy mua khá nhiều quần áo."
+     ],
+     [
+      "A",
+      "她的衣服都很漂亮，有点儿贵。",
+      "Quần áo của cô ấy đều đẹp, hơi đắt."
+     ]
+    ]
+   }
+  ]
+ },
+ "15": {
+  "title": "我是坐飞机来的",
+  "parts": [
+   {
+    "scene": "Làm quen",
+    "lines": [
+     [
+      "A",
+      "认识你很高兴！",
+      "Rất vui được quen bạn!"
+     ],
+     [
+      "B",
+      "认识你我也很高兴。",
+      "Mình cũng rất vui được quen bạn."
+     ],
+     [
+      "A",
+      "你是什么时候来北京的？",
+      "Bạn đến Bắc Kinh khi nào?"
+     ],
+     [
+      "B",
+      "我是去年九月来的。",
+      "Mình đến vào tháng 9 năm ngoái."
+     ]
+    ]
+   },
+   {
+    "scene": "Phương tiện",
+    "lines": [
+     [
+      "A",
+      "你是怎么来的？",
+      "Bạn đến bằng gì?"
+     ],
+     [
+      "B",
+      "我是坐飞机来的。",
+      "Mình đến bằng máy bay."
+     ],
+     [
+      "A",
+      "你们是坐出租车来饭馆的吗？",
+      "Các bạn đi taxi đến quán ăn à?"
+     ],
+     [
+      "B",
+      "不是，我们是坐火车来的。",
+      "Không, chúng mình đến bằng tàu hoả."
+     ]
+    ]
+   }
+  ]
+ }
+}

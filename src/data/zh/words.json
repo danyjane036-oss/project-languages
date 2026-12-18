@@ -1,0 +1,12338 @@
+[
+{
+"id": "zh1-你",
+"hanzi": "你",
+"trad": "",
+"pinyin": "nǐ",
+"num": "ni3",
+"vi": "bạn, anh, chị (ngôi thứ 2)",
+"en": [
+"you (informal, as opposed to courteous 您)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NHĨ",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 0
+},
+{
+"id": "zh1-好",
+"hanzi": "好",
+"trad": "",
+"pinyin": "hǎo",
+"num": "hao3",
+"vi": "tốt, khoẻ, được",
+"en": [
+"good",
+"appropriate; proper"
+],
+"pos": [
+"a",
+"d",
+"v"
+],
+"classifiers": [],
+"hanviet": "HẢO",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 1
+},
+{
+"id": "zh1-对不起",
+"hanzi": "对不起",
+"trad": "對不起",
+"pinyin": "duìbuqǐ",
+"num": "dui4 bu5 qi3",
+"vi": "xin lỗi",
+"en": [
+"I'm sorry; excuse me; I beg your pardon",
+"to let (sb) down; to disappoint"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐỐI BẤT KHỞI",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 2
+},
+{
+"id": "zh1-没关系",
+"hanzi": "没关系",
+"trad": "沒關係",
+"pinyin": "méiguānxi",
+"num": "mei2 guan1 xi5",
+"vi": "không sao",
+"en": [
+"it doesn't matter"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "MỘT QUAN HỆ",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 3
+},
+{
+"id": "zh1-您",
+"hanzi": "您",
+"trad": "",
+"pinyin": "nín",
+"num": "nin2",
+"vi": "ngài, ông, bà (lịch sự)",
+"en": [
+"you (courteous, as opposed to informal 你)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NÂM",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 4
+},
+{
+"id": "zh1-你们",
+"hanzi": "你们",
+"trad": "你們",
+"pinyin": "nǐmen",
+"num": "ni3 men5",
+"vi": "các bạn",
+"en": [
+"you (plural)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NHĨ MÔN",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 5
+},
+{
+"id": "zh1-们",
+"hanzi": "们",
+"trad": "們",
+"pinyin": "men",
+"num": "men5",
+"vi": "(hậu tố số nhiều)",
+"en": [
+"plural marker for pronouns, and nouns referring to individuals"
+],
+"pos": [
+"k"
+],
+"classifiers": [],
+"hanviet": "MÔN",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 6
+},
+{
+"id": "zh1-大家",
+"hanzi": "大家",
+"trad": "",
+"pinyin": "dàjiā",
+"num": "da4 jia1",
+"vi": "mọi người",
+"en": [
+"everyone",
+"influential family"
+],
+"pos": [
+"r",
+"n"
+],
+"classifiers": [],
+"hanviet": "ĐẠI GIA",
+"lesson": 1,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 7
+},
+{
+"id": "zh1-再见",
+"hanzi": "再见",
+"trad": "再見",
+"pinyin": "zàijiàn",
+"num": "zai4 jian4",
+"vi": "tạm biệt",
+"en": [
+"goodbye",
+"see you again later"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TÁI KIẾN",
+"lesson": 2,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 8
+},
+{
+"id": "zh1-谢谢",
+"hanzi": "谢谢",
+"trad": "謝謝",
+"pinyin": "xièxie",
+"num": "xie4 xie5",
+"vi": "cảm ơn",
+"en": [
+"to thank",
+"thanks"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TẠ TẠ",
+"lesson": 2,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 9
+},
+{
+"id": "zh1-不客气",
+"hanzi": "不客气",
+"trad": "不客氣",
+"pinyin": "bùkèqi",
+"num": "bu4 ke4 qi5",
+"vi": "không có gì, đừng khách sáo",
+"en": [
+"you're welcome",
+"don't mention it"
+],
+"pos": [],
+"classifiers": [],
+"hanviet": "BẤT KHÁCH KHÍ",
+"lesson": 2,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": false,
+"order": 10
+},
+{
+"id": "zh1-不",
+"hanzi": "不",
+"trad": "",
+"pinyin": "bù",
+"num": "bu4",
+"vi": "không",
+"en": [
+"no; not so",
+"(bound form) not; un-"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "BẤT",
+"lesson": 2,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 11
+},
+{
+"id": "zh1-对",
+"hanzi": "对",
+"trad": "對",
+"pinyin": "duì",
+"num": "dui4",
+"vi": "đúng; đối với",
+"en": [
+"right; correct",
+"towards; at; for"
+],
+"pos": [
+"p",
+"v",
+"q",
+"a"
+],
+"classifiers": [],
+"hanviet": "ĐỐI",
+"lesson": 2,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 12
+},
+{
+"id": "zh1-我",
+"hanzi": "我",
+"trad": "",
+"pinyin": "wǒ",
+"num": "wo3",
+"vi": "tôi, mình",
+"en": [
+"I; me; my"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NGÃ",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 13
+},
+{
+"id": "zh1-叫",
+"hanzi": "叫",
+"trad": "",
+"pinyin": "jiào",
+"num": "jiao4",
+"vi": "gọi, tên là",
+"en": [
+"to shout",
+"to call"
+],
+"pos": [
+"v",
+"p",
+"n"
+],
+"classifiers": [],
+"hanviet": "KHIẾU",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 14
+},
+{
+"id": "zh1-名字",
+"hanzi": "名字",
+"trad": "",
+"pinyin": "míngzi",
+"num": "ming2 zi5",
+"vi": "tên",
+"en": [
+"name (of a person or thing)"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "DANH TỰ",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 15
+},
+{
+"id": "zh1-什么",
+"hanzi": "什么",
+"trad": "什麼",
+"pinyin": "shénme",
+"num": "shen2 me5",
+"vi": "cái gì",
+"en": [
+"what?",
+"something"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THẬP MA",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 16
+},
+{
+"id": "zh1-是",
+"hanzi": "是",
+"trad": "",
+"pinyin": "shì",
+"num": "shi4",
+"vi": "là",
+"en": [
+"to be (followed by substantives only)",
+"correct; right; true"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THỊ",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 17
+},
+{
+"id": "zh1-吗",
+"hanzi": "吗",
+"trad": "嗎",
+"pinyin": "ma",
+"num": "ma5",
+"vi": "(trợ từ hỏi có/không)",
+"en": [
+"(question particle for \"yes-no\" questions)"
+],
+"pos": [
+"y"
+],
+"classifiers": [],
+"hanviet": "MA",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 18
+},
+{
+"id": "zh1-人",
+"hanzi": "人",
+"trad": "",
+"pinyin": "rén",
+"num": "ren2",
+"vi": "người",
+"en": [
+"person; people"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "NHÂN",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 19
+},
+{
+"id": "zh1-中国",
+"hanzi": "中国",
+"trad": "中國",
+"pinyin": "zhōngguó",
+"num": "zhong1 guo2",
+"vi": "Trung Quốc",
+"en": [
+"China"
+],
+"pos": [
+"ns"
+],
+"classifiers": [],
+"hanviet": "TRUNG QUỐC",
+"lesson": 3,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": false,
+"order": 20
+},
+{
+"id": "zh1-老师",
+"hanzi": "老师",
+"trad": "老師",
+"pinyin": "lǎoshī",
+"num": "lao3 shi1",
+"vi": "thầy giáo, cô giáo",
+"en": [
+"teacher"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "LÃO SƯ",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 21
+},
+{
+"id": "zh1-学生",
+"hanzi": "学生",
+"trad": "學生",
+"pinyin": "xuésheng",
+"num": "xue2 sheng5",
+"vi": "học sinh, sinh viên",
+"en": [
+"student",
+"schoolchild"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "HỌC SINH",
+"lesson": 3,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 22
+},
+{
+"id": "zh1-他",
+"hanzi": "他",
+"trad": "",
+"pinyin": "tā",
+"num": "ta1",
+"vi": "anh ấy, ông ấy",
+"en": [
+"he; him (used for either sex when the sex is unknown or unimportant)",
+"(used before sb's name for emphasis)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THA",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 23
+},
+{
+"id": "zh1-她",
+"hanzi": "她",
+"trad": "",
+"pinyin": "tā",
+"num": "ta1",
+"vi": "cô ấy, chị ấy",
+"en": [
+"she"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THA",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 24
+},
+{
+"id": "zh1-呢",
+"hanzi": "呢",
+"trad": "",
+"pinyin": "ne",
+"num": "ne5",
+"vi": "còn… thì sao? (trợ từ hỏi)",
+"en": [
+"particle indicating that a previously asked question is to be applied to the preceding word (\"What about ...?\", \"And ...?\")",
+"particle for inquiring about location (\"Where is ...?\")"
+],
+"pos": [
+"y"
+],
+"classifiers": [],
+"hanviet": "NI",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 25
+},
+{
+"id": "zh1-谁",
+"hanzi": "谁",
+"trad": "誰",
+"pinyin": "shéi",
+"num": "shei2",
+"vi": "ai",
+"en": [
+"who",
+"also pr. [shuí]"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THUỲ",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 26
+},
+{
+"id": "zh1-汉语",
+"hanzi": "汉语",
+"trad": "漢語",
+"pinyin": "hànyǔ",
+"num": "han4 yu3",
+"vi": "tiếng Hán, tiếng Trung",
+"en": [
+"Chinese language"
+],
+"pos": [
+"nz"
+],
+"classifiers": [
+"门"
+],
+"hanviet": "HÁN NGỮ",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 27
+},
+{
+"id": "zh1-的",
+"hanzi": "的",
+"trad": "",
+"pinyin": "de",
+"num": "de5",
+"vi": "của (trợ từ sở hữu)",
+"en": [
+"of; ~'s (possessive particle)",
+"(used after an attribute)"
+],
+"pos": [
+"u",
+"n"
+],
+"classifiers": [],
+"hanviet": "ĐÍCH",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 28
+},
+{
+"id": "zh1-朋友",
+"hanzi": "朋友",
+"trad": "",
+"pinyin": "péngyou",
+"num": "peng2 you5",
+"vi": "bạn bè",
+"en": [
+"friend"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "BẰNG HỮU",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 29
+},
+{
+"id": "zh1-同学",
+"hanzi": "同学",
+"trad": "同學",
+"pinyin": "tóngxué",
+"num": "tong2 xue2",
+"vi": "bạn học",
+"en": [
+"to study at the same school",
+"fellow student"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"位",
+"个"
+],
+"hanviet": "ĐỒNG HỌC",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 30
+},
+{
+"id": "zh1-哪",
+"hanzi": "哪",
+"trad": "",
+"pinyin": "nǎ",
+"num": "na3",
+"vi": "nào",
+"en": [
+"how",
+"which"
+],
+"pos": [
+"r",
+"y"
+],
+"classifiers": [],
+"hanviet": "NA",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 31
+},
+{
+"id": "zh1-它",
+"hanzi": "它",
+"trad": "",
+"pinyin": "tā",
+"num": "ta1",
+"vi": "nó (vật, con vật)",
+"en": [
+"it"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THA",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 32
+},
+{
+"id": "zh1-他们",
+"hanzi": "他们",
+"trad": "他們",
+"pinyin": "tāmen",
+"num": "ta1 men5",
+"vi": "họ (nam / chung)",
+"en": [
+"they"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THA MÔN",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 33
+},
+{
+"id": "zh1-她们",
+"hanzi": "她们",
+"trad": "她們",
+"pinyin": "tāmen",
+"num": "ta1 men5",
+"vi": "họ (nữ)",
+"en": [
+"they",
+"them (for females)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THA MÔN",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 34
+},
+{
+"id": "zh1-它们",
+"hanzi": "它们",
+"trad": "它們",
+"pinyin": "tāmen",
+"num": "ta1 men5",
+"vi": "chúng nó (vật, con vật)",
+"en": [
+"they (for inanimate objects)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "THA MÔN",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 35
+},
+{
+"id": "zh1-小朋友",
+"hanzi": "小朋友",
+"trad": "",
+"pinyin": "xiǎopéngyou",
+"num": "xiao3 peng2 you5",
+"vi": "bạn nhỏ, em bé",
+"en": [
+"child"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TIỂU BẰNG HỮU",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 36
+},
+{
+"id": "zh1-男",
+"hanzi": "男",
+"trad": "",
+"pinyin": "nán",
+"num": "nan2",
+"vi": "nam",
+"en": [
+"male",
+"Baron, lowest of five orders of nobility 位"
+],
+"pos": [
+"b",
+"g"
+],
+"classifiers": [],
+"hanviet": "NAM",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 37
+},
+{
+"id": "zh1-女",
+"hanzi": "女",
+"trad": "",
+"pinyin": "nǚ",
+"num": "nü3",
+"vi": "nữ",
+"en": [
+"female",
+"woman"
+],
+"pos": [
+"b",
+"g"
+],
+"classifiers": [],
+"hanviet": "NỮ",
+"lesson": 4,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 38
+},
+{
+"id": "zh1-男朋友",
+"hanzi": "男朋友",
+"trad": "",
+"pinyin": "nánpéngyou",
+"num": "nan2 peng2 you5",
+"vi": "bạn trai",
+"en": [
+"boyfriend"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NAM BẰNG HỮU",
+"lesson": 4,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 39
+},
+{
+"id": "zh1-女朋友",
+"hanzi": "女朋友",
+"trad": "",
+"pinyin": "nǚpéngyou",
+"num": "nü3 peng2 you5",
+"vi": "bạn gái",
+"en": [
+"girlfriend"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NỮ BẰNG HỮU",
+"lesson": 4,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 40
+},
+{
+"id": "zh1-一",
+"hanzi": "一",
+"trad": "",
+"pinyin": "yī",
+"num": "yi1",
+"vi": "một",
+"en": [
+"one",
+"single"
+],
+"pos": [
+"m",
+"d",
+"t"
+],
+"classifiers": [],
+"hanviet": "NHẤT",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 41
+},
+{
+"id": "zh1-二",
+"hanzi": "二",
+"trad": "",
+"pinyin": "èr",
+"num": "er4",
+"vi": "hai",
+"en": [
+"two",
+"2"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "NHỊ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 42
+},
+{
+"id": "zh1-三",
+"hanzi": "三",
+"trad": "",
+"pinyin": "sān",
+"num": "san1",
+"vi": "ba",
+"en": [
+"surname San"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "TAM",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 43
+},
+{
+"id": "zh1-四",
+"hanzi": "四",
+"trad": "",
+"pinyin": "sì",
+"num": "si4",
+"vi": "bốn",
+"en": [
+"four",
+"4"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "TỨ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 44
+},
+{
+"id": "zh1-五",
+"hanzi": "五",
+"trad": "",
+"pinyin": "wǔ",
+"num": "wu3",
+"vi": "năm",
+"en": [
+"five",
+"5"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "NGŨ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 45
+},
+{
+"id": "zh1-六",
+"hanzi": "六",
+"trad": "",
+"pinyin": "liù",
+"num": "liu4",
+"vi": "sáu",
+"en": [
+"six",
+"6"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "LỤC",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 46
+},
+{
+"id": "zh1-七",
+"hanzi": "七",
+"trad": "",
+"pinyin": "qī",
+"num": "qi1",
+"vi": "bảy",
+"en": [
+"seven",
+"7"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "THẤT",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 47
+},
+{
+"id": "zh1-八",
+"hanzi": "八",
+"trad": "",
+"pinyin": "bā",
+"num": "ba1",
+"vi": "tám",
+"en": [
+"eight; 8"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "BÁT",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 48
+},
+{
+"id": "zh1-九",
+"hanzi": "九",
+"trad": "",
+"pinyin": "jiǔ",
+"num": "jiu3",
+"vi": "chín",
+"en": [
+"nine",
+"9"
+],
+"pos": [
+"m",
+"t",
+"b"
+],
+"classifiers": [],
+"hanviet": "CỬU",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 49
+},
+{
+"id": "zh1-十",
+"hanzi": "十",
+"trad": "",
+"pinyin": "shí",
+"num": "shi2",
+"vi": "mười",
+"en": [
+"ten",
+"10"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "THẬP",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 50
+},
+{
+"id": "zh1-零",
+"hanzi": "零",
+"trad": "",
+"pinyin": "líng",
+"num": "ling2",
+"vi": "số không",
+"en": [
+"zero",
+"nought"
+],
+"pos": [
+"m",
+"t",
+"g"
+],
+"classifiers": [],
+"hanviet": "LINH",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 51
+},
+{
+"id": "zh1-几",
+"hanzi": "几",
+"trad": "幾",
+"pinyin": "jǐ",
+"num": "ji3",
+"vi": "mấy (số nhỏ)",
+"en": [
+"how much",
+"how many"
+],
+"pos": [
+"m",
+"d"
+],
+"classifiers": [],
+"hanviet": "CƠ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 52
+},
+{
+"id": "zh1-岁",
+"hanzi": "岁",
+"trad": "嵗",
+"pinyin": "suì",
+"num": "sui4",
+"vi": "tuổi",
+"en": [
+"variant of 岁, year",
+"years old"
+],
+"pos": [
+"qt"
+],
+"classifiers": [],
+"hanviet": "TUẾ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 53
+},
+{
+"id": "zh1-家",
+"hanzi": "家",
+"trad": "傢",
+"pinyin": "jiā",
+"num": "jia1",
+"vi": "nhà, gia đình",
+"en": [
+"used in 家伙 and 家俱"
+],
+"pos": [
+"n",
+"q"
+],
+"classifiers": [],
+"hanviet": "GIA",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 54
+},
+{
+"id": "zh1-女儿",
+"hanzi": "女儿",
+"trad": "女兒",
+"pinyin": "nǚ'ér",
+"num": "nü3 er2",
+"vi": "con gái",
+"en": [
+"daughter"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NỮ NHI",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 55
+},
+{
+"id": "zh1-有",
+"hanzi": "有",
+"trad": "",
+"pinyin": "yǒu",
+"num": "you3",
+"vi": "có",
+"en": [
+"to have; there is",
+"(bound form) having; with; -ful; -ed; -al (as in 意 intentional)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "HỮU",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 56
+},
+{
+"id": "zh1-多",
+"hanzi": "多",
+"trad": "",
+"pinyin": "duō",
+"num": "duo1",
+"vi": "nhiều",
+"en": [
+"many; much",
+"too many; in excess"
+],
+"pos": [
+"a",
+"m",
+"ad",
+"d",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "ĐA",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 57
+},
+{
+"id": "zh1-大",
+"hanzi": "大",
+"trad": "",
+"pinyin": "dà",
+"num": "da4",
+"vi": "to, lớn",
+"en": [
+"big; large; great",
+"older (than another person)"
+],
+"pos": [
+"a",
+"d",
+"n",
+"g"
+],
+"classifiers": [],
+"hanviet": "ĐẠI",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 58
+},
+{
+"id": "zh1-了",
+"hanzi": "了",
+"trad": "",
+"pinyin": "le",
+"num": "le5",
+"vi": "rồi (trợ từ hoàn thành)",
+"en": [
+"(completed action marker)",
+"(modal particle indicating change of state, situation now)"
+],
+"pos": [
+"y",
+"u",
+"v"
+],
+"classifiers": [],
+"hanviet": "LIỄU",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 59
+},
+{
+"id": "zh1-百",
+"hanzi": "百",
+"trad": "",
+"pinyin": "bǎi",
+"num": "bai3",
+"vi": "trăm",
+"en": [
+"surname Bai"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "BÁCH",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 60
+},
+{
+"id": "zh1-千",
+"hanzi": "千",
+"trad": "",
+"pinyin": "qiān",
+"num": "qian1",
+"vi": "nghìn",
+"en": [
+"thousand"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "THIÊN",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 61
+},
+{
+"id": "zh1-两",
+"hanzi": "两",
+"trad": "兩",
+"pinyin": "liǎng",
+"num": "liang3",
+"vi": "hai (đi với lượng từ)",
+"en": [
+"two",
+"both"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "LƯỠNG",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 62
+},
+{
+"id": "zh1-第",
+"hanzi": "第",
+"trad": "",
+"pinyin": "dì",
+"num": "di4",
+"vi": "thứ (số thứ tự)",
+"en": [
+"(prefix indicating ordinal number, as in 六 \"sixth\")",
+"(literary) grades in which successful candidates in the imperial examinations were placed"
+],
+"pos": [
+"m"
+],
+"classifiers": [],
+"hanviet": "ĐỆ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 63
+},
+{
+"id": "zh1-家人",
+"hanzi": "家人",
+"trad": "",
+"pinyin": "jiārén",
+"num": "jia1 ren2",
+"vi": "người nhà",
+"en": [
+"family member",
+"(old) servant"
+],
+"pos": [
+"n",
+"nr"
+],
+"classifiers": [],
+"hanviet": "GIA NHÂN",
+"lesson": 5,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 64
+},
+{
+"id": "zh1-哥哥",
+"hanzi": "哥哥",
+"trad": "",
+"pinyin": "gēge",
+"num": "ge1 ge5",
+"vi": "anh trai",
+"en": [
+"older brother"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "CA CA",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 65
+},
+{
+"id": "zh1-姐姐",
+"hanzi": "姐姐",
+"trad": "",
+"pinyin": "jiějie",
+"num": "jie3 jie5",
+"vi": "chị gái",
+"en": [
+"older sister"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TỶ TỶ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 66
+},
+{
+"id": "zh1-弟弟",
+"hanzi": "弟弟",
+"trad": "",
+"pinyin": "dìdi",
+"num": "di4 di5",
+"vi": "em trai",
+"en": [
+"younger brother"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "ĐỆ ĐỆ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 67
+},
+{
+"id": "zh1-妹妹",
+"hanzi": "妹妹",
+"trad": "",
+"pinyin": "mèimei",
+"num": "mei4 mei5",
+"vi": "em gái",
+"en": [
+"younger sister",
+"young woman"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "MUỘI MUỘI",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 68
+},
+{
+"id": "zh1-孩子",
+"hanzi": "孩子",
+"trad": "",
+"pinyin": "háizi",
+"num": "hai2 zi5",
+"vi": "đứa trẻ, con",
+"en": [
+"child"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "HÀI TỬ",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 69
+},
+{
+"id": "zh1-口",
+"hanzi": "口",
+"trad": "",
+"pinyin": "kǒu",
+"num": "kou3",
+"vi": "miệng; (lượng từ cho người trong nhà)",
+"en": [
+"mouth",
+"classifier for things with mouths (people, domestic animals, cannons, wells etc)"
+],
+"pos": [
+"q",
+"n"
+],
+"classifiers": [],
+"hanviet": "KHẨU",
+"lesson": 5,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 70
+},
+{
+"id": "zh1-字",
+"hanzi": "字",
+"trad": "",
+"pinyin": "zì",
+"num": "zi4",
+"vi": "chữ",
+"en": [
+"letter",
+"symbol"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TỰ",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 71
+},
+{
+"id": "zh1-妈妈",
+"hanzi": "妈妈",
+"trad": "媽媽",
+"pinyin": "māma",
+"num": "ma1 ma5",
+"vi": "mẹ",
+"en": [
+"mama",
+"mommy"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "MÁ MÁ",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 72
+},
+{
+"id": "zh1-很",
+"hanzi": "很",
+"trad": "",
+"pinyin": "hěn",
+"num": "hen3",
+"vi": "rất",
+"en": [
+"(adverb of degree)",
+"quite"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "NGẬN",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 73
+},
+{
+"id": "zh1-菜",
+"hanzi": "菜",
+"trad": "",
+"pinyin": "cài",
+"num": "cai4",
+"vi": "món ăn; rau",
+"en": [
+"dish (type of food)",
+"vegetable"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"盘",
+"道"
+],
+"hanviet": "THÁI",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 74
+},
+{
+"id": "zh1-读",
+"hanzi": "读",
+"trad": "讀",
+"pinyin": "dú",
+"num": "du2",
+"vi": "đọc",
+"en": [
+"to read out; to read aloud",
+"to read"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐỘC",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 75
+},
+{
+"id": "zh1-写",
+"hanzi": "写",
+"trad": "寫",
+"pinyin": "xiě",
+"num": "xie3",
+"vi": "viết",
+"en": [
+"to write"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TẢ",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 76
+},
+{
+"id": "zh1-说话",
+"hanzi": "说话",
+"trad": "說話",
+"pinyin": "shuōhuà",
+"num": "shuo1 hua4",
+"vi": "nói chuyện",
+"en": [
+"to speak",
+"to say"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "THUYẾT THOẠI",
+"lesson": 6,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": false,
+"order": 77
+},
+{
+"id": "zh1-会",
+"hanzi": "会",
+"trad": "會",
+"pinyin": "huì",
+"num": "hui4",
+"vi": "biết (làm, nhờ học); sẽ",
+"en": [
+"can; to have the skill; to know how to",
+"to be likely to; to be sure to"
+],
+"pos": [
+"v",
+"n"
+],
+"classifiers": [],
+"hanviet": "HỘI",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 78
+},
+{
+"id": "zh1-做",
+"hanzi": "做",
+"trad": "",
+"pinyin": "zuò",
+"num": "zuo4",
+"vi": "làm",
+"en": [
+"to make; to produce",
+"to write; to compose"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TỐ",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 79
+},
+{
+"id": "zh1-怎么",
+"hanzi": "怎么",
+"trad": "怎麼",
+"pinyin": "zěnme",
+"num": "zen3 me5",
+"vi": "thế nào, sao",
+"en": [
+"how?",
+"what?"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "CHẨM MA",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 80
+},
+{
+"id": "zh1-中文",
+"hanzi": "中文",
+"trad": "",
+"pinyin": "zhōngwén",
+"num": "zhong1 wen2",
+"vi": "tiếng Trung",
+"en": [
+"Chinese language"
+],
+"pos": [
+"nz"
+],
+"classifiers": [],
+"hanviet": "TRUNG VĂN",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 81
+},
+{
+"id": "zh1-汉字",
+"hanzi": "汉字",
+"trad": "漢字",
+"pinyin": "hànzì",
+"num": "han4 zi4",
+"vi": "chữ Hán",
+"en": [
+"Chinese character",
+"Japanese: kanji"
+],
+"pos": [
+"nz",
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "HÁN TỰ",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 82
+},
+{
+"id": "zh1-唱",
+"hanzi": "唱",
+"trad": "",
+"pinyin": "chàng",
+"num": "chang4",
+"vi": "hát",
+"en": [
+"to sing",
+"to call loudly"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "XƯỚNG",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 83
+},
+{
+"id": "zh1-歌",
+"hanzi": "歌",
+"trad": "",
+"pinyin": "gē",
+"num": "ge1",
+"vi": "bài hát",
+"en": [
+"song",
+"to sing"
+],
+"pos": [
+"n",
+"g"
+],
+"classifiers": [
+"支",
+"首"
+],
+"hanviet": "CA",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 84
+},
+{
+"id": "zh1-也",
+"hanzi": "也",
+"trad": "",
+"pinyin": "yě",
+"num": "ye3",
+"vi": "cũng",
+"en": [
+"surname Ye"
+],
+"pos": [
+"d",
+"y",
+"u",
+"b"
+],
+"classifiers": [],
+"hanviet": "DÃ",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 85
+},
+{
+"id": "zh1-非常",
+"hanzi": "非常",
+"trad": "",
+"pinyin": "fēicháng",
+"num": "fei1 chang2",
+"vi": "vô cùng, cực kỳ",
+"en": [
+"very; really",
+"unusual; extraordinary"
+],
+"pos": [
+"d",
+"b"
+],
+"classifiers": [],
+"hanviet": "PHI THƯỜNG",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 86
+},
+{
+"id": "zh1-真",
+"hanzi": "真",
+"trad": "",
+"pinyin": "zhēn",
+"num": "zhen1",
+"vi": "thật, thật là",
+"en": [
+"really",
+"truly"
+],
+"pos": [
+"d",
+"a",
+"g"
+],
+"classifiers": [],
+"hanviet": "CHÂN",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 87
+},
+{
+"id": "zh1-做饭",
+"hanzi": "做饭",
+"trad": "做飯",
+"pinyin": "zuòfàn",
+"num": "zuo4 fan4",
+"vi": "nấu cơm",
+"en": [
+"to prepare a meal",
+"to cook"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TỐ PHẠN",
+"lesson": 6,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 88
+},
+{
+"id": "zh1-好吃",
+"hanzi": "好吃",
+"trad": "",
+"pinyin": "hǎochī",
+"num": "hao3 chi1",
+"vi": "ngon",
+"en": [
+"tasty",
+"delicious"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "HẢO CẬT",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 89
+},
+{
+"id": "zh1-学",
+"hanzi": "学",
+"trad": "學",
+"pinyin": "xué",
+"num": "xue2",
+"vi": "học",
+"en": [
+"to learn",
+"to study"
+],
+"pos": [
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "HỌC",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 90
+},
+{
+"id": "zh1-说",
+"hanzi": "说",
+"trad": "說",
+"pinyin": "shuō",
+"num": "shuo1",
+"vi": "nói",
+"en": [
+"to speak; to talk; to say",
+"to explain; to comment"
+],
+"pos": [
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "THUYẾT",
+"lesson": 6,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 91
+},
+{
+"id": "zh1-请",
+"hanzi": "请",
+"trad": "請",
+"pinyin": "qǐng",
+"num": "qing3",
+"vi": "mời; xin vui lòng",
+"en": [
+"to ask",
+"to invite"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THỈNH",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 92
+},
+{
+"id": "zh1-今天",
+"hanzi": "今天",
+"trad": "",
+"pinyin": "jīntiān",
+"num": "jin1 tian1",
+"vi": "hôm nay",
+"en": [
+"today",
+"at the present"
+],
+"pos": [
+"t"
+],
+"classifiers": [],
+"hanviet": "KIM THIÊN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 93
+},
+{
+"id": "zh1-明天",
+"hanzi": "明天",
+"trad": "",
+"pinyin": "míngtiān",
+"num": "ming2 tian1",
+"vi": "ngày mai",
+"en": [
+"tomorrow"
+],
+"pos": [
+"t"
+],
+"classifiers": [],
+"hanviet": "MINH THIÊN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 94
+},
+{
+"id": "zh1-昨天",
+"hanzi": "昨天",
+"trad": "",
+"pinyin": "zuótiān",
+"num": "zuo2 tian1",
+"vi": "hôm qua",
+"en": [
+"yesterday"
+],
+"pos": [
+"t"
+],
+"classifiers": [],
+"hanviet": "TẠC THIÊN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 95
+},
+{
+"id": "zh1-月",
+"hanzi": "月",
+"trad": "",
+"pinyin": "yuè",
+"num": "yue4",
+"vi": "tháng; mặt trăng",
+"en": [
+"moon",
+"month"
+],
+"pos": [
+"n",
+"t"
+],
+"classifiers": [
+"个",
+"轮"
+],
+"hanviet": "NGUYỆT",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 96
+},
+{
+"id": "zh1-日",
+"hanzi": "日",
+"trad": "",
+"pinyin": "rì",
+"num": "ri4",
+"vi": "ngày; mặt trời",
+"en": [
+"abbr. for 本, Japan"
+],
+"pos": [
+"t",
+"g",
+"b",
+"qt"
+],
+"classifiers": [],
+"hanviet": "NHẬT",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 97
+},
+{
+"id": "zh1-星期",
+"hanzi": "星期",
+"trad": "",
+"pinyin": "xīngqī",
+"num": "xing1 qi1",
+"vi": "tuần; thứ",
+"en": [
+"week",
+"day of the week"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TINH KÌ",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 98
+},
+{
+"id": "zh1-学校",
+"hanzi": "学校",
+"trad": "學校",
+"pinyin": "xuéxiào",
+"num": "xue2 xiao4",
+"vi": "trường học",
+"en": [
+"school"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"所"
+],
+"hanviet": "HỌC HIỆU",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 99
+},
+{
+"id": "zh1-书",
+"hanzi": "书",
+"trad": "書",
+"pinyin": "shū",
+"num": "shu1",
+"vi": "sách",
+"en": [
+"abbr. for 书经"
+],
+"pos": [
+"n",
+"g"
+],
+"classifiers": [],
+"hanviet": "THƯ",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 100
+},
+{
+"id": "zh1-去",
+"hanzi": "去",
+"trad": "",
+"pinyin": "qù",
+"num": "qu4",
+"vi": "đi",
+"en": [
+"to go",
+"to go to (a place)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "KHỨ",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 101
+},
+{
+"id": "zh1-看",
+"hanzi": "看",
+"trad": "",
+"pinyin": "kàn",
+"num": "kan4",
+"vi": "nhìn, xem",
+"en": [
+"to see; to look at",
+"to read"
+],
+"pos": [
+"v",
+"u"
+],
+"classifiers": [],
+"hanviet": "KHÁN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 102
+},
+{
+"id": "zh1-请问",
+"hanzi": "请问",
+"trad": "請問",
+"pinyin": "qǐngwèn",
+"num": "qing3 wen4",
+"vi": "xin hỏi",
+"en": [
+"Excuse me, may I ask...?"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THỈNH VẤN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 103
+},
+{
+"id": "zh1-天",
+"hanzi": "天",
+"trad": "",
+"pinyin": "tiān",
+"num": "tian1",
+"vi": "ngày; trời",
+"en": [
+"day",
+"sky"
+],
+"pos": [
+"qt",
+"n"
+],
+"classifiers": [],
+"hanviet": "THIÊN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 104
+},
+{
+"id": "zh1-今年",
+"hanzi": "今年",
+"trad": "",
+"pinyin": "jīnnián",
+"num": "jin1 nian2",
+"vi": "năm nay",
+"en": [
+"this year"
+],
+"pos": [
+"t"
+],
+"classifiers": [],
+"hanviet": "KIM NIÊN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 105
+},
+{
+"id": "zh1-明年",
+"hanzi": "明年",
+"trad": "",
+"pinyin": "míngnián",
+"num": "ming2 nian2",
+"vi": "năm sau",
+"en": [
+"next year"
+],
+"pos": [
+"t"
+],
+"classifiers": [],
+"hanviet": "MINH NIÊN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 106
+},
+{
+"id": "zh1-去年",
+"hanzi": "去年",
+"trad": "",
+"pinyin": "qùnián",
+"num": "qu4 nian2",
+"vi": "năm ngoái",
+"en": [
+"last year"
+],
+"pos": [
+"t"
+],
+"classifiers": [],
+"hanviet": "KHỨ NIÊN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 107
+},
+{
+"id": "zh1-号",
+"hanzi": "号",
+"trad": "號",
+"pinyin": "hào",
+"num": "hao4",
+"vi": "ngày (trong tháng); số",
+"en": [
+"ordinal number",
+"day of a month"
+],
+"pos": [
+"q",
+"n",
+"v"
+],
+"classifiers": [],
+"hanviet": "HIỆU",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 108
+},
+{
+"id": "zh1-星期日",
+"hanzi": "星期日",
+"trad": "",
+"pinyin": "xīngqīrì",
+"num": "xing1 qi1 ri4",
+"vi": "chủ nhật",
+"en": [
+"Sunday"
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TINH KÌ NHẬT",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 109
+},
+{
+"id": "zh1-星期天",
+"hanzi": "星期天",
+"trad": "",
+"pinyin": "xīngqītiān",
+"num": "xing1 qi1 tian1",
+"vi": "chủ nhật (khẩu ngữ)",
+"en": [
+"Sunday"
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TINH KÌ THIÊN",
+"lesson": 7,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 110
+},
+{
+"id": "zh1-问",
+"hanzi": "问",
+"trad": "問",
+"pinyin": "wèn",
+"num": "wen4",
+"vi": "hỏi",
+"en": [
+"to ask; to inquire"
+],
+"pos": [
+"v",
+"g",
+"vn"
+],
+"classifiers": [],
+"hanviet": "VẤN",
+"lesson": 7,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 111
+},
+{
+"id": "zh1-多少",
+"hanzi": "多少",
+"trad": "",
+"pinyin": "duōshao",
+"num": "duo1 shao5",
+"vi": "bao nhiêu",
+"en": [
+"how much?",
+"how many?"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "ĐA THIỂU",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 112
+},
+{
+"id": "zh1-个",
+"hanzi": "个",
+"trad": "個",
+"pinyin": "gè",
+"num": "ge4",
+"vi": "cái, chiếc (lượng từ chung)",
+"en": [
+"(classifier used before a noun that has no specific classifier)",
+"(bound form) individual"
+],
+"pos": [
+"q",
+"g"
+],
+"classifiers": [],
+"hanviet": "CÁ",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 113
+},
+{
+"id": "zh1-下午",
+"hanzi": "下午",
+"trad": "",
+"pinyin": "xiàwǔ",
+"num": "xia4 wu3",
+"vi": "buổi chiều",
+"en": [
+"afternoon",
+"p.m."
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "HẠ NGỌ",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 114
+},
+{
+"id": "zh1-吃",
+"hanzi": "吃",
+"trad": "",
+"pinyin": "chī",
+"num": "chi1",
+"vi": "ăn",
+"en": [
+"to eat; to consume",
+"to eat at (a cafeteria etc)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "CẬT",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 115
+},
+{
+"id": "zh1-喝",
+"hanzi": "喝",
+"trad": "",
+"pinyin": "hē",
+"num": "he1",
+"vi": "uống",
+"en": [
+"to drink",
+"variant of 嗬"
+],
+"pos": [
+"g",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HÁT",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 116
+},
+{
+"id": "zh1-米饭",
+"hanzi": "米饭",
+"trad": "米飯",
+"pinyin": "mǐfàn",
+"num": "mi3 fan4",
+"vi": "cơm",
+"en": [
+"(cooked) rice"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "MỄ PHẠN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 117
+},
+{
+"id": "zh1-茶",
+"hanzi": "茶",
+"trad": "",
+"pinyin": "chá",
+"num": "cha2",
+"vi": "trà",
+"en": [
+"tea",
+"tea plant"
+],
+"pos": [
+"n",
+"g"
+],
+"classifiers": [
+"杯",
+"壶"
+],
+"hanviet": "TRÀ",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 118
+},
+{
+"id": "zh1-杯子",
+"hanzi": "杯子",
+"trad": "",
+"pinyin": "bēizi",
+"num": "bei1 zi5",
+"vi": "cái cốc",
+"en": [
+"cup",
+"glass"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"只"
+],
+"hanviet": "BÔI TỬ",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 119
+},
+{
+"id": "zh1-买",
+"hanzi": "买",
+"trad": "買",
+"pinyin": "mǎi",
+"num": "mai3",
+"vi": "mua",
+"en": [
+"to buy",
+"to purchase"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "MÃI",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 120
+},
+{
+"id": "zh1-钱",
+"hanzi": "钱",
+"trad": "錢",
+"pinyin": "qián",
+"num": "qian2",
+"vi": "tiền",
+"en": [
+"surname Qian"
+],
+"pos": [
+"n",
+"nr"
+],
+"classifiers": [],
+"hanviet": "TIỀN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 121
+},
+{
+"id": "zh1-块",
+"hanzi": "块",
+"trad": "塊",
+"pinyin": "kuài",
+"num": "kuai4",
+"vi": "đồng (tiền, khẩu ngữ); miếng",
+"en": [
+"lump; chunk; piece",
+"classifier for pieces of cloth, cake, soap etc"
+],
+"pos": [
+"q",
+"g"
+],
+"classifiers": [],
+"hanviet": "KHỐI",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 122
+},
+{
+"id": "zh1-商店",
+"hanzi": "商店",
+"trad": "",
+"pinyin": "shāngdiàn",
+"num": "shang1 dian4",
+"vi": "cửa hàng",
+"en": [
+"store; shop"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家",
+"个"
+],
+"hanviet": "THƯƠNG ĐIẾM",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 123
+},
+{
+"id": "zh1-这",
+"hanzi": "这",
+"trad": "這",
+"pinyin": "zhè",
+"num": "zhe4",
+"vi": "này, đây",
+"en": [
+"(pronoun) this; these",
+"(bound form) this; the (followed by a noun)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "GIÁ",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 124
+},
+{
+"id": "zh1-那",
+"hanzi": "那",
+"trad": "",
+"pinyin": "nà",
+"num": "na4",
+"vi": "kia, đó",
+"en": [
+"(specifier) that; the; those (colloquial pr. [nèi])",
+"(pronoun) that (referring to persons, things or situations)"
+],
+"pos": [
+"r",
+"c"
+],
+"classifiers": [],
+"hanviet": "NA",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 125
+},
+{
+"id": "zh1-想",
+"hanzi": "想",
+"trad": "",
+"pinyin": "xiǎng",
+"num": "xiang3",
+"vi": "muốn; nghĩ; nhớ",
+"en": [
+"to think (about)",
+"to think of; to devise"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TƯỞNG",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 126
+},
+{
+"id": "zh1-饭",
+"hanzi": "饭",
+"trad": "飯",
+"pinyin": "fàn",
+"num": "fan4",
+"vi": "cơm, bữa ăn",
+"en": [
+"cooked rice",
+"meal"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"碗",
+"顿"
+],
+"hanviet": "PHẠN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 127
+},
+{
+"id": "zh1-牛奶",
+"hanzi": "牛奶",
+"trad": "",
+"pinyin": "niúnǎi",
+"num": "niu2 nai3",
+"vi": "sữa bò",
+"en": [
+"cow's milk"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"瓶",
+"杯"
+],
+"hanviet": "NGƯU NÃI",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 128
+},
+{
+"id": "zh1-面包",
+"hanzi": "面包",
+"trad": "麵包",
+"pinyin": "miànbāo",
+"num": "mian4 bao1",
+"vi": "bánh mì",
+"en": [
+"bread"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"片",
+"袋",
+"块"
+],
+"hanviet": "DIỆN BAO",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 129
+},
+{
+"id": "zh1-面条儿",
+"hanzi": "面条儿",
+"trad": "麵條兒",
+"pinyin": "miàntiáor",
+"num": "mian4 tiao2 r5",
+"vi": "mì",
+"en": [
+"erhua variant of 面条",
+"noodles"
+],
+"pos": [],
+"classifiers": [],
+"hanviet": "DIỆN ĐIỀU NHI",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 130
+},
+{
+"id": "zh1-包子",
+"hanzi": "包子",
+"trad": "",
+"pinyin": "bāozi",
+"num": "bao1 zi5",
+"vi": "bánh bao",
+"en": [
+"bao (steamed stuffed bun)"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "BAO TỬ",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 131
+},
+{
+"id": "zh1-饺子",
+"hanzi": "饺子",
+"trad": "餃子",
+"pinyin": "jiǎozi",
+"num": "jiao3 zi5",
+"vi": "sủi cảo",
+"en": [
+"dumpling",
+"pot-sticker"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"只"
+],
+"hanviet": "CẢO TỬ",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 132
+},
+{
+"id": "zh1-鸡蛋",
+"hanzi": "鸡蛋",
+"trad": "雞蛋",
+"pinyin": "jīdàn",
+"num": "ji1 dan4",
+"vi": "trứng gà",
+"en": [
+"(chicken) egg",
+"hen's egg"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"打"
+],
+"hanviet": "KÊ ĐẢN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 133
+},
+{
+"id": "zh1-早饭",
+"hanzi": "早饭",
+"trad": "早飯",
+"pinyin": "zǎofàn",
+"num": "zao3 fan4",
+"vi": "bữa sáng",
+"en": [
+"breakfast"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"份",
+"顿",
+"次",
+"餐"
+],
+"hanviet": "TẢO PHẠN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 134
+},
+{
+"id": "zh1-午饭",
+"hanzi": "午饭",
+"trad": "午飯",
+"pinyin": "wǔfàn",
+"num": "wu3 fan4",
+"vi": "bữa trưa",
+"en": [
+"lunch"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"份",
+"顿",
+"次",
+"餐"
+],
+"hanviet": "NGỌ PHẠN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 135
+},
+{
+"id": "zh1-晚饭",
+"hanzi": "晚饭",
+"trad": "晚飯",
+"pinyin": "wǎnfàn",
+"num": "wan3 fan4",
+"vi": "bữa tối",
+"en": [
+"evening meal",
+"dinner"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"份",
+"顿",
+"次",
+"餐"
+],
+"hanviet": "VÃN PHẠN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 136
+},
+{
+"id": "zh1-元",
+"hanzi": "元",
+"trad": "",
+"pinyin": "yuán",
+"num": "yuan2",
+"vi": "đồng (tiền, văn viết)",
+"en": [
+"surname Yuan",
+"the Yuan or Mongol dynasty (1279-1368)"
+],
+"pos": [
+"q",
+"tg"
+],
+"classifiers": [],
+"hanviet": "NGUYÊN",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 137
+},
+{
+"id": "zh1-要",
+"hanzi": "要",
+"trad": "",
+"pinyin": "yào",
+"num": "yao4",
+"vi": "muốn, cần",
+"en": [
+"to want; to need; to ask for",
+"will; shall; about to"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "YẾU",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 138
+},
+{
+"id": "zh1-不要",
+"hanzi": "不要",
+"trad": "",
+"pinyin": "bùyào",
+"num": "bu4 yao4",
+"vi": "đừng; không cần",
+"en": [
+"don't!",
+"must not"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "BẤT YẾU",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 139
+},
+{
+"id": "zh1-一些",
+"hanzi": "一些",
+"trad": "",
+"pinyin": "yīxiē",
+"num": "yi1 xie1",
+"vi": "một ít, một vài",
+"en": [
+"some",
+"a few"
+],
+"pos": [
+"mq"
+],
+"classifiers": [],
+"hanviet": "NHẤT TA",
+"lesson": 8,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 140
+},
+{
+"id": "zh1-爸爸",
+"hanzi": "爸爸",
+"trad": "",
+"pinyin": "bàba",
+"num": "ba4 ba5",
+"vi": "bố",
+"en": [
+"(coll.) father; dad"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "BA BA",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 141
+},
+{
+"id": "zh1-儿子",
+"hanzi": "儿子",
+"trad": "兒子",
+"pinyin": "érzi",
+"num": "er2 zi5",
+"vi": "con trai",
+"en": [
+"son"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NHI TỬ",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 142
+},
+{
+"id": "zh1-狗",
+"hanzi": "狗",
+"trad": "",
+"pinyin": "gǒu",
+"num": "gou3",
+"vi": "con chó",
+"en": [
+"dog"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"只",
+"条"
+],
+"hanviet": "CẨU",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 143
+},
+{
+"id": "zh1-猫",
+"hanzi": "猫",
+"trad": "貓",
+"pinyin": "māo",
+"num": "mao1",
+"vi": "con mèo",
+"en": [
+"cat",
+"(dialect) to hide oneself"
+],
+"pos": [
+"n",
+"v"
+],
+"classifiers": [
+"只"
+],
+"hanviet": "MIÊU",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 144
+},
+{
+"id": "zh1-在",
+"hanzi": "在",
+"trad": "",
+"pinyin": "zài",
+"num": "zai4",
+"vi": "ở, tại; đang",
+"en": [
+"to exist; to be alive",
+"(of sb or sth) to be (located) at"
+],
+"pos": [
+"p",
+"v",
+"d"
+],
+"classifiers": [],
+"hanviet": "TẠI",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 145
+},
+{
+"id": "zh1-下",
+"hanzi": "下",
+"trad": "",
+"pinyin": "xià",
+"num": "xia4",
+"vi": "dưới; xuống",
+"en": [
+"down",
+"downwards"
+],
+"pos": [
+"v",
+"f",
+"qt",
+"g"
+],
+"classifiers": [],
+"hanviet": "HẠ",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 146
+},
+{
+"id": "zh1-工作",
+"hanzi": "工作",
+"trad": "",
+"pinyin": "gōngzuò",
+"num": "gong1 zuo4",
+"vi": "làm việc; công việc",
+"en": [
+"to work",
+"(of a machine) to operate"
+],
+"pos": [
+"vn",
+"v",
+"n"
+],
+"classifiers": [
+"个",
+"份",
+"项"
+],
+"hanviet": "CÔNG TÁC",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 147
+},
+{
+"id": "zh1-椅子",
+"hanzi": "椅子",
+"trad": "",
+"pinyin": "yǐzi",
+"num": "yi3 zi5",
+"vi": "cái ghế",
+"en": [
+"chair"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"把",
+"套"
+],
+"hanviet": "Ỷ TỬ",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 148
+},
+{
+"id": "zh1-医生",
+"hanzi": "医生",
+"trad": "醫生",
+"pinyin": "yīshēng",
+"num": "yi1 sheng1",
+"vi": "bác sĩ",
+"en": [
+"doctor"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位",
+"名"
+],
+"hanviet": "Y SINH",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 149
+},
+{
+"id": "zh1-医院",
+"hanzi": "医院",
+"trad": "醫院",
+"pinyin": "yīyuàn",
+"num": "yi1 yuan4",
+"vi": "bệnh viện",
+"en": [
+"hospital"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"所",
+"家",
+"座"
+],
+"hanviet": "Y VIỆN",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 150
+},
+{
+"id": "zh1-小",
+"hanzi": "小",
+"trad": "",
+"pinyin": "xiǎo",
+"num": "xiao3",
+"vi": "nhỏ",
+"en": [
+"small",
+"tiny"
+],
+"pos": [
+"a",
+"ad"
+],
+"classifiers": [],
+"hanviet": "TIỂU",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 151
+},
+{
+"id": "zh1-超市",
+"hanzi": "超市",
+"trad": "",
+"pinyin": "chāoshì",
+"num": "chao1 shi4",
+"vi": "siêu thị",
+"en": [
+"supermarket (abbr. for 超级市场)"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家"
+],
+"hanviet": "SIÊU THỊ",
+"lesson": 9,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 152
+},
+{
+"id": "zh1-店",
+"hanzi": "店",
+"trad": "",
+"pinyin": "diàn",
+"num": "dian4",
+"vi": "cửa hàng, tiệm",
+"en": [
+"inn; old-style hotel",
+"(bound form) shop; store"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家"
+],
+"hanviet": "ĐIẾM",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 153
+},
+{
+"id": "zh1-这儿",
+"hanzi": "这儿",
+"trad": "這兒",
+"pinyin": "zhèr",
+"num": "zher4",
+"vi": "ở đây",
+"en": [
+"here"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "GIÁ NHI",
+"lesson": 9,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 154
+},
+{
+"id": "zh1-那儿",
+"hanzi": "那儿",
+"trad": "那兒",
+"pinyin": "nàr",
+"num": "nar4",
+"vi": "ở đó",
+"en": [
+"there"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA NHI",
+"lesson": 9,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 155
+},
+{
+"id": "zh1-哪儿",
+"hanzi": "哪儿",
+"trad": "哪兒",
+"pinyin": "nǎr",
+"num": "nar3",
+"vi": "ở đâu",
+"en": [
+"where?",
+"wherever; anywhere; somewhere"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA NHI",
+"lesson": 9,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 156
+},
+{
+"id": "zh1-这里",
+"hanzi": "这里",
+"trad": "這裏",
+"pinyin": "zhèli",
+"num": "zhe4 li5",
+"vi": "ở đây",
+"en": [
+"variant of 这里"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "GIÁ LÍ",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 157
+},
+{
+"id": "zh1-那里",
+"hanzi": "那里",
+"trad": "那裏",
+"pinyin": "nàli",
+"num": "na4 li5",
+"vi": "ở đó",
+"en": [
+"there; that place"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA LÍ",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 158
+},
+{
+"id": "zh1-哪里",
+"hanzi": "哪里",
+"trad": "哪裏",
+"pinyin": "nǎli",
+"num": "na3 li5",
+"vi": "ở đâu",
+"en": [
+"where?",
+"somewhere"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA LÍ",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 159
+},
+{
+"id": "zh1-这边",
+"hanzi": "这边",
+"trad": "這邊",
+"pinyin": "zhèbiān",
+"num": "zhe4 bian1",
+"vi": "bên này",
+"en": [
+"this side",
+"here"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "GIÁ BIÊN",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 160
+},
+{
+"id": "zh1-那边",
+"hanzi": "那边",
+"trad": "那邊",
+"pinyin": "nàbiān",
+"num": "na4 bian1",
+"vi": "bên kia",
+"en": [
+"over there",
+"yonder"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA BIÊN",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 161
+},
+{
+"id": "zh1-边",
+"hanzi": "边",
+"trad": "邊",
+"pinyin": "biān",
+"num": "bian1",
+"vi": "bên, cạnh",
+"en": [
+"side",
+"edge"
+],
+"pos": [
+"k",
+"d",
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "BIÊN",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 162
+},
+{
+"id": "zh1-上班",
+"hanzi": "上班",
+"trad": "",
+"pinyin": "shàngbān",
+"num": "shang4 ban1",
+"vi": "đi làm",
+"en": [
+"to go to work",
+"to be on duty"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG BAN",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 163
+},
+{
+"id": "zh1-下班",
+"hanzi": "下班",
+"trad": "",
+"pinyin": "xiàbān",
+"num": "xia4 ban1",
+"vi": "tan làm",
+"en": [
+"to finish work",
+"to get off work"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HẠ BAN",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 164
+},
+{
+"id": "zh1-公司",
+"hanzi": "公司",
+"trad": "",
+"pinyin": "gōngsī",
+"num": "gong1 si1",
+"vi": "công ty",
+"en": [
+"company; firm; corporation"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家"
+],
+"hanviet": "CÔNG TI",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 165
+},
+{
+"id": "zh1-书店",
+"hanzi": "书店",
+"trad": "書店",
+"pinyin": "shūdiàn",
+"num": "shu1 dian4",
+"vi": "hiệu sách",
+"en": [
+"bookstore"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家"
+],
+"hanviet": "THƯ ĐIẾM",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 166
+},
+{
+"id": "zh1-饭店",
+"hanzi": "饭店",
+"trad": "飯店",
+"pinyin": "fàndiàn",
+"num": "fan4 dian4",
+"vi": "nhà hàng; khách sạn",
+"en": [
+"restaurant",
+"hotel"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家",
+"个"
+],
+"hanviet": "PHẠN ĐIẾM",
+"lesson": 9,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 167
+},
+{
+"id": "zh1-和",
+"hanzi": "和",
+"trad": "咊",
+"pinyin": "hé",
+"num": "he2",
+"vi": "và, với",
+"en": [
+"old variant of 和"
+],
+"pos": [
+"cc",
+"p",
+"v",
+"qv",
+"g",
+"n"
+],
+"classifiers": [],
+"hanviet": "HOÀ",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 168
+},
+{
+"id": "zh1-上",
+"hanzi": "上",
+"trad": "",
+"pinyin": "shàng",
+"num": "shang4",
+"vi": "trên; lên",
+"en": [
+"(bound form) up; upper; above; previous",
+"first (of multiple parts)"
+],
+"pos": [
+"f",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 169
+},
+{
+"id": "zh1-里",
+"hanzi": "里",
+"trad": "裏",
+"pinyin": "lǐ",
+"num": "li3",
+"vi": "trong",
+"en": [
+"variant of 里"
+],
+"pos": [
+"f",
+"q"
+],
+"classifiers": [],
+"hanviet": "LÍ",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 170
+},
+{
+"id": "zh1-本",
+"hanzi": "本",
+"trad": "",
+"pinyin": "běn",
+"num": "ben3",
+"vi": "quyển (lượng từ cho sách)",
+"en": [
+"root",
+"stem"
+],
+"pos": [
+"r",
+"q",
+"d",
+"n"
+],
+"classifiers": [],
+"hanviet": "BẢN",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 171
+},
+{
+"id": "zh1-坐",
+"hanzi": "坐",
+"trad": "",
+"pinyin": "zuò",
+"num": "zuo4",
+"vi": "ngồi; đi (xe)",
+"en": [
+"surname Zuo"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TOẠ",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 172
+},
+{
+"id": "zh1-电脑",
+"hanzi": "电脑",
+"trad": "電腦",
+"pinyin": "diànnǎo",
+"num": "dian4 nao3",
+"vi": "máy tính",
+"en": [
+"computer"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"台"
+],
+"hanviet": "ĐIỆN NÃO",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 173
+},
+{
+"id": "zh1-桌子",
+"hanzi": "桌子",
+"trad": "",
+"pinyin": "zhuōzi",
+"num": "zhuo1 zi5",
+"vi": "cái bàn",
+"en": [
+"table",
+"desk"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"张",
+"套"
+],
+"hanviet": "TRÁC TỬ",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 174
+},
+{
+"id": "zh1-能",
+"hanzi": "能",
+"trad": "",
+"pinyin": "néng",
+"num": "neng2",
+"vi": "có thể",
+"en": [
+"surname Neng"
+],
+"pos": [
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "NĂNG",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 175
+},
+{
+"id": "zh1-前面",
+"hanzi": "前面",
+"trad": "",
+"pinyin": "qiánmiàn",
+"num": "qian2 mian4",
+"vi": "phía trước, đằng trước",
+"en": [
+"ahead",
+"in front"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "TIỀN DIỆN",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 176
+},
+{
+"id": "zh1-后面",
+"hanzi": "后面",
+"trad": "後面",
+"pinyin": "hòumiàn",
+"num": "hou4 mian4",
+"vi": "phía sau, đằng sau",
+"en": [
+"the back; the rear; the last bit",
+"behind; near the end; at the back"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "HẬU DIỆN",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 177
+},
+{
+"id": "zh1-没有",
+"hanzi": "没有",
+"trad": "沒有",
+"pinyin": "méiyǒu",
+"num": "mei2 you3",
+"vi": "không có; chưa",
+"en": [
+"haven't",
+"hasn't"
+],
+"pos": [
+"v",
+"d"
+],
+"classifiers": [],
+"hanviet": "MỘT HỮU",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 178
+},
+{
+"id": "zh1-有的",
+"hanzi": "有的",
+"trad": "",
+"pinyin": "yǒude",
+"num": "you3 de5",
+"vi": "có cái, có người",
+"en": [
+"(there are) some (who are...)",
+"some (exist)"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "HỮU ĐÍCH",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 179
+},
+{
+"id": "zh1-有些",
+"hanzi": "有些",
+"trad": "",
+"pinyin": "yǒuxiē",
+"num": "you3 xie1",
+"vi": "có một số",
+"en": [
+"some",
+"somewhat"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "HỮU TA",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 180
+},
+{
+"id": "zh1-前",
+"hanzi": "前",
+"trad": "",
+"pinyin": "qián",
+"num": "qian2",
+"vi": "trước",
+"en": [
+"front",
+"forward"
+],
+"pos": [
+"f",
+"v"
+],
+"classifiers": [],
+"hanviet": "TIỀN",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 181
+},
+{
+"id": "zh1-后",
+"hanzi": "后",
+"trad": "",
+"pinyin": "hòu",
+"num": "hou4",
+"vi": "sau",
+"en": [
+"surname Hou"
+],
+"pos": [
+"f",
+"g",
+"t"
+],
+"classifiers": [],
+"hanviet": "HẬU",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 182
+},
+{
+"id": "zh1-外",
+"hanzi": "外",
+"trad": "",
+"pinyin": "wài",
+"num": "wai4",
+"vi": "ngoài",
+"en": [
+"outside",
+"in addition"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "NGOẠI",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 183
+},
+{
+"id": "zh1-外边",
+"hanzi": "外边",
+"trad": "外邊",
+"pinyin": "wàibian",
+"num": "wai4 bian5",
+"vi": "bên ngoài",
+"en": [
+"outside",
+"outer surface"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "NGOẠI BIÊN",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 184
+},
+{
+"id": "zh1-房间",
+"hanzi": "房间",
+"trad": "房間",
+"pinyin": "fángjiān",
+"num": "fang2 jian1",
+"vi": "phòng",
+"en": [
+"room"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"间",
+"个"
+],
+"hanviet": "PHÒNG GIAN",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 185
+},
+{
+"id": "zh1-可以",
+"hanzi": "可以",
+"trad": "",
+"pinyin": "kěyǐ",
+"num": "ke3 yi3",
+"vi": "có thể, được phép",
+"en": [
+"can",
+"may"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "KHẢ DĨ",
+"lesson": 10,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 186
+},
+{
+"id": "zh1-我们",
+"hanzi": "我们",
+"trad": "我們",
+"pinyin": "wǒmen",
+"num": "wo3 men5",
+"vi": "chúng tôi, chúng ta",
+"en": [
+"we",
+"us"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NGÃ MÔN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 187
+},
+{
+"id": "zh1-现在",
+"hanzi": "现在",
+"trad": "現在",
+"pinyin": "xiànzài",
+"num": "xian4 zai4",
+"vi": "bây giờ",
+"en": [
+"now",
+"at present"
+],
+"pos": [
+"t"
+],
+"classifiers": [],
+"hanviet": "HIỆN TẠI",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 188
+},
+{
+"id": "zh1-时候",
+"hanzi": "时候",
+"trad": "時候",
+"pinyin": "shíhou",
+"num": "shi2 hou5",
+"vi": "lúc, khi",
+"en": [
+"time",
+"length of time"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "THỜI HẬU",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 189
+},
+{
+"id": "zh1-点",
+"hanzi": "点",
+"trad": "點",
+"pinyin": "diǎn",
+"num": "dian3",
+"vi": "giờ; điểm, chấm",
+"en": [
+"point",
+"dot"
+],
+"pos": [
+"qt",
+"n",
+"t",
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐIỂM",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 190
+},
+{
+"id": "zh1-中午",
+"hanzi": "中午",
+"trad": "",
+"pinyin": "zhōngwǔ",
+"num": "zhong1 wu3",
+"vi": "buổi trưa",
+"en": [
+"noon",
+"midday"
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TRUNG NGỌ",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 191
+},
+{
+"id": "zh1-住",
+"hanzi": "住",
+"trad": "",
+"pinyin": "zhù",
+"num": "zhu4",
+"vi": "sống, ở",
+"en": [
+"to live",
+"to dwell"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TRÚ",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 192
+},
+{
+"id": "zh1-回",
+"hanzi": "回",
+"trad": "",
+"pinyin": "huí",
+"num": "hui2",
+"vi": "về",
+"en": [
+"to circle",
+"to go back"
+],
+"pos": [
+"v",
+"qv"
+],
+"classifiers": [],
+"hanviet": "HỒI",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 193
+},
+{
+"id": "zh1-电影",
+"hanzi": "电影",
+"trad": "電影",
+"pinyin": "diànyǐng",
+"num": "dian4 ying3",
+"vi": "phim",
+"en": [
+"movie; film"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"部",
+"片",
+"幕",
+"场"
+],
+"hanviet": "ĐIỆN ẢNH",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 194
+},
+{
+"id": "zh1-北京",
+"hanzi": "北京",
+"trad": "",
+"pinyin": "běijīng",
+"num": "bei3 jing1",
+"vi": "Bắc Kinh",
+"en": [
+"Beijing, capital of the People's Republic of China"
+],
+"pos": [
+"ns"
+],
+"classifiers": [],
+"hanviet": "BẮC KINH",
+"lesson": 11,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": true,
+"order": 195
+},
+{
+"id": "zh1-时间",
+"hanzi": "时间",
+"trad": "時間",
+"pinyin": "shíjiān",
+"num": "shi2 jian1",
+"vi": "thời gian",
+"en": [
+"time",
+"period"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"段"
+],
+"hanviet": "THỜI GIAN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 196
+},
+{
+"id": "zh1-分",
+"hanzi": "分",
+"trad": "",
+"pinyin": "fēn",
+"num": "fen1",
+"vi": "phút; điểm",
+"en": [
+"to divide; to separate",
+"to distribute; to allocate"
+],
+"pos": [
+"t",
+"qt",
+"v",
+"g",
+"n",
+"d"
+],
+"classifiers": [],
+"hanviet": "PHÂN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 197
+},
+{
+"id": "zh1-小时",
+"hanzi": "小时",
+"trad": "小時",
+"pinyin": "xiǎoshí",
+"num": "xiao3 shi2",
+"vi": "tiếng, giờ đồng hồ",
+"en": [
+"hour"
+],
+"pos": [
+"n",
+"q"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TIỂU THỜI",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 198
+},
+{
+"id": "zh1-半",
+"hanzi": "半",
+"trad": "",
+"pinyin": "bàn",
+"num": "ban4",
+"vi": "rưỡi, một nửa",
+"en": [
+"half",
+"semi-"
+],
+"pos": [
+"m"
+],
+"classifiers": [],
+"hanviet": "BÁN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 199
+},
+{
+"id": "zh1-一半",
+"hanzi": "一半",
+"trad": "",
+"pinyin": "yībàn",
+"num": "yi1 ban4",
+"vi": "một nửa",
+"en": [
+"half"
+],
+"pos": [
+"m"
+],
+"classifiers": [],
+"hanviet": "NHẤT BÁN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 200
+},
+{
+"id": "zh1-早上",
+"hanzi": "早上",
+"trad": "",
+"pinyin": "zǎoshang",
+"num": "zao3 shang5",
+"vi": "buổi sáng sớm",
+"en": [
+"early morning"
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TẢO THƯỢNG",
+"lesson": 11,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 201
+},
+{
+"id": "zh1-晚上",
+"hanzi": "晚上",
+"trad": "",
+"pinyin": "wǎnshang",
+"num": "wan3 shang5",
+"vi": "buổi tối",
+"en": [
+"evening",
+"night"
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "VÃN THƯỢNG",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 202
+},
+{
+"id": "zh1-白天",
+"hanzi": "白天",
+"trad": "",
+"pinyin": "báitiān",
+"num": "bai2 tian1",
+"vi": "ban ngày",
+"en": [
+"daytime",
+"during the day"
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "BẠCH THIÊN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 203
+},
+{
+"id": "zh1-晚",
+"hanzi": "晚",
+"trad": "",
+"pinyin": "wǎn",
+"num": "wan3",
+"vi": "muộn; tối",
+"en": [
+"evening",
+"night"
+],
+"pos": [
+"tg",
+"a",
+"ad"
+],
+"classifiers": [],
+"hanviet": "VÃN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 204
+},
+{
+"id": "zh1-早",
+"hanzi": "早",
+"trad": "",
+"pinyin": "zǎo",
+"num": "zao3",
+"vi": "sớm; chào buổi sáng",
+"en": [
+"early",
+"morning"
+],
+"pos": [
+"ad",
+"a",
+"tg"
+],
+"classifiers": [],
+"hanviet": "TẢO",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 205
+},
+{
+"id": "zh1-起床",
+"hanzi": "起床",
+"trad": "",
+"pinyin": "qǐchuáng",
+"num": "qi3 chuang2",
+"vi": "thức dậy",
+"en": [
+"to get out of bed",
+"to get up"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "KHỞI SÀNG",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 206
+},
+{
+"id": "zh1-睡",
+"hanzi": "睡",
+"trad": "",
+"pinyin": "shuì",
+"num": "shui4",
+"vi": "ngủ",
+"en": [
+"to sleep",
+"to lie down"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "THUỴ",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 207
+},
+{
+"id": "zh1-休息",
+"hanzi": "休息",
+"trad": "",
+"pinyin": "xiūxi",
+"num": "xiu1 xi5",
+"vi": "nghỉ ngơi",
+"en": [
+"rest",
+"to rest"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HƯU TỨC",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 208
+},
+{
+"id": "zh1-电影院",
+"hanzi": "电影院",
+"trad": "電影院",
+"pinyin": "diànyǐngyuàn",
+"num": "dian4 ying3 yuan4",
+"vi": "rạp chiếu phim",
+"en": [
+"cinema; movie theater"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家",
+"座"
+],
+"hanviet": "ĐIỆN ẢNH VIỆN",
+"lesson": 11,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 209
+},
+{
+"id": "zh1-爱",
+"hanzi": "爱",
+"trad": "愛",
+"pinyin": "ài",
+"num": "ai4",
+"vi": "yêu",
+"en": [
+"to love; to be fond of; to like",
+"affection"
+],
+"pos": [
+"v",
+"vn",
+"b"
+],
+"classifiers": [],
+"hanviet": "ÁI",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 210
+},
+{
+"id": "zh1-太",
+"hanzi": "太",
+"trad": "",
+"pinyin": "tài",
+"num": "tai4",
+"vi": "quá",
+"en": [
+"highest",
+"greatest"
+],
+"pos": [
+"d",
+"b"
+],
+"classifiers": [],
+"hanviet": "THÁI",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 211
+},
+{
+"id": "zh1-水",
+"hanzi": "水",
+"trad": "",
+"pinyin": "shuǐ",
+"num": "shui3",
+"vi": "nước",
+"en": [
+"surname Shui"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "THUỶ",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 212
+},
+{
+"id": "zh1-水果",
+"hanzi": "水果",
+"trad": "",
+"pinyin": "shuǐguǒ",
+"num": "shui3 guo3",
+"vi": "hoa quả",
+"en": [
+"fruit"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "THUỶ QUẢ",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 213
+},
+{
+"id": "zh1-些",
+"hanzi": "些",
+"trad": "",
+"pinyin": "xiē",
+"num": "xie1",
+"vi": "một số, những",
+"en": [
+"classifier indicating a small amount or small number greater than 1: some, a few, several"
+],
+"pos": [
+"q"
+],
+"classifiers": [],
+"hanviet": "TA",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 214
+},
+{
+"id": "zh1-来",
+"hanzi": "来",
+"trad": "來",
+"pinyin": "lái",
+"num": "lai2",
+"vi": "đến",
+"en": [
+"to come",
+"(used as a substitute for a more specific verb)"
+],
+"pos": [
+"v",
+"f",
+"m",
+"u",
+"y"
+],
+"classifiers": [],
+"hanviet": "LAI",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 215
+},
+{
+"id": "zh1-天气",
+"hanzi": "天气",
+"trad": "天氣",
+"pinyin": "tiānqì",
+"num": "tian1 qi4",
+"vi": "thời tiết",
+"en": [
+"weather"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "THIÊN KHÍ",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 216
+},
+{
+"id": "zh1-冷",
+"hanzi": "冷",
+"trad": "",
+"pinyin": "lěng",
+"num": "leng3",
+"vi": "lạnh",
+"en": [
+"surname Leng"
+],
+"pos": [
+"a",
+"ad",
+"g"
+],
+"classifiers": [],
+"hanviet": "LÃNH",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 217
+},
+{
+"id": "zh1-热",
+"hanzi": "热",
+"trad": "熱",
+"pinyin": "rè",
+"num": "re4",
+"vi": "nóng",
+"en": [
+"to warm up",
+"to heat up"
+],
+"pos": [
+"a",
+"n",
+"k",
+"v",
+"ad",
+"an"
+],
+"classifiers": [],
+"hanviet": "NHIỆT",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 218
+},
+{
+"id": "zh1-下雨",
+"hanzi": "下雨",
+"trad": "",
+"pinyin": "xiàyǔ",
+"num": "xia4 yu3",
+"vi": "mưa",
+"en": [
+"to rain"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "HẠ VŨ",
+"lesson": 12,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": false,
+"order": 219
+},
+{
+"id": "zh1-怎么样",
+"hanzi": "怎么样",
+"trad": "怎麼樣",
+"pinyin": "zěnmeyàng",
+"num": "zen3 me5 yang4",
+"vi": "thế nào, ra sao",
+"en": [
+"how?",
+"how about?"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "CHẨM MA DẠNG",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 220
+},
+{
+"id": "zh1-小姐",
+"hanzi": "小姐",
+"trad": "",
+"pinyin": "xiǎojiě",
+"num": "xiao3 jie3",
+"vi": "cô (gọi phụ nữ trẻ)",
+"en": [
+"young lady",
+"miss"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "TIỂU TỶ",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 221
+},
+{
+"id": "zh1-雨",
+"hanzi": "雨",
+"trad": "",
+"pinyin": "yǔ",
+"num": "yu3",
+"vi": "mưa",
+"en": [
+"rain"
+],
+"pos": [
+"n",
+"g"
+],
+"classifiers": [
+"阵",
+"场"
+],
+"hanviet": "VŨ",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 222
+},
+{
+"id": "zh1-雪",
+"hanzi": "雪",
+"trad": "",
+"pinyin": "xuě",
+"num": "xue3",
+"vi": "tuyết",
+"en": [
+"surname Xue"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "TUYẾT",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 223
+},
+{
+"id": "zh1-病",
+"hanzi": "病",
+"trad": "",
+"pinyin": "bìng",
+"num": "bing4",
+"vi": "bệnh",
+"en": [
+"illness",
+"disease"
+],
+"pos": [
+"n",
+"v"
+],
+"classifiers": [
+"场"
+],
+"hanviet": "BỆNH",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 224
+},
+{
+"id": "zh1-生病",
+"hanzi": "生病",
+"trad": "",
+"pinyin": "shēngbìng",
+"num": "sheng1 bing4",
+"vi": "bị ốm",
+"en": [
+"to fall ill"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "SINH BỆNH",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 225
+},
+{
+"id": "zh1-看病",
+"hanzi": "看病",
+"trad": "",
+"pinyin": "kànbìng",
+"num": "kan4 bing4",
+"vi": "khám bệnh",
+"en": [
+"to visit a doctor",
+"to see a patient"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "KHÁN BỆNH",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 226
+},
+{
+"id": "zh1-觉得",
+"hanzi": "觉得",
+"trad": "覺得",
+"pinyin": "juéde",
+"num": "jue2 de5",
+"vi": "cảm thấy, thấy rằng",
+"en": [
+"to think that ...; to feel that ...",
+"to feel (uncomfortable etc)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "GIÁC ĐẮC",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 227
+},
+{
+"id": "zh1-忙",
+"hanzi": "忙",
+"trad": "",
+"pinyin": "máng",
+"num": "mang2",
+"vi": "bận",
+"en": [
+"busy",
+"hurriedly"
+],
+"pos": [
+"v",
+"a",
+"ad",
+"g",
+"an"
+],
+"classifiers": [],
+"hanviet": "MANG",
+"lesson": 12,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 228
+},
+{
+"id": "zh1-喂",
+"hanzi": "喂",
+"trad": "",
+"pinyin": "wèi",
+"num": "wei4",
+"vi": "a lô (nghe điện thoại)",
+"en": [
+"hey",
+"to feed (an animal, baby, invalid etc)"
+],
+"pos": [
+"v",
+"e"
+],
+"classifiers": [],
+"hanviet": "UY",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 229
+},
+{
+"id": "zh1-喜欢",
+"hanzi": "喜欢",
+"trad": "喜歡",
+"pinyin": "xǐhuan",
+"num": "xi3 huan5",
+"vi": "thích",
+"en": [
+"to like; to be fond of"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HỶ HOAN",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 230
+},
+{
+"id": "zh1-上午",
+"hanzi": "上午",
+"trad": "",
+"pinyin": "shàngwǔ",
+"num": "shang4 wu3",
+"vi": "buổi sáng",
+"en": [
+"morning"
+],
+"pos": [
+"t"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "THƯỢNG NGỌ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 231
+},
+{
+"id": "zh1-睡觉",
+"hanzi": "睡觉",
+"trad": "睡覺",
+"pinyin": "shuìjiào",
+"num": "shui4 jiao4",
+"vi": "đi ngủ",
+"en": [
+"to go to bed",
+"to sleep"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THUỴ GIÁC",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 232
+},
+{
+"id": "zh1-学习",
+"hanzi": "学习",
+"trad": "學習",
+"pinyin": "xuéxí",
+"num": "xue2 xi2",
+"vi": "học tập",
+"en": [
+"to learn",
+"to study"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HỌC TẬP",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 233
+},
+{
+"id": "zh1-电视",
+"hanzi": "电视",
+"trad": "電視",
+"pinyin": "diànshì",
+"num": "dian4 shi4",
+"vi": "ti vi",
+"en": [
+"television; TV"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"台",
+"个"
+],
+"hanviet": "ĐIỆN THỊ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 234
+},
+{
+"id": "zh1-打电话",
+"hanzi": "打电话",
+"trad": "打電話",
+"pinyin": "dǎdiànhuà",
+"num": "da3 dian4 hua4",
+"vi": "gọi điện thoại",
+"en": [
+"to make a telephone call"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐẢ ĐIỆN THOẠI",
+"lesson": 13,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": false,
+"order": 235
+},
+{
+"id": "zh1-玩",
+"hanzi": "玩",
+"trad": "",
+"pinyin": "wán",
+"num": "wan2",
+"vi": "chơi",
+"en": [
+"to play",
+"to have fun"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "NGOẠN",
+"lesson": 13,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 236
+},
+{
+"id": "zh1-好玩儿",
+"hanzi": "好玩儿",
+"trad": "好玩兒",
+"pinyin": "hǎowánr",
+"num": "hao3 wan2 r5",
+"vi": "vui, thú vị",
+"en": [
+"erhua variant of 好玩",
+"amusing"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "HẢO NGOẠN NHI",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 237
+},
+{
+"id": "zh1-小学",
+"hanzi": "小学",
+"trad": "小學",
+"pinyin": "xiǎoxué",
+"num": "xiao3 xue2",
+"vi": "trường tiểu học",
+"en": [
+"elementary school; primary school"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "TIỂU HỌC",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 238
+},
+{
+"id": "zh1-中学",
+"hanzi": "中学",
+"trad": "中學",
+"pinyin": "zhōngxué",
+"num": "zhong1 xue2",
+"vi": "trường trung học",
+"en": [
+"middle school"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TRUNG HỌC",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 239
+},
+{
+"id": "zh1-小学生",
+"hanzi": "小学生",
+"trad": "小學生",
+"pinyin": "xiǎoxuéshēng",
+"num": "xiao3 xue2 sheng1",
+"vi": "học sinh tiểu học",
+"en": [
+"primary school student",
+"schoolchild"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"名"
+],
+"hanviet": "TIỂU HỌC SINH",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 240
+},
+{
+"id": "zh1-中学生",
+"hanzi": "中学生",
+"trad": "中學生",
+"pinyin": "zhōngxuéshēng",
+"num": "zhong1 xue2 sheng1",
+"vi": "học sinh trung học",
+"en": [
+"middle-school student",
+"high school student"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "TRUNG HỌC SINH",
+"lesson": 13,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 241
+},
+{
+"id": "zh1-大学生",
+"hanzi": "大学生",
+"trad": "大學生",
+"pinyin": "dàxuéshēng",
+"num": "da4 xue2 sheng1",
+"vi": "sinh viên",
+"en": [
+"university student",
+"college student"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "ĐẠI HỌC SINH",
+"lesson": 13,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 242
+},
+{
+"id": "zh1-上学",
+"hanzi": "上学",
+"trad": "上學",
+"pinyin": "shàngxué",
+"num": "shang4 xue2",
+"vi": "đi học",
+"en": [
+"to go to school",
+"to attend school"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG HỌC",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 243
+},
+{
+"id": "zh1-上课",
+"hanzi": "上课",
+"trad": "上課",
+"pinyin": "shàngkè",
+"num": "shang4 ke4",
+"vi": "vào học, lên lớp",
+"en": [
+"to go to class",
+"to attend class"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG KHOÁ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 244
+},
+{
+"id": "zh1-下课",
+"hanzi": "下课",
+"trad": "下課",
+"pinyin": "xiàkè",
+"num": "xia4 ke4",
+"vi": "tan học",
+"en": [
+"to finish class",
+"to get out of class"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HẠ KHOÁ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 245
+},
+{
+"id": "zh1-课",
+"hanzi": "课",
+"trad": "課",
+"pinyin": "kè",
+"num": "ke4",
+"vi": "bài học, tiết học",
+"en": [
+"subject",
+"course"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"门",
+"堂",
+"节"
+],
+"hanviet": "KHOÁ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 246
+},
+{
+"id": "zh1-读书",
+"hanzi": "读书",
+"trad": "讀書",
+"pinyin": "dúshū",
+"num": "du2 shu1",
+"vi": "đọc sách, đi học",
+"en": [
+"to read a book",
+"to study"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "ĐỘC THƯ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 247
+},
+{
+"id": "zh1-问题",
+"hanzi": "问题",
+"trad": "問題",
+"pinyin": "wèntí",
+"num": "wen4 ti2",
+"vi": "câu hỏi, vấn đề",
+"en": [
+"question",
+"problem"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "VẤN ĐỀ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 248
+},
+{
+"id": "zh1-见",
+"hanzi": "见",
+"trad": "見",
+"pinyin": "jiàn",
+"num": "jian4",
+"vi": "gặp, thấy",
+"en": [
+"to see",
+"to meet"
+],
+"pos": [
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "KIẾN",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 249
+},
+{
+"id": "zh1-听见",
+"hanzi": "听见",
+"trad": "聽見",
+"pinyin": "tīngjiàn",
+"num": "ting1 jian4",
+"vi": "nghe thấy",
+"en": [
+"to hear"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THÍNH KIẾN",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 250
+},
+{
+"id": "zh1-好看",
+"hanzi": "好看",
+"trad": "",
+"pinyin": "hǎokàn",
+"num": "hao3 kan4",
+"vi": "đẹp, hay (phim, sách)",
+"en": [
+"good-looking",
+"nice-looking"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "HẢO KHÁN",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 251
+},
+{
+"id": "zh1-好听",
+"hanzi": "好听",
+"trad": "好聽",
+"pinyin": "hǎotīng",
+"num": "hao3 ting1",
+"vi": "hay (nghe), êm tai",
+"en": [
+"pleasant to hear"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "HẢO THÍNH",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 252
+},
+{
+"id": "zh1-电话",
+"hanzi": "电话",
+"trad": "電話",
+"pinyin": "diànhuà",
+"num": "dian4 hua4",
+"vi": "điện thoại",
+"en": [
+"telephone",
+"phone call"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"部",
+"通"
+],
+"hanviet": "ĐIỆN THOẠI",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 253
+},
+{
+"id": "zh1-手机",
+"hanzi": "手机",
+"trad": "手機",
+"pinyin": "shǒujī",
+"num": "shou3 ji1",
+"vi": "điện thoại di động",
+"en": [
+"cell phone",
+"mobile phone"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"部",
+"支"
+],
+"hanviet": "THỦ CƠ",
+"lesson": 13,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 254
+},
+{
+"id": "zh1-知道",
+"hanzi": "知道",
+"trad": "",
+"pinyin": "zhīdào",
+"num": "zhi1 dao4",
+"vi": "biết",
+"en": [
+"to know; to become aware of",
+"also pr. [zhī dao]"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TRI ĐẠO",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 255
+},
+{
+"id": "zh1-找",
+"hanzi": "找",
+"trad": "",
+"pinyin": "zhǎo",
+"num": "zhao3",
+"vi": "tìm",
+"en": [
+"to try to find",
+"to look for"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TRẢO",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 256
+},
+{
+"id": "zh1-给",
+"hanzi": "给",
+"trad": "給",
+"pinyin": "gěi",
+"num": "gei3",
+"vi": "cho, đưa",
+"en": [
+"to",
+"for"
+],
+"pos": [
+"p",
+"v",
+"u"
+],
+"classifiers": [],
+"hanviet": "CẤP",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 257
+},
+{
+"id": "zh1-事",
+"hanzi": "事",
+"trad": "",
+"pinyin": "shì",
+"num": "shi4",
+"vi": "việc",
+"en": [
+"matter",
+"thing"
+],
+"pos": [
+"n",
+"g"
+],
+"classifiers": [
+"件",
+"桩",
+"回"
+],
+"hanviet": "SỰ",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 258
+},
+{
+"id": "zh1-正在",
+"hanzi": "正在",
+"trad": "",
+"pinyin": "zhèngzài",
+"num": "zheng4 zai4",
+"vi": "đang",
+"en": [
+"just at (that time)",
+"right in (that place)"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "CHÍNH TẠI",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 259
+},
+{
+"id": "zh1-吧",
+"hanzi": "吧",
+"trad": "",
+"pinyin": "ba",
+"num": "ba5",
+"vi": "nhé, chứ (trợ từ)",
+"en": [
+"(modal particle indicating suggestion or surmise)",
+"...right?"
+],
+"pos": [
+"y"
+],
+"classifiers": [],
+"hanviet": "BA",
+"lesson": 13,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 260
+},
+{
+"id": "zh1-先生",
+"hanzi": "先生",
+"trad": "",
+"pinyin": "xiānsheng",
+"num": "xian1 sheng5",
+"vi": "ông, ngài; chồng",
+"en": [
+"teacher",
+"gentleman; sir; mister (Mr.)"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"位"
+],
+"hanviet": "TIÊN SINH",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 261
+},
+{
+"id": "zh1-都",
+"hanzi": "都",
+"trad": "",
+"pinyin": "dōu",
+"num": "dou1",
+"vi": "đều",
+"en": [
+"all; both; entirely",
+"(used for emphasis) even"
+],
+"pos": [
+"d",
+"g"
+],
+"classifiers": [],
+"hanviet": "ĐÔ",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 262
+},
+{
+"id": "zh1-分钟",
+"hanzi": "分钟",
+"trad": "分鐘",
+"pinyin": "fēnzhōng",
+"num": "fen1 zhong1",
+"vi": "phút (khoảng thời gian)",
+"en": [
+"minute"
+],
+"pos": [
+"qt"
+],
+"classifiers": [],
+"hanviet": "PHÂN CHUNG",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 263
+},
+{
+"id": "zh1-苹果",
+"hanzi": "苹果",
+"trad": "蘋果",
+"pinyin": "píngguǒ",
+"num": "ping2 guo3",
+"vi": "quả táo",
+"en": [
+"apple"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"颗"
+],
+"hanviet": "BÌNH QUẢ",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 264
+},
+{
+"id": "zh1-少",
+"hanzi": "少",
+"trad": "",
+"pinyin": "shǎo",
+"num": "shao3",
+"vi": "ít",
+"en": [
+"few",
+"less"
+],
+"pos": [
+"a",
+"ad",
+"v",
+"d",
+"g"
+],
+"classifiers": [],
+"hanviet": "THIỂU",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 265
+},
+{
+"id": "zh1-东西",
+"hanzi": "东西",
+"trad": "東西",
+"pinyin": "dōngxi",
+"num": "dong1 xi5",
+"vi": "đồ, đồ vật",
+"en": [
+"thing",
+"stuff"
+],
+"pos": [
+"n",
+"f",
+"nr"
+],
+"classifiers": [
+"个",
+"件"
+],
+"hanviet": "ĐÔNG TÂY",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 266
+},
+{
+"id": "zh1-衣服",
+"hanzi": "衣服",
+"trad": "",
+"pinyin": "yīfu",
+"num": "yi1 fu5",
+"vi": "quần áo",
+"en": [
+"clothes"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"件",
+"套"
+],
+"hanviet": "Y PHỤC",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 267
+},
+{
+"id": "zh1-开",
+"hanzi": "开",
+"trad": "開",
+"pinyin": "kāi",
+"num": "kai1",
+"vi": "mở; lái",
+"en": [
+"to open (transitive or intransitive)",
+"(of ships, vehicles, troops etc) to start"
+],
+"pos": [
+"v",
+"q"
+],
+"classifiers": [],
+"hanviet": "KHAI",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 268
+},
+{
+"id": "zh1-看见",
+"hanzi": "看见",
+"trad": "看見",
+"pinyin": "kànjiàn",
+"num": "kan4 jian4",
+"vi": "nhìn thấy",
+"en": [
+"to see",
+"to catch sight of"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "KHÁN KIẾN",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 269
+},
+{
+"id": "zh1-漂亮",
+"hanzi": "漂亮",
+"trad": "",
+"pinyin": "piàoliang",
+"num": "piao4 liang5",
+"vi": "đẹp, xinh",
+"en": [
+"pretty",
+"beautiful"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "PHIẾU LƯỢNG",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 270
+},
+{
+"id": "zh1-女士",
+"hanzi": "女士",
+"trad": "",
+"pinyin": "nǚshì",
+"num": "nü3 shi4",
+"vi": "bà, quý cô",
+"en": [
+"lady",
+"madam"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "NỮ SĨ",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 271
+},
+{
+"id": "zh1-卖",
+"hanzi": "卖",
+"trad": "賣",
+"pinyin": "mài",
+"num": "mai4",
+"vi": "bán",
+"en": [
+"to sell",
+"to betray"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "MẠI",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 272
+},
+{
+"id": "zh1-贵",
+"hanzi": "贵",
+"trad": "貴",
+"pinyin": "guì",
+"num": "gui4",
+"vi": "đắt",
+"en": [
+"expensive",
+"noble"
+],
+"pos": [
+"a",
+"r",
+"b",
+"g"
+],
+"classifiers": [],
+"hanviet": "QUÝ",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 273
+},
+{
+"id": "zh1-便宜",
+"hanzi": "便宜",
+"trad": "",
+"pinyin": "piányi",
+"num": "pian2 yi5",
+"vi": "rẻ",
+"en": [
+"cheap",
+"inexpensive"
+],
+"pos": [
+"a",
+"v",
+"an"
+],
+"classifiers": [],
+"hanviet": "TIỆN NGHI",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 274
+},
+{
+"id": "zh1-穿",
+"hanzi": "穿",
+"trad": "",
+"pinyin": "chuān",
+"num": "chuan1",
+"vi": "mặc",
+"en": [
+"to wear",
+"to put on"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "XUYÊN",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 275
+},
+{
+"id": "zh1-件",
+"hanzi": "件",
+"trad": "",
+"pinyin": "jiàn",
+"num": "jian4",
+"vi": "chiếc (lượng từ cho áo, việc)",
+"en": [
+"item",
+"component"
+],
+"pos": [
+"q",
+"g"
+],
+"classifiers": [],
+"hanviet": "KIỆN",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 276
+},
+{
+"id": "zh1-这些",
+"hanzi": "这些",
+"trad": "這些",
+"pinyin": "zhèxiē",
+"num": "zhe4 xie1",
+"vi": "những cái này",
+"en": [
+"these"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "GIÁ TA",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 277
+},
+{
+"id": "zh1-那些",
+"hanzi": "那些",
+"trad": "",
+"pinyin": "nàxiē",
+"num": "na4 xie1",
+"vi": "những cái kia",
+"en": [
+"those"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA TA",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 278
+},
+{
+"id": "zh1-哪些",
+"hanzi": "哪些",
+"trad": "",
+"pinyin": "nǎxiē",
+"num": "na3 xie1",
+"vi": "những cái nào",
+"en": [
+"which ones?",
+"who?"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA TA",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 279
+},
+{
+"id": "zh1-开车",
+"hanzi": "开车",
+"trad": "開車",
+"pinyin": "kāichē",
+"num": "kai1 che1",
+"vi": "lái xe",
+"en": [
+"to drive a car"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "KHAI XA",
+"lesson": 14,
+"level": 1,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 280
+},
+{
+"id": "zh1-车",
+"hanzi": "车",
+"trad": "車",
+"pinyin": "chē",
+"num": "che1",
+"vi": "xe",
+"en": [
+"surname Che"
+],
+"pos": [
+"n",
+"q"
+],
+"classifiers": [],
+"hanviet": "XA",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 281
+},
+{
+"id": "zh1-新",
+"hanzi": "新",
+"trad": "",
+"pinyin": "xīn",
+"num": "xin1",
+"vi": "mới",
+"en": [
+"abbr. for Xinjiang 疆 or Singapore 坡",
+"surname Xin"
+],
+"pos": [
+"a",
+"d",
+"b"
+],
+"classifiers": [],
+"hanviet": "TÂN",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 282
+},
+{
+"id": "zh1-一点儿",
+"hanzi": "一点儿",
+"trad": "一點兒",
+"pinyin": "yīdiǎnr",
+"num": "yi1 dian3 r5",
+"vi": "một chút",
+"en": [
+"erhua variant of 一点",
+"a bit; a little bit"
+],
+"pos": [
+"mq"
+],
+"classifiers": [],
+"hanviet": "NHẤT ĐIỂM NHI",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 283
+},
+{
+"id": "zh1-有点儿",
+"hanzi": "有点儿",
+"trad": "有點兒",
+"pinyin": "yǒudiǎnr",
+"num": "you3 dian3 r5",
+"vi": "hơi, có chút",
+"en": [
+"slightly",
+"a little"
+],
+"pos": [],
+"classifiers": [],
+"hanviet": "HỮU ĐIỂM NHI",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 284
+},
+{
+"id": "zh1-再",
+"hanzi": "再",
+"trad": "",
+"pinyin": "zài",
+"num": "zai4",
+"vi": "lại, nữa",
+"en": [
+"again; once more; re-",
+"second; another"
+],
+"pos": [
+"d",
+"g"
+],
+"classifiers": [],
+"hanviet": "TÁI",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 285
+},
+{
+"id": "zh1-还",
+"hanzi": "还",
+"trad": "還",
+"pinyin": "hái",
+"num": "hai2",
+"vi": "còn, vẫn",
+"en": [
+"still",
+"still in progress"
+],
+"pos": [
+"d",
+"v"
+],
+"classifiers": [],
+"hanviet": "HOÀN",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 286
+},
+{
+"id": "zh1-只",
+"hanzi": "只",
+"trad": "",
+"pinyin": "zhǐ",
+"num": "zhi3",
+"vi": "chỉ",
+"en": [
+"only",
+"merely"
+],
+"pos": [
+"d",
+"q"
+],
+"classifiers": [],
+"hanviet": "CHỈ",
+"lesson": 14,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 287
+},
+{
+"id": "zh1-认识",
+"hanzi": "认识",
+"trad": "認識",
+"pinyin": "rènshi",
+"num": "ren4 shi5",
+"vi": "quen biết",
+"en": [
+"to know",
+"to recognize"
+],
+"pos": [
+"v",
+"n",
+"vn"
+],
+"classifiers": [],
+"hanviet": "NHẬN THỨC",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 288
+},
+{
+"id": "zh1-高兴",
+"hanzi": "高兴",
+"trad": "高興",
+"pinyin": "gāoxìng",
+"num": "gao1 xing4",
+"vi": "vui, vui mừng",
+"en": [
+"happy",
+"glad"
+],
+"pos": [
+"a",
+"an"
+],
+"classifiers": [],
+"hanviet": "CAO HỨNG",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 289
+},
+{
+"id": "zh1-年",
+"hanzi": "年",
+"trad": "",
+"pinyin": "nián",
+"num": "nian2",
+"vi": "năm",
+"en": [
+"surname Nian"
+],
+"pos": [
+"qt",
+"t",
+"n"
+],
+"classifiers": [],
+"hanviet": "NIÊN",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 290
+},
+{
+"id": "zh1-出租车",
+"hanzi": "出租车",
+"trad": "出租車",
+"pinyin": "chūzūchē",
+"num": "chu1 zu1 che1",
+"vi": "taxi",
+"en": [
+"taxi",
+"(Tw) rental car"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "XUẤT TÔ XA",
+"lesson": 15,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": false,
+"order": 291
+},
+{
+"id": "zh1-飞机",
+"hanzi": "飞机",
+"trad": "飛機",
+"pinyin": "fēijī",
+"num": "fei1 ji1",
+"vi": "máy bay",
+"en": [
+"airplane"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"架"
+],
+"hanviet": "PHI CƠ",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 292
+},
+{
+"id": "zh1-听",
+"hanzi": "听",
+"trad": "聽",
+"pinyin": "tīng",
+"num": "ting1",
+"vi": "nghe",
+"en": [
+"to listen to; to hear",
+"to heed; to obey"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THÍNH",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 293
+},
+{
+"id": "zh1-饭馆",
+"hanzi": "饭馆",
+"trad": "飯館",
+"pinyin": "fànguǎn",
+"num": "fan4 guan3",
+"vi": "quán ăn, nhà hàng nhỏ",
+"en": [
+"restaurant"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家"
+],
+"hanviet": "PHẠN QUÁN",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 294
+},
+{
+"id": "zh1-没",
+"hanzi": "没",
+"trad": "沒",
+"pinyin": "méi",
+"num": "mei2",
+"vi": "không, chưa (phủ định 有 / việc đã qua)",
+"en": [
+"(negative prefix for verbs) have not; not"
+],
+"pos": [
+"d",
+"v"
+],
+"classifiers": [],
+"hanviet": "MỘT",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 295
+},
+{
+"id": "zh1-火车站",
+"hanzi": "火车站",
+"trad": "火車站",
+"pinyin": "huǒchēzhàn",
+"num": "huo3 che1 zhan4",
+"vi": "ga tàu hoả",
+"en": [
+"train station"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "HOẢ XA TRẠM",
+"lesson": 15,
+"level": 1,
+"audio": false,
+"v3": false,
+"not3": true,
+"order": 296
+},
+{
+"id": "zh1-国",
+"hanzi": "国",
+"trad": "國",
+"pinyin": "guó",
+"num": "guo2",
+"vi": "nước, quốc gia",
+"en": [
+"surname Guo"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "QUỐC",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 297
+},
+{
+"id": "zh1-大学",
+"hanzi": "大学",
+"trad": "大學",
+"pinyin": "dàxué",
+"num": "da4 xue2",
+"vi": "trường đại học",
+"en": [
+"the Great Learning, one of the Four Books 四书 in Confucianism"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "ĐẠI HỌC",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 298
+},
+{
+"id": "zh1-到",
+"hanzi": "到",
+"trad": "",
+"pinyin": "dào",
+"num": "dao4",
+"vi": "đến, tới",
+"en": [
+"to reach; to arrive",
+"to leave for; to go to"
+],
+"pos": [
+"v",
+"p"
+],
+"classifiers": [],
+"hanviet": "ĐÁO",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 299
+},
+{
+"id": "zh1-火车",
+"hanzi": "火车",
+"trad": "火車",
+"pinyin": "huǒchē",
+"num": "huo3 che1",
+"vi": "tàu hoả",
+"en": [
+"train"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"列",
+"节",
+"班",
+"趟"
+],
+"hanviet": "HOẢ XA",
+"lesson": 15,
+"level": 1,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 300
+},
+{
+"id": "zh2-旅游",
+"hanzi": "旅游",
+"trad": "旅遊",
+"pinyin": "lǚyóu",
+"num": "lü3 you2",
+"vi": "du lịch",
+"en": [
+"trip",
+"journey"
+],
+"pos": [
+"vn",
+"v"
+],
+"classifiers": [],
+"hanviet": "LỮ DU",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 301
+},
+{
+"id": "zh2-最",
+"hanzi": "最",
+"trad": "㝡",
+"pinyin": "zuì",
+"num": "zui4",
+"vi": "nhất",
+"en": [
+"variant of 最"
+],
+"pos": [
+"d",
+"g"
+],
+"classifiers": [],
+"hanviet": "TỐI",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 302
+},
+{
+"id": "zh2-晴",
+"hanzi": "晴",
+"trad": "",
+"pinyin": "qíng",
+"num": "qing2",
+"vi": "(trời) nắng, quang",
+"en": [
+"clear",
+"fine (weather)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TÌNH",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 303
+},
+{
+"id": "zh2-阴",
+"hanzi": "阴",
+"trad": "陰",
+"pinyin": "yīn",
+"num": "yin1",
+"vi": "(trời) âm u, nhiều mây",
+"en": [
+"surname Yin"
+],
+"pos": [
+"a",
+"g",
+"ad",
+"b"
+],
+"classifiers": [],
+"hanviet": "ÂM",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 304
+},
+{
+"id": "zh2-机场",
+"hanzi": "机场",
+"trad": "機場",
+"pinyin": "jīchǎng",
+"num": "ji1 chang3",
+"vi": "sân bay",
+"en": [
+"airport; airfield",
+"(slang) service provider for Shadowsocks or similar software for circumventing Internet censorship"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家",
+"处"
+],
+"hanviet": "CƠ TRƯỜNG",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 305
+},
+{
+"id": "zh2-机票",
+"hanzi": "机票",
+"trad": "機票",
+"pinyin": "jīpiào",
+"num": "ji1 piao4",
+"vi": "vé máy bay",
+"en": [
+"air ticket",
+"passenger ticket"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"张"
+],
+"hanviet": "CƠ PHIẾU",
+"lesson": 16,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 306
+},
+{
+"id": "zh2-票",
+"hanzi": "票",
+"trad": "",
+"pinyin": "piào",
+"num": "piao4",
+"vi": "vé",
+"en": [
+"ticket",
+"ballot"
+],
+"pos": [
+"n",
+"q"
+],
+"classifiers": [
+"张"
+],
+"hanviet": "PHIẾU",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 307
+},
+{
+"id": "zh2-门票",
+"hanzi": "门票",
+"trad": "門票",
+"pinyin": "ménpiào",
+"num": "men2 piao4",
+"vi": "vé vào cửa",
+"en": [
+"ticket (for theater, cinema etc)"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "MÔN PHIẾU",
+"lesson": 16,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 308
+},
+{
+"id": "zh2-酒店",
+"hanzi": "酒店",
+"trad": "",
+"pinyin": "jiǔdiàn",
+"num": "jiu3 dian4",
+"vi": "khách sạn",
+"en": [
+"wine shop",
+"pub (public house)"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "TỬU ĐIẾM",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 309
+},
+{
+"id": "zh2-出国",
+"hanzi": "出国",
+"trad": "出國",
+"pinyin": "chūguó",
+"num": "chu1 guo2",
+"vi": "ra nước ngoài",
+"en": [
+"to go abroad; to leave the country"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "XUẤT QUỐC",
+"lesson": 16,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 310
+},
+{
+"id": "zh2-外国",
+"hanzi": "外国",
+"trad": "外國",
+"pinyin": "wàiguó",
+"num": "wai4 guo2",
+"vi": "nước ngoài",
+"en": [
+"foreign (country)"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "NGOẠI QUỐC",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 311
+},
+{
+"id": "zh2-飞",
+"hanzi": "飞",
+"trad": "飛",
+"pinyin": "fēi",
+"num": "fei1",
+"vi": "bay",
+"en": [
+"to fly"
+],
+"pos": [
+"v",
+"g",
+"vn"
+],
+"classifiers": [],
+"hanviet": "PHI",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 312
+},
+{
+"id": "zh2-船",
+"hanzi": "船",
+"trad": "舩",
+"pinyin": "chuán",
+"num": "chuan2",
+"vi": "thuyền, tàu thuỷ",
+"en": [
+"variant of 船"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "THUYỀN",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 313
+},
+{
+"id": "zh2-万",
+"hanzi": "万",
+"trad": "萬",
+"pinyin": "wàn",
+"num": "wan4",
+"vi": "vạn, mười nghìn",
+"en": [
+"surname Wan"
+],
+"pos": [
+"m",
+"t"
+],
+"classifiers": [],
+"hanviet": "MẶC",
+"lesson": 16,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 314
+},
+{
+"id": "zh2-身体",
+"hanzi": "身体",
+"trad": "身體",
+"pinyin": "shēntǐ",
+"num": "shen1 ti3",
+"vi": "cơ thể, sức khoẻ",
+"en": [
+"the body",
+"one's health"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"具",
+"个"
+],
+"hanviet": "THÂN THỂ",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 315
+},
+{
+"id": "zh2-运动",
+"hanzi": "运动",
+"trad": "運動",
+"pinyin": "yùndòng",
+"num": "yun4 dong4",
+"vi": "vận động, thể thao",
+"en": [
+"to move",
+"to exercise"
+],
+"pos": [
+"vn",
+"n",
+"v"
+],
+"classifiers": [
+"场"
+],
+"hanviet": "VẬN ĐỘNG",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 316
+},
+{
+"id": "zh2-跑步",
+"hanzi": "跑步",
+"trad": "",
+"pinyin": "pǎobù",
+"num": "pao3 bu4",
+"vi": "chạy bộ",
+"en": [
+"to run",
+"to jog"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "BÀO BỘ",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 317
+},
+{
+"id": "zh2-跑",
+"hanzi": "跑",
+"trad": "",
+"pinyin": "pǎo",
+"num": "pao3",
+"vi": "chạy",
+"en": [
+"to run",
+"to run away"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "BÀO",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 318
+},
+{
+"id": "zh2-每",
+"hanzi": "每",
+"trad": "",
+"pinyin": "měi",
+"num": "mei3",
+"vi": "mỗi",
+"en": [
+"each",
+"every"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "MỖI",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 319
+},
+{
+"id": "zh2-经常",
+"hanzi": "经常",
+"trad": "經常",
+"pinyin": "jīngcháng",
+"num": "jing1 chang2",
+"vi": "thường xuyên",
+"en": [
+"frequently; constantly; regularly; often",
+"day-to-day; everyday; daily"
+],
+"pos": [
+"d",
+"b"
+],
+"classifiers": [],
+"hanviet": "KINH THƯỜNG",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 320
+},
+{
+"id": "zh2-有时",
+"hanzi": "有时",
+"trad": "有時",
+"pinyin": "yǒushí",
+"num": "you3 shi2",
+"vi": "có lúc, đôi khi",
+"en": [
+"sometimes",
+"now and then"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "HỮU THỜI",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 321
+},
+{
+"id": "zh2-药",
+"hanzi": "药",
+"trad": "葯",
+"pinyin": "yào",
+"num": "yao4",
+"vi": "thuốc",
+"en": [
+"leaf of the iris",
+"variant of 药"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "DƯỢC",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 322
+},
+{
+"id": "zh2-药店",
+"hanzi": "药店",
+"trad": "藥店",
+"pinyin": "yàodiàn",
+"num": "yao4 dian4",
+"vi": "hiệu thuốc",
+"en": [
+"pharmacy"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "DƯỢC ĐIẾM",
+"lesson": 17,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 323
+},
+{
+"id": "zh2-疼",
+"hanzi": "疼",
+"trad": "",
+"pinyin": "téng",
+"num": "teng2",
+"vi": "đau",
+"en": [
+"(it) hurts; sore",
+"to love dearly"
+],
+"pos": [
+"v",
+"a"
+],
+"classifiers": [],
+"hanviet": "ĐÔNG",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 324
+},
+{
+"id": "zh2-舒服",
+"hanzi": "舒服",
+"trad": "",
+"pinyin": "shūfu",
+"num": "shu1 fu5",
+"vi": "dễ chịu, khoẻ",
+"en": [
+"comfortable",
+"feeling well"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "THƯ PHỤC",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 325
+},
+{
+"id": "zh2-头",
+"hanzi": "头",
+"trad": "頭",
+"pinyin": "tóu",
+"num": "tou2",
+"vi": "đầu",
+"en": [
+"head",
+"hair style"
+],
+"pos": [
+"n",
+"q",
+"m",
+"k"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "ĐẦU",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 326
+},
+{
+"id": "zh2-手",
+"hanzi": "手",
+"trad": "",
+"pinyin": "shǒu",
+"num": "shou3",
+"vi": "tay",
+"en": [
+"hand",
+"(formal) to hold"
+],
+"pos": [
+"n",
+"q"
+],
+"classifiers": [
+"双",
+"只"
+],
+"hanviet": "THỦ",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 327
+},
+{
+"id": "zh2-累",
+"hanzi": "累",
+"trad": "",
+"pinyin": "lèi",
+"num": "lei4",
+"vi": "mệt",
+"en": [
+"tired",
+"weary"
+],
+"pos": [
+"a",
+"v",
+"an"
+],
+"classifiers": [],
+"hanviet": "LUỴ",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 328
+},
+{
+"id": "zh2-洗",
+"hanzi": "洗",
+"trad": "",
+"pinyin": "xǐ",
+"num": "xi3",
+"vi": "rửa, giặt, tắm",
+"en": [
+"to wash; to bathe",
+"to develop (photographs)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TẨY",
+"lesson": 17,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 329
+},
+{
+"id": "zh2-洗手间",
+"hanzi": "洗手间",
+"trad": "洗手間",
+"pinyin": "xǐshǒujiān",
+"num": "xi3 shou3 jian1",
+"vi": "nhà vệ sinh",
+"en": [
+"toilet",
+"lavatory"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "TẨY THỦ GIAN",
+"lesson": 17,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 330
+},
+{
+"id": "zh2-左边",
+"hanzi": "左边",
+"trad": "左邊",
+"pinyin": "zuǒbian",
+"num": "zuo3 bian5",
+"vi": "bên trái",
+"en": [
+"left",
+"the left side"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "TẢ BIÊN",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 331
+},
+{
+"id": "zh2-右边",
+"hanzi": "右边",
+"trad": "右邊",
+"pinyin": "yòubian",
+"num": "you4 bian5",
+"vi": "bên phải",
+"en": [
+"right side",
+"right, to the right"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "HỮU BIÊN",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 332
+},
+{
+"id": "zh2-左",
+"hanzi": "左",
+"trad": "",
+"pinyin": "zuǒ",
+"num": "zuo3",
+"vi": "trái",
+"en": [
+"surname Zuo"
+],
+"pos": [
+"f",
+"a"
+],
+"classifiers": [],
+"hanviet": "TẢ",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 333
+},
+{
+"id": "zh2-右",
+"hanzi": "右",
+"trad": "",
+"pinyin": "yòu",
+"num": "you4",
+"vi": "phải",
+"en": [
+"(bound form) right; right-hand side",
+"(bound form) (politics) right of center"
+],
+"pos": [
+"f",
+"a"
+],
+"classifiers": [],
+"hanviet": "HỮU",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 334
+},
+{
+"id": "zh2-旁边",
+"hanzi": "旁边",
+"trad": "旁邊",
+"pinyin": "pángbiān",
+"num": "pang2 bian1",
+"vi": "bên cạnh",
+"en": [
+"side; adjacent place"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "BÀNG BIÊN",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 335
+},
+{
+"id": "zh2-白",
+"hanzi": "白",
+"trad": "",
+"pinyin": "bái",
+"num": "bai2",
+"vi": "trắng",
+"en": [
+"surname Bai"
+],
+"pos": [
+"a",
+"nr",
+"d",
+"b",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "BẠCH",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 336
+},
+{
+"id": "zh2-白色",
+"hanzi": "白色",
+"trad": "",
+"pinyin": "báisè",
+"num": "bai2 se4",
+"vi": "màu trắng",
+"en": [
+"white",
+"fig. reactionary"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "BẠCH SẮC",
+"lesson": 18,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 337
+},
+{
+"id": "zh2-黑",
+"hanzi": "黑",
+"trad": "",
+"pinyin": "hēi",
+"num": "hei1",
+"vi": "đen",
+"en": [
+"abbr. for Heilongjiang province 黑龙江"
+],
+"pos": [
+"a",
+"g",
+"b"
+],
+"classifiers": [],
+"hanviet": "HẮC",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 338
+},
+{
+"id": "zh2-黑色",
+"hanzi": "黑色",
+"trad": "",
+"pinyin": "hēisè",
+"num": "hei1 se4",
+"vi": "màu đen",
+"en": [
+"black"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "HẮC SẮC",
+"lesson": 18,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 339
+},
+{
+"id": "zh2-红",
+"hanzi": "红",
+"trad": "紅",
+"pinyin": "hóng",
+"num": "hong2",
+"vi": "đỏ",
+"en": [
+"surname Hong"
+],
+"pos": [
+"a",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "HỒNG",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 340
+},
+{
+"id": "zh2-红色",
+"hanzi": "红色",
+"trad": "紅色",
+"pinyin": "hóngsè",
+"num": "hong2 se4",
+"vi": "màu đỏ",
+"en": [
+"red (color)",
+"revolutionary"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "HỒNG SẮC",
+"lesson": 18,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 341
+},
+{
+"id": "zh2-绿色",
+"hanzi": "绿色",
+"trad": "綠色",
+"pinyin": "lǜsè",
+"num": "lü4 se4",
+"vi": "màu xanh lá",
+"en": [
+"green"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "LỤC SẮC",
+"lesson": 18,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 342
+},
+{
+"id": "zh2-颜色",
+"hanzi": "颜色",
+"trad": "顏色",
+"pinyin": "yánsè",
+"num": "yan2 se4",
+"vi": "màu sắc",
+"en": [
+"color",
+"countenance"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NHAN SẮC",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 343
+},
+{
+"id": "zh2-上面",
+"hanzi": "上面",
+"trad": "",
+"pinyin": "shàngmiàn",
+"num": "shang4 mian4",
+"vi": "phía trên",
+"en": [
+"on top of",
+"above-mentioned"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG DIỆN",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 344
+},
+{
+"id": "zh2-下面",
+"hanzi": "下面",
+"trad": "",
+"pinyin": "xiàmiàn",
+"num": "xia4 mian4",
+"vi": "phía dưới",
+"en": [
+"below",
+"under"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "HẠ DIỆN",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 345
+},
+{
+"id": "zh2-里面",
+"hanzi": "里面",
+"trad": "裡面",
+"pinyin": "lǐmiàn",
+"num": "li3 mian4",
+"vi": "bên trong",
+"en": [
+"inside",
+"interior"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "LÍ DIỆN",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 346
+},
+{
+"id": "zh2-外面",
+"hanzi": "外面",
+"trad": "",
+"pinyin": "wàimiàn",
+"num": "wai4 mian4",
+"vi": "bên ngoài",
+"en": [
+"outside (also pr. [wài mian] for this sense)",
+"surface"
+],
+"pos": [
+"f"
+],
+"classifiers": [],
+"hanviet": "NGOẠI DIỆN",
+"lesson": 18,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 347
+},
+{
+"id": "zh2-介绍",
+"hanzi": "介绍",
+"trad": "介紹",
+"pinyin": "jièshào",
+"num": "jie4 shao4",
+"vi": "giới thiệu",
+"en": [
+"to introduce (sb to sb)",
+"to give a presentation"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "GIỚI THIỆU",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 348
+},
+{
+"id": "zh2-帮助",
+"hanzi": "帮助",
+"trad": "幫助",
+"pinyin": "bāngzhù",
+"num": "bang1 zhu4",
+"vi": "giúp đỡ",
+"en": [
+"assistance; aid",
+"to help; to assist"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "BANG TRỢ",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 349
+},
+{
+"id": "zh2-帮",
+"hanzi": "帮",
+"trad": "幇",
+"pinyin": "bāng",
+"num": "bang1",
+"vi": "giúp",
+"en": [
+"old variant of 帮"
+],
+"pos": [
+"v",
+"q"
+],
+"classifiers": [],
+"hanviet": "BANG",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 350
+},
+{
+"id": "zh2-帮忙",
+"hanzi": "帮忙",
+"trad": "幫忙",
+"pinyin": "bāngmáng",
+"num": "bang1 mang2",
+"vi": "giúp một tay",
+"en": [
+"to help",
+"to lend a hand"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "BANG MANG",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 351
+},
+{
+"id": "zh2-告诉",
+"hanzi": "告诉",
+"trad": "告訴",
+"pinyin": "gàosu",
+"num": "gao4 su5",
+"vi": "nói cho biết",
+"en": [
+"to tell; to inform; to let know"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "CÁO TỐ",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 352
+},
+{
+"id": "zh2-欢迎",
+"hanzi": "欢迎",
+"trad": "歡迎",
+"pinyin": "huānyíng",
+"num": "huan1 ying2",
+"vi": "hoan nghênh, chào mừng",
+"en": [
+"to welcome",
+"welcome"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HOAN NGHÊNH",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 353
+},
+{
+"id": "zh2-姓",
+"hanzi": "姓",
+"trad": "",
+"pinyin": "xìng",
+"num": "xing4",
+"vi": "họ, mang họ",
+"en": [
+"family name",
+"surname"
+],
+"pos": [
+"v",
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TÍNH",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 354
+},
+{
+"id": "zh2-姓名",
+"hanzi": "姓名",
+"trad": "",
+"pinyin": "xìngmíng",
+"num": "xing4 ming2",
+"vi": "họ tên",
+"en": [
+"surname and given name",
+"full name"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "TÍNH DANH",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 355
+},
+{
+"id": "zh2-名",
+"hanzi": "名",
+"trad": "",
+"pinyin": "míng",
+"num": "ming2",
+"vi": "tên; thứ hạng",
+"en": [
+"name",
+"noun (part of speech)"
+],
+"pos": [
+"q",
+"g"
+],
+"classifiers": [],
+"hanviet": "DANH",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 356
+},
+{
+"id": "zh2-丈夫",
+"hanzi": "丈夫",
+"trad": "",
+"pinyin": "zhàngfu",
+"num": "zhang4 fu5",
+"vi": "chồng",
+"en": [
+"husband"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TRƯỢNG PHU",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 357
+},
+{
+"id": "zh2-妻子",
+"hanzi": "妻子",
+"trad": "",
+"pinyin": "qīzi",
+"num": "qi1 zi5",
+"vi": "vợ",
+"en": [
+"wife"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "THÊ TỬ",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 358
+},
+{
+"id": "zh2-男人",
+"hanzi": "男人",
+"trad": "",
+"pinyin": "nánrén",
+"num": "nan2 ren2",
+"vi": "đàn ông",
+"en": [
+"a man",
+"a male"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "NAM NHÂN",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 359
+},
+{
+"id": "zh2-女人",
+"hanzi": "女人",
+"trad": "",
+"pinyin": "nǚrén",
+"num": "nü3 ren2",
+"vi": "phụ nữ",
+"en": [
+"woman"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NỮ NHÂN",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 360
+},
+{
+"id": "zh2-奶奶",
+"hanzi": "奶奶",
+"trad": "",
+"pinyin": "nǎinai",
+"num": "nai3 nai5",
+"vi": "bà nội",
+"en": [
+"(informal) grandma (paternal grandmother)",
+"(respectful) mistress of the house"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"位"
+],
+"hanviet": "NÃI NÃI",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 361
+},
+{
+"id": "zh2-爷爷",
+"hanzi": "爷爷",
+"trad": "爺爺",
+"pinyin": "yéye",
+"num": "ye2 ye5",
+"vi": "ông nội",
+"en": [
+"(coll.) father's father",
+"paternal grandfather"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "GIA GIA",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 362
+},
+{
+"id": "zh2-自己",
+"hanzi": "自己",
+"trad": "",
+"pinyin": "zìjǐ",
+"num": "zi4 ji3",
+"vi": "tự mình, bản thân",
+"en": [
+"oneself",
+"one's own"
+],
+"pos": [
+"r",
+"v"
+],
+"classifiers": [],
+"hanviet": "TỰ KỶ",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 363
+},
+{
+"id": "zh2-服务员",
+"hanzi": "服务员",
+"trad": "服務員",
+"pinyin": "fúwùyuán",
+"num": "fu2 wu4 yuan2",
+"vi": "nhân viên phục vụ",
+"en": [
+"waiter",
+"waitress"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"位"
+],
+"hanviet": "PHỤC VỤ VIÊN",
+"lesson": 19,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 364
+},
+{
+"id": "zh2-就",
+"hanzi": "就",
+"trad": "",
+"pinyin": "jiù",
+"num": "jiu4",
+"vi": "thì, liền, chính là",
+"en": [
+"(after a suppositional clause) in that case; then",
+"(after a clause of action) as soon as; immediately after"
+],
+"pos": [
+"d",
+"p",
+"c",
+"v"
+],
+"classifiers": [],
+"hanviet": "TỰU",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 365
+},
+{
+"id": "zh2-还是",
+"hanzi": "还是",
+"trad": "還是",
+"pinyin": "háishi",
+"num": "hai2 shi5",
+"vi": "hay là; vẫn",
+"en": [
+"still (as before)",
+"had better"
+],
+"pos": [
+"c",
+"d",
+"v"
+],
+"classifiers": [],
+"hanviet": "HOÀN THỊ",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 366
+},
+{
+"id": "zh2-商场",
+"hanzi": "商场",
+"trad": "商場",
+"pinyin": "shāngchǎng",
+"num": "shang1 chang3",
+"vi": "trung tâm thương mại",
+"en": [
+"shopping mall",
+"shopping center"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"家"
+],
+"hanviet": "THƯƠNG TRƯỜNG",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 367
+},
+{
+"id": "zh2-裤子",
+"hanzi": "裤子",
+"trad": "袴子",
+"pinyin": "kùzi",
+"num": "ku4 zi5",
+"vi": "quần",
+"en": [
+"variant of 裤子, trousers",
+"pants"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "KHỐ TỬ",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 368
+},
+{
+"id": "zh2-条",
+"hanzi": "条",
+"trad": "條",
+"pinyin": "tiáo",
+"num": "tiao2",
+"vi": "(lượng từ: quần, cá, đường…)",
+"en": [
+"strip",
+"item"
+],
+"pos": [
+"q"
+],
+"classifiers": [],
+"hanviet": "ĐIỀU",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 369
+},
+{
+"id": "zh2-张",
+"hanzi": "张",
+"trad": "張",
+"pinyin": "zhāng",
+"num": "zhang1",
+"vi": "(lượng từ: giấy, vé, bàn…)",
+"en": [
+"surname Zhang"
+],
+"pos": [
+"q",
+"nr",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "TRƯƠNG",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 370
+},
+{
+"id": "zh2-鱼",
+"hanzi": "鱼",
+"trad": "魚",
+"pinyin": "yú",
+"num": "yu2",
+"vi": "cá",
+"en": [
+"surname Yu"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NGƯ",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 371
+},
+{
+"id": "zh2-羊肉",
+"hanzi": "羊肉",
+"trad": "",
+"pinyin": "yángròu",
+"num": "yang2 rou4",
+"vi": "thịt cừu",
+"en": [
+"mutton",
+"goat meat"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "DƯƠNG NHỤC",
+"lesson": 20,
+"level": 2,
+"audio": false,
+"v3": false,
+"not3": true,
+"order": 372
+},
+{
+"id": "zh2-肉",
+"hanzi": "肉",
+"trad": "",
+"pinyin": "ròu",
+"num": "rou4",
+"vi": "thịt",
+"en": [
+"meat",
+"flesh"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NHỤC",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 373
+},
+{
+"id": "zh2-西瓜",
+"hanzi": "西瓜",
+"trad": "",
+"pinyin": "xīguā",
+"num": "xi1 gua1",
+"vi": "dưa hấu",
+"en": [
+"watermelon"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"颗",
+"个"
+],
+"hanviet": "TÂY QUA",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 374
+},
+{
+"id": "zh2-咖啡",
+"hanzi": "咖啡",
+"trad": "",
+"pinyin": "kāfēi",
+"num": "ka1 fei1",
+"vi": "cà phê",
+"en": [
+"coffee (loanword)"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"杯"
+],
+"hanviet": "CA PHÊ",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 375
+},
+{
+"id": "zh2-红茶",
+"hanzi": "红茶",
+"trad": "紅茶",
+"pinyin": "hóngchá",
+"num": "hong2 cha2",
+"vi": "hồng trà",
+"en": [
+"black tea"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"杯",
+"壶"
+],
+"hanviet": "HỒNG TRÀ",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 376
+},
+{
+"id": "zh2-绿茶",
+"hanzi": "绿茶",
+"trad": "綠茶",
+"pinyin": "lǜchá",
+"num": "lü4 cha2",
+"vi": "trà xanh",
+"en": [
+"green tea",
+"(slang) (of a girl) seemingly innocent and charming but actually calculating and manipulative"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "LỤC TRÀ",
+"lesson": 20,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 377
+},
+{
+"id": "zh2-奶茶",
+"hanzi": "奶茶",
+"trad": "",
+"pinyin": "nǎichá",
+"num": "nai3 cha2",
+"vi": "trà sữa",
+"en": [
+"milk tea"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "NÃI TRÀ",
+"lesson": 20,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 378
+},
+{
+"id": "zh2-公斤",
+"hanzi": "公斤",
+"trad": "",
+"pinyin": "gōngjīn",
+"num": "gong1 jin1",
+"vi": "kilôgam",
+"en": [
+"kilogram (kg)"
+],
+"pos": [
+"q"
+],
+"classifiers": [],
+"hanviet": "CÔNG CÂN",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 379
+},
+{
+"id": "zh2-包",
+"hanzi": "包",
+"trad": "",
+"pinyin": "bāo",
+"num": "bao1",
+"vi": "túi; gói",
+"en": [
+"surname Bao"
+],
+"pos": [
+"v",
+"n",
+"q"
+],
+"classifiers": [],
+"hanviet": "BAO",
+"lesson": 20,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 380
+},
+{
+"id": "zh2-因为",
+"hanzi": "因为",
+"trad": "因為",
+"pinyin": "yīnwèi",
+"num": "yin1 wei4",
+"vi": "bởi vì",
+"en": [
+"because",
+"owing to"
+],
+"pos": [
+"p",
+"c"
+],
+"classifiers": [],
+"hanviet": "NHÂN VỊ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 381
+},
+{
+"id": "zh2-所以",
+"hanzi": "所以",
+"trad": "",
+"pinyin": "suǒyǐ",
+"num": "suo3 yi3",
+"vi": "cho nên",
+"en": [
+"therefore",
+"as a result"
+],
+"pos": [
+"c"
+],
+"classifiers": [],
+"hanviet": "SỞ DĨ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 382
+},
+{
+"id": "zh2-为什么",
+"hanzi": "为什么",
+"trad": "為什麼",
+"pinyin": "wèishénme",
+"num": "wei4 shen2 me5",
+"vi": "tại sao",
+"en": [
+"why?",
+"for what reason?"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "VỊ THẬP MA",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 383
+},
+{
+"id": "zh2-为",
+"hanzi": "为",
+"trad": "為",
+"pinyin": "wèi",
+"num": "wei4",
+"vi": "vì, cho",
+"en": [
+"because of",
+"for"
+],
+"pos": [
+"p",
+"v"
+],
+"classifiers": [],
+"hanviet": "VỊ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 384
+},
+{
+"id": "zh2-但是",
+"hanzi": "但是",
+"trad": "",
+"pinyin": "dànshì",
+"num": "dan4 shi4",
+"vi": "nhưng",
+"en": [
+"but; however"
+],
+"pos": [
+"c"
+],
+"classifiers": [],
+"hanviet": "ĐÃN THỊ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 385
+},
+{
+"id": "zh2-但",
+"hanzi": "但",
+"trad": "",
+"pinyin": "dàn",
+"num": "dan4",
+"vi": "nhưng",
+"en": [
+"but; yet; however; still",
+"merely; only; just"
+],
+"pos": [
+"c",
+"d"
+],
+"classifiers": [],
+"hanviet": "ĐÃN",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 386
+},
+{
+"id": "zh2-虽然",
+"hanzi": "虽然",
+"trad": "雖然",
+"pinyin": "suīrán",
+"num": "sui1 ran2",
+"vi": "tuy, mặc dù",
+"en": [
+"although; even though (often used correlatively with 是 or 是 etc)"
+],
+"pos": [
+"c"
+],
+"classifiers": [],
+"hanviet": "TUY NHIÊN",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 387
+},
+{
+"id": "zh2-意思",
+"hanzi": "意思",
+"trad": "",
+"pinyin": "yìsi",
+"num": "yi4 si5",
+"vi": "ý nghĩa",
+"en": [
+"idea",
+"opinion"
+],
+"pos": [
+"n",
+"v"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "Ý TƯ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 388
+},
+{
+"id": "zh2-有意思",
+"hanzi": "有意思",
+"trad": "",
+"pinyin": "yǒuyìsi",
+"num": "you3 yi4 si5",
+"vi": "thú vị, hay",
+"en": [
+"interesting",
+"meaningful"
+],
+"pos": [
+"l"
+],
+"classifiers": [],
+"hanviet": "HỮU Ý TƯ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 389
+},
+{
+"id": "zh2-没意思",
+"hanzi": "没意思",
+"trad": "沒意思",
+"pinyin": "méiyìsi",
+"num": "mei2 yi4 si5",
+"vi": "chán, không hay",
+"en": [
+"boring",
+"of no interest"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "MỘT Ý TƯ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 390
+},
+{
+"id": "zh2-笑",
+"hanzi": "笑",
+"trad": "咲",
+"pinyin": "xiào",
+"num": "xiao4",
+"vi": "cười",
+"en": [
+"old variant of 笑"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "TIẾU",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 391
+},
+{
+"id": "zh2-不好意思",
+"hanzi": "不好意思",
+"trad": "",
+"pinyin": "bùhǎoyìsi",
+"num": "bu4 hao3 yi4 si5",
+"vi": "ngại quá, xin lỗi",
+"en": [
+"to feel embarrassed",
+"to find it embarrassing"
+],
+"pos": [
+"v",
+"a"
+],
+"classifiers": [],
+"hanviet": "BẤT HẢO Ý TƯ",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 392
+},
+{
+"id": "zh2-啊",
+"hanzi": "啊",
+"trad": "",
+"pinyin": "a",
+"num": "a5",
+"vi": "à, nhé (trợ từ cảm thán)",
+"en": [
+"modal particle ending sentence, showing affirmation, approval, or consent"
+],
+"pos": [
+"y",
+"e"
+],
+"classifiers": [],
+"hanviet": "A",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 393
+},
+{
+"id": "zh2-事情",
+"hanzi": "事情",
+"trad": "",
+"pinyin": "shìqing",
+"num": "shi4 qing5",
+"vi": "sự việc, chuyện",
+"en": [
+"affair; matter; thing; business"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"件",
+"桩"
+],
+"hanviet": "SỰ TÌNH",
+"lesson": 21,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 394
+},
+{
+"id": "zh2-离",
+"hanzi": "离",
+"trad": "離",
+"pinyin": "lí",
+"num": "li2",
+"vi": "cách (khoảng cách)",
+"en": [
+"surname Li"
+],
+"pos": [
+"v",
+"p"
+],
+"classifiers": [],
+"hanviet": "LY",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 395
+},
+{
+"id": "zh2-远",
+"hanzi": "远",
+"trad": "遠",
+"pinyin": "yuǎn",
+"num": "yuan3",
+"vi": "xa",
+"en": [
+"far",
+"distant"
+],
+"pos": [
+"a",
+"ad"
+],
+"classifiers": [],
+"hanviet": "VIỄN",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 396
+},
+{
+"id": "zh2-近",
+"hanzi": "近",
+"trad": "",
+"pinyin": "jìn",
+"num": "jin4",
+"vi": "gần",
+"en": [
+"near",
+"close to"
+],
+"pos": [
+"a",
+"v"
+],
+"classifiers": [],
+"hanviet": "CẬN",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 397
+},
+{
+"id": "zh2-路",
+"hanzi": "路",
+"trad": "",
+"pinyin": "lù",
+"num": "lu4",
+"vi": "đường",
+"en": [
+"surname Lu"
+],
+"pos": [
+"n",
+"qv"
+],
+"classifiers": [],
+"hanviet": "LỘ",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 398
+},
+{
+"id": "zh2-走",
+"hanzi": "走",
+"trad": "",
+"pinyin": "zǒu",
+"num": "zou3",
+"vi": "đi bộ, đi",
+"en": [
+"to walk",
+"to go"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TẨU",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 399
+},
+{
+"id": "zh2-走路",
+"hanzi": "走路",
+"trad": "",
+"pinyin": "zǒulù",
+"num": "zou3 lu4",
+"vi": "đi bộ",
+"en": [
+"to walk",
+"to go on foot"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "TẨU LỘ",
+"lesson": 22,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 400
+},
+{
+"id": "zh2-路上",
+"hanzi": "路上",
+"trad": "",
+"pinyin": "lùshang",
+"num": "lu4 shang5",
+"vi": "trên đường",
+"en": [
+"on the road",
+"on a journey"
+],
+"pos": [
+"s"
+],
+"classifiers": [],
+"hanviet": "LỘ THƯỢNG",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 401
+},
+{
+"id": "zh2-从",
+"hanzi": "从",
+"trad": "",
+"pinyin": "cóng",
+"num": "cong2",
+"vi": "từ",
+"en": [
+"variant of 从"
+],
+"pos": [
+"p",
+"g"
+],
+"classifiers": [],
+"hanviet": "TÒNG",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 402
+},
+{
+"id": "zh2-往",
+"hanzi": "往",
+"trad": "",
+"pinyin": "wǎng",
+"num": "wang3",
+"vi": "về phía, hướng",
+"en": [
+"to go (in a direction)",
+"to"
+],
+"pos": [
+"p",
+"v"
+],
+"classifiers": [],
+"hanviet": "VÃNG",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 403
+},
+{
+"id": "zh2-向",
+"hanzi": "向",
+"trad": "",
+"pinyin": "xiàng",
+"num": "xiang4",
+"vi": "hướng về",
+"en": [
+"surname Xiang"
+],
+"pos": [
+"p",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "HƯỚNG",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 404
+},
+{
+"id": "zh2-车站",
+"hanzi": "车站",
+"trad": "車站",
+"pinyin": "chēzhàn",
+"num": "che1 zhan4",
+"vi": "bến xe, nhà ga",
+"en": [
+"rail station",
+"bus stop"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"处",
+"个"
+],
+"hanviet": "XA TRẠM",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 405
+},
+{
+"id": "zh2-公共汽车",
+"hanzi": "公共汽车",
+"trad": "公共汽車",
+"pinyin": "gōnggòngqìchē",
+"num": "gong1 gong4 qi4 che1",
+"vi": "xe buýt",
+"en": [
+"bus"
+],
+"pos": [],
+"classifiers": [
+"辆",
+"班"
+],
+"hanviet": "CÔNG CỘNG KHÍ XA",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 406
+},
+{
+"id": "zh2-公交车",
+"hanzi": "公交车",
+"trad": "公交車",
+"pinyin": "gōngjiāochē",
+"num": "gong1 jiao1 che1",
+"vi": "xe buýt",
+"en": [
+"public transport vehicle",
+"town bus"
+],
+"pos": [],
+"classifiers": [
+"辆"
+],
+"hanviet": "CÔNG GIAO XA",
+"lesson": 22,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 407
+},
+{
+"id": "zh2-地铁",
+"hanzi": "地铁",
+"trad": "地鐵",
+"pinyin": "dìtiě",
+"num": "di4 tie3",
+"vi": "tàu điện ngầm",
+"en": [
+"underground railway; subway",
+"subway train"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "ĐỊA THIẾT",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 408
+},
+{
+"id": "zh2-打车",
+"hanzi": "打车",
+"trad": "打車",
+"pinyin": "dǎchē",
+"num": "da3 che1",
+"vi": "bắt taxi",
+"en": [
+"to take a taxi (in town)",
+"to hitch a lift"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐẢ XA",
+"lesson": 22,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 409
+},
+{
+"id": "zh2-自行车",
+"hanzi": "自行车",
+"trad": "自行車",
+"pinyin": "zìxíngchē",
+"num": "zi4 xing2 che1",
+"vi": "xe đạp",
+"en": [
+"bicycle; bike"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"辆"
+],
+"hanviet": "TỰ HÀNH XA",
+"lesson": 22,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 410
+},
+{
+"id": "zh2-让",
+"hanzi": "让",
+"trad": "讓",
+"pinyin": "ràng",
+"num": "rang4",
+"vi": "để, bảo, cho phép",
+"en": [
+"to yield",
+"to permit"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "NHƯỢNG",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 411
+},
+{
+"id": "zh2-等",
+"hanzi": "等",
+"trad": "",
+"pinyin": "děng",
+"num": "deng3",
+"vi": "đợi",
+"en": [
+"class",
+"rank"
+],
+"pos": [
+"v",
+"u"
+],
+"classifiers": [],
+"hanviet": "ĐẲNG",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 412
+},
+{
+"id": "zh2-一会儿",
+"hanzi": "一会儿",
+"trad": "一會兒",
+"pinyin": "yīhuìr",
+"num": "yi1 hui4 r5",
+"vi": "một lát",
+"en": [
+"a moment",
+"a while"
+],
+"pos": [
+"mq"
+],
+"classifiers": [],
+"hanviet": "NHẤT HỘI NHI",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 413
+},
+{
+"id": "zh2-准备",
+"hanzi": "准备",
+"trad": "準備",
+"pinyin": "zhǔnbèi",
+"num": "zhun3 bei4",
+"vi": "chuẩn bị",
+"en": [
+"preparation",
+"to prepare"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "CHUẨN BỊ",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 414
+},
+{
+"id": "zh2-希望",
+"hanzi": "希望",
+"trad": "",
+"pinyin": "xīwàng",
+"num": "xi1 wang4",
+"vi": "hi vọng",
+"en": [
+"to hope",
+"a hope; a wish"
+],
+"pos": [
+"v",
+"n",
+"vn"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "HY VỌNG",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 415
+},
+{
+"id": "zh2-送",
+"hanzi": "送",
+"trad": "",
+"pinyin": "sòng",
+"num": "song4",
+"vi": "tặng; tiễn",
+"en": [
+"to send; to deliver; to transmit",
+"to give (as a present)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TỐNG",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 416
+},
+{
+"id": "zh2-进",
+"hanzi": "进",
+"trad": "進",
+"pinyin": "jìn",
+"num": "jin4",
+"vi": "vào",
+"en": [
+"to go forward",
+"to advance"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TIẾN",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 417
+},
+{
+"id": "zh2-出",
+"hanzi": "出",
+"trad": "",
+"pinyin": "chū",
+"num": "chu1",
+"vi": "ra",
+"en": [
+"to go out",
+"to come out"
+],
+"pos": [
+"v",
+"q"
+],
+"classifiers": [],
+"hanviet": "XUẤT",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 418
+},
+{
+"id": "zh2-门",
+"hanzi": "门",
+"trad": "門",
+"pinyin": "mén",
+"num": "men2",
+"vi": "cửa",
+"en": [
+"surname Men"
+],
+"pos": [
+"n",
+"q"
+],
+"classifiers": [],
+"hanviet": "MÔN",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 419
+},
+{
+"id": "zh2-门口",
+"hanzi": "门口",
+"trad": "門口",
+"pinyin": "ménkǒu",
+"num": "men2 kou3",
+"vi": "cửa ra vào",
+"en": [
+"doorway",
+"gate"
+],
+"pos": [
+"s"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "MÔN KHẨU",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 420
+},
+{
+"id": "zh2-出门",
+"hanzi": "出门",
+"trad": "出門",
+"pinyin": "chūmén",
+"num": "chu1 men2",
+"vi": "ra ngoài",
+"en": [
+"to go out",
+"to leave home"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "XUẤT MÔN",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 421
+},
+{
+"id": "zh2-一起",
+"hanzi": "一起",
+"trad": "",
+"pinyin": "yīqǐ",
+"num": "yi1 qi3",
+"vi": "cùng nhau",
+"en": [
+"in the same place",
+"together"
+],
+"pos": [
+"s",
+"d",
+"nr"
+],
+"classifiers": [],
+"hanviet": "NHẤT KHỞI",
+"lesson": 23,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 422
+},
+{
+"id": "zh2-题",
+"hanzi": "题",
+"trad": "題",
+"pinyin": "tí",
+"num": "ti2",
+"vi": "câu hỏi, đề bài",
+"en": [
+"surname Ti"
+],
+"pos": [
+"n",
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐỀ",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 423
+},
+{
+"id": "zh2-考试",
+"hanzi": "考试",
+"trad": "考試",
+"pinyin": "kǎoshì",
+"num": "kao3 shi4",
+"vi": "thi, kỳ thi",
+"en": [
+"to take an exam",
+"exam"
+],
+"pos": [
+"vn",
+"v"
+],
+"classifiers": [
+"次"
+],
+"hanviet": "KHẢO THÍ",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 424
+},
+{
+"id": "zh2-考",
+"hanzi": "考",
+"trad": "攷",
+"pinyin": "kǎo",
+"num": "kao3",
+"vi": "thi",
+"en": [
+"to beat",
+"to hit"
+],
+"pos": [
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "KHẢO",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 425
+},
+{
+"id": "zh2-完",
+"hanzi": "完",
+"trad": "",
+"pinyin": "wán",
+"num": "wan2",
+"vi": "xong, hết",
+"en": [
+"to finish",
+"to be over"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "HOÀN",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 426
+},
+{
+"id": "zh2-懂",
+"hanzi": "懂",
+"trad": "",
+"pinyin": "dǒng",
+"num": "dong3",
+"vi": "hiểu",
+"en": [
+"to understand",
+"to comprehend"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐỔNG",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 427
+},
+{
+"id": "zh2-错",
+"hanzi": "错",
+"trad": "錯",
+"pinyin": "cuò",
+"num": "cuo4",
+"vi": "sai",
+"en": [
+"surname Cuo"
+],
+"pos": [
+"v",
+"n"
+],
+"classifiers": [],
+"hanviet": "THÁC",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 428
+},
+{
+"id": "zh2-回答",
+"hanzi": "回答",
+"trad": "",
+"pinyin": "huídá",
+"num": "hui2 da2",
+"vi": "trả lời",
+"en": [
+"to reply; to answer",
+"reply; answer"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "HỒI ĐÁP",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 429
+},
+{
+"id": "zh2-第一",
+"hanzi": "第一",
+"trad": "",
+"pinyin": "dìyī",
+"num": "di4 yi1",
+"vi": "thứ nhất",
+"en": [
+"first",
+"number one"
+],
+"pos": [
+"m"
+],
+"classifiers": [],
+"hanviet": "ĐỆ NHẤT",
+"lesson": 24,
+"level": 2,
+"audio": false,
+"v3": false,
+"not3": true,
+"order": 430
+},
+{
+"id": "zh2-教室",
+"hanzi": "教室",
+"trad": "",
+"pinyin": "jiàoshì",
+"num": "jiao4 shi4",
+"vi": "phòng học",
+"en": [
+"classroom"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"间"
+],
+"hanviet": "GIÁO THẤT",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 431
+},
+{
+"id": "zh2-班",
+"hanzi": "班",
+"trad": "",
+"pinyin": "bān",
+"num": "ban1",
+"vi": "lớp",
+"en": [
+"surname Ban"
+],
+"pos": [
+"n",
+"q",
+"nr"
+],
+"classifiers": [],
+"hanviet": "BAN",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 432
+},
+{
+"id": "zh2-词",
+"hanzi": "词",
+"trad": "䛐",
+"pinyin": "cí",
+"num": "ci2",
+"vi": "từ",
+"en": [
+"old variant of 词"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "TỪ",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 433
+},
+{
+"id": "zh2-笔",
+"hanzi": "笔",
+"trad": "筆",
+"pinyin": "bǐ",
+"num": "bi3",
+"vi": "bút",
+"en": [
+"pen",
+"pencil"
+],
+"pos": [
+"q",
+"n"
+],
+"classifiers": [
+"支",
+"枝"
+],
+"hanviet": "BÚT",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 434
+},
+{
+"id": "zh2-本子",
+"hanzi": "本子",
+"trad": "",
+"pinyin": "běnzi",
+"num": "ben3 zi5",
+"vi": "quyển vở",
+"en": [
+"book",
+"notebook"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"本"
+],
+"hanviet": "BẢN TỬ",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 435
+},
+{
+"id": "zh2-书包",
+"hanzi": "书包",
+"trad": "書包",
+"pinyin": "shūbāo",
+"num": "shu1 bao1",
+"vi": "cặp sách",
+"en": [
+"schoolbag",
+"satchel"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"只"
+],
+"hanviet": "THƯ BAO",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 436
+},
+{
+"id": "zh2-教",
+"hanzi": "教",
+"trad": "",
+"pinyin": "jiāo",
+"num": "jiao1",
+"vi": "dạy",
+"en": [
+"to teach"
+],
+"pos": [
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "GIÁO",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 437
+},
+{
+"id": "zh2-开学",
+"hanzi": "开学",
+"trad": "開學",
+"pinyin": "kāixué",
+"num": "kai1 xue2",
+"vi": "khai giảng",
+"en": [
+"foundation of a University or College",
+"school opening"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "KHAI HỌC",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 438
+},
+{
+"id": "zh2-高中",
+"hanzi": "高中",
+"trad": "",
+"pinyin": "gāozhōng",
+"num": "gao1 zhong1",
+"vi": "trung học phổ thông",
+"en": [
+"senior high school",
+"abbr. for 高级中学"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "CAO TRUNG",
+"lesson": 24,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 439
+},
+{
+"id": "zh2-别",
+"hanzi": "别",
+"trad": "別",
+"pinyin": "bié",
+"num": "bie2",
+"vi": "đừng",
+"en": [
+"surname Bie"
+],
+"pos": [
+"d",
+"v",
+"r",
+"vn"
+],
+"classifiers": [],
+"hanviet": "BIỆT",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 440
+},
+{
+"id": "zh2-床",
+"hanzi": "床",
+"trad": "",
+"pinyin": "chuáng",
+"num": "chuang2",
+"vi": "giường",
+"en": [
+"bed",
+"couch"
+],
+"pos": [
+"n",
+"q"
+],
+"classifiers": [
+"张"
+],
+"hanviet": "SÀNG",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 441
+},
+{
+"id": "zh2-楼",
+"hanzi": "楼",
+"trad": "樓",
+"pinyin": "lóu",
+"num": "lou2",
+"vi": "toà nhà; tầng",
+"en": [
+"surname Lou"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "LÂU",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 442
+},
+{
+"id": "zh2-间",
+"hanzi": "间",
+"trad": "間",
+"pinyin": "jiān",
+"num": "jian1",
+"vi": "(lượng từ: phòng)",
+"en": [
+"between",
+"among"
+],
+"pos": [
+"q",
+"f",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "GIAN",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 443
+},
+{
+"id": "zh2-报纸",
+"hanzi": "报纸",
+"trad": "報紙",
+"pinyin": "bàozhǐ",
+"num": "bao4 zhi3",
+"vi": "báo",
+"en": [
+"newspaper",
+"newsprint"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"份",
+"期",
+"张"
+],
+"hanviet": "BÁO CHỈ",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": true,
+"order": 444
+},
+{
+"id": "zh2-手表",
+"hanzi": "手表",
+"trad": "手錶",
+"pinyin": "shǒubiǎo",
+"num": "shou3 biao3",
+"vi": "đồng hồ đeo tay",
+"en": [
+"wristwatch"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"块",
+"只",
+"个"
+],
+"hanviet": "THỦ BIỂU",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 445
+},
+{
+"id": "zh2-坏",
+"hanzi": "坏",
+"trad": "壞",
+"pinyin": "huài",
+"num": "huai4",
+"vi": "hỏng, xấu",
+"en": [
+"bad",
+"spoiled"
+],
+"pos": [
+"a",
+"v"
+],
+"classifiers": [],
+"hanviet": "HOẠI",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 446
+},
+{
+"id": "zh2-打开",
+"hanzi": "打开",
+"trad": "打開",
+"pinyin": "dǎkāi",
+"num": "da3 kai1",
+"vi": "mở ra",
+"en": [
+"to open",
+"to show (a ticket)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐẢ KHAI",
+"lesson": 25,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 447
+},
+{
+"id": "zh2-拿",
+"hanzi": "拿",
+"trad": "㧱",
+"pinyin": "ná",
+"num": "na2",
+"vi": "cầm, lấy",
+"en": [
+"old variant of 拿"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "NÃ",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 448
+},
+{
+"id": "zh2-记得",
+"hanzi": "记得",
+"trad": "記得",
+"pinyin": "jìde",
+"num": "ji4 de5",
+"vi": "nhớ",
+"en": [
+"to remember"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "KÝ ĐẮC",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 449
+},
+{
+"id": "zh2-忘",
+"hanzi": "忘",
+"trad": "",
+"pinyin": "wàng",
+"num": "wang4",
+"vi": "quên",
+"en": [
+"to forget",
+"to overlook"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "VONG",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 450
+},
+{
+"id": "zh2-花",
+"hanzi": "花",
+"trad": "",
+"pinyin": "huā",
+"num": "hua1",
+"vi": "hoa; tiêu (tiền)",
+"en": [
+"surname Hua"
+],
+"pos": [
+"v",
+"n",
+"a"
+],
+"classifiers": [],
+"hanviet": "HOA",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 451
+},
+{
+"id": "zh2-画",
+"hanzi": "画",
+"trad": "畫",
+"pinyin": "huà",
+"num": "hua4",
+"vi": "vẽ; bức tranh",
+"en": [
+"to draw; to paint",
+"picture; painting"
+],
+"pos": [
+"n",
+"v",
+"q"
+],
+"classifiers": [
+"幅",
+"张"
+],
+"hanviet": "HOẠ",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 452
+},
+{
+"id": "zh2-鸟",
+"hanzi": "鸟",
+"trad": "鳥",
+"pinyin": "niǎo",
+"num": "niao3",
+"vi": "chim",
+"en": [
+"bird",
+"\"bird\" radical in Chinese characters (Kangxi radical 196)"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"只",
+"群"
+],
+"hanviet": "ĐIỂU",
+"lesson": 25,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 453
+},
+{
+"id": "zh2-比",
+"hanzi": "比",
+"trad": "",
+"pinyin": "bǐ",
+"num": "bi3",
+"vi": "so với, hơn",
+"en": [
+"Belgium",
+"Belgian"
+],
+"pos": [
+"p",
+"v",
+"n",
+"b"
+],
+"classifiers": [],
+"hanviet": "TỶ",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 454
+},
+{
+"id": "zh2-高",
+"hanzi": "高",
+"trad": "",
+"pinyin": "gāo",
+"num": "gao1",
+"vi": "cao",
+"en": [
+"surname Gao"
+],
+"pos": [
+"a",
+"ad",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "CAO",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 455
+},
+{
+"id": "zh2-长",
+"hanzi": "长",
+"trad": "長",
+"pinyin": "cháng",
+"num": "chang2",
+"vi": "dài",
+"en": [
+"length",
+"long"
+],
+"pos": [
+"a",
+"v",
+"ad",
+"g"
+],
+"classifiers": [],
+"hanviet": "TRƯỜNG",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 456
+},
+{
+"id": "zh2-个子",
+"hanzi": "个子",
+"trad": "個子",
+"pinyin": "gèzi",
+"num": "ge4 zi5",
+"vi": "vóc người",
+"en": [
+"height",
+"stature"
+],
+"pos": [
+"n"
+],
+"classifiers": [],
+"hanviet": "CÁ TỬ",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 457
+},
+{
+"id": "zh2-快",
+"hanzi": "快",
+"trad": "",
+"pinyin": "kuài",
+"num": "kuai4",
+"vi": "nhanh",
+"en": [
+"rapid",
+"quick"
+],
+"pos": [
+"a",
+"d",
+"g"
+],
+"classifiers": [],
+"hanviet": "KHOÁI",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 458
+},
+{
+"id": "zh2-慢",
+"hanzi": "慢",
+"trad": "",
+"pinyin": "màn",
+"num": "man4",
+"vi": "chậm",
+"en": [
+"slow"
+],
+"pos": [
+"a",
+"ad"
+],
+"classifiers": [],
+"hanviet": "MẠN",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 459
+},
+{
+"id": "zh2-可能",
+"hanzi": "可能",
+"trad": "",
+"pinyin": "kěnéng",
+"num": "ke3 neng2",
+"vi": "có thể, có lẽ",
+"en": [
+"might (happen)",
+"possible"
+],
+"pos": [
+"v",
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "KHẢ NĂNG",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 460
+},
+{
+"id": "zh2-小孩儿",
+"hanzi": "小孩儿",
+"trad": "小孩兒",
+"pinyin": "xiǎoháir",
+"num": "xiao3 hai2 r5",
+"vi": "trẻ con",
+"en": [
+"erhua variant of 小孩",
+"child"
+],
+"pos": [],
+"classifiers": [],
+"hanviet": "TIỂU HÀI NHI",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 461
+},
+{
+"id": "zh2-男孩儿",
+"hanzi": "男孩儿",
+"trad": "男孩兒",
+"pinyin": "nánháir",
+"num": "nan2 hai2 r5",
+"vi": "bé trai",
+"en": [
+"erhua variant of 男孩",
+"boy"
+],
+"pos": [],
+"classifiers": [],
+"hanviet": "NAM HÀI NHI",
+"lesson": 26,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 462
+},
+{
+"id": "zh2-女孩儿",
+"hanzi": "女孩儿",
+"trad": "女孩兒",
+"pinyin": "nǚháir",
+"num": "nü3 hai2 r5",
+"vi": "bé gái",
+"en": [
+"erhua variant of 女孩",
+"girl"
+],
+"pos": [],
+"classifiers": [],
+"hanviet": "NỮ HÀI NHI",
+"lesson": 26,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 463
+},
+{
+"id": "zh2-小时候",
+"hanzi": "小时候",
+"trad": "小時候",
+"pinyin": "xiǎoshíhou",
+"num": "xiao3 shi2 hou5",
+"vi": "hồi nhỏ",
+"en": [
+"in one's childhood"
+],
+"pos": [
+"t",
+"n"
+],
+"classifiers": [],
+"hanviet": "TIỂU THỜI HẬU",
+"lesson": 26,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 464
+},
+{
+"id": "zh2-从小",
+"hanzi": "从小",
+"trad": "從小",
+"pinyin": "cóngxiǎo",
+"num": "cong2 xiao3",
+"vi": "từ nhỏ",
+"en": [
+"from childhood",
+"from a young age"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "TÒNG TIỂU",
+"lesson": 26,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 465
+},
+{
+"id": "zh2-得",
+"hanzi": "得",
+"trad": "",
+"pinyin": "de",
+"num": "de5",
+"vi": "(trợ từ bổ ngữ trình độ)",
+"en": [
+"structural particle: used after a verb (or adjective as main verb), linking it to following phrase indicating effect, degree, possibility etc"
+],
+"pos": [
+"u",
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐẮC",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 466
+},
+{
+"id": "zh2-唱歌",
+"hanzi": "唱歌",
+"trad": "",
+"pinyin": "chànggē",
+"num": "chang4 ge1",
+"vi": "hát",
+"en": [
+"to sing a song"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "XƯỚNG CA",
+"lesson": 27,
+"level": 2,
+"audio": false,
+"v3": false,
+"not3": true,
+"order": 467
+},
+{
+"id": "zh2-跳舞",
+"hanzi": "跳舞",
+"trad": "",
+"pinyin": "tiàowǔ",
+"num": "tiao4 wu3",
+"vi": "nhảy múa",
+"en": [
+"to dance"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "KHIÊU VŨ",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 468
+},
+{
+"id": "zh2-打篮球",
+"hanzi": "打篮球",
+"trad": "打籃球",
+"pinyin": "dǎlánqiú",
+"num": "da3 lan2 qiu2",
+"vi": "chơi bóng rổ",
+"en": [
+"to play basketball"
+],
+"pos": [],
+"classifiers": [],
+"hanviet": "ĐẢ LAM CẦU",
+"lesson": 27,
+"level": 2,
+"audio": false,
+"v3": false,
+"not3": true,
+"order": 469
+},
+{
+"id": "zh2-篮球",
+"hanzi": "篮球",
+"trad": "籃球",
+"pinyin": "lánqiú",
+"num": "lan2 qiu2",
+"vi": "bóng rổ",
+"en": [
+"basketball"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"只"
+],
+"hanviet": "LAM CẦU",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 470
+},
+{
+"id": "zh2-踢",
+"hanzi": "踢",
+"trad": "",
+"pinyin": "tī",
+"num": "ti1",
+"vi": "đá",
+"en": [
+"to kick",
+"to play (e.g. soccer)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THÍCH",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 471
+},
+{
+"id": "zh2-足球",
+"hanzi": "足球",
+"trad": "",
+"pinyin": "zúqiú",
+"num": "zu2 qiu2",
+"vi": "bóng đá",
+"en": [
+"soccer ball",
+"a football"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "TÚC CẦU",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 472
+},
+{
+"id": "zh2-球",
+"hanzi": "球",
+"trad": "",
+"pinyin": "qiú",
+"num": "qiu2",
+"vi": "quả bóng",
+"en": [
+"ball",
+"sphere"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个",
+"场"
+],
+"hanviet": "CẦU",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 473
+},
+{
+"id": "zh2-游泳",
+"hanzi": "游泳",
+"trad": "",
+"pinyin": "yóuyǒng",
+"num": "you2 yong3",
+"vi": "bơi",
+"en": [
+"swimming",
+"to swim"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "DU VỊNH",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 474
+},
+{
+"id": "zh2-游",
+"hanzi": "游",
+"trad": "",
+"pinyin": "yóu",
+"num": "you2",
+"vi": "bơi",
+"en": [
+"surname You"
+],
+"pos": [
+"v",
+"g",
+"vn"
+],
+"classifiers": [],
+"hanviet": "DU",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 475
+},
+{
+"id": "zh2-不错",
+"hanzi": "不错",
+"trad": "不錯",
+"pinyin": "bùcuò",
+"num": "bu4 cuo4",
+"vi": "khá tốt, không tệ",
+"en": [
+"correct",
+"right"
+],
+"pos": [
+"a"
+],
+"classifiers": [],
+"hanviet": "BẤT THÁC",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 476
+},
+{
+"id": "zh2-地",
+"hanzi": "地",
+"trad": "",
+"pinyin": "de",
+"num": "de5",
+"vi": "(trợ từ trạng ngữ)",
+"en": [
+"-ly",
+"structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct"
+],
+"pos": [
+"u",
+"n"
+],
+"classifiers": [],
+"hanviet": "ĐỊA",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 477
+},
+{
+"id": "zh2-那么",
+"hanzi": "那么",
+"trad": "那麼",
+"pinyin": "nàme",
+"num": "na4 me5",
+"vi": "như thế, vậy thì",
+"en": [
+"like that",
+"in that way"
+],
+"pos": [
+"r",
+"c"
+],
+"classifiers": [],
+"hanviet": "NA MA",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 478
+},
+{
+"id": "zh2-这么",
+"hanzi": "这么",
+"trad": "這麼",
+"pinyin": "zhème",
+"num": "zhe4 me5",
+"vi": "như thế này",
+"en": [
+"so much",
+"this much"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "GIÁ MA",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 479
+},
+{
+"id": "zh2-那样",
+"hanzi": "那样",
+"trad": "那樣",
+"pinyin": "nàyàng",
+"num": "na4 yang4",
+"vi": "như vậy",
+"en": [
+"that kind",
+"that sort"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "NA DẠNG",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 480
+},
+{
+"id": "zh2-这样",
+"hanzi": "这样",
+"trad": "這樣",
+"pinyin": "zhèyàng",
+"num": "zhe4 yang4",
+"vi": "như thế này",
+"en": [
+"this kind of",
+"so"
+],
+"pos": [
+"r"
+],
+"classifiers": [],
+"hanviet": "GIÁ DẠNG",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 481
+},
+{
+"id": "zh2-爱好",
+"hanzi": "爱好",
+"trad": "愛好",
+"pinyin": "àihào",
+"num": "ai4 hao4",
+"vi": "sở thích",
+"en": [
+"to like; to be fond of; to take pleasure in; to be keen on",
+"interest; hobby"
+],
+"pos": [
+"n",
+"v"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "ÁI HIẾU",
+"lesson": 27,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 482
+},
+{
+"id": "zh2-着",
+"hanzi": "着",
+"trad": "著",
+"pinyin": "zhe",
+"num": "zhe5",
+"vi": "(trợ từ: đang, trạng thái)",
+"en": [
+"aspect particle indicating action in progress or ongoing state"
+],
+"pos": [
+"u",
+"v",
+"n",
+"q"
+],
+"classifiers": [],
+"hanviet": "TRƯỚC",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 483
+},
+{
+"id": "zh2-站",
+"hanzi": "站",
+"trad": "",
+"pinyin": "zhàn",
+"num": "zhan4",
+"vi": "đứng; trạm",
+"en": [
+"station",
+"to stand"
+],
+"pos": [
+"v",
+"n",
+"q"
+],
+"classifiers": [],
+"hanviet": "TRẠM",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 484
+},
+{
+"id": "zh2-眼睛",
+"hanzi": "眼睛",
+"trad": "",
+"pinyin": "yǎnjing",
+"num": "yan3 jing5",
+"vi": "mắt",
+"en": [
+"eye"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"只",
+"双"
+],
+"hanviet": "NHÃN TÌNH",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 485
+},
+{
+"id": "zh2-位",
+"hanzi": "位",
+"trad": "",
+"pinyin": "wèi",
+"num": "wei4",
+"vi": "vị (lượng từ lịch sự)",
+"en": [
+"position",
+"location"
+],
+"pos": [
+"q",
+"g"
+],
+"classifiers": [],
+"hanviet": "VỊ",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 486
+},
+{
+"id": "zh2-跟",
+"hanzi": "跟",
+"trad": "",
+"pinyin": "gēn",
+"num": "gen1",
+"vi": "với, cùng",
+"en": [
+"heel",
+"to follow closely"
+],
+"pos": [
+"p",
+"v"
+],
+"classifiers": [],
+"hanviet": "CÂN",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 487
+},
+{
+"id": "zh2-动",
+"hanzi": "动",
+"trad": "動",
+"pinyin": "dòng",
+"num": "dong4",
+"vi": "động, cử động",
+"en": [
+"(of sth) to move",
+"to set in movement"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "ĐỘNG",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 488
+},
+{
+"id": "zh2-过来",
+"hanzi": "过来",
+"trad": "過來",
+"pinyin": "guòlai",
+"num": "guo4 lai5",
+"vi": "qua đây",
+"en": [
+"see 过来"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "QUÁ LAI",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 489
+},
+{
+"id": "zh2-过去",
+"hanzi": "过去",
+"trad": "過去",
+"pinyin": "guòqu",
+"num": "guo4 qu5",
+"vi": "qua đó; quá khứ",
+"en": [
+"(verb suffix)"
+],
+"pos": [
+"v",
+"t"
+],
+"classifiers": [],
+"hanviet": "QUÁ KHỨ",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 490
+},
+{
+"id": "zh2-上来",
+"hanzi": "上来",
+"trad": "上來",
+"pinyin": "shànglai",
+"num": "shang4 lai5",
+"vi": "lên đây",
+"en": [
+"to come up",
+"to approach"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG LAI",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 491
+},
+{
+"id": "zh2-上去",
+"hanzi": "上去",
+"trad": "",
+"pinyin": "shàngqu",
+"num": "shang4 qu5",
+"vi": "lên đó",
+"en": [
+"to go up"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG KHỨ",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 492
+},
+{
+"id": "zh2-下来",
+"hanzi": "下来",
+"trad": "下來",
+"pinyin": "xiàlai",
+"num": "xia4 lai5",
+"vi": "xuống đây",
+"en": [
+"to come down",
+"(completed action marker)"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "HẠ LAI",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 493
+},
+{
+"id": "zh2-下去",
+"hanzi": "下去",
+"trad": "",
+"pinyin": "xiàqu",
+"num": "xia4 qu5",
+"vi": "xuống đó",
+"en": [
+"to go down",
+"to descend"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "HẠ KHỨ",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 494
+},
+{
+"id": "zh2-进来",
+"hanzi": "进来",
+"trad": "進來",
+"pinyin": "jìnlai",
+"num": "jin4 lai5",
+"vi": "vào đây",
+"en": [
+"to come in"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TIẾN LAI",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 495
+},
+{
+"id": "zh2-进去",
+"hanzi": "进去",
+"trad": "進去",
+"pinyin": "jìnqu",
+"num": "jin4 qu5",
+"vi": "vào đó",
+"en": [
+"to go in"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "TIẾN KHỨ",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 496
+},
+{
+"id": "zh2-出来",
+"hanzi": "出来",
+"trad": "出來",
+"pinyin": "chūlai",
+"num": "chu1 lai5",
+"vi": "ra đây",
+"en": [
+"to come out",
+"to appear"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "XUẤT LAI",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 497
+},
+{
+"id": "zh2-出去",
+"hanzi": "出去",
+"trad": "",
+"pinyin": "chūqu",
+"num": "chu1 qu5",
+"vi": "ra ngoài đó",
+"en": [
+"to go out"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "XUẤT KHỨ",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 498
+},
+{
+"id": "zh2-回来",
+"hanzi": "回来",
+"trad": "回來",
+"pinyin": "huílai",
+"num": "hui2 lai5",
+"vi": "về đây",
+"en": [
+"to return; to come back"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "HỒI LAI",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 499
+},
+{
+"id": "zh2-回去",
+"hanzi": "回去",
+"trad": "",
+"pinyin": "huíqu",
+"num": "hui2 qu5",
+"vi": "về đó",
+"en": [
+"to return",
+"to go back"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "HỒI KHỨ",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 500
+},
+{
+"id": "zh2-起来",
+"hanzi": "起来",
+"trad": "起來",
+"pinyin": "qǐlai",
+"num": "qi3 lai5",
+"vi": "dậy, lên",
+"en": [
+"to stand up",
+"to get up"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "KHỞI LAI",
+"lesson": 28,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 501
+},
+{
+"id": "zh2-过",
+"hanzi": "过",
+"trad": "過",
+"pinyin": "guo",
+"num": "guo5",
+"vi": "(trợ từ: đã từng)",
+"en": [
+"(experienced action marker)"
+],
+"pos": [
+"u",
+"v",
+"d",
+"g"
+],
+"classifiers": [],
+"hanviet": "QUA",
+"lesson": 29,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 502
+},
+{
+"id": "zh2-次",
+"hanzi": "次",
+"trad": "",
+"pinyin": "cì",
+"num": "ci4",
+"vi": "lần",
+"en": [
+"next in sequence",
+"second"
+],
+"pos": [
+"qv",
+"a",
+"g"
+],
+"classifiers": [],
+"hanviet": "THỨ",
+"lesson": 29,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 503
+},
+{
+"id": "zh2-已经",
+"hanzi": "已经",
+"trad": "已經",
+"pinyin": "yǐjīng",
+"num": "yi3 jing1",
+"vi": "đã",
+"en": [
+"already"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "DĨ KINH",
+"lesson": 29,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 504
+},
+{
+"id": "zh2-上网",
+"hanzi": "上网",
+"trad": "上網",
+"pinyin": "shàngwǎng",
+"num": "shang4 wang3",
+"vi": "lên mạng",
+"en": [
+"to go online",
+"to connect to the Internet"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [],
+"hanviet": "THƯỢNG VÕNG",
+"lesson": 29,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 505
+},
+{
+"id": "zh2-网上",
+"hanzi": "网上",
+"trad": "網上",
+"pinyin": "wǎngshàng",
+"num": "wang3 shang4",
+"vi": "trên mạng",
+"en": [
+"online"
+],
+"pos": [
+"s"
+],
+"classifiers": [],
+"hanviet": "VÕNG THƯỢNG",
+"lesson": 29,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 506
+},
+{
+"id": "zh2-面",
+"hanzi": "面",
+"trad": "",
+"pinyin": "miàn",
+"num": "mian4",
+"vi": "mặt; mì",
+"en": [
+"face",
+"side"
+],
+"pos": [
+"n",
+"q",
+"v",
+"g"
+],
+"classifiers": [],
+"hanviet": "DIỆN",
+"lesson": 29,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 507
+},
+{
+"id": "zh2-时",
+"hanzi": "时",
+"trad": "旹",
+"pinyin": "shí",
+"num": "shi2",
+"vi": "lúc, khi",
+"en": [
+"old variant of 时"
+],
+"pos": [
+"g",
+"t"
+],
+"classifiers": [],
+"hanviet": "THỜI",
+"lesson": 29,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 508
+},
+{
+"id": "zh2-周",
+"hanzi": "周",
+"trad": "",
+"pinyin": "zhōu",
+"num": "zhou1",
+"vi": "tuần",
+"en": [
+"surname Zhou",
+"Zhou Dynasty (1046-256 BC)"
+],
+"pos": [
+"qt",
+"nr",
+"g",
+"n",
+"tg"
+],
+"classifiers": [],
+"hanviet": "CHU",
+"lesson": 29,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 509
+},
+{
+"id": "zh2-打",
+"hanzi": "打",
+"trad": "",
+"pinyin": "dǎ",
+"num": "da3",
+"vi": "đánh, gọi (điện)",
+"en": [
+"to beat",
+"to strike"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "ĐẢ",
+"lesson": 29,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 510
+},
+{
+"id": "zh2-快要",
+"hanzi": "快要",
+"trad": "",
+"pinyin": "kuàiyào",
+"num": "kuai4 yao4",
+"vi": "sắp",
+"en": [
+"nearly at the point of (doing sth); about to (do sth)"
+],
+"pos": [
+"d"
+],
+"classifiers": [],
+"hanviet": "KHOÁI YẾU",
+"lesson": 30,
+"level": 2,
+"audio": false,
+"v3": true,
+"not3": false,
+"order": 511
+},
+{
+"id": "zh2-快乐",
+"hanzi": "快乐",
+"trad": "快樂",
+"pinyin": "kuàilè",
+"num": "kuai4 le4",
+"vi": "vui vẻ",
+"en": [
+"happy; joyful"
+],
+"pos": [
+"a",
+"an"
+],
+"classifiers": [],
+"hanviet": "KHOÁI LẠC",
+"lesson": 30,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 512
+},
+{
+"id": "zh2-生日",
+"hanzi": "生日",
+"trad": "",
+"pinyin": "shēngrì",
+"num": "sheng1 ri4",
+"vi": "sinh nhật",
+"en": [
+"birthday"
+],
+"pos": [
+"n"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "SINH NHẬT",
+"lesson": 30,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 513
+},
+{
+"id": "zh2-过年",
+"hanzi": "过年",
+"trad": "過年",
+"pinyin": "guònián",
+"num": "guo4 nian2",
+"vi": "ăn Tết",
+"en": [
+"to celebrate the Chinese New Year"
+],
+"pos": [
+"v"
+],
+"classifiers": [],
+"hanviet": "QUÁ NIÊN",
+"lesson": 30,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 514
+},
+{
+"id": "zh2-开始",
+"hanzi": "开始",
+"trad": "開始",
+"pinyin": "kāishǐ",
+"num": "kai1 shi3",
+"vi": "bắt đầu",
+"en": [
+"to begin",
+"beginning"
+],
+"pos": [
+"v",
+"vn"
+],
+"classifiers": [
+"个"
+],
+"hanviet": "KHAI THUỶ",
+"lesson": 30,
+"level": 2,
+"audio": true,
+"v3": false,
+"not3": false,
+"order": 515
+},
+{
+"id": "zh2-正",
+"hanzi": "正",
+"trad": "",
+"pinyin": "zhèng",
+"num": "zheng4",
+"vi": "đang; đúng",
+"en": [
+"straight",
+"upright"
+],
+"pos": [
+"d",
+"b",
+"a",
+"v"
+],
+"classifiers": [],
+"hanviet": "CHÍNH",
+"lesson": 30,
+"level": 2,
+"audio": true,
+"v3": true,
+"not3": false,
+"order": 516
+}
+]

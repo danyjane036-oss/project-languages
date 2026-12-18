@@ -1,110 +1,106 @@
-import type { ReactNode } from "react";
-import { Link } from "react-router";
-import { speak } from "../lib/speech";
-
-export const LANG_COLOR = { ja: "#FFB5C1", zh: "#B7E1D1", en: "#A9D3FF", mix: "#FFE59A" } as const;
-
-export function Card({ children, className = "", ...rest }: { children: ReactNode; className?: string } & React.HTMLAttributes<HTMLElement>) {
-  return <section className={`card ${className}`} {...rest}>{children}</section>;
-}
+import type { ReactNode } from 'react'
+import { Link } from 'react-router'
+import { parseRuby, KANJI_RE } from '../lib/ja'
+import { speak, plainText } from '../lib/speech'
 
 export function ArrowDot({ small = false }: { small?: boolean }) {
-  const s = small ? "h-7 w-7 text-sm" : "h-8 w-8 text-base";
+  const s = small ? 'h-6 w-6' : 'h-7 w-7'
   return (
-    <span aria-hidden className={`inline-flex shrink-0 items-center justify-center rounded-full bg-sun font-extrabold text-ink ${s}`}>→</span>
-  );
+    <span className={`${s} inline-flex items-center justify-center rounded-full bg-sun text-ink`}>
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" aria-hidden="true">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </svg>
+    </span>
+  )
 }
 
-export function PillLink({ to, children, className = "" }: { to: string; children: ReactNode; className?: string }) {
+export function PillLink({ to, children }: { to: string; children: ReactNode }) {
   return (
-    <Link to={to} className={`inline-flex items-center gap-3 whitespace-nowrap rounded-full bg-ink py-3 pl-6 pr-3 font-bold text-white hover:bg-[#2a2a2a] ${className}`}>
-      {children}
-      <ArrowDot small />
+    <Link
+      to={to}
+      className="inline-flex items-center gap-3 rounded-full bg-ink py-3 pl-6 pr-3 text-[15px] font-bold text-white no-underline hover:bg-[#2a2a2a]"
+    >
+      {children} <ArrowDot />
     </Link>
-  );
+  )
 }
 
-export function PillButton({ onClick, children, className = "", disabled }: { onClick: () => void; children: ReactNode; className?: string; disabled?: boolean }) {
-  return (
-    <button type="button" onClick={onClick} disabled={disabled}
-      className={`rounded-full bg-ink px-6 py-3 font-bold text-white hover:bg-[#2a2a2a] disabled:opacity-40 ${className}`}>
-      {children}
-    </button>
-  );
+export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
+  return <section className={`card ${className}`}>{children}</section>
 }
 
-export function GhostButton({ onClick, children, className = "", disabled }: { onClick: () => void; children: ReactNode; className?: string; disabled?: boolean }) {
+export function Bar({ pct, color = '#111' }: { pct: number; color?: string }) {
   return (
-    <button type="button" onClick={onClick} disabled={disabled}
-      className={`rounded-full px-4 py-2.5 text-sm font-bold hover:bg-sand disabled:opacity-40 ${className}`}>
-      {children}
+    <div className="h-2.5 rounded-full bg-sand">
+      <div className="h-full rounded-full" style={{ width: `${Math.min(100, Math.round(pct))}%`, background: color }} />
+    </div>
+  )
+}
+
+export function SpeakButton({ text, lang = 'ja-JP' }: { text: string; lang?: 'ja-JP' | 'en-US' | 'zh-CN' }) {
+  return (
+    <button
+      type="button"
+      aria-label="Nghe phát âm"
+      onClick={(e) => {
+        e.stopPropagation()
+        speak(plainText(text), lang)
+      }}
+      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-sand hover:bg-line"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#111" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M4 9v6h4l5 4V5L8 9H4Z" />
+        <path d="M16 9a4 4 0 0 1 0 6" />
+      </svg>
     </button>
-  );
+  )
+}
+
+/**
+ * Hiển thị câu có furigana {漢字|かな}.
+ * mode "smart": chỉ hiện furigana cho chữ có kanji bạn chưa học.
+ */
+export function Ruby({
+  text,
+  mode = 'smart',
+  known,
+  highlight,
+}: {
+  text: string
+  mode?: 'all' | 'smart' | 'none'
+  known?: Set<string>
+  highlight?: string
+}) {
+  return (
+    <span className="font-jp">
+      {parseRuby(text).map((p, i) => {
+        const hl = highlight && p.base.includes(highlight)
+        const body = hl ? <mark className="rounded bg-sun px-0.5">{p.base}</mark> : p.base
+        if (!p.ruby || mode === 'none') return <span key={i}>{body}</span>
+        if (mode === 'smart' && known) {
+          const ks = p.base.match(KANJI_RE) ?? []
+          if (ks.length && ks.every((k) => known.has(k))) return <span key={i}>{body}</span>
+        }
+        return (
+          <ruby key={i}>
+            {body}
+            <rt>{p.ruby}</rt>
+          </ruby>
+        )
+      })}
+    </span>
+  )
 }
 
 export function BackLink({ to, children }: { to: string; children: ReactNode }) {
-  return <Link to={to} className="inline-block rounded-full px-3 py-1.5 text-sm font-bold text-muted hover:bg-sand">← {children}</Link>;
-}
-
-export function Bar({ value, color = LANG_COLOR.ja, label }: { value: number; color?: string; label?: string }) {
-  const pct = Math.max(0, Math.min(100, Math.round(value * 100)));
   return (
-    <div className="h-2.5 w-full overflow-hidden rounded-full bg-sand" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label={label}>
-      <div className="h-full rounded-full" style={{ width: `${pct}%`, background: color }} />
-    </div>
-  );
-}
-
-export function SpeakButton({ text, lang = "ja-JP", label = "Nghe" }: { text: string; lang?: string; label?: string }) {
-  return (
-    <button type="button" onClick={(e) => { e.stopPropagation(); speak(text, lang); }} aria-label={label} title={label}
-      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-sand hover:bg-line">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-        <path d="M11 5 6 9H3v6h3l5 4V5z" /><path d="M15.5 8.5a5 5 0 0 1 0 7" /><path d="M18.5 5.5a9 9 0 0 1 0 13" />
+    <Link to={to} className="inline-flex items-center gap-2 font-extrabold no-underline">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
+        <path d="M19 12H5M11 6l-6 6 6 6" />
       </svg>
-    </button>
-  );
+      {children}
+    </Link>
+  )
 }
 
-// Câu tiếng Nhật có furigana, viết dạng {漢字|かんじ}. Chuỗi không có dấu {} thì hiện bình thường.
-export function Ruby({ text, show = true, className = "" }: { text: string; show?: boolean; className?: string }) {
-  const parts = text.split(/(\{[^|}]+\|[^}]+\})/g);
-  return (
-    <span className={`font-jp ${className}`}>
-      {parts.map((p, i) => {
-        const m = p.match(/^\{([^|}]+)\|([^}]+)\}$/);
-        if (!m) return <span key={i}>{p}</span>;
-        return show
-          ? <ruby key={i}>{m[1]}<rt className="text-[0.5em] text-[#5C5751]">{m[2]}</rt></ruby>
-          : <span key={i}>{m[1]}</span>;
-      })}
-    </span>
-  );
-}
-
-// Khung nút chuyển chế độ: nền sand, nút đang chọn nền ink
-export function ModeSwitch<T extends string>({ value, onChange, options, label }: {
-  value: T; onChange: (v: T) => void; label: string;
-  options: { value: T; label: string; count?: number }[];
-}) {
-  return (
-    <div role="tablist" aria-label={label} className="grid w-full grid-cols-2 gap-1 rounded-[22px] bg-paper p-1 sm:flex sm:w-auto sm:flex-wrap sm:rounded-full">
-      {options.map((o) => {
-        const on = o.value === value;
-        return (
-          <button key={o.value} type="button" role="tab" aria-selected={on} onClick={() => onChange(o.value)}
-            className={`rounded-full px-4 py-2.5 text-sm font-bold ${on ? "bg-ink text-white" : "hover:bg-line"}`}>
-            {o.label}
-            {o.count != null && <span className={`ml-1.5 ${on ? "text-white/60" : "text-muted/70"}`}>{o.count}</span>}
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
-export function Label({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <div className={`lbl ${className}`}>{children}</div>;
-}
-
-export const inputCls = "w-full rounded-[18px] border-2 border-line bg-white px-4 py-3 outline-none focus:border-ink";
+export const LANG_COLOR = { ja: '#FFB5C1', en: '#A9D3FF', zh: '#B7E1D1', mix: '#FFE59A' } as const

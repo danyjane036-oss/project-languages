@@ -1,0 +1,181 @@
+[
+{"n":16,"zh":"九月去北京旅游最好","title":"Tháng 9 đi Bắc Kinh du lịch là đẹp nhất","topic":"Du lịch, thời tiết",
+ "grammar":[
+  {"pattern":"最 + tính từ / động từ","explain":"最 = nhất, đứng trước tính từ hoặc động từ chỉ cảm xúc: 最好 tốt nhất, 最喜欢 thích nhất.","examples":[["九月去北京旅游最好。","Tháng 9 đi Bắc Kinh du lịch là tốt nhất."],["我最喜欢喝茶。","Tôi thích uống trà nhất."]]},
+  {"pattern":"要 + động từ (sắp, định)","explain":"要 đứng trước động từ: muốn / định / sẽ làm. Phủ định ý muốn dùng 不想 (không nói 不要 với nghĩa này).","examples":[["我要去中国旅游。","Tôi định đi Trung Quốc du lịch."],["明天要下雨。","Mai trời sẽ mưa."]]},
+  {"pattern":"Số lớn: 万","v3":true,"explain":"Tiếng Trung đếm theo 万 (vạn = 10.000): 一万 = 10.000, 十万 = 100.000.","examples":[["一张机票两千块。","Một vé máy bay 2.000 tệ."],["这个酒店一年来三万个外国人。","Khách sạn này mỗi năm có 30.000 người nước ngoài đến."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["最","我","喜欢","旅游"],"answer":"我最喜欢旅游","vi":"Tôi thích đi du lịch nhất."},
+  {"type":"vz","prompt":"Hôm nay trời nắng, ngày mai trời âm u.","answers":["今天晴，明天阴。","今天是晴天，明天是阴天。"]},
+  {"type":"vz","prompt":"Tôi muốn mua một vé máy bay.","answers":["我想买一张机票。","我要买一张机票。"],"v3":true},
+  {"type":"zv","prompt":"你什么时候去机场？","answers":["Khi nào bạn ra sân bay?"]}
+ ]},
+{"n":17,"zh":"我每天六点起床","title":"Ngày nào tôi cũng dậy lúc 6 giờ","topic":"Thói quen, sức khoẻ",
+ "grammar":[
+  {"pattern":"每 + lượng từ + danh từ (+ 都)","explain":"每 = mỗi; thường đi với 都 phía sau: 每天都… ngày nào cũng.","examples":[["我每天六点起床。","Ngày nào tôi cũng dậy lúc 6 giờ."],["他每个星期都去跑步。","Tuần nào anh ấy cũng đi chạy bộ."]]},
+  {"pattern":"多 + tính từ？(hỏi mức độ)","explain":"多 + 大/高/长/远 dùng để hỏi bao nhiêu: 多大 bao nhiêu tuổi, 多长时间 bao lâu.","examples":[["你每天运动多长时间？","Mỗi ngày bạn vận động bao lâu?"],["你的孩子多大了？","Con bạn bao nhiêu tuổi rồi?"]]},
+  {"pattern":"经常 / 有时","v3":true,"explain":"经常 = thường xuyên; 有时 = có lúc. Đứng trước động từ.","examples":[["我经常跑步，有时也游泳。","Tôi hay chạy bộ, đôi khi cũng đi bơi."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["每天","我","都","跑步"],"answer":"我每天都跑步","vi":"Ngày nào tôi cũng chạy bộ."},
+  {"type":"vz","prompt":"Bạn mỗi ngày ngủ bao lâu?","answers":["你每天睡多长时间？"]},
+  {"type":"vz","prompt":"Tôi hơi đau đầu, muốn đi hiệu thuốc.","answers":["我头有点儿疼，想去药店。"],"v3":true},
+  {"type":"zv","prompt":"运动对身体很好。","answers":["Vận động rất tốt cho cơ thể."]}
+ ]},
+{"n":18,"zh":"左边那个红色的是我的","title":"Cái màu đỏ bên trái là của tôi","topic":"Màu sắc, vị trí, cụm 的",
+ "grammar":[
+  {"pattern":"Cụm 的 (thay cho danh từ)","explain":"Tính từ/danh từ/đại từ + 的 có thể đứng một mình thay cho danh từ đã biết: 红色的 = cái màu đỏ, 我的 = của tôi.","examples":[["左边那个红色的是我的。","Cái màu đỏ bên trái là của tôi."],["这个杯子是谁的？——是李老师的。","Cái cốc này của ai? — Của thầy Lý."]]},
+  {"pattern":"Phương vị từ: 左边 / 右边 / 旁边 / 上面 / 下面 / 里面 / 外面","explain":"Danh từ + phương vị từ chỉ vị trí: 桌子上面 trên bàn, 学校旁边 cạnh trường. Đi với 在 hoặc 有.","examples":[["我家在商店旁边。","Nhà tôi ở cạnh cửa hàng."],["书包里面有两本书。","Trong cặp có hai quyển sách."]]},
+  {"pattern":"Động từ + 一下","explain":"Làm thử, làm một chút cho nhẹ nhàng lịch sự: 看一下 xem một chút, 介绍一下.","examples":[["你看一下，哪个颜色好？","Bạn xem thử, màu nào đẹp?"]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["是","那个","我的","白色的"],"answer":"那个白色的是我的","vi":"Cái màu trắng kia là của tôi."},
+  {"type":"vz","prompt":"Bên trái là trường học, bên phải là bệnh viện.","answers":["左边是学校，右边是医院。"]},
+  {"type":"vz","prompt":"Bạn thích màu gì?","answers":["你喜欢什么颜色？"]},
+  {"type":"zv","prompt":"外面很冷，里面很热。","answers":["Bên ngoài rất lạnh, bên trong rất nóng."],"v3":true}
+ ]},
+{"n":19,"zh":"这个工作是他帮我介绍的","title":"Công việc này là anh ấy giới thiệu giúp tôi","topic":"Giới thiệu, giúp đỡ, gia đình",
+ "grammar":[
+  {"pattern":"是 … 的 (nhấn mạnh người làm / cách làm)","explain":"Ôn bài 15 HSK 1: với việc đã xảy ra, 是…的 nhấn mạnh ai làm, làm thế nào, ở đâu, khi nào.","examples":[["这个工作是他帮我介绍的。","Công việc này là anh ấy giới thiệu giúp tôi."],["这些菜是我妻子做的。","Những món này là vợ tôi nấu."]]},
+  {"pattern":"帮 + người + động từ","explain":"帮 / 帮助 = giúp; 帮我 + V = giúp tôi làm V. 帮忙 là động-tân, không mang tân ngữ: 帮我的忙 (không nói 帮忙我).","examples":[["你能帮我看一下吗？","Bạn xem giúp tôi một chút được không?"],["谢谢你帮忙！","Cảm ơn bạn đã giúp!"]]},
+  {"pattern":"姓 — 叫","explain":"姓 = họ; 叫 = tên. Hỏi lịch sự: 您贵姓？ → 我姓王，叫王方.","examples":[["您贵姓？——我姓张。","Ngài họ gì? — Tôi họ Trương."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["是","这本书","我丈夫","买的"],"answer":"这本书是我丈夫买的","vi":"Quyển sách này là chồng tôi mua."},
+  {"type":"vz","prompt":"Để tôi giới thiệu một chút: đây là ông nội tôi.","answers":["我来介绍一下，这是我爷爷。"],"v3":true},
+  {"type":"vz","prompt":"Chào mừng bạn đến nhà tôi!","answers":["欢迎你来我家！"]},
+  {"type":"zv","prompt":"服务员，请帮我们拿一下菜单。","answers":["Phục vụ ơi, lấy giúp chúng tôi thực đơn."],"note":"菜单 = thực đơn"}
+ ]},
+{"n":20,"zh":"就买这件吧","title":"Mua luôn cái này đi","topic":"Mua sắm, lựa chọn",
+ "grammar":[
+  {"pattern":"A 还是 B？","explain":"Câu hỏi lựa chọn: A hay B? Khác 或者 (dùng trong câu trần thuật).","examples":[["你喝红茶还是绿茶？","Bạn uống hồng trà hay trà xanh?"],["你买这条还是那条？","Bạn mua chiếc này hay chiếc kia?"]]},
+  {"pattern":"就 (chính là, thì … luôn)","explain":"就 nhấn mạnh quyết định nhanh hoặc khẳng định: 就买这件吧 mua luôn cái này đi; 他就是我丈夫 anh ấy chính là chồng tôi.","examples":[["就买这件吧。","Mua luôn cái này đi."],["商场就在前面。","Trung tâm thương mại ở ngay phía trước."]]},
+  {"pattern":"Lượng từ 条 / 张 / 件","explain":"条: vật dài (裤子, 鱼, 路); 张: vật phẳng (票, 桌子); 件: quần áo, sự việc (衣服, 事情).","examples":[["我买了一条裤子和两件衣服。","Tôi mua một chiếc quần và hai cái áo."],["三张门票多少钱？","Ba vé vào cửa bao nhiêu tiền?"]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["还是","你","咖啡","喝","茶"],"answer":"你喝咖啡还是茶","vi":"Bạn uống cà phê hay trà?"},
+  {"type":"vz","prompt":"Dưa hấu bao nhiêu tiền một cân (kg)?","answers":["西瓜多少钱一公斤？"]},
+  {"type":"vz","prompt":"Chiếc quần này hơi dài.","answers":["这条裤子有点儿长。"],"v3":true},
+  {"type":"zv","prompt":"我不吃羊肉，我想吃鱼。","answers":["Tôi không ăn thịt cừu, tôi muốn ăn cá."]}
+ ]},
+{"n":21,"zh":"你怎么不吃了","title":"Sao bạn không ăn nữa?","topic":"Hỏi và giải thích lý do",
+ "grammar":[
+  {"pattern":"因为 …，所以 …","explain":"Bởi vì … nên …; có thể bỏ một trong hai vế liên từ.","examples":[["因为下雨，所以我没去。","Vì trời mưa nên tôi không đi."],["我很累，所以想休息。","Tôi rất mệt nên muốn nghỉ."]]},
+  {"pattern":"怎么 (hỏi lý do, ngạc nhiên)","explain":"怎么 + động từ: sao lại …? (ngạc nhiên). 为什么 trung tính hơn.","examples":[["你怎么不吃了？","Sao bạn không ăn nữa?"],["你为什么学汉语？","Sao bạn học tiếng Hán?"]]},
+  {"pattern":"虽然 …，但是 …","v3":true,"explain":"Tuy … nhưng …; tiếng Trung thường dùng cả hai liên từ.","examples":[["虽然汉语有点儿难，但是很有意思。","Tuy tiếng Hán hơi khó nhưng rất thú vị."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["因为","所以","下雨","我","没去"],"answer":"因为下雨所以我没去","vi":"Vì trời mưa nên tôi không đi."},
+  {"type":"vz","prompt":"Sao bạn lại cười?","answers":["你怎么笑了？","你为什么笑？"]},
+  {"type":"vz","prompt":"Bộ phim này chán quá.","answers":["这个电影太没意思了。"],"v3":true},
+  {"type":"zv","prompt":"不好意思，我来晚了。","answers":["Ngại quá, tôi đến muộn."],"v3":true}
+ ]},
+{"n":22,"zh":"你家离公司远吗","title":"Nhà bạn có xa công ty không?","topic":"Khoảng cách, đường đi, phương tiện",
+ "grammar":[
+  {"pattern":"A 离 B + 远 / 近","explain":"离 chỉ khoảng cách giữa hai nơi (hoặc thời điểm): 我家离公司很近.","examples":[["你家离公司远吗？","Nhà bạn có xa công ty không?"],["学校离车站不远。","Trường cách nhà ga không xa."]]},
+  {"pattern":"从 A 到 B","explain":"Từ A đến B (nơi chốn hoặc thời gian).","examples":[["从我家到公司要坐四十分钟地铁。","Từ nhà tôi đến công ty phải đi tàu điện ngầm 40 phút."],["我从九点到五点工作。","Tôi làm từ 9 giờ đến 5 giờ."]]},
+  {"pattern":"往 / 向 + phương hướng + động từ","explain":"往前走 đi thẳng về phía trước, 向左 về bên trái.","examples":[["往前走，就到车站了。","Đi thẳng về phía trước là tới bến xe."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["离","我家","很近","学校"],"answer":"我家离学校很近","vi":"Nhà tôi rất gần trường."},
+  {"type":"vz","prompt":"Từ đây đến sân bay đi bằng gì?","answers":["从这儿到机场怎么去？","从这儿到机场坐什么去？"]},
+  {"type":"vz","prompt":"Hôm nay tôi đi xe đạp đi làm.","answers":["今天我骑自行车去上班。","今天我是骑自行车去上班的。"],"note":"骑 = cưỡi, đi (xe đạp)"},
+  {"type":"zv","prompt":"路上车很多，我们打车吧。","answers":["Trên đường nhiều xe, chúng ta bắt taxi nhé."],"v3":true}
+ ]},
+{"n":23,"zh":"让我想想再告诉你","title":"Để tôi nghĩ đã rồi nói với bạn","topic":"Hẹn gặp, nhờ vả",
+ "grammar":[
+  {"pattern":"让 + người + động từ","explain":"让 = để cho, bảo ai làm gì: 让我想想 để tôi nghĩ đã.","examples":[["让我想想再告诉你。","Để tôi nghĩ đã rồi nói với bạn."],["妈妈让我早点儿回家。","Mẹ bảo tôi về nhà sớm một chút."]]},
+  {"pattern":"Lặp động từ: VV / V一V","explain":"Lặp động từ để làm nhẹ, làm thử: 想想, 看看, 等一等. Động từ hai âm tiết lặp ABAB: 休息休息.","examples":[["你等一等，我马上来。","Bạn đợi một chút, tôi tới ngay."],["我们准备准备吧。","Chúng ta chuẩn bị một chút nhé."]]},
+  {"pattern":"再 (rồi mới …)","explain":"再 = sau đó mới; V1 了 / V1 后 + 再 + V2.","examples":[["吃了饭再走吧。","Ăn cơm xong rồi hãy đi."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["让","我","想想","再告诉你"],"answer":"让我想想再告诉你","vi":"Để tôi nghĩ đã rồi nói bạn."},
+  {"type":"vz","prompt":"Tôi đợi bạn ở cửa.","answers":["我在门口等你。"],"v3":true},
+  {"type":"vz","prompt":"Hi vọng bạn thích món quà này.","answers":["希望你喜欢这个礼物。"],"note":"礼物 = quà"},
+  {"type":"zv","prompt":"我们一起去送他吧。","answers":["Chúng ta cùng đi tiễn anh ấy nhé."]}
+ ]},
+{"n":24,"zh":"题太多，我没做完","title":"Nhiều câu quá, tôi làm không kịp","topic":"Học tập, thi cử, bổ ngữ kết quả",
+ "grammar":[
+  {"pattern":"Bổ ngữ kết quả: V + 完 / 懂 / 错 / 好 / 到","explain":"Động từ + bổ ngữ cho biết kết quả: 做完 làm xong, 听懂 nghe hiểu, 写错 viết sai. Phủ định bằng 没: 没做完.","examples":[["题太多，我没做完。","Nhiều câu quá, tôi làm chưa xong."],["老师说的话你听懂了吗？","Lời thầy nói bạn nghe hiểu chưa?"],["这个字你写错了。","Chữ này bạn viết sai rồi."]]},
+  {"pattern":"第 + số (thứ tự)","explain":"第一 thứ nhất, 第二次 lần thứ hai.","examples":[["这是我第一次考试。","Đây là lần thi đầu tiên của tôi."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["我","没","作业","做完"],"answer":"我没做完作业","vi":"Tôi chưa làm xong bài tập.","note":"作业 = bài tập"},
+  {"type":"vz","prompt":"Bạn nghe hiểu chưa?","answers":["你听懂了吗？"]},
+  {"type":"vz","prompt":"Câu hỏi thứ nhất tôi trả lời sai rồi.","answers":["第一个题我回答错了。","第一题我回答错了。"]},
+  {"type":"zv","prompt":"下个月开学，我要准备一下书包和本子。","answers":["Tháng sau khai giảng, tôi phải chuẩn bị cặp sách và vở."],"v3":true}
+ ]},
+{"n":25,"zh":"别找了，手机在桌子上呢","title":"Đừng tìm nữa, điện thoại ở trên bàn kìa","topic":"Đồ đạc, nhắc nhở",
+ "grammar":[
+  {"pattern":"别 + động từ (+ 了)","explain":"别 = đừng (khuyên, cấm). 别…了 = đừng … nữa (đang làm thì dừng).","examples":[["别找了，手机在桌子上呢。","Đừng tìm nữa, điện thoại ở trên bàn kìa."],["别忘了带手表。","Đừng quên mang đồng hồ."]]},
+  {"pattern":"…呢 (nhắc trạng thái hiện tại)","explain":"呢 cuối câu trần thuật nhấn mạnh tình trạng đang có, kiểu 'đấy/kìa'.","examples":[["他在床上睡觉呢。","Anh ấy đang ngủ trên giường kìa."]]},
+  {"pattern":"记得 / 忘","v3":true,"explain":"记得 = còn nhớ; 忘(了) = quên. 别忘了 = đừng quên.","examples":[["你还记得他的名字吗？","Bạn còn nhớ tên anh ấy không?"]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["别","了","看","电视"],"answer":"别看电视了","vi":"Đừng xem tivi nữa."},
+  {"type":"vz","prompt":"Tờ báo ở trên giường đấy.","answers":["报纸在床上呢。"],"v3":true},
+  {"type":"vz","prompt":"Đồng hồ của tôi hỏng rồi.","answers":["我的手表坏了。"],"v3":true},
+  {"type":"zv","prompt":"别打开门，外面很冷。","answers":["Đừng mở cửa, bên ngoài lạnh lắm."]}
+ ]},
+{"n":26,"zh":"他比我大三岁","title":"Anh ấy lớn hơn tôi ba tuổi","topic":"So sánh, khả năng",
+ "grammar":[
+  {"pattern":"A 比 B + tính từ (+ số lượng)","explain":"A hơn B; thêm số lượng/一点儿/多了 ở cuối: 他比我大三岁. Không dùng 很/非常 trong câu 比.","examples":[["他比我大三岁。","Anh ấy lớn hơn tôi ba tuổi."],["今天比昨天冷一点儿。","Hôm nay lạnh hơn hôm qua một chút."]]},
+  {"pattern":"A 没有 B + tính từ","explain":"Phủ định so sánh: A không bằng B.","examples":[["我没有他高。","Tôi không cao bằng anh ấy."]]},
+  {"pattern":"可能 (có lẽ)","explain":"可能 + động từ/câu: có lẽ, có thể.","examples":[["明天可能会下雨。","Ngày mai có lẽ sẽ mưa."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["比","我","他","高"],"answer":"他比我高","vi":"Anh ấy cao hơn tôi."},
+  {"type":"vz","prompt":"Đi tàu điện ngầm nhanh hơn đi xe buýt.","answers":["坐地铁比坐公交车快。","坐地铁比坐公共汽车快。"]},
+  {"type":"vz","prompt":"Hồi nhỏ tôi rất thích vẽ.","answers":["我小时候很喜欢画画。"],"v3":true},
+  {"type":"zv","prompt":"他可能不来了。","answers":["Có lẽ anh ấy không đến nữa."]}
+ ]},
+{"n":27,"zh":"你穿得太少了","title":"Bạn mặc ít quá","topic":"Bổ ngữ trình độ, thể thao",
+ "grammar":[
+  {"pattern":"V + 得 + tính từ (bổ ngữ trình độ)","explain":"Đánh giá hành động: 他跑得很快 anh ấy chạy rất nhanh. Có tân ngữ thì lặp động từ: 他唱歌唱得很好 (hoặc 他歌唱得很好).","examples":[["你穿得太少了。","Bạn mặc ít quá."],["她跳舞跳得很好。","Cô ấy nhảy rất đẹp."]]},
+  {"pattern":"Hỏi: V得怎么样？","explain":"Hỏi đánh giá: 他游泳游得怎么样？ Phủ định: V得不 + tính từ.","examples":[["你打篮球打得怎么样？——打得不太好。","Bạn chơi bóng rổ thế nào? — Không giỏi lắm."]]},
+  {"pattern":"这么 / 那么 + tính từ","v3":true,"explain":"这么 = như thế này (gần), 那么 = như thế kia: 这么贵, 那么远.","examples":[["今天怎么这么冷？","Sao hôm nay lạnh thế này?"]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["他","得","跑","很快"],"answer":"他跑得很快","vi":"Anh ấy chạy rất nhanh."},
+  {"type":"vz","prompt":"Bạn hát hay quá!","answers":["你唱歌唱得真好！","你唱得真好！"]},
+  {"type":"vz","prompt":"Sở thích của tôi là đá bóng.","answers":["我的爱好是踢足球。"],"v3":true},
+  {"type":"zv","prompt":"他游泳游得怎么样？","answers":["Anh ấy bơi thế nào?"]}
+ ]},
+{"n":28,"zh":"门开着呢","title":"Cửa đang mở đấy","topic":"Trạng thái 着, bổ ngữ xu hướng",
+ "grammar":[
+  {"pattern":"V + 着 (trạng thái kéo dài)","explain":"着 chỉ trạng thái đang được duy trì: 门开着 cửa đang mở, 他站着 anh ấy đang đứng. Phủ định: 没 V 着.","examples":[["门开着呢。","Cửa đang mở đấy."],["他手里拿着一本书。","Trong tay anh ấy đang cầm một quyển sách."]]},
+  {"pattern":"V1 着 + V2","explain":"Làm V2 trong trạng thái V1: 站着吃 đứng ăn, 笑着说 cười nói.","examples":[["别站着，坐下来吧。","Đừng đứng, ngồi xuống đi."]]},
+  {"pattern":"Bổ ngữ xu hướng: V + 来 / 去","v3":true,"explain":"来: về phía người nói; 去: rời xa người nói. 进来 vào đây, 出去 ra ngoài, 上来 lên đây, 回去 về đó.","examples":[["请进来！","Mời vào!"],["他出去了，一会儿回来。","Anh ấy ra ngoài rồi, lát nữa về."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["门","着","开","呢"],"answer":"门开着呢","vi":"Cửa đang mở đấy."},
+  {"type":"vz","prompt":"Anh ấy đang đứng ở cửa.","answers":["他在门口站着。"],"v3":true},
+  {"type":"vz","prompt":"Mời vào!","answers":["请进来！","请进！"],"v3":true},
+  {"type":"zv","prompt":"她笑着说：“欢迎欢迎！”","answers":["Cô ấy cười nói: “Hoan nghênh, hoan nghênh!”"]}
+ ]},
+{"n":29,"zh":"你看过那个电影吗","title":"Bạn đã xem bộ phim đó chưa?","topic":"Kinh nghiệm 过, số lần",
+ "grammar":[
+  {"pattern":"V + 过 (đã từng)","explain":"过 chỉ kinh nghiệm trong quá khứ. Phủ định: 没 V 过. Hỏi: V过…吗？/ V过没有？","examples":[["你看过那个电影吗？","Bạn đã xem bộ phim đó chưa?"],["我没去过北京。","Tôi chưa từng đi Bắc Kinh."]]},
+  {"pattern":"V + số + 次 (động lượng)","explain":"次 = lần, đứng sau động từ: 去过两次 đã đi hai lần. Tân ngữ là danh từ thường đứng sau 次; đại từ đứng trước.","examples":[["我看过两次这个电影。","Tôi đã xem bộ phim này hai lần."],["我见过他一次。","Tôi đã gặp anh ấy một lần."]]},
+  {"pattern":"已经 … 了","explain":"已经 = đã; thường đi với 了 cuối câu.","examples":[["我已经吃饭了。","Tôi ăn cơm rồi."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["你","过","中国菜","吃","吗"],"answer":"你吃过中国菜吗","vi":"Bạn đã ăn món Trung Quốc chưa?"},
+  {"type":"vz","prompt":"Tôi đã đi Thượng Hải ba lần.","answers":["我去过三次上海。","我去过上海三次。"],"note":"上海 = Thượng Hải"},
+  {"type":"vz","prompt":"Tuần này tôi lên mạng mua một chiếc quần.","answers":["这周我在网上买了一条裤子。"],"v3":true},
+  {"type":"zv","prompt":"他已经回家了。","answers":["Anh ấy đã về nhà rồi."]}
+ ]},
+{"n":30,"zh":"新年就要到了","title":"Năm mới sắp đến rồi","topic":"Sắp xảy ra, chúc mừng",
+ "grammar":[
+  {"pattern":"要 / 快要 / 就要 … 了","explain":"Sắp … rồi. 就要 có thể đi với thời gian cụ thể (明天就要…了); 快要 thì không.","examples":[["新年就要到了。","Năm mới sắp đến rồi."],["火车快要开了。","Tàu sắp chạy rồi."]]},
+  {"pattern":"Chúc: 祝 + người + …","explain":"祝你生日快乐 chúc bạn sinh nhật vui vẻ; 新年快乐 chúc mừng năm mới.","examples":[["祝你生日快乐！","Chúc bạn sinh nhật vui vẻ!"],["新年快乐！","Chúc mừng năm mới!"]]},
+  {"pattern":"正 / 正在 … (呢)","v3":true,"explain":"正(在) + V: đang V đúng lúc đó.","examples":[["我们正准备过年呢。","Chúng tôi đang chuẩn bị đón Tết."]]}
+ ],
+ "exercises":[
+  {"type":"order","tokens":["快要","了","考试","开始"],"answer":"考试快要开始了","vi":"Kỳ thi sắp bắt đầu rồi."},
+  {"type":"vz","prompt":"Chúc bạn sinh nhật vui vẻ!","answers":["祝你生日快乐！"]},
+  {"type":"vz","prompt":"Ngày mai là đi Trung Quốc rồi.","answers":["明天就要去中国了。"]},
+  {"type":"zv","prompt":"过年的时候，我们都回家。","answers":["Khi Tết đến, chúng tôi đều về nhà."],"v3":true}
+ ]}
+]

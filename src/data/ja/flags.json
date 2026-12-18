@@ -1,0 +1,42 @@
+{
+ "アメリア": {
+  "field": "word",
+  "suggest": "アメリカ",
+  "note": "Có lẽ là アメリカ (nước Mỹ)."
+ },
+ "借ります": {
+  "field": "meaning",
+  "suggest": "mượn",
+  "note": "借ります = mượn; 貸します = cho mượn."
+ },
+ "しますす": {
+  "field": "word",
+  "suggest": "貸します",
+  "note": "Có lẽ là 貸します (かします, cho mượn)."
+ },
+ "チェックすします": {
+  "field": "word",
+  "suggest": "チェックします",
+  "note": "Thừa chữ す."
+ },
+ "聞こえる": {
+  "field": "reading",
+  "suggest": "きこえる",
+  "note": "Cách đọc ghi きええる, đúng là きこえる."
+ },
+ "気がつく": {
+  "field": "reading",
+  "suggest": "きがつく",
+  "note": "Cách đọc bị gõ thiếu (きがつk)."
+ },
+ "任せる": {
+  "field": "reading",
+  "suggest": "まかせる",
+  "note": "Cách đọc bị gõ thiếu (まかせr)."
+ },
+ "コピー機": {
+  "field": "reading",
+  "suggest": "コピーき",
+  "note": "コピー viết bằng katakana: コピーき."
+ }
+}

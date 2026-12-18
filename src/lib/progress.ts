@@ -1,25 +1,37 @@
-import { useLiveQuery } from "dexie-react-hooks";
-import { db, type CardState } from "./db";
-import type { StudyItem } from "./items";
-import { isLearned } from "./srs";
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db, type Card, type LessonFlag } from './db'
+import { getLesson, type Lesson } from './ja'
 
-export function useCardMap() {
-  const rows = useLiveQuery(() => db.cards.toArray(), []);
-  return new Map<string, CardState>((rows ?? []).map((c) => [c.id, c]));
+export interface LessonProgress {
+  kanji: number // 0..1
+  vocab: number
+  grammar: number
+  writing: number
+  done: number // số chặng hoàn thành (0..4)
 }
 
-export function stats(items: StudyItem[], cards: Map<string, CardState>, now = Date.now()) {
-  let learned = 0, due = 0;
-  for (const it of items) {
-    const c = cards.get(it.id);
-    if (isLearned(c)) learned++;
-    if (c && c.due <= now) due++;
-  }
-  const fresh = items.filter((it) => !cards.has(it.id)).length;
-  return { total: items.length, learned, due, fresh };
+export function lessonProgress(l: Lesson, cards: Map<string, Card>, flag?: LessonFlag): LessonProgress {
+  const learned = (ids: string[]) => (ids.length ? ids.filter((id) => (cards.get(id)?.reps ?? 0) > 0).length / ids.length : 1)
+  const kanji = learned(l.kanji.map((k) => `k:${k}`))
+  const vocab = learned(l.words.map((w) => `v:${w.id}`))
+  const grammar = flag?.grammarDone ? 1 : 0
+  const writingPct = flag?.writingDone ? 1 : 0
+  const stages = [kanji, vocab, grammar, writingPct]
+  return { kanji, vocab, grammar, writing: writingPct, done: stages.filter((x) => x >= 0.999).length }
 }
 
-// Cấp độ đang chọn (chỉ là tiện ích hiển thị)
-const KEY = "eika.ja.level";
-export const getLevel = () => (localStorage.getItem(KEY) === "N4" ? "N4" : "N5");
-export const setLevel = (l: string) => { try { localStorage.setItem(KEY, l); } catch { /* bỏ qua */ } };
+export function useLessonFlags() {
+  return useLiveQuery(async () => new Map((await db.lessons.toArray()).map((f) => [f.id, f])), [])
+}
+
+export async function setLessonFlag(id: string, patch: Partial<LessonFlag>) {
+  const cur = (await db.lessons.get(id)) ?? { id }
+  await db.lessons.put({ ...cur, ...patch })
+}
+
+export function useCurrentLesson() {
+  return useLiveQuery(async () => {
+    const s = await db.settings.get('ja.currentLesson')
+    return getLesson((s?.value as string) ?? 'N4:15')
+  }, [])
+}

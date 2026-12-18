@@ -1,0 +1,40 @@
+{
+ "_ghi_chu": "Sửa âm Hán Việt tự động bị sai. chars: từng chữ; words: cả từ (cho chữ nhiều âm).",
+ "chars": {
+  "万": "VẠN",
+  "行": "HÀNH",
+  "読": "ĐỘC",
+  "内": "NỘI",
+  "点": "ĐIỂM",
+  "上": "THƯỢNG",
+  "足": "TÚC",
+  "正": "CHÍNH",
+  "切": "THIẾT",
+  "号": "HIỆU",
+  "番": "PHIÊN",
+  "化": "HOÁ",
+  "数": "SỐ",
+  "場": "TRƯỜNG",
+  "済": "TẾ",
+  "区": "KHU",
+  "油": "DU"
+ },
+ "words": {
+  "音楽": "ÂM NHẠC",
+  "楽器": "NHẠC KHÍ",
+  "銀行": "NGÂN HÀNG",
+  "社長": "XÃ TRƯỞNG",
+  "部長": "BỘ TRƯỞNG",
+  "店長": "ĐIẾM TRƯỞNG",
+  "校長": "HIỆU TRƯỞNG",
+  "一切": "NHẤT THIẾT",
+  "大切": "ĐẠI THIẾT",
+  "親切": "THÂN THIẾT",
+  "切手": "THIẾT THỦ",
+  "切符": "THIẾT PHÙ",
+  "正月": "CHÍNH NGUYỆT",
+  "番号": "PHIÊN HIỆU",
+  "信号": "TÍN HIỆU",
+  "今日": "KIM NHẬT"
+ }
+}

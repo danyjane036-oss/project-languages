@@ -1,76 +1,247 @@
-import { Link } from "react-router";
-import { useLiveQuery } from "dexie-react-hooks";
-import { Card, PillLink, Bar, Label, ArrowDot, LANG_COLOR } from "../components/ui";
-import { LogoFace } from "../components/Mascot";
-import Heatmap from "../components/Heatmap";
-import { LEVELS } from "../data/ja";
-import { studyItems } from "../lib/items";
-import { useCardMap, stats, getLevel } from "../lib/progress";
-import { db } from "../lib/db";
+import { Link } from 'react-router'
+import { Mascot, Blob } from '../components/Mascot'
+import { ArrowDot, Bar, Card, LANG_COLOR, PillLink } from '../components/ui'
+import { Heatmap, HeatmapLegend } from '../components/Heatmap'
+import { useCardMap, useDueCount, useSetting, useStats } from '../lib/hooks'
+import { PINYIN_LESSONS } from '../lib/pinyin-lessons'
+import { lessonName, lessonView, zhLesson } from '../lib/zh'
+import { zhProgress } from './zh/ZhOverview'
+import { lessonProgress, useCurrentLesson, useLessonFlags } from '../lib/progress'
+import { todayKey } from '../lib/db'
+
+const WEEKDAYS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
+const DAILY_GOAL = 30
 
 export default function Home() {
-  const cards = useCardMap();
-  const level = getLevel();
-  const sentenceCount = useLiveQuery(() => db.sentences.count(), []) ?? 0;
-  const recent = useLiveQuery(() => db.sentences.orderBy("createdAt").reverse().limit(3).toArray(), []) ?? [];
-  const per = LEVELS.map((l) => {
-    const v = stats(studyItems(l, "vocab"), cards);
-    const k = stats(studyItems(l, "kanji"), cards);
-    return { l, v, k, due: v.due + k.due };
-  });
-  const due = per.reduce((s, p) => s + p.due, 0);
+  const stats = useStats()
+  const due = useDueCount()
+  const lesson = useCurrentLesson()
+  const cards = useCardMap()
+  const flags = useLessonFlags()
+  const year = new Date().getFullYear()
+  const zhCur = useSetting<number>('zh.currentLesson', 1)
+  const zhPinyinDone = PINYIN_LESSONS.filter((l) => flags?.get(`zhp:${l.n}`)?.grammarDone).length
+  const zhShow3 = useSetting<boolean>('zh.show3', true)
+  const zhRaw = zhLesson(zhCur)
+  const zhL = zhRaw && lessonView(zhRaw, zhShow3)
+  const zhP = zhL && cards ? zhProgress(zhL, cards, flags?.get(`zh:${zhCur}`)) : undefined
+  const zhPct =
+    zhPinyinDone < PINYIN_LESSONS.length
+      ? (zhPinyinDone / PINYIN_LESSONS.length) * 100
+      : zhP
+        ? ((zhP.chars + zhP.words + zhP.grammar + zhP.writing) / 4) * 100
+        : 0
+
+  const dueJa = due?.filter((c) => c.lang === 'ja').length ?? 0
+  const prog = lesson && cards ? lessonProgress(lesson, cards, flags?.get(`ja:${lesson.key}`)) : undefined
+  const lessonPct = prog ? ((prog.kanji + prog.vocab + prog.grammar + prog.writing) / 4) * 100 : 0
+
+  // tuần hiện tại (T2 → CN)
+  const now = new Date()
+  const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - ((now.getDay() + 6) % 7))
+  const week = WEEKDAYS.map((n, i) => {
+    const d = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + i)
+    const k = todayKey(d)
+    const info = stats?.days.get(k)
+    const langs = info ? [...info.langs] : []
+    return {
+      n,
+      bg: langs.length > 1 ? LANG_COLOR.mix : langs.length ? LANG_COLOR[langs[0]] : '#F4F0EB',
+      today: k === todayKey(),
+    }
+  })
+  const yearDays = stats ? [...stats.days.keys()].filter((k) => k.startsWith(String(year))) : []
+  const jaDays = yearDays.filter((k) => stats!.days.get(k)!.langs.has('ja')).length
+  const enDays = yearDays.filter((k) => stats!.days.get(k)!.langs.has('en')).length
 
   return (
     <>
       <div className="flex flex-wrap gap-5">
-        <Card className="flex flex-[999_1_560px] flex-wrap items-center justify-between gap-6 px-8 py-7 sm:px-9 sm:py-8">
-          <div className="min-w-0 flex-1">
-            <Label>Hôm nay</Label>
-            <h1 className="mt-2 text-3xl font-extrabold leading-tight sm:text-[40px]">Chào bạn, học một chút nhé.</h1>
-            <p className="mt-3 text-base leading-relaxed text-muted">
-              {due > 0 ? <>Bạn có <b className="text-ink">{due} thẻ</b> đến hạn ôn.</> : "Không có thẻ nào đến hạn. Học thêm từ mới nhé."}
+        <Card className="relative flex min-w-0 flex-[999_1_560px] flex-wrap items-center gap-6 overflow-hidden px-8 py-10 sm:px-12">
+          <div className="relative z-10 flex flex-[1_1_340px] flex-col gap-4">
+            <span className="font-jp text-lg font-bold text-[#5C5751]">こんにちは、英花！</span>
+            <h1 className="m-0 text-[44px] font-extrabold leading-[1.15] sm:text-[52px]">
+              Hôm nay
+              <br />
+              mình học gì nhỉ?
+            </h1>
+            <p className="m-0 max-w-[440px] text-base leading-relaxed text-[#3E3A36]">
+              {dueJa > 0 ? (
+                <>
+                  Bạn có <b>{dueJa} thẻ</b> cần ôn.{' '}
+                </>
+              ) : (
+                <>Hôm nay chưa có thẻ nào đến hạn ôn. </>
+              )}
+              {lesson && (
+                <>
+                  Bài đang học: <b>{lesson.level} · Bài {lesson.number}</b>.
+                </>
+              )}{' '}
+              Học thêm một chút để giữ chuỗi ngày nhé.
             </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <PillLink to={`/ja/${level}/vocab`}>{due > 0 ? "Ôn thẻ đến hạn" : "Học từ vựng"}</PillLink>
+            <div className="mt-1 flex flex-wrap items-center gap-3">
+              <PillLink to={lesson ? `/ja/lesson/${lesson.level}/${lesson.number}` : '/ja'}>Tiếp tục học</PillLink>
+              <Link to="/vocab?deck=due" className="rounded-full border-2 border-ink px-5 py-3 text-[15px] font-bold no-underline">
+                Ôn thẻ ({due?.length ?? 0})
+              </Link>
             </div>
           </div>
-          <span className="hidden sm:block"><LogoFace size={120} /></span>
+          <div className="relative flex min-h-[300px] flex-[1_1_280px] justify-center">
+            <svg width="330" height="300" viewBox="0 0 330 300" aria-hidden="true" className="absolute -bottom-8 -right-2">
+              <path d="M60 170C40 90 130 40 210 60s120 90 100 170-130 80-190 60S80 250 60 170Z" fill="#FFE59A" />
+            </svg>
+            <Mascot className="relative" />
+          </div>
         </Card>
-        <Card className="flex-[1_1_300px] px-7 py-6">
-          <Label>Hoạt động 12 tuần</Label>
-          <div className="mt-4 overflow-x-auto"><Heatmap /></div>
-          <p className="mt-4 text-[13px] text-muted">{sentenceCount} câu bạn đã tự đặt</p>
-        </Card>
+
+        <div className="flex flex-[1_1_300px] flex-col gap-5">
+          <Card className="flex flex-col gap-3.5 px-7 py-6">
+            <span className="lbl">Chuỗi ngày học</span>
+            <div className="flex items-baseline gap-2">
+              <span className="text-[56px] font-extrabold leading-none">{stats?.streak ?? 0}</span>
+              <span className="font-bold">ngày liên tiếp</span>
+            </div>
+            <div className="flex gap-2">
+              {week.map((d) => (
+                <div key={d.n} className="flex flex-1 flex-col items-center gap-1.5">
+                  <span
+                    className="h-[30px] w-[30px] rounded-full"
+                    style={{ background: d.bg, border: d.today ? '2px dashed #111' : '2px solid transparent' }}
+                  />
+                  <span className="text-xs font-bold text-muted">{d.n}</span>
+                </div>
+              ))}
+            </div>
+            <span className="text-[13px] text-muted">Kỷ lục: {stats?.best ?? 0} ngày</span>
+          </Card>
+          <Card className="flex flex-col gap-3 !bg-sun px-7 py-6">
+            <div className="flex items-center justify-between">
+              <span className="lbl !text-[#3A352C]">Điểm hoa 花</span>
+              <span className="text-[13px] font-bold">
+                Cấp {stats?.level ?? 1} · {stats?.levelName}
+              </span>
+            </div>
+            <div className="flex items-baseline gap-2">
+              <span className="text-[44px] font-extrabold leading-none">{(stats?.total ?? 0).toLocaleString('vi-VN')}</span>
+              <span className="font-bold">điểm</span>
+            </div>
+            <div className="h-2.5 rounded-full bg-[#FFF6D6]">
+              <div className="h-full rounded-full bg-ink" style={{ width: `${stats?.levelPct ?? 0}%` }} />
+            </div>
+            <div className="flex justify-between text-[13px] font-semibold">
+              <span>+{stats?.today ?? 0} điểm hôm nay</span>
+              <span>Còn {stats?.toNext ?? 200} điểm lên cấp</span>
+            </div>
+          </Card>
+        </div>
       </div>
 
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-5">
-        {per.map(({ l, v, k }) => (
-          <Link key={l} to="/ja" onClick={() => localStorage.setItem("eika.ja.level", l)}
-            className="card flex flex-col gap-4 px-7 py-6 transition-transform hover:-translate-y-0.5">
-            <div className="flex items-center justify-between">
-              <div>
-                <Label>Tiếng Nhật</Label>
-                <div className="mt-1 text-xl font-extrabold">{l}</div>
+      <Card className="flex flex-col gap-5 px-8 py-7">
+        <span className="lbl">Bài đang học</span>
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-4">
+          <Link
+            to={lesson ? `/ja/lesson/${lesson.level}/${lesson.number}` : '/ja'}
+            className="flex items-start gap-4 rounded-[22px] border-[1.5px] border-line bg-white p-5 no-underline"
+          >
+            <Blob color={LANG_COLOR.ja} />
+            <div className="flex min-w-0 flex-1 flex-col gap-1.5">
+              <span className="text-xs font-extrabold text-muted">日本語 · {lesson?.level}</span>
+              <span className="text-[17px] font-extrabold">Bài {lesson?.number}</span>
+              <span className="text-[13px] text-muted">{prog ? `${prog.done}/4 chặng hoàn thành` : '…'}</span>
+              <div className="mt-1.5 flex items-center gap-2.5">
+                <div className="flex-1">
+                  <Bar pct={lessonPct} />
+                </div>
+                <span className="text-xs font-extrabold">{Math.round(lessonPct)}%</span>
               </div>
-              <ArrowDot small />
-            </div>
-            <div className="flex flex-col gap-2 text-sm">
-              <div className="flex justify-between font-bold"><span>Từ vựng</span><span className="text-muted">{v.learned}/{v.total}</span></div>
-              <Bar value={v.learned / v.total} color={LANG_COLOR.ja} label={`Từ vựng ${l}`} />
-              <div className="mt-1 flex justify-between font-bold"><span>Kanji</span><span className="text-muted">{k.learned}/{k.total}</span></div>
-              <Bar value={k.learned / k.total} color={LANG_COLOR.ja} label={`Kanji ${l}`} />
             </div>
           </Link>
-        ))}
-        <Card className="px-7 py-6">
-          <Label>Câu gần đây</Label>
-          {recent.length ? (
-            <ul className="mt-3 flex flex-col">
-              {recent.map((s) => <li key={s.id} className="font-jp border-b border-[#ECE6DF] py-2 last:border-0">{s.text}</li>)}
-            </ul>
-          ) : <p className="mt-3 text-sm text-muted">Chưa có câu nào. Vào Từ vựng → Đặt câu để viết câu đầu tiên.</p>}
+          <Link to="/en" className="flex items-start gap-4 rounded-[22px] border-[1.5px] border-line bg-white p-5 no-underline">
+            <Blob color={LANG_COLOR.en} />
+            <div className="flex flex-col gap-1.5">
+              <span className="text-xs font-extrabold text-muted">English · Speaking &amp; Writing</span>
+              <span className="text-[17px] font-extrabold">Sẽ làm ở bước sau</span>
+              <span className="text-[13px] text-muted">Trang tiếng Anh dùng giao diện tiếng Anh</span>
+            </div>
+          </Link>
+          <Link
+            to={zhPinyinDone < PINYIN_LESSONS.length ? '/zh/pinyin' : `/zh/lesson/${zhCur}`}
+            className="flex items-start gap-4 rounded-[22px] border-[1.5px] border-line bg-white p-5 no-underline"
+          >
+            <Blob color={LANG_COLOR.zh} />
+            <div className="flex min-w-0 flex-1 flex-col gap-1.5">
+              <span className="text-xs font-extrabold text-muted">中文 · HSK {zhLesson(zhCur)?.level ?? 1}</span>
+              <span className="text-[17px] font-extrabold">
+                {zhPinyinDone < PINYIN_LESSONS.length ? `Phát âm · ${zhPinyinDone}/${PINYIN_LESSONS.length} bài` : lessonName(zhCur)}
+              </span>
+              <span className="text-[13px] text-muted">
+                {zhPinyinDone < PINYIN_LESSONS.length ? 'Pinyin và thanh điệu trước' : zhLesson(zhCur)?.title}
+              </span>
+              <div className="mt-1.5 flex items-center gap-2.5">
+                <div className="flex-1">
+                  <Bar pct={zhPct} color={LANG_COLOR.zh} />
+                </div>
+                <span className="text-xs font-extrabold">{Math.round(zhPct)}%</span>
+              </div>
+            </div>
+          </Link>
+        </div>
+      </Card>
+
+      <Card className="flex flex-col gap-4 px-8 py-7">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-col gap-1">
+            <span className="lbl">Nhật ký học năm {year}</span>
+            <span className="text-xl font-extrabold">
+              {yearDays.length} ngày có học · {jaDays} ngày tiếng Nhật · {enDays} ngày tiếng Anh
+            </span>
+          </div>
+          <HeatmapLegend />
+        </div>
+        <Heatmap year={year} days={stats?.days ?? new Map()} />
+      </Card>
+
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-5">
+        <Card className="flex flex-col gap-2 px-7 py-6">
+          <span className="lbl">Ôn tập hôm nay</span>
+          {(
+            [
+              ['日本語', 'ja', 'từ vựng + kanji'],
+              ['English', 'en', 'sắp có'],
+              ['中文', 'zh', 'từ vựng + chữ Hán'],
+            ] as const
+          ).map(([name, l, sub]) => (
+            <div key={l} className="flex items-center gap-3.5 border-b border-[#ECE6DF] py-3">
+              <span className="h-3 w-3 rounded-full" style={{ background: LANG_COLOR[l] }} />
+              <span className="flex-1 font-bold">{name}</span>
+              <span className="text-[13px] text-muted">{sub}</span>
+              <span className="min-w-8 text-right text-lg font-extrabold">{due?.filter((c) => c.lang === l).length ?? 0}</span>
+            </div>
+          ))}
+          <Link to="/vocab" className="mt-2 inline-flex items-center gap-2 self-start font-bold no-underline">
+            Ôn ngay <ArrowDot small />
+          </Link>
+        </Card>
+        <Card className="flex flex-col gap-3 px-7 py-6">
+          <span className="lbl">Mục tiêu hôm nay</span>
+          <div className="flex items-baseline gap-2">
+            <span className="text-4xl font-extrabold">{stats?.today ?? 0}</span>
+            <span className="font-bold text-muted">/ {DAILY_GOAL} điểm</span>
+          </div>
+          <Bar pct={((stats?.today ?? 0) / DAILY_GOAL) * 100} color={LANG_COLOR.ja} />
+          <span className="text-[13px] leading-relaxed text-muted">
+            Cách tính điểm: +1 mỗi thẻ ôn, +5 mỗi ảnh bài viết tay, +3 mỗi câu luyện viết, +10 mỗi video nghe xong.
+          </span>
+        </Card>
+        <Card className="flex flex-col gap-3 !bg-mint px-7 py-6">
+          <span className="lbl !text-[#24423A]">Phần thưởng</span>
+          <span className="text-xl font-extrabold leading-snug">Đổi điểm hoa lấy trang phục mới cho 英花</span>
+          <span className="text-sm leading-relaxed text-[#24423A]">
+            Cửa hàng phần thưởng sẽ mở ở bước sau. Điểm bạn tích từ hôm nay vẫn được giữ.
+          </span>
         </Card>
       </div>
     </>
-  );
+  )
 }
