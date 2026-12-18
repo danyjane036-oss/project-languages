@@ -66,15 +66,22 @@ function DeckPicker({ lang }: { lang: 'ja' | 'zh' }) {
   const zh = lang === 'zh'
   const groups = [...new Set(decks.map((d) => d.group))]
   const videoCount = useVideoWordCount()
+  const tabKey = zh ? 'vocab.zhGroup' : 'vocab.group'
+  const saved = useSetting<string>(tabKey, groups[0])
+  const group = groups.includes(saved) ? saved : groups[0]
+  const shown = decks.filter((d) => d.group === group)
+  const [expanded, setExpanded] = useState(false)
 
   return (
     <>
       <div className="flex flex-wrap gap-5">
-        <Card className="flex flex-[999_1_520px] items-center gap-6 px-9 py-8">
-          <Blob color={LANG_COLOR.mix} size={84} />
+        <Card className="flex flex-[999_1_520px] items-center gap-6 px-6 py-6 sm:px-9 sm:py-8">
+          <span className="shrink-0 max-sm:hidden">
+            <Blob color={LANG_COLOR.mix} size={84} />
+          </span>
           <div className="flex flex-col gap-2">
             <span className="lbl">Flashcard</span>
-            <h1 className="m-0 text-4xl font-extrabold">{zh ? 'Tiếng Trung · HSK 1–2' : 'Từ vựng & Kanji'}</h1>
+            <h1 className="m-0 text-3xl font-extrabold sm:text-4xl">{zh ? 'Tiếng Trung · HSK 1–2' : 'Từ vựng & Kanji'}</h1>
             <p className="m-0 text-muted">
               {zh
                 ? '4 cách học: lật thẻ · gõ pinyin · nghe chọn từ · chọn thanh điệu.'
@@ -112,18 +119,53 @@ function DeckPicker({ lang }: { lang: 'ja' | 'zh' }) {
           </div>
         </div>
       </div>
-      {groups.map((g) => (
-        <Card key={g} className="flex flex-col gap-4 px-8 py-6">
-          <span className="lbl">{g}</span>
-          <div className="grid grid-cols-[repeat(auto-fill,minmax(150px,1fr))] gap-2.5">
-            {decks
-              .filter((d) => d.group === g)
-              .map((d) => (
-                <DeckTile key={d.id} id={d.id} name={d.name} count={d.count} cards={cards} />
-              ))}
-          </div>
-        </Card>
-      ))}
+      <Card className="flex flex-col gap-4 px-4 py-5 sm:px-8 sm:py-6">
+        <div
+          className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 [scrollbar-width:none]"
+          role="tablist"
+          aria-label="Nhóm bộ thẻ"
+        >
+          {groups.map((g) => (
+            <button
+              key={g}
+              role="tab"
+              aria-selected={group === g}
+              onClick={() => {
+                setSetting(tabKey, g)
+                setExpanded(false)
+              }}
+              className={`flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-bold ${
+                group === g ? 'bg-ink text-white' : 'bg-sand hover:bg-line'
+              }`}
+            >
+              {g}
+              <span className={group === g ? 'text-[#bbb]' : 'text-muted'}>{decks.filter((d) => d.group === g).length}</span>
+            </button>
+          ))}
+        </div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fill,minmax(150px,1fr))]">
+          {shown.map((d, i) => (
+            <DeckTile
+              key={d.id}
+              id={d.id}
+              name={d.name}
+              count={d.count}
+              cards={cards}
+              color={zh ? LANG_COLOR.zh : d.id.startsWith('l:') ? LANG_COLOR.mix : LANG_COLOR.ja}
+              className={!expanded && i >= COLLAPSED ? 'max-sm:hidden' : ''}
+            />
+          ))}
+        </div>
+        {shown.length > COLLAPSED && (
+          <button
+            onClick={() => setExpanded((x) => !x)}
+            aria-expanded={expanded}
+            className="self-center rounded-full border-2 border-line px-5 py-2.5 text-sm font-bold hover:border-ink sm:hidden"
+          >
+            {expanded ? 'Thu gọn' : `Xem tất cả ${shown.length} bộ`}
+          </button>
+        )}
+      </Card>
     </>
   )
 }
@@ -136,19 +178,50 @@ function useVideoWordCount() {
   return n
 }
 
-function DeckTile({ id, name, count, cards }: { id: string; name: string; count: number; cards?: Map<string, SrsCard> }) {
+const COLLAPSED = 6
+
+function DeckTile({
+  id,
+  name,
+  count,
+  cards,
+  color,
+  className = '',
+}: {
+  id: string
+  name: string
+  count: number
+  cards?: Map<string, SrsCard>
+  color: string
+  className?: string
+}) {
   const edits = useEdits()
   const [learned, setLearned] = useState<number | null>(null)
   useEffect(() => {
     if (!cards || !edits) return
     loadDeck(id, edits, cards).then((items) => setLearned(items.filter((i) => (cards.get(i.cardId)?.reps ?? 0) > 0).length))
   }, [id, cards, edits])
+  const cut = name.indexOf(' · ')
+  const head = cut > 0 ? name.slice(0, cut) : name
+  const sub = cut > 0 ? name.slice(cut + 3) : ''
+  const done = learned != null && count > 0 && learned >= count
   return (
-    <Link to={`/vocab?deck=${encodeURIComponent(id)}`} className="flex flex-col gap-2 rounded-[18px] border-2 border-line bg-white px-4 py-3 no-underline hover:border-ink">
-      <span className="font-extrabold">{name}</span>
-      <Bar pct={learned != null && count ? (learned / count) * 100 : 0} color={id.startsWith('l:') ? LANG_COLOR.mix : LANG_COLOR.ja} />
-      <span className="text-xs font-bold text-muted">
-        {learned ?? 0}/{count} đã học
+    <Link
+      to={`/vocab?deck=${encodeURIComponent(id)}`}
+      className={`flex aspect-square flex-col justify-between gap-2 rounded-[22px] border-2 p-4 no-underline transition-transform hover:-translate-y-0.5 hover:border-ink ${
+        done ? 'border-transparent' : 'border-line bg-white'
+      } ${className}`}
+      style={done ? { background: color } : undefined}
+    >
+      <span className="flex min-w-0 flex-col gap-1">
+        <span className="text-xl font-extrabold leading-tight">{head}</span>
+        {sub && <span className="line-clamp-2 text-[13px] font-bold leading-snug text-muted">{sub}</span>}
+      </span>
+      <span className="flex flex-col gap-1.5">
+        <Bar pct={learned != null && count ? (learned / count) * 100 : 0} color={done ? '#111' : color} />
+        <span className="text-xs font-bold text-muted">
+          {learned ?? 0}/{count} đã học
+        </span>
       </span>
     </Link>
   )
