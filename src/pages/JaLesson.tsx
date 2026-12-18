@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Link, useParams } from 'react-router'
+import { Link, useParams, useSearchParams } from 'react-router'
 import { BackLink, Bar, Card, LANG_COLOR, PillLink, Ruby, SpeakButton } from '../components/ui'
 import { useCardMap, useEdits, useKnownKanji, useSetting } from '../lib/hooks'
 import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, wordClass, wordForms, POS_TEXT, type Word } from '../lib/ja'
@@ -9,6 +9,8 @@ import { db, logActivity, setSetting } from '../lib/db'
 import { JaGrammarTab } from '../components/JaGrammar'
 import { UseWords } from '../components/UseWords'
 import { kanjiTarget, type UseTarget } from '../lib/use-targets'
+import { jitaOf } from '../lib/topics'
+import { toVerb } from '../lib/conjugate'
 
 const TABS = [
   { id: 'kanji', name: '1 · Kanji', short: 'Kanji', color: LANG_COLOR.ja },
@@ -24,7 +26,10 @@ export default function JaLesson() {
   const cards = useCardMap()
   const flagsMap = useLessonFlags()
   const current = useCurrentLesson()
-  const [tab, setTab] = useState<Tab>(lesson && lesson.kanji.length === 0 ? 'vocab' : 'kanji')
+  const [params] = useSearchParams()
+  const [tab, setTab] = useState<Tab>(
+    params.get('tab') === 'grammar' ? 'grammar' : lesson && lesson.kanji.length === 0 ? 'vocab' : 'kanji',
+  )
 
   if (!lesson) {
     return (
@@ -213,9 +218,13 @@ function useCardPhotoCounts() {
 /** Cột "Loại từ": chữ theo màu loại từ, động từ kèm nhóm, tính từ kèm đuôi い/な. */
 function WordClassCell({ w }: { w: Word }) {
   const c = wordClass(w)
+  const jt = c.pos === 'v' ? jitaOf(toVerb(w.word, w.reading, w.group)?.word ?? w.word) : undefined
   return (
     <div className={`order-3 col-span-2 flex flex-wrap items-baseline gap-x-1.5 text-sm font-extrabold sm:order-none sm:col-span-1 sm:flex-col sm:pt-1 ${POS_TEXT[c.pos]}`}>
-      <span>{c.label}</span>
+      <span>
+        {c.label}
+        {jt && <span className="font-bold"> · {jt === 'ji' ? 'tự' : 'tha'}</span>}
+      </span>
       {c.sub && <span className="text-xs">{c.sub}</span>}
     </div>
   )

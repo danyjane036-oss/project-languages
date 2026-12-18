@@ -43,6 +43,7 @@ pip install fugashi unidic-lite
 python3 scripts/build_ja_grammar.py           # tự thêm furigana, ghi src/data/ja/grammar.json
 python3 scripts/build_ja_grammar.py --check   # liệt kê từ chưa học tới bài đó (dựa trên từ vựng của mình)
 python3 scripts/build_ja_pos.py               # cần fugashi + unidic-lite; ghi src/data/ja/pos.json (loại từ để tô màu chữ)
+python3 scripts/build_ja_topics.py            # kính ngữ, tự/tha động từ, ngữ pháp tương đồng: scripts/ja/topics/*.json → src/data/ja/
 ```
 
 ## Nguồn dữ liệu

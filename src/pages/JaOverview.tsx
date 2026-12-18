@@ -108,6 +108,9 @@ export default function JaOverview() {
           { to: '/vocab', t: 'Flashcard từ vựng', s: 'Lật thẻ · gõ cách đọc · nghe chọn', c: LANG_COLOR.ja },
           { to: '/ja/writing', t: 'Luyện viết', s: 'Đặt câu · dịch · xếp câu ★ · chia động từ', c: LANG_COLOR.en },
           { to: '/ja/listening', t: 'Luyện nghe', s: 'Podcast YouTube · lặp đoạn A–B', c: LANG_COLOR.zh },
+          { to: '/ja/keigo', t: 'Kính ngữ', s: 'Tôn kính · khiêm nhường · tình huống', c: LANG_COLOR.ja },
+          { to: '/ja/jitadou', t: 'Tự động từ · Tha động từ', s: 'Cặp từ theo quy luật · が／を', c: LANG_COLOR.en },
+          { to: '/ja/similar', t: 'Ngữ pháp tương đồng', s: 'So sánh N5, N4, N3 · ngữ pháp đánh sao', c: LANG_COLOR.mix },
         ].map((q) => (
           <Link key={q.to} to={q.to} className="card flex items-center gap-4 px-5 py-5 no-underline hover:-translate-y-0.5 transition-transform">
             <span className="h-11 w-11 shrink-0 rounded-full" style={{ background: q.c }} />

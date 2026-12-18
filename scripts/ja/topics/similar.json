@@ -1,0 +1,350 @@
+{
+  "groups": [
+    { "id": "wa-ga", "level": "N5", "title": "は và が",
+      "items": [
+        { "id": "n5-wa", "level": "N5", "pattern": "N は", "meaning": "chủ đề của câu",
+          "use": "Nói về điều cả hai đã biết, hoặc để so sánh, đối lập.", "ex": { "ja": "私はベトナム人です。", "vi": "Tôi là người Việt Nam." } },
+        { "id": "n5-ga", "level": "N5", "pattern": "N が", "meaning": "chủ ngữ, thông tin mới",
+          "use": "Sau từ để hỏi (誰が, 何が), với ある／いる, với 好き・上手・分かる・ほしい, và trong mệnh đề phụ.", "ex": { "ja": "誰が来ましたか。…田中さんが来ました。", "vi": "Ai đã đến? … Anh Tanaka đã đến." } }
+      ],
+      "diff": [
+        "Câu hỏi có từ để hỏi làm chủ ngữ (誰が, どれが) thì câu trả lời cũng dùng が.",
+        "好き, 嫌い, 上手, 下手, 分かる, ほしい: đối tượng dùng が. 私はりんごが好きです。",
+        "Mệnh đề bổ nghĩa cho danh từ dùng が: 母が作った料理."
+      ],
+      "quiz": [
+        { "q": "誰＿この絵をかきましたか。", "options": ["が", "は"], "answer": 0, "why": "Từ để hỏi 誰 làm chủ ngữ → が." },
+        { "q": "私は日本料理＿好きです。", "options": ["が", "を", "は"], "answer": 0, "why": "好き đi với が." },
+        { "q": "これは母＿作ったケーキです。", "options": ["が", "は"], "answer": 0, "why": "Trong mệnh đề bổ nghĩa cho danh từ dùng が." }
+      ] },
+    { "id": "ni-de-e", "level": "N5", "title": "に, で, へ (nơi chốn)",
+      "items": [
+        { "id": "n5-ni-place", "level": "N5", "pattern": "N(nơi) に", "meaning": "ở (tồn tại), đến (đích)",
+          "use": "Với いる, ある, 住む, 座る và đích đến của 行く, 来る.", "ex": { "ja": "部屋に猫がいます。", "vi": "Trong phòng có con mèo." } },
+        { "id": "n5-de-place", "level": "N5", "pattern": "N(nơi) で", "meaning": "tại (nơi hành động xảy ra)",
+          "use": "Nơi diễn ra hành động: ăn, học, làm việc, mua.", "ex": { "ja": "図書館で勉強します。", "vi": "Tôi học ở thư viện." } },
+        { "id": "n5-e", "level": "N5", "pattern": "N(nơi) へ", "meaning": "về phía, đến",
+          "use": "Hướng di chuyển, đọc là え. Thay được bằng に.", "ex": { "ja": "来年日本へ行きます。", "vi": "Năm sau tôi đi Nhật." } }
+      ],
+      "diff": [
+        "Tồn tại (ある, いる, 住む) → に. Hành động → で.",
+        "Di chuyển (行く, 来る, 帰る) → に hoặc へ đều được."
+      ],
+      "quiz": [
+        { "q": "公園＿サッカーをします。", "options": ["で", "に"], "answer": 0, "why": "Nơi diễn ra hành động → で." },
+        { "q": "東京＿住んでいます。", "options": ["に", "で"], "answer": 0, "why": "住む đi với に." },
+        { "q": "机の上＿本があります。", "options": ["に", "で"], "answer": 0, "why": "ある (tồn tại) → に." }
+      ] },
+    { "id": "to-ya", "level": "N5", "title": "と và や",
+      "items": [
+        { "id": "n5-to-list", "level": "N5", "pattern": "N1 と N2", "meaning": "và (kể hết)",
+          "use": "Liệt kê đầy đủ, chỉ có những thứ đó.", "ex": { "ja": "りんごとみかんを買いました。", "vi": "Tôi đã mua táo và quýt." } },
+        { "id": "n5-ya", "level": "N5", "pattern": "N1 や N2 (など)", "meaning": "nào là… nào là…",
+          "use": "Kể vài thứ tiêu biểu, còn những thứ khác.", "ex": { "ja": "かばんの中に本やノートなどがあります。", "vi": "Trong cặp có sách, vở, v.v." } }
+      ],
+      "diff": ["と: chỉ có đúng những thứ đã kể. や: còn nữa, kể ví dụ."],
+      "quiz": [
+        { "q": "冷蔵庫に牛乳＿卵＿野菜などがあります。", "options": ["や／や", "と／と"], "answer": 0, "why": "Có など → kể ví dụ → や." }
+      ] },
+    { "id": "mou-mada", "level": "N5", "title": "もう và まだ",
+      "items": [
+        { "id": "n5-mou", "level": "N5", "pattern": "もう Vました", "meaning": "đã… rồi",
+          "use": "Việc đã xong.", "ex": { "ja": "もう昼ご飯を食べました。", "vi": "Tôi đã ăn trưa rồi." } },
+        { "id": "n5-mada-neg", "level": "N5", "pattern": "まだ Vていません", "meaning": "vẫn chưa",
+          "use": "Việc chưa xảy ra. Trả lời ngắn: いいえ、まだです。", "ex": { "ja": "まだ宿題をしていません。", "vi": "Tôi vẫn chưa làm bài tập." } },
+        { "id": "n5-mada-pos", "level": "N5", "pattern": "まだ ＋ khẳng định", "meaning": "vẫn còn",
+          "use": "Trạng thái vẫn tiếp diễn.", "ex": { "ja": "まだ雨が降っています。", "vi": "Trời vẫn còn mưa." } },
+        { "id": "n5-mou-neg", "level": "N5", "pattern": "もう ＋ phủ định", "meaning": "không… nữa",
+          "use": "Đã hết, không còn.", "ex": { "ja": "もうお金がありません。", "vi": "Tôi không còn tiền nữa." } }
+      ],
+      "diff": ["Trả lời phủ định cho もう〜ましたか: まだ〜ていません, không dùng まだ〜ませんでした."],
+      "quiz": [
+        { "q": "もう晩ご飯を食べましたか。…いいえ、まだ＿＿。", "options": ["食べていません", "食べませんでした"], "answer": 0, "why": "Chưa làm → まだ〜ていません." }
+      ] },
+    { "id": "masenka", "level": "N5", "title": "ませんか, ましょう, ましょうか",
+      "items": [
+        { "id": "n5-masenka", "level": "N5", "pattern": "Vませんか", "meaning": "…không? (mời, rủ)",
+          "use": "Mời nhẹ nhàng, để người kia quyết định.", "ex": { "ja": "一緒に映画を見ませんか。", "vi": "Cùng đi xem phim không?" } },
+        { "id": "n5-mashou", "level": "N5", "pattern": "Vましょう", "meaning": "cùng… nhé",
+          "use": "Rủ khi đã thống nhất, hoặc đáp lại lời mời.", "ex": { "ja": "ええ、見ましょう。", "vi": "Ừ, cùng xem nhé." } },
+        { "id": "n5-mashouka", "level": "N5", "pattern": "Vましょうか", "meaning": "để tôi… nhé? / …nhé?",
+          "use": "Đề nghị làm giúp, hoặc hỏi ý cùng quyết định.", "ex": { "ja": "荷物を持ちましょうか。", "vi": "Để tôi xách đồ giúp nhé?" } }
+      ],
+      "diff": ["Đề nghị giúp người kia → ましょうか. Mời người kia → ませんか."],
+      "quiz": [
+        { "q": "暑いですね。窓を＿＿。", "options": ["開けましょうか", "開けませんか"], "answer": 0, "why": "Đề nghị làm giúp → ましょうか." }
+      ] },
+    { "id": "tekara-mae", "level": "N5", "title": "てから, たあとで, まえに",
+      "items": [
+        { "id": "n5-tekara", "level": "N5", "pattern": "Vてから", "meaning": "sau khi… rồi mới",
+          "use": "Nhấn thứ tự: làm A xong rồi mới làm B.", "ex": { "ja": "手を洗ってから、食べます。", "vi": "Rửa tay rồi mới ăn." } },
+        { "id": "n5-taato", "level": "N5", "pattern": "Vた／Nの あとで", "meaning": "sau khi",
+          "use": "B xảy ra sau A.", "ex": { "ja": "授業のあとで、図書館へ行きます。", "vi": "Sau giờ học tôi đi thư viện." } },
+        { "id": "n5-maeni", "level": "N5", "pattern": "Vる／Nの まえに", "meaning": "trước khi",
+          "use": "Luôn dùng Vる, kể cả khi nói chuyện đã qua.", "ex": { "ja": "寝るまえに、歯を磨きます。", "vi": "Trước khi ngủ tôi đánh răng." } }
+      ],
+      "diff": ["まえに luôn đi với Vる. あとで đi với Vた.", "てから nhấn mạnh làm xong A rồi mới B."],
+      "quiz": [
+        { "q": "日本へ＿＿まえに、日本語を勉強しました。", "options": ["来る", "来た"], "answer": 0, "why": "まえに luôn đi với thể từ điển." }
+      ] },
+    { "id": "hoshii-tai", "level": "N5", "title": "ほしい và たい",
+      "items": [
+        { "id": "n5-hoshii", "level": "N5", "pattern": "N が ほしい", "meaning": "muốn có (đồ vật)",
+          "use": "Muốn có một thứ gì đó.", "ex": { "ja": "新しいパソコンがほしいです。", "vi": "Tôi muốn có máy tính mới." } },
+        { "id": "n5-tai", "level": "N5", "pattern": "Vます ＋ たい", "meaning": "muốn làm",
+          "use": "Muốn làm hành động.", "ex": { "ja": "日本へ行きたいです。", "vi": "Tôi muốn đi Nhật." } }
+      ],
+      "diff": ["Chỉ dùng cho mình (hoặc hỏi người nghe). Người thứ ba dùng ほしがっている／たがっている (N4)."],
+      "quiz": [
+        { "q": "冷たい水が＿＿です。", "options": ["ほしい", "飲みたい"], "answer": 0, "why": "N が ＋ ほしい. Nếu dùng たい thì phải là 水を飲みたい." }
+      ] },
+
+    { "id": "ageru-kureru", "level": "N4", "title": "あげる, くれる, もらう",
+      "items": [
+        { "id": "n4-ageru", "level": "N4", "pattern": "A は B に N を あげる", "meaning": "A cho B",
+          "use": "Mình (hoặc người khác) cho người ngoài. Không dùng khi người nhận là mình.", "ex": { "ja": "私は友達に花をあげました。", "vi": "Tôi tặng hoa cho bạn." } },
+        { "id": "n4-kureru", "level": "N4", "pattern": "A は 私に N を くれる", "meaning": "A cho tôi",
+          "use": "Người khác cho mình hoặc người nhà mình.", "ex": { "ja": "友達が私に本をくれました。", "vi": "Bạn đã cho tôi quyển sách." } },
+        { "id": "n4-morau", "level": "N4", "pattern": "私は A に／から N を もらう", "meaning": "tôi nhận từ A",
+          "use": "Chủ ngữ là người nhận.", "ex": { "ja": "私は姉にかばんをもらいました。", "vi": "Tôi được chị gái cho cái túi." } },
+        { "id": "n4-te-kureru", "level": "N4", "pattern": "Vて あげる／くれる／もらう", "meaning": "làm giúp",
+          "use": "Giống trên nhưng là cho/nhận một việc làm.", "ex": { "ja": "友達が引っ越しを手伝ってくれました。", "vi": "Bạn đã giúp tôi chuyển nhà." } }
+      ],
+      "diff": [
+        "Hướng về phía mình → luôn là くれる.",
+        "Kính ngữ: あげる → 差し上げる, くれる → くださる, もらう → いただく (xem trang Kính ngữ)."
+      ],
+      "quiz": [
+        { "q": "母が私にセーターを＿＿。", "options": ["くれました", "あげました"], "answer": 0, "why": "Mẹ cho mình → くれる." },
+        { "q": "私は先輩に辞書を＿＿。", "options": ["もらいました", "くれました"], "answer": 0, "why": "Chủ ngữ là mình (người nhận), 先輩に → もらう." },
+        { "q": "友達が駅まで送って＿＿。", "options": ["くれました", "あげました"], "answer": 0, "why": "Bạn làm giúp mình → てくれる." }
+      ] },
+    { "id": "jouken", "level": "N4", "title": "と, ば, たら, なら (điều kiện)",
+      "items": [
+        { "id": "n4-to-cond", "level": "N4", "pattern": "Vる ＋ と", "meaning": "hễ… là…",
+          "use": "Kết quả tất yếu: quy luật, máy móc, chỉ đường. Vế sau không dùng mời, nhờ, ý muốn.", "ex": { "ja": "このボタンを押すと、お茶が出ます。", "vi": "Hễ ấn nút này là trà chảy ra." } },
+        { "id": "n4-ba", "level": "N4", "pattern": "Vば／Aければ", "meaning": "nếu",
+          "use": "Nhấn vào điều kiện cần để có kết quả.", "ex": { "ja": "安ければ、買います。", "vi": "Nếu rẻ thì tôi mua." } },
+        { "id": "n4-tara", "level": "N4", "pattern": "Vたら", "meaning": "nếu, sau khi",
+          "use": "Dùng rộng nhất. Vế sau dùng được mời, nhờ, ý muốn. Cũng có nghĩa 'khi A xong thì B'.", "ex": { "ja": "駅に着いたら、電話してください。", "vi": "Đến ga thì gọi điện cho tôi nhé." } },
+        { "id": "n4-nara", "level": "N4", "pattern": "N／V ＋ なら", "meaning": "nếu là… thì",
+          "use": "Nhận lời người kia nói rồi đưa lời khuyên, ý kiến.", "ex": { "ja": "京都へ行くなら、バスが便利ですよ。", "vi": "Nếu đi Kyoto thì xe buýt tiện đấy." } }
+      ],
+      "diff": [
+        "Vế sau là nhờ, mời, muốn → たら (không dùng と).",
+        "Khuyên dựa theo điều người kia vừa nói → なら.",
+        "Quy luật, chỉ đường, máy móc → と."
+      ],
+      "quiz": [
+        { "q": "春になる＿＿、桜が咲きます。", "options": ["と", "なら"], "answer": 0, "why": "Quy luật tự nhiên → と." },
+        { "q": "仕事が終わっ＿＿、飲みに行きませんか。", "options": ["たら", "と"], "answer": 0, "why": "Vế sau là lời mời → たら." },
+        { "q": "パソコンを買う＿＿、この店が安いですよ。", "options": ["なら", "と"], "answer": 0, "why": "Lời khuyên cho dự định của người kia → なら." }
+      ] },
+    { "id": "kara-node", "level": "N4", "title": "から và ので",
+      "items": [
+        { "id": "n4-kara", "level": "N4", "pattern": "〜から", "meaning": "vì (chủ quan)",
+          "use": "Lý do theo ý mình. Vế sau dùng được mệnh lệnh, ý muốn.", "ex": { "ja": "危ないから、触らないで。", "vi": "Nguy hiểm nên đừng chạm vào." } },
+        { "id": "n4-node", "level": "N4", "pattern": "〜ので", "meaning": "vì (khách quan, lịch sự)",
+          "use": "Nhẹ nhàng, lịch sự, hay dùng khi xin phép, giải thích. N／Aな ＋ なので.", "ex": { "ja": "熱があるので、今日は休ませてください。", "vi": "Vì bị sốt nên cho tôi nghỉ hôm nay." } }
+      ],
+      "diff": ["Xin phép, xin lỗi, nói với người trên → ので.", "Danh từ và tính từ な: 雨だから／雨なので."],
+      "quiz": [
+        { "q": "（với sếp）用事がある＿＿、お先に失礼します。", "options": ["ので", "から"], "answer": 0, "why": "Xin phép người trên → ので nghe lịch sự hơn." }
+      ] },
+    { "id": "sou-desu", "level": "N4", "title": "そうです: trông có vẻ và nghe nói",
+      "items": [
+        { "id": "n4-sou-look", "level": "N4", "pattern": "Vます／Aい／Aな ＋ そうです", "meaning": "trông có vẻ",
+          "use": "Đoán từ những gì nhìn thấy. いい → よさそう, ない → なさそう.", "ex": { "ja": "このケーキはおいしそうです。", "vi": "Bánh này trông có vẻ ngon." } },
+        { "id": "n4-sou-hear", "level": "N4", "pattern": "Thể thường ＋ そうです", "meaning": "nghe nói",
+          "use": "Truyền lại thông tin. Thường đi với 〜によると.", "ex": { "ja": "天気予報によると、明日は雨が降るそうです。", "vi": "Theo dự báo thời tiết, nghe nói mai trời mưa." } }
+      ],
+      "diff": ["おいしそう (trông ngon) khác おいしいそう (nghe nói ngon).", "雨が降りそう (sắp mưa) khác 雨が降るそう (nghe nói sẽ mưa)."],
+      "quiz": [
+        { "q": "ニュースによると、来月バスの料金が上がる＿＿。", "options": ["そうです", "そうになります"], "answer": 0, "why": "Thông tin nghe được → thể thường + そうです." },
+        { "q": "空が暗いですね。雨が＿＿そうです。", "options": ["降り", "降る"], "answer": 0, "why": "Nhìn trời đoán → Vます + そう." }
+      ] },
+    { "id": "teiru-tearu", "level": "N4", "title": "ている, てある, ておく",
+      "items": [
+        { "id": "n4-teiru-state", "level": "N4", "pattern": "N が Vて いる (tự động từ)", "meaning": "trạng thái",
+          "use": "Kết quả đang còn, không nói ai làm.", "ex": { "ja": "ドアが{開|あ}いています。", "vi": "Cửa đang mở." } },
+        { "id": "n4-tearu", "level": "N4", "pattern": "N が Vて ある (tha động từ)", "meaning": "đã được làm sẵn",
+          "use": "Có người cố ý làm, kết quả còn đó.", "ex": { "ja": "壁にカレンダーが掛けてあります。", "vi": "Trên tường có treo sẵn lịch." } },
+        { "id": "n4-teoku", "level": "N4", "pattern": "N を Vて おく", "meaning": "làm sẵn, để nguyên",
+          "use": "Chuẩn bị trước, hoặc để nguyên như vậy.", "ex": { "ja": "パーティーの前に、飲み物を買っておきます。", "vi": "Trước bữa tiệc tôi mua sẵn đồ uống." } }
+      ],
+      "diff": ["ている đi với tự động từ, てある đi với tha động từ (xem trang Tự động từ · Tha động từ).", "てある nói kết quả, ておく nói việc mình chuẩn bị."],
+      "quiz": [
+        { "q": "テーブルにお皿が並べて＿＿。", "options": ["あります", "います"], "answer": 0, "why": "並べる là tha động từ, kết quả được làm sẵn → てある." }
+      ] },
+    { "id": "tameni-youni", "level": "N4", "title": "ために và ように",
+      "items": [
+        { "id": "n4-tameni", "level": "N4", "pattern": "Vる／Nの ＋ ために", "meaning": "để (mục đích)",
+          "use": "Động từ ý chí (mình chủ động làm được), cùng chủ ngữ.", "ex": { "ja": "家を買うために、貯金しています。", "vi": "Tôi tiết kiệm để mua nhà." } },
+        { "id": "n4-youni", "level": "N4", "pattern": "Vる(không ý chí)／Vない ＋ ように", "meaning": "để (đạt trạng thái)",
+          "use": "Với thể khả năng, thể ない, động từ không ý chí (分かる, 見える, なる).", "ex": { "ja": "忘れないように、メモします。", "vi": "Tôi ghi chú để không quên." } }
+      ],
+      "diff": ["話す → ために. 話せる (khả năng) → ように."],
+      "quiz": [
+        { "q": "日本語が話せる＿＿、毎日練習しています。", "options": ["ように", "ために"], "answer": 0, "why": "話せる là thể khả năng → ように." },
+        { "q": "留学する＿＿、アルバイトをしています。", "options": ["ために", "ように"], "answer": 0, "why": "留学する là hành động ý chí → ために." }
+      ] },
+    { "id": "youninaru", "level": "N4", "title": "ようになる, ことになる, ことにする",
+      "items": [
+        { "id": "n4-youninaru", "level": "N4", "pattern": "Vる／Vれる ＋ ようになる", "meaning": "trở nên (có thể)",
+          "use": "Thay đổi dần về khả năng, thói quen.", "ex": { "ja": "日本語が話せるようになりました。", "vi": "Tôi đã nói được tiếng Nhật." } },
+        { "id": "n4-kotonisuru", "level": "N4", "pattern": "Vる ＋ ことにする", "meaning": "quyết định (tự mình)",
+          "use": "Chính mình quyết định.", "ex": { "ja": "来年日本へ行くことにしました。", "vi": "Tôi đã quyết định năm sau đi Nhật." } },
+        { "id": "n4-kotoninaru", "level": "N4", "pattern": "Vる ＋ ことになる", "meaning": "được quyết định",
+          "use": "Do công ty, người khác quyết định hoặc kết quả tự nhiên.", "ex": { "ja": "来月、大阪に転勤することになりました。", "vi": "Tháng sau tôi được điều chuyển đến Osaka." } }
+      ],
+      "diff": ["Mình quyết → ことにする. Không phải mình quyết → ことになる."],
+      "quiz": [
+        { "q": "会社の決まりで、毎朝８時に集まる＿＿。", "options": ["ことになりました", "ことにしました"], "answer": 0, "why": "Do quy định công ty → ことになる." }
+      ] },
+    { "id": "hazu-kamo", "level": "N4", "title": "はずです, でしょう, かもしれません",
+      "items": [
+        { "id": "n4-hazu", "level": "N4", "pattern": "Thể thường ＋ はずです", "meaning": "chắc chắn là",
+          "use": "Kết luận có căn cứ, logic.", "ex": { "ja": "彼は日本に10年いたから、日本語が上手なはずです。", "vi": "Anh ấy ở Nhật 10 năm nên chắc chắn giỏi tiếng Nhật." } },
+        { "id": "n4-deshou", "level": "N4", "pattern": "Thể thường ＋ でしょう", "meaning": "có lẽ",
+          "use": "Dự đoán khá chắc (dự báo thời tiết).", "ex": { "ja": "明日は晴れるでしょう。", "vi": "Ngày mai có lẽ trời nắng." } },
+        { "id": "n4-kamo", "level": "N4", "pattern": "Thể thường ＋ かもしれません", "meaning": "có thể",
+          "use": "Khả năng khoảng một nửa.", "ex": { "ja": "午後、雨が降るかもしれません。", "vi": "Chiều có thể mưa." } }
+      ],
+      "diff": ["Mức chắc chắn: はず ＞ でしょう ＞ かもしれない."],
+      "quiz": [
+        { "q": "荷物は昨日送ったから、今日着く＿＿。", "options": ["はずです", "かもしれません"], "answer": 0, "why": "Có căn cứ rõ (đã gửi hôm qua) → はず." }
+      ] },
+    { "id": "tokoro", "level": "N4", "title": "ところです: sắp, đang, vừa",
+      "items": [
+        { "id": "n4-ru-tokoro", "level": "N4", "pattern": "Vる ＋ ところです", "meaning": "sắp làm",
+          "use": "Ngay trước khi bắt đầu.", "ex": { "ja": "今から出かけるところです。", "vi": "Bây giờ tôi chuẩn bị ra ngoài." } },
+        { "id": "n4-teiru-tokoro", "level": "N4", "pattern": "Vている ＋ ところです", "meaning": "đang làm",
+          "use": "Đúng lúc đang làm.", "ex": { "ja": "今、ご飯を食べているところです。", "vi": "Bây giờ tôi đang ăn cơm." } },
+        { "id": "n4-ta-tokoro", "level": "N4", "pattern": "Vた ＋ ところです", "meaning": "vừa mới xong",
+          "use": "Ngay sau khi xong.", "ex": { "ja": "今、家に着いたところです。", "vi": "Tôi vừa về đến nhà." } },
+        { "id": "n4-ta-bakari", "level": "N4", "pattern": "Vた ＋ ばかりです", "meaning": "mới… (chưa lâu)",
+          "use": "Người nói cảm thấy chưa lâu, có thể là vài tháng.", "ex": { "ja": "先月日本に来たばかりです。", "vi": "Tôi mới đến Nhật tháng trước." } }
+      ],
+      "diff": ["たところ: đúng lúc vừa xong. たばかり: theo cảm giác người nói, thời gian có thể dài hơn."],
+      "quiz": [
+        { "q": "去年結婚した＿＿です。", "options": ["ばかり", "ところ"], "answer": 0, "why": "Một năm trước nhưng cảm thấy chưa lâu → ばかり." },
+        { "q": "今から晩ご飯を作る＿＿です。", "options": ["ところ", "ばかり"], "answer": 0, "why": "Sắp làm → Vる + ところ." }
+      ] },
+
+    { "id": "suiryou", "level": "N3", "title": "そうだ, ようだ, らしい, みたいだ",
+      "items": [
+        { "id": "n4-sou-look-c", "level": "N4", "pattern": "Vます／A ＋ そうだ", "meaning": "trông có vẻ",
+          "use": "Đoán từ những gì nhìn thấy ngay.", "ex": { "ja": "雨が降りそうだ。", "vi": "Trời có vẻ sắp mưa." } },
+        { "id": "n3-youda", "level": "N3", "pattern": "Thể thường ＋ ようだ", "meaning": "hình như",
+          "use": "Đoán dựa trên cảm nhận, quan sát của chính mình. Văn viết, lịch sự.", "ex": { "ja": "誰か来たようです。", "vi": "Hình như có ai đến." } },
+        { "id": "n3-mitai", "level": "N3", "pattern": "Thể thường ＋ みたいだ", "meaning": "hình như (văn nói)",
+          "use": "Giống ようだ nhưng dùng khi nói chuyện. N／Aな ＋ みたい (không có な, の).", "ex": { "ja": "あの店、休みみたいだね。", "vi": "Hình như cửa hàng đó nghỉ nhỉ." } },
+        { "id": "n3-rashii", "level": "N3", "pattern": "Thể thường ＋ らしい", "meaning": "nghe đâu, có vẻ",
+          "use": "Dựa vào thông tin nghe được từ bên ngoài, người nói không chịu trách nhiệm.", "ex": { "ja": "山田さんは来月結婚するらしい。", "vi": "Nghe đâu anh Yamada tháng sau cưới." } },
+        { "id": "n3-rashii-n", "level": "N3", "pattern": "N ＋ らしい", "meaning": "đúng chất, ra dáng",
+          "use": "Mang đặc điểm điển hình của N.", "ex": { "ja": "今日は春らしい暖かい日です。", "vi": "Hôm nay là ngày ấm áp đúng chất mùa xuân." } }
+      ],
+      "diff": [
+        "そうだ: chỉ dựa vào mắt nhìn. ようだ／みたい: suy luận từ nhiều dấu hiệu. らしい: thông tin nghe từ người khác.",
+        "So với N4: そうです (nghe nói) gần với らしい, nhưng そうです trích lại rõ nguồn, らしい mơ hồ hơn."
+      ],
+      "quiz": [
+        { "q": "（nhìn bánh）このケーキ、おいし＿＿だね。", "options": ["そう", "らしい"], "answer": 0, "why": "Nhìn thấy trực tiếp → そう." },
+        { "q": "（nghe đồng nghiệp kể）部長は来月やめる＿＿よ。", "options": ["らしい", "そうな"], "answer": 0, "why": "Thông tin nghe lại → らしい." },
+        { "q": "電気が消えている。もう寝た＿＿だ。", "options": ["よう", "そう"], "answer": 0, "why": "Suy luận từ dấu hiệu (đèn tắt) → ようだ." }
+      ] },
+    { "id": "ukemi-shieki", "level": "N3", "title": "Bị động, sai khiến, bị động sai khiến",
+      "items": [
+        { "id": "n4-ukemi", "level": "N4", "pattern": "Vれる／Vられる", "meaning": "bị, được (bị động)",
+          "use": "Người chịu tác động làm chủ ngữ, người làm đi với に.", "ex": { "ja": "先生に褒められました。", "vi": "Tôi được thầy khen." } },
+        { "id": "n4-shieki", "level": "N4", "pattern": "Vせる／Vさせる", "meaning": "bắt, cho phép (sai khiến)",
+          "use": "Người trên bắt hoặc cho người dưới làm.", "ex": { "ja": "母は子供に野菜を食べさせます。", "vi": "Mẹ bắt con ăn rau." } },
+        { "id": "n3-shiekiukemi", "level": "N3", "pattern": "Vさせられる（Vされる）", "meaning": "bị bắt phải làm",
+          "use": "Mình bị người khác bắt làm điều không muốn. Nhóm I rút gọn: 行かされる, 待たされる.", "ex": { "ja": "子供のとき、母に野菜を食べさせられました。", "vi": "Hồi nhỏ tôi bị mẹ bắt ăn rau." } },
+        { "id": "n4-sasetekudasai", "level": "N4", "pattern": "Vさせてください", "meaning": "xin cho phép tôi",
+          "use": "Xin phép làm việc gì.", "ex": { "ja": "今日は早く帰らせてください。", "vi": "Hôm nay cho tôi về sớm." } }
+      ],
+      "diff": [
+        "Ai là chủ ngữ? Người bị tác động → bị động. Người ra lệnh → sai khiến. Người bị bắt làm → bị động sai khiến.",
+        "Bị động sai khiến luôn mang ý không muốn, khó chịu."
+      ],
+      "quiz": [
+        { "q": "駅で１時間も＿＿。", "options": ["待たされました", "待たせました"], "answer": 0, "why": "Mình bị bắt phải chờ → bị động sai khiến." },
+        { "q": "先生は学生に作文を＿＿。", "options": ["書かせました", "書かされました"], "answer": 0, "why": "Thầy là chủ ngữ, bắt học sinh viết → sai khiến." }
+      ] },
+    { "id": "dake-shika", "level": "N3", "title": "だけ, しか〜ない, ばかり",
+      "items": [
+        { "id": "n5-dake", "level": "N5", "pattern": "N ＋ だけ", "meaning": "chỉ",
+          "use": "Trung tính, chỉ giới hạn.", "ex": { "ja": "朝はコーヒーだけ飲みます。", "vi": "Buổi sáng tôi chỉ uống cà phê." } },
+        { "id": "n4-shika", "level": "N4", "pattern": "N ＋ しか 〜ない", "meaning": "chỉ (ít, không đủ)",
+          "use": "Luôn đi với phủ định, nhấn ý ít ỏi.", "ex": { "ja": "財布に千円しかありません。", "vi": "Trong ví chỉ có 1000 yên." } },
+        { "id": "n3-bakari", "level": "N3", "pattern": "N ＋ ばかり／Vて ばかりいる", "meaning": "toàn là, chỉ toàn",
+          "use": "Quá nhiều một thứ, thường mang ý chê.", "ex": { "ja": "弟はゲームばかりしています。", "vi": "Em trai toàn chơi game." } }
+      ],
+      "diff": ["だけ: trung tính. しか〜ない: thấy ít. ばかり: thấy nhiều quá, không hài lòng."],
+      "quiz": [
+        { "q": "時間が５分＿＿ありません。急ぎましょう。", "options": ["しか", "だけ"], "answer": 0, "why": "Đi với ありません và ý 'ít quá' → しか." },
+        { "q": "息子は甘いもの＿＿食べている。", "options": ["ばかり", "しか"], "answer": 0, "why": "Toàn ăn đồ ngọt (chê) → ばかり." }
+      ] },
+    { "id": "uchini", "level": "N3", "title": "まえに, 間／間に, うちに",
+      "items": [
+        { "id": "n5-maeni-c", "level": "N5", "pattern": "Vる ＋ まえに", "meaning": "trước khi",
+          "use": "Thứ tự thời gian đơn giản.", "ex": { "ja": "出かけるまえに、電気を消します。", "vi": "Trước khi ra ngoài tôi tắt đèn." } },
+        { "id": "n3-aida", "level": "N3", "pattern": "〜間（あいだ）", "meaning": "trong suốt",
+          "use": "Việc kéo dài suốt khoảng thời gian.", "ex": { "ja": "夏休みの{間|あいだ}、ずっと国にいました。", "vi": "Suốt kỳ nghỉ hè tôi ở quê." } },
+        { "id": "n3-aidani", "level": "N3", "pattern": "〜間に", "meaning": "trong lúc (xảy ra một lần)",
+          "use": "Một việc xảy ra trong khoảng thời gian đó.", "ex": { "ja": "留守の{間|あいだ}に、荷物が届きました。", "vi": "Trong lúc tôi vắng nhà thì bưu kiện đến." } },
+        { "id": "n3-uchini", "level": "N3", "pattern": "〜うちに", "meaning": "nhân lúc còn",
+          "use": "Làm trước khi trạng thái thay đổi.", "ex": { "ja": "熱いうちに、食べてください。", "vi": "Ăn lúc còn nóng nhé." } }
+      ],
+      "diff": ["間: suốt thời gian. 間に: một lúc nào đó trong khoảng đó. うちに: tranh thủ trước khi thay đổi."],
+      "quiz": [
+        { "q": "若い＿＿、いろいろな国へ行きたい。", "options": ["うちに", "まえに"], "answer": 0, "why": "Tranh thủ lúc còn trẻ → うちに." },
+        { "q": "授業の＿＿、ずっと寝ていた。", "options": ["{間|あいだ}", "{間|あいだ}に"], "answer": 0, "why": "ずっと (suốt) → 間." }
+      ] },
+    { "id": "hazu-wake", "level": "N3", "title": "はずだ, わけだ, わけではない",
+      "items": [
+        { "id": "n4-hazu-c", "level": "N4", "pattern": "〜はずだ", "meaning": "chắc chắn là",
+          "use": "Dự đoán có căn cứ.", "ex": { "ja": "鍵はかばんの中にあるはずだ。", "vi": "Chìa khóa chắc chắn ở trong cặp." } },
+        { "id": "n3-hazuganai", "level": "N3", "pattern": "〜はずがない", "meaning": "không thể nào",
+          "use": "Phủ định mạnh khả năng.", "ex": { "ja": "あの真面目な人がうそをつくはずがない。", "vi": "Người nghiêm túc như thế không thể nói dối." } },
+        { "id": "n3-wakeda", "level": "N3", "pattern": "〜わけだ", "meaning": "thảo nào, hóa ra",
+          "use": "Kết luận hợp lý sau khi biết lý do.", "ex": { "ja": "35度もあるの？暑いわけだ。", "vi": "Tận 35 độ à? Thảo nào nóng thế." } },
+        { "id": "n3-wakedewanai", "level": "N3", "pattern": "〜わけではない", "meaning": "không hẳn là",
+          "use": "Phủ định một phần.", "ex": { "ja": "肉が嫌いなわけではありません。", "vi": "Không hẳn là tôi ghét thịt." } }
+      ],
+      "diff": ["はず: dự đoán trước. わけだ: hiểu ra sau khi biết lý do."],
+      "quiz": [
+        { "q": "彼は10年もアメリカにいたの？英語が上手な＿＿。", "options": ["わけだ", "はずがない"], "answer": 0, "why": "Biết lý do rồi hiểu ra → わけだ." }
+      ] },
+    { "id": "ni-yotte", "level": "N3", "title": "について, によると, によって, に対して",
+      "items": [
+        { "id": "n4-nitsuite", "level": "N4", "pattern": "N ＋ について", "meaning": "về (chủ đề)",
+          "use": "Nói, viết, tìm hiểu về chủ đề.", "ex": { "ja": "日本の文化について調べています。", "vi": "Tôi đang tìm hiểu về văn hóa Nhật." } },
+        { "id": "n4-niyoruto", "level": "N4", "pattern": "N ＋ によると", "meaning": "theo (nguồn tin)",
+          "use": "Thường đi với そうだ／らしい.", "ex": { "ja": "ニュースによると、台風が来るそうです。", "vi": "Theo tin tức, nghe nói bão sắp đến." } },
+        { "id": "n3-niyotte", "level": "N3", "pattern": "N ＋ によって", "meaning": "tùy theo, bởi, do",
+          "use": "Khác nhau tùy theo; người tạo ra trong câu bị động; nguyên nhân.", "ex": { "ja": "国によって習慣が違います。", "vi": "Phong tục khác nhau tùy theo quốc gia." } },
+        { "id": "n3-nitaishite", "level": "N3", "pattern": "N ＋ に対して", "meaning": "đối với, trái với",
+          "use": "Thái độ, hành động hướng tới ai; hoặc so sánh đối lập.", "ex": { "ja": "お客様に対して、丁寧に話します。", "vi": "Nói chuyện lịch sự với khách hàng." } }
+      ],
+      "diff": ["Nguồn tin → によると. Khác nhau tùy → によって. Chủ đề → について. Hướng tới ai → に対して."],
+      "quiz": [
+        { "q": "人＿＿考え方が違います。", "options": ["によって", "によると"], "answer": 0, "why": "Khác nhau tùy người → によって." },
+        { "q": "先生は学生＿＿厳しいです。", "options": ["に対して", "について"], "answer": 0, "why": "Thái độ hướng tới học sinh → に対して." }
+      ] },
+    { "id": "younisuru", "level": "N3", "title": "ことにする, ようにする, ように言う",
+      "items": [
+        { "id": "n4-kotonisuru-c", "level": "N4", "pattern": "Vる ＋ ことにする", "meaning": "quyết định",
+          "use": "Quyết định một lần.", "ex": { "ja": "今日からタバコをやめることにしました。", "vi": "Từ hôm nay tôi quyết định bỏ thuốc." } },
+        { "id": "n3-younisuru", "level": "N3", "pattern": "Vる／Vない ＋ ようにする", "meaning": "cố gắng (thành thói quen)",
+          "use": "Nỗ lực duy trì. ようにしている: đang cố gắng hằng ngày.", "ex": { "ja": "毎日野菜を食べるようにしています。", "vi": "Tôi cố gắng ăn rau mỗi ngày." } },
+        { "id": "n3-youniiu", "level": "N3", "pattern": "Vる／Vない ＋ ように言う", "meaning": "bảo (ai) làm",
+          "use": "Truyền lại lời nhờ, lời dặn.", "ex": { "ja": "先生に、遅れないように言われました。", "vi": "Tôi bị thầy dặn không được đến muộn." } }
+      ],
+      "diff": ["ことにする: quyết một lần. ようにする: cố gắng duy trì, có thể chưa làm được hoàn toàn."],
+      "quiz": [
+        { "q": "健康のために、夜11時までに寝る＿＿。", "options": ["ようにしています", "ことになっています"], "answer": 0, "why": "Tự cố gắng duy trì → ようにしている." }
+      ] }
+  ]
+}
