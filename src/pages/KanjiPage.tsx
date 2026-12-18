@@ -1,9 +1,11 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Card, Ruby, SpeakButton } from '../components/ui'
 import { db } from '../lib/db'
 import { PhotoSection } from '../components/PhotoSection'
+import { UseWords } from '../components/UseWords'
+import { kanjiTarget } from '../lib/use-targets'
 import { examplesWithKanji, kanji as kanjiDb, kanjiGroups } from '../lib/ja'
 import { useKnownKanji } from '../lib/hooks'
 import { previewLabel, review, type Grade } from '../lib/srs'
@@ -30,6 +32,7 @@ export default function KanjiPage() {
   const examples = examplesWithKanji(k, 4)
 
   useEffect(() => setJustGraded(null), [k])
+  const useTargets = useMemo(() => [kanjiTarget(k)], [k])
 
   if (!info)
     return (
@@ -124,6 +127,8 @@ export default function KanjiPage() {
           </div>
         </Card>
       </div>
+
+      <UseWords targets={useTargets} title="Đặt câu với chữ này" />
 
       <PhotoSection photoKey={k} lang="ja" />
     </>

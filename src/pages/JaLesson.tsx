@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useParams } from 'react-router'
 import { ArrowDot, BackLink, Bar, Card, LANG_COLOR, PillLink, Ruby, SpeakButton } from '../components/ui'
@@ -7,6 +7,8 @@ import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, writ
 import { lessonProgress, setLessonFlag, useCurrentLesson, useLessonFlags } from '../lib/progress'
 import { db, logActivity, setSetting } from '../lib/db'
 import { JaGrammarTab } from '../components/JaGrammar'
+import { UseWords } from '../components/UseWords'
+import { kanjiTarget, type UseTarget } from '../lib/use-targets'
 
 const TABS = [
   { id: 'kanji', name: '1 · Kanji', color: LANG_COLOR.ja },
@@ -133,8 +135,41 @@ export default function JaLesson() {
   )
 }
 
+/** Nút chuyển "Học · Đặt câu" trong tab Kanji và Từ vựng */
+function SubSwitch({ value, onChange, label, n }: { value: 'learn' | 'use'; onChange: (v: 'learn' | 'use') => void; label: string; n: number }) {
+  return (
+    <div className="flex self-start rounded-full bg-sand p-1" role="tablist" aria-label={label}>
+      {(
+        [
+          ['learn', 'Học', n],
+          ['use', 'Đặt câu', null],
+        ] as const
+      ).map(([id, name, count]) => (
+        <button
+          key={id}
+          role="tab"
+          aria-selected={value === id}
+          onClick={() => onChange(id)}
+          className={`rounded-full px-4 py-2 text-sm font-bold ${value === id ? 'bg-ink text-white' : ''}`}
+        >
+          {name} {count != null && <span className="opacity-60">{count}</span>}
+        </button>
+      ))}
+    </div>
+  )
+}
+
 function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: string; learned: (k: string) => boolean }) {
   const photos = useCardPhotoCounts()
+  const [sub, setSub] = useState<'learn' | 'use'>('learn')
+  const targets = useMemo(() => kanji.map(kanjiTarget), [kanji])
+  if (kanji.length && sub === 'use')
+    return (
+      <>
+        <SubSwitch value={sub} onChange={setSub} label="Kanji: học hoặc đặt câu" n={kanji.length} />
+        <UseWords key={lessonKey} targets={targets} title="Đặt câu với kanji của bài" />
+      </>
+    )
   if (!kanji.length)
     return (
       <Card className="px-8 py-8 text-muted">
@@ -142,6 +177,8 @@ function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: s
       </Card>
     )
   return (
+    <>
+    <SubSwitch value={sub} onChange={setSub} label="Kanji: học hoặc đặt câu" n={kanji.length} />
     <Card className="flex flex-col gap-5 px-8 py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-col gap-1">
@@ -178,6 +215,7 @@ function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: s
         })}
       </div>
     </Card>
+    </>
   )
 }
 
@@ -195,9 +233,33 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
   const cards = useCardMap('vocab')
   const furi = useSetting<'all' | 'smart' | 'none'>('ja.furigana', 'smart')
   const [showEx, setShowEx] = useState(true)
-  const list = edits ? words.map((w) => applyEdit(w, edits)) : words
+  const [sub, setSub] = useState<'learn' | 'use'>('learn')
+  const list = useMemo(() => (edits ? words.map((w) => applyEdit(w, edits)) : words), [words, edits])
+  const targets = useMemo<UseTarget[]>(
+    () =>
+      list.map((w) => ({
+        id: `use:v:${w.id}`,
+        head: w.word,
+        reading: w.reading,
+        meaning: w.meaning,
+        hanviet: w.hanviet,
+        must: [w.word, w.reading].filter(Boolean),
+        example: exampleOf(w.word),
+      })),
+    [list],
+  )
+
+  if (sub === 'use')
+    return (
+      <>
+        <SubSwitch value={sub} onChange={setSub} label="Từ vựng: học hoặc đặt câu" n={list.length} />
+        <UseWords key={lessonKey} targets={targets} title={`Đặt câu với từ vựng · ${lessonKey.replace(':', ' · Bài ')}`} />
+      </>
+    )
 
   return (
+    <>
+    <SubSwitch value={sub} onChange={setSub} label="Từ vựng: học hoặc đặt câu" n={list.length} />
     <Card className="flex flex-col gap-5 px-8 py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-col gap-1">
@@ -277,6 +339,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
         })}
       </div>
     </Card>
+    </>
   )
 }
 

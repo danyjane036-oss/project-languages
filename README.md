@@ -54,3 +54,9 @@ python3 scripts/build_ja_grammar.py --check   # liệt kê từ chưa học tớ
 - Phiên âm câu ví dụ: [pypinyin](https://github.com/mozillazg/python-pinyin) (MIT).
 - Ngữ pháp tiếng Nhật: thứ tự mẫu câu N4 theo giáo trình DũngMori (N4 chương 15–33); N5 theo thứ tự bài của bộ từ vựng (giống Minna no Nihongo). Giải thích, ví dụ, bài đọc và bài tập đều tự soạn, chỉ dùng từ vựng của bài đó và các bài trước. Furigana sinh bằng [fugashi](https://github.com/polm/fugashi) + UniDic-lite.
 - Bài khoá tiếng Trung: tự soạn theo chủ đề và ngữ pháp từng bài của giáo trình HSK chuẩn, không chép nguyên văn sách.
+
+## Cách học tiếng Nhật (N5, N4)
+
+- Kanji và Từ vựng: mỗi tab có hai chế độ **Học** (danh sách + flashcard) và **Đặt câu** (tự viết câu có từ đó, xem câu mẫu, tự chấm Đúng · Gần đúng · Sai). Câu lưu trong bảng `writing` với `exerciseId` dạng `use:v:<id từ>` / `use:k:<chữ>`, thẻ ôn `w:use:…`. Trang của từng chữ kanji cũng có phần Đặt câu.
+- Ngữ pháp: chỉ hiện mẫu, cách dùng, cấu trúc và một ví dụ (giải thích chi tiết ẩn sau nút), vì phần ghi chép làm bằng tay. Bỏ phần luyện tập ngữ pháp.
+- Bài đọc và Nghe (podcast/video) giữ nguyên.
