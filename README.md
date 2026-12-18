@@ -1,10 +1,15 @@
-# Học ngôn ngữ · Tiếng Nhật N5, N4
+# 英花 · Eika
 
-Web tĩnh (HTML/CSS/JS thuần), mở `index.html` là chạy, không cần cài gì.
+Web học ngôn ngữ cá nhân. Hiện có tiếng Nhật N5, N4: từ vựng và kanji (thẻ học ôn ngắt quãng, điền vào câu, tự đặt câu), ngữ pháp (chỉ lưu cấu trúc, cách dùng), bài đọc, podcast.
 
-- **Từ vựng, Kanji**: Thẻ học (đánh dấu đã nhớ), Điền vào câu (chọn từ đúng cho câu ví dụ), Tự đặt câu (viết câu của mình, lưu lại theo từng từ), Danh sách.
-- **Ngữ pháp**: chỉ lưu mẫu, cấu trúc, cách dùng, một ví dụ. Có thể thêm, sửa mẫu của riêng mình.
-- **Bài đọc**: bài ngắn, bấm để xem bản dịch.
-- **Podcast**: danh sách podcast gợi ý, thêm link hoặc file .mp3 của mình.
+Giao diện theo quy định trong [docs/FRONTEND_GUIDE.md](docs/FRONTEND_GUIDE.md). Đọc file đó trước khi sửa giao diện.
 
-Dữ liệu nằm ở `data/jp-n5.js` và `data/jp-n4.js` (mỗi dòng là một từ/chữ/mẫu). Tiến độ và câu tự đặt được lưu trong trình duyệt (localStorage).
+```bash
+npm install
+npm run dev     # chạy thử ở máy
+npm run build   # kiểm tra kiểu (tsc -b) và build ra dist/
+```
+
+- Dữ liệu học: `src/data/ja/n5.ts`, `n4.ts`. Không đổi `id`, vì tiến độ gắn với id.
+- Dữ liệu người dùng lưu trong trình duyệt (IndexedDB qua Dexie, database `eika`). Sao lưu ở trang Cài đặt.
+- Đăng lên Vercel (`vercel.json`), có Vercel Authentication nên chỉ chủ tài khoản mở được.

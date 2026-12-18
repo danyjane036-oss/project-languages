@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #111111;
+  --color-cream: #f7f3ef;
+  --color-paper: #fbf8f5;
+  --color-sand: #f2ede7;
+  --color-line: #e6dfd7;
+  --color-muted: #4a4642;
+  --color-sun: #ffe59a;
+  --color-pink: #ffb5c1;
+  --color-mint: #b7e1d1;
+  --color-sky: #a9d3ff;
+
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-jp: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+  --font-zh: "Noto Sans SC", "PingFang SC", sans-serif;
+
+  --radius-card: 28px;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  @apply bg-sand text-ink font-sans antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.card {
+  @apply bg-paper;
+  border-radius: var(--radius-card);
+}
+
+.lbl {
+  @apply text-muted;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+/* iPhone không tự phóng to khi gõ */
+input, textarea, select { font-size: 16px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
