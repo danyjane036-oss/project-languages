@@ -110,9 +110,16 @@ def main():
 
     # ---- Từ vựng (Mimikara) ----
     words = parse_mimikara(wb)
+    # Bài trên web = 36 ngày Soumatome + 3 bài Shinkanzen; từ Mimikara chia đều theo thứ tự.
+    # id giữ theo phần Mimikara (1A, 1B…) để không đổi khi chia lại.
+    N_LESSONS = 39
+    per = -(-len(words) // N_LESSONS)
     seen = {}
-    for w in words:
-        base = f"n3-{w['lesson']}-{w['word']}"
+    for i, w in enumerate(words):
+        part = w["lesson"]
+        w["lesson"] = str(i // per + 1)
+        w["part"] = part
+        base = f"n3-{part}-{w['word']}"
         seen[base] = seen.get(base, 0) + 1
         w["id"] = base if seen[base] == 1 else f"{base}-{seen[base]}"
         w["hanviet"] = word_overrides.get(w["word"]) or " ".join(

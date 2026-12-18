@@ -1,4 +1,4 @@
-# Dữ liệu N3 (bản nháp, CHƯA đưa lên web)
+# Dữ liệu N3 (đã đưa lên web 2026-12-18)
 
 | Phần | Sách chuẩn | Bổ sung | Kết quả |
 |---|---|---|---|
@@ -16,5 +16,7 @@ python3 scripts/build_ja_n3.py --sheet "Từ vựng + Kanji.xlsx" --kanjidb kanj
 python3 scripts/build_ja_n3_grammar.py        # cần fugashi + unidic-lite
 ```
 
-Khi Elena đồng ý đưa lên web: gộp `data/*.json` vào `src/data/ja/` (giữ nguyên id N5/N4),
-sửa `lesson_order` trong build_ja_grammar.py nhận N3, chạy build_ja_pos.py, bỏ `disabled` của N3 ở JaOverview.
+Trên web: 39 bài N3 = 36 ngày Soumatome (ngữ pháp + kanji của ngày đó) + 3 bài Shinkanzen (N3:37–39);
+880 từ Mimikara chia đều theo thứ tự (id giữ theo phần Mimikara: n3-1A-…). Nhóm Kanji 700 học ở trang /ja (N3).
+Sau khi sửa dữ liệu N3: chạy 2 lệnh trên rồi `python3 scripts/merge_ja_n3.py` và `python3 scripts/build_ja_pos.py`.
+build_ja_data.py và build_ja_grammar.py tự gộp lại N3 khi dựng lại N5/N4.

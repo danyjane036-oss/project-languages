@@ -3292,12 +3292,12 @@
 "drills": []
 },
 {
-"key": "N3:41",
+"key": "N3:37",
 "title": "Shinkanzen bổ sung · Thời gian, điều kiện",
 "intro": "Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば.",
 "points": [
 {
-"id": "n3-41-g1",
+"id": "n3-37-g1",
 "pattern": "～あいだ／～あいだに",
 "meaning": "trong suốt lúc … / trong lúc … thì",
 "form": "V-る・V-ている・V-ない ・ N の + 間（に）",
@@ -3322,7 +3322,7 @@
 "make": []
 },
 {
-"id": "n3-41-g2",
+"id": "n3-37-g2",
 "pattern": "V-て + からでないと／からでなければ",
 "meaning": "nếu chưa … thì không thể …",
 "form": "V-て + からでないと + (phủ định／khó)",
@@ -3344,7 +3344,7 @@
 "make": []
 },
 {
-"id": "n3-41-g3",
+"id": "n3-37-g3",
 "pattern": "V-る／V-ている／V-た + ところだ",
 "meaning": "sắp … / đang … / vừa mới …",
 "form": "V-る ところ (chuẩn bị) ・ V-ている ところ (đang) ・ V-た ところ (vừa xong)",
@@ -3367,7 +3367,7 @@
 "make": []
 },
 {
-"id": "n3-41-g4",
+"id": "n3-37-g4",
 "pattern": "～（の）なら",
 "meaning": "nếu (đúng là) … thì",
 "form": "(thể thường, Aな／N bỏ だ) + （の）なら",
@@ -3389,7 +3389,7 @@
 "make": []
 },
 {
-"id": "n3-41-g5",
+"id": "n3-37-g5",
 "pattern": "V-ては／～では",
 "meaning": "nếu cứ … thì (kết quả xấu)",
 "form": "V-て + は ・ Aくては ・ Aな／N + では",
@@ -3411,7 +3411,7 @@
 "make": []
 },
 {
-"id": "n3-41-g6",
+"id": "n3-37-g6",
 "pattern": "～さえ ～ば／なら",
 "meaning": "chỉ cần … là …",
 "form": "N + さえ + V-ば ・ V-ます + さえすれば ・ N + さえ + あれば",
@@ -3437,12 +3437,12 @@
 "drills": []
 },
 {
-"key": "N3:42",
+"key": "N3:38",
 "title": "Shinkanzen bổ sung · So sánh, nguyên nhân",
 "intro": "くらいなら, に限る, 反面, 一方で, ため(に) (nguyên nhân).",
 "points": [
 {
-"id": "n3-42-g1",
+"id": "n3-38-g1",
 "pattern": "V-る + くらいなら／ぐらいなら",
 "meaning": "nếu phải … thì thà … còn hơn",
 "form": "V-る + くらいなら、～ほうがいい／～ない",
@@ -3464,7 +3464,7 @@
 "make": []
 },
 {
-"id": "n3-42-g2",
+"id": "n3-38-g2",
 "pattern": "N／V-る／V-ない + に限る",
 "meaning": "… là tốt nhất",
 "form": "N ・ V-る ・ V-ない + に限る",
@@ -3486,7 +3486,7 @@
 "make": []
 },
 {
-"id": "n3-42-g3",
+"id": "n3-38-g3",
 "pattern": "～反面",
 "meaning": "mặt khác lại …",
 "form": "V／Aい (thường) ・ Aな + な／である ・ N + である + 反面",
@@ -3508,7 +3508,7 @@
 "make": []
 },
 {
-"id": "n3-42-g4",
+"id": "n3-38-g4",
 "pattern": "～一方（で）",
 "meaning": "đồng thời; mặt khác",
 "form": "V／Aい (thường) ・ Aな + な／である ・ N + である + 一方で",
@@ -3530,7 +3530,7 @@
 "make": []
 },
 {
-"id": "n3-42-g5",
+"id": "n3-38-g5",
 "pattern": "～ため（に）(nguyên nhân)",
 "meaning": "vì …, do …",
 "form": "V／Aい (thường) ・ Aな + な ・ N + の + ため（に）",
@@ -3558,12 +3558,12 @@
 "drills": []
 },
 {
-"key": "N3:43",
+"key": "N3:39",
 "title": "Shinkanzen bổ sung · Nghe nói, lời khuyên, quy định",
 "intro": "とのことだ, と言われている, とか, という (nghe nói), ばいい／たらどうか, こと (quy định), つもり (tưởng rằng).",
 "points": [
 {
-"id": "n3-43-g1",
+"id": "n3-39-g1",
 "pattern": "～とのことだ",
 "meaning": "nghe nói là … (trích lời một người)",
 "form": "(thể thường) + とのことだ",
@@ -3585,7 +3585,7 @@
 "make": []
 },
 {
-"id": "n3-43-g2",
+"id": "n3-39-g2",
 "pattern": "～と言われている",
 "meaning": "người ta nói rằng …",
 "form": "(thể thường) + と言われている",
@@ -3607,7 +3607,7 @@
 "make": []
 },
 {
-"id": "n3-43-g3",
+"id": "n3-39-g3",
 "pattern": "～とか",
 "meaning": "nghe đâu là …",
 "form": "(thể thường) + とか",
@@ -3629,7 +3629,7 @@
 "make": []
 },
 {
-"id": "n3-43-g4",
+"id": "n3-39-g4",
 "pattern": "～という (cuối câu)",
 "meaning": "tương truyền …, người ta kể …",
 "form": "(thể thường) + という",
@@ -3651,7 +3651,7 @@
 "make": []
 },
 {
-"id": "n3-43-g5",
+"id": "n3-39-g5",
 "pattern": "～ばいい／たらいい (lời khuyên)",
 "meaning": "nên …, … là được",
 "form": "V-ば ／ V-たら + いい ・ V-なければ + いい",
@@ -3673,7 +3673,7 @@
 "make": []
 },
 {
-"id": "n3-43-g6",
+"id": "n3-39-g6",
 "pattern": "V-たら + どうですか／どうか",
 "meaning": "thử … xem sao?",
 "form": "V-たら + どう／どうですか／どうでしょうか",
@@ -3695,7 +3695,7 @@
 "make": []
 },
 {
-"id": "n3-43-g7",
+"id": "n3-39-g7",
 "pattern": "V-る／V-ない + こと (cuối câu)",
 "meaning": "phải …, không được … (quy định)",
 "form": "V-る／V-ない + こと",
@@ -3717,7 +3717,7 @@
 "make": []
 },
 {
-"id": "n3-43-g8",
+"id": "n3-39-g8",
 "pattern": "～つもり (tưởng rằng)",
 "meaning": "cứ nghĩ là …, tưởng là …",
 "form": "V-た／V-ている ・ Aい ・ Aな + な ・ N + の + つもり",

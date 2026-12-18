@@ -1,4 +1,4 @@
-"""Gắn loại từ cho từ vựng N5, N4 để tô màu chữ: n danh từ, v động từ, a tính từ, d phó từ, o khác.
+"""Gắn loại từ cho từ vựng N5, N4, N3 để tô màu chữ: n danh từ, v động từ, a tính từ, d phó từ, o khác.
 
 Ưu tiên cột "type" trong file từ vựng; từ chưa có loại thì đoán bằng fugashi + UniDic-lite.
 
@@ -61,7 +61,7 @@ def main():
     vocab = json.loads(VOCAB.read_text(encoding="utf-8"))
     out = {}
     for w in vocab:
-        if w["level"] not in ("N5", "N4"):
+        if w["level"] not in ("N5", "N4", "N3"):
             continue
         out[w["id"]] = OVERRIDE.get(w["word"]) or TYPE_MAP.get(w["type"].strip()) or guess(w["word"])
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")

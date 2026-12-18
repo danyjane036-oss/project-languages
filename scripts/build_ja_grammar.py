@@ -131,7 +131,7 @@ BASIC = set(
 
 def lesson_order(key: str) -> tuple:
     lv, n = key.split(":")
-    return (0 if lv == "N5" else 1, int(n))
+    return ({"N5": 0, "N4": 1, "N3": 2}.get(lv, 9), int(n))
 
 
 def build_allowed(furi: Furi, vocab: list) -> dict:
@@ -240,6 +240,8 @@ def main():
 
     lessons.sort(key=lambda l: lesson_order(l["key"]))
     OUT.write_text(json.dumps(lessons, ensure_ascii=False, indent=0), encoding="utf-8")
+    from merge_ja_n3 import merge_grammar  # giữ phần N3 (soạn riêng ở scripts/ja/n3)
+    merge_grammar()
     n_pts = sum(len(l["points"]) for l in lessons)
     print(f"bài {len(lessons)} · ngữ pháp {n_pts} · bài đọc {sum(1 for l in lessons if l['reading'])} · luyện tập {sum(len(l['drills']) for l in lessons)}")
     for k, v in report.items():

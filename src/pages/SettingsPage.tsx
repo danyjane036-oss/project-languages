@@ -112,7 +112,7 @@ export default function SettingsPage() {
       </Card>
       <Card className="flex flex-col gap-2 px-8 py-6 text-sm leading-relaxed text-muted">
         <span className="lbl">Nguồn dữ liệu</span>
-        <span>Từ vựng và danh sách kanji: file cá nhân của bạn (theo giáo trình DungMori).</span>
+        <span>Từ vựng và danh sách kanji: file cá nhân của bạn (N5, N4 theo giáo trình DungMori; N3 theo Soumatome, Mimikara, Kanji 700).</span>
         <span>
           Âm On/Kun, số nét, nghĩa tiếng Anh của kanji: KANJIDIC2 của EDRDG (CC BY-SA 4.0), qua bộ dữ liệu kanji-data (MIT).
         </span>

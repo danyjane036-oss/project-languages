@@ -244,6 +244,9 @@ def main():
     print(f"vocab {len(words)} · topics {[len(t['words']) for t in topics]} · kanji {len(kanji)} · groups {len(groups)}")
     if missing_hv:
         print("Thiếu Hán Việt:", "".join(missing_hv))
+    if out.resolve() == (Path(__file__).resolve().parent.parent / "src" / "data" / "ja").resolve():
+        from merge_ja_n3 import merge_vocab_kanji  # giữ phần N3 (soạn riêng ở scripts/ja/n3)
+        merge_vocab_kanji()
 
 
 if __name__ == "__main__":

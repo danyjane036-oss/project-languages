@@ -12,7 +12,7 @@ export interface GrammarPoint {
   form: string
   explain: string[]
   notes: string[]
-  dm: string // vị trí trong giáo trình DũngMori
+  dm: string // vị trí trong giáo trình (DũngMori cho N5/N4, Soumatome/Shinkanzen cho N3)
   examples: GrammarExample[]
   make: { vi: string; use: string[]; answers: string[] }[]
 }
