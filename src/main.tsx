@@ -4,7 +4,8 @@ import './index.css'
 import App from './App.tsx'
 import { dropLegacyDb } from './lib/legacy-db'
 
-dropLegacyDb()
+// Không để bước dọn database chặn việc mở app quá 1,5 giây
+Promise.race([dropLegacyDb(), new Promise((r) => setTimeout(r, 1500))])
   .catch(() => undefined)
   .then(() => {
     createRoot(document.getElementById('root')!).render(
