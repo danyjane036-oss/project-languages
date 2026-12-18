@@ -11,7 +11,7 @@ import { READING_LINKS } from '../lib/links'
 const LEVELS = [
   { id: 'N5', note: 'Bài 1–25 (DungMori)' },
   { id: 'N4', note: 'Bài 15–33 (DungMori)' },
-  { id: 'N3', note: 'Mimikara · sắp có', disabled: true },
+  { id: 'N3', note: 'Soumatome · Mimikara', disabled: false },
 ]
 
 const STAGES = [
@@ -205,7 +205,9 @@ export default function JaOverview() {
             <span className="text-sm text-muted">
               {lv === 'N5'
                 ? 'Các nhóm kanji N5 không trùng số bài từ vựng nên được để riêng ở đây.'
-                : 'Mỗi nhóm được chia đôi vào 2 bài tương ứng.'}{' '}
+                : lv === 'N3'
+                  ? 'Kanji Soumatome đã nằm trong từng bài (mỗi ngày học là một bài). Các chữ thêm từ Kanji 700 xếp theo bài của sách.'
+                  : 'Mỗi nhóm được chia đôi vào 2 bài tương ứng.'}{' '}
               Bấm vào một chữ để xem chi tiết.
             </span>
           </div>
@@ -220,7 +222,7 @@ export default function JaOverview() {
                   group.id === g.id ? 'bg-ink text-white' : 'bg-sand hover:bg-line'
                 }`}
               >
-                Nhóm {g.name}
+                {lv === 'N3' ? g.name : `Nhóm ${g.name}`}
                 <span className={group.id === g.id ? 'text-[#bbb]' : 'text-muted'}>{g.kanji.length}</span>
               </button>
             ))}
@@ -244,7 +246,7 @@ export default function JaOverview() {
             })}
           </div>
           <Link to={`/vocab?deck=kg:${group.id}`} className="inline-flex items-center gap-2 self-start text-sm font-bold no-underline">
-            Học nhóm {group.name} bằng flashcard <ArrowDot small />
+            Học {lv === 'N3' ? group.name : `nhóm ${group.name}`} bằng flashcard <ArrowDot small />
           </Link>
         </Card>
       )}

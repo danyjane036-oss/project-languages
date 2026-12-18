@@ -3,7 +3,7 @@
 
 Chuẩn: Soumatome N3 (6 tuần × 6 ngày, 131 mẫu) -> key N3:1 … N3:36 (tuần 1 ngày 1 = N3:1).
 Bổ sung: Shinkanzen Master N3 -> ghi chú "Shinkanzen: …" trong từng mẫu Soumatome tương ứng,
-và 3 bài N3:41–43 gồm các mẫu Shinkanzen có mà Soumatome không dạy riêng.
+và 3 bài N3:37–39 gồm các mẫu Shinkanzen có mà Soumatome không dạy riêng.
 Ví dụ và giải thích viết mới; nguồn tham khảo là 2 file tóm tắt trong Drive (Japanese/N3).
 
 Nguồn soạn: scripts/ja/n3/grammar-src/week1..6.json, shinkanzen.json
@@ -49,7 +49,7 @@ def main():
         for d, L in enumerate(days, 1):
             build(L, f"N3:{(wk - 1) * 6 + d}", f"Tuần {wk} · Ngày {d}: {L['title']}", f"Soumatome N3 · Tuần {wk} Ngày {d}")
     for i, L in enumerate(json.loads((SRC / "shinkanzen.json").read_text(encoding="utf-8")), 1):
-        build(L, f"N3:{40 + i}", L["title"], "Shinkanzen N3")
+        build(L, f"N3:{36 + i}", L["title"], "Shinkanzen N3")
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(lessons, ensure_ascii=False, indent=0), encoding="utf-8")

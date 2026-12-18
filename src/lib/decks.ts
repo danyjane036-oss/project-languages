@@ -284,6 +284,9 @@ export function allDecks(): DeckInfo[] {
   }
   for (const g of kanjiGroups) {
     if (g.level === 'N5') out.push({ id: `kg:${g.id}`, name: `Nhóm ${g.name}`, group: 'Kanji N5 theo nhóm', count: g.kanji.length })
+    // N3: chữ Soumatome đã có trong từng bài; nhóm Kanji 700 và chữ thêm thì học theo nhóm
+    if (g.level === 'N3' && !g.id.startsWith('n3-sou-'))
+      out.push({ id: `kg:${g.id}`, name: g.name, group: 'Kanji N3 thêm (Kanji 700)', count: g.kanji.length })
   }
   for (const t of topics) out.push({ id: `t:${t.id}`, name: t.name, group: 'Chủ đề', count: t.words.length })
   return out

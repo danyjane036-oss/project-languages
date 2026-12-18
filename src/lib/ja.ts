@@ -32,6 +32,8 @@ export interface KanjiInfo {
   kun: string[]
   strokes: number | null
   meaningsEn: string[]
+  /** N3 Soumatome: "tuần-ngày", ví dụ "2-3" → bài 9 */
+  day?: string
   words: { word: string; reading: string; meaning: string }[]
 }
 
@@ -109,6 +111,12 @@ function buildLessons(): Lesson[] {
       const l = map.get(`N4:${n}`)
       if (l) l.kanji.push(...g.kanji.slice(i * per, (i + 1) * per))
     })
+  }
+  // Kanji N3 theo sách Soumatome: tuần w ngày d → bài (w-1)*6+d. Các nhóm Kanji 700 để riêng ở trang N3.
+  for (const k of Object.values(kanji)) {
+    if (k.level !== 'N3' || !k.day) continue
+    const [w, d] = k.day.split('-').map((x) => parseInt(x, 10))
+    map.get(`N3:${(w - 1) * 6 + d}`)?.kanji.push(k.char)
   }
   return [...map.values()].sort((x, y) => (x.level === y.level ? x.number - y.number : x.level < y.level ? 1 : -1))
 }
