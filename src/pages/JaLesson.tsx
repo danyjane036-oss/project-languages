@@ -278,7 +278,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
         </div>
       </div>
       <div className="flex flex-col">
-        <div className="hidden grid-cols-[minmax(150px,1fr)_110px_minmax(200px,2fr)_auto] gap-x-4 border-b-2 border-line pb-2 text-xs font-extrabold text-muted sm:grid">
+        <div className="hidden grid-cols-[minmax(150px,1fr)_96px_minmax(200px,2fr)_auto] gap-x-4 border-b-2 border-line pb-2 text-xs font-extrabold text-muted sm:grid">
           <span>Từ</span>
           <span>Loại từ</span>
           <span>Nghĩa</span>
@@ -289,7 +289,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
           const fl = flags[w.word]
           const c = cards?.get(`v:${w.id}`)
           return (
-            <div key={w.id} className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-4 gap-y-2 border-b border-[#ECE6DF] py-3.5 sm:grid-cols-[minmax(150px,1fr)_110px_minmax(200px,2fr)_auto]">
+            <div key={w.id} className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-4 gap-y-2 border-b border-[#ECE6DF] py-3.5 sm:grid-cols-[minmax(150px,1fr)_96px_minmax(200px,2fr)_auto]">
               <div className="order-1 flex items-start gap-2 sm:order-none">
                 <SpeakButton text={w.reading || w.word} />
                 <div className="flex flex-col">

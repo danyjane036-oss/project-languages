@@ -198,15 +198,15 @@ export function wordClass(w: Pick<Word, 'id' | 'word' | 'reading' | 'type' | 'gr
   if (pos === 'v') {
     const base = w.word.replace(/いて$/, 'く').replace(/って$/, 'う')
     const group = g === 'I' || g === 'II' || g === 'III' ? g : toVerb(base, base === w.word ? w.reading : base, w.group)?.group
-    return { pos, label: 'Động từ', sub: group ? `nhóm ${group}` : undefined }
+    return { pos, label: group ? `V nhóm ${group}` : 'V' }
   }
   if (pos === 'a') {
     const kind = g === 'い' || g === 'な' ? g : /な[)）]?$|「な」/.test(w.word) ? 'な' : /い$/.test(w.word.replace(/[（(].*?[)）]/g, '')) ? 'い' : /[一-鿿]$/.test(w.word) ? 'な' : undefined
-    return { pos, label: 'Tính từ', sub: kind ? `đuôi ${kind}` : undefined }
+    return { pos, label: `A${kind ?? ''}` }
   }
-  if (pos === 'n') return { pos, label: w.type === 'từ để hỏi' ? 'Từ để hỏi' : 'Danh từ' }
-  const special: Record<string, string> = { Adv: 'Phó từ', Exp: 'Cụm từ', Conj: 'Liên từ', Pref: 'Tiền tố', 'từ để hỏi': 'Từ để hỏi' }
-  return { pos, label: special[w.type] ?? (posMap[w.id] === 'd' ? 'Phó từ' : 'Cụm từ') }
+  if (pos === 'n') return { pos, label: w.type === 'từ để hỏi' ? 'Từ để hỏi' : 'N' }
+  const special: Record<string, string> = { Adv: 'Adv', Exp: 'Cụm từ', Conj: 'Liên từ', Pref: 'Tiền tố', 'từ để hỏi': 'Từ để hỏi' }
+  return { pos, label: special[w.type] ?? (posMap[w.id] === 'd' ? 'Adv' : 'Cụm từ') }
 }
 
 export interface WordMark {
