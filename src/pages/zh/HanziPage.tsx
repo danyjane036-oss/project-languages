@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import HanziWriter from 'hanzi-writer'
-import { BackLink, Card } from '../../components/ui'
+import { ArrowDot, BackLink, Card } from '../../components/ui'
 import { HanziColored, Pinyin, PlayButton, VerTag, useZhPrefs } from '../../components/zh'
 import { PhotoSection } from '../../components/PhotoSection'
 import { db } from '../../lib/db'
@@ -142,6 +142,8 @@ export default function HanziPage() {
   const next = lesson.chars[i + 1]
   const words = zhWords.filter((w) => w.hanzi.includes(ch))
   const jaInfo = h.ja ? jaKanji[h.ja] : undefined
+  // Chữ viết y hệt một kanji N5/N4 Elena đã học: không cần hướng dẫn viết lại
+  const learnedJa = jaKanji[ch]
 
   return (
     <>
@@ -184,7 +186,7 @@ export default function HanziPage() {
         </Card>
         <Card className="flex flex-[2_1_480px] flex-col gap-4 px-8 py-7">
           <div className="flex flex-wrap items-start gap-6">
-            <StrokeAnimation ch={ch} />
+            {!learnedJa && <StrokeAnimation ch={ch} />}
             <div className="flex min-w-[220px] flex-1 flex-col gap-3">
               <span className="lbl">So với tiếng Nhật</span>
               {h.ja ? (
@@ -202,8 +204,21 @@ export default function HanziPage() {
               ) : (
                 <span className="text-sm text-muted">Chữ này không có trong kanji thường dùng của tiếng Nhật.</span>
               )}
-              <span className="lbl mt-2">Thứ tự nét</span>
-              <StrokeSteps ch={ch} />
+              {learnedJa ? (
+                <div className="flex flex-col items-start gap-2 rounded-2xl bg-paper px-4 py-3 text-sm">
+                  <span>
+                    Chữ này viết giống hệt kanji <b>{learnedJa.level}</b> bạn đã học, nên không cần luyện viết lại.
+                  </span>
+                  <Link to={`/ja/kanji/${encodeURIComponent(ch)}`} className="inline-flex items-center gap-2 font-bold no-underline">
+                    Xem cách viết bên tiếng Nhật <ArrowDot small />
+                  </Link>
+                </div>
+              ) : (
+                <>
+                  <span className="lbl mt-2">Thứ tự nét</span>
+                  <StrokeSteps ch={ch} />
+                </>
+              )}
             </div>
           </div>
         </Card>
@@ -212,11 +227,11 @@ export default function HanziPage() {
       <Card className="flex flex-col gap-3 px-8 py-7">
         <span className="lbl">Từ HSK 1–2 có chữ này</span>
         {words.map((w) => (
-          <div key={w.id} className="flex items-center gap-3 border-b border-[#ECE6DF] py-2">
+          <div key={w.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-[#ECE6DF] py-2">
             <PlayButton word={w} />
-            <HanziColored hanzi={w.hanzi} num={w.num} color={toneColor} className="min-w-[90px] text-xl font-bold" />
-            <Pinyin num={w.num} color={toneColor} className="min-w-[110px] text-sm font-bold" />
-            <span className="text-sm">
+            <HanziColored hanzi={w.hanzi} num={w.num} color={toneColor} className="text-xl font-bold sm:min-w-[90px]" />
+            <Pinyin num={w.num} color={toneColor} className="text-sm font-bold sm:min-w-[110px]" />
+            <span className="text-sm max-sm:basis-full max-sm:pl-12">
               {zhWordClass(w).map((c) => (
                 <b key={c.label} className={`mr-1.5 ${POS_TEXT[c.pos]}`}>
                   {c.label}

@@ -4,6 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Card, Ruby, SpeakButton } from '../components/ui'
 import { db } from '../lib/db'
 import { PhotoSection } from '../components/PhotoSection'
+import { KanjiStrokeAnimation, KanjiStrokeSteps } from '../components/KanjiStrokes'
 import { UseWords } from '../components/UseWords'
 import { kanjiTarget } from '../lib/use-targets'
 import { examplesWithKanji, kanji as kanjiDb, kanjiGroups } from '../lib/ja'
@@ -127,6 +128,20 @@ export default function KanjiPage() {
           </div>
         </Card>
       </div>
+
+      <Card className="flex flex-col gap-4 px-5 py-6 sm:px-8 sm:py-7">
+        <div className="flex flex-col gap-1">
+          <span className="lbl">Thứ tự nét</span>
+          <span className="text-sm text-muted">Cách viết và thứ tự nét theo tiếng Nhật. Nét đầu tiên tô đỏ.</span>
+        </div>
+        <div className="flex flex-wrap items-start gap-6">
+          <KanjiStrokeAnimation ch={k} />
+          <div className="flex min-w-[220px] flex-1 flex-col gap-2">
+            <span className="lbl">Từng nét</span>
+            <KanjiStrokeSteps ch={k} />
+          </div>
+        </div>
+      </Card>
 
       <UseWords targets={useTargets} title="Đặt câu với chữ này" />
 
