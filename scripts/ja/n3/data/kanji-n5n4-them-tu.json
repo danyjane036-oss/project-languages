@@ -1,0 +1,508 @@
+{
+"予": [
+{
+"word": "予習する",
+"reading": "よしゅう",
+"meaning": "Soạn bài, chuẩn bị bài trước"
+}
+],
+"習": [
+{
+"word": "予習する",
+"reading": "よしゅう",
+"meaning": "Soạn bài, chuẩn bị bài trước"
+},
+{
+"word": "練習する",
+"reading": "れんしゅうする",
+"meaning": "Luyện tập"
+}
+],
+"宿": [
+{
+"word": "宿",
+"reading": "やど",
+"meaning": "Chỗ trọ"
+}
+],
+"練": [
+{
+"word": "練習する",
+"reading": "れんしゅうする",
+"meaning": "Luyện tập"
+}
+],
+"当": [
+{
+"word": "当てる",
+"reading": "あてる",
+"meaning": "Bắn trúng, đánh trúng"
+},
+{
+"word": "当然",
+"reading": "とうぜん",
+"meaning": "Đương nhiên"
+}
+],
+"記": [
+{
+"word": "記入",
+"reading": "きにゅう",
+"meaning": "Điền vào, viết vào"
+},
+{
+"word": "記号",
+"reading": "きごう",
+"meaning": "Kí hiệu"
+}
+],
+"入": [
+{
+"word": "記入",
+"reading": "きにゅう",
+"meaning": "Điền vào, viết vào"
+}
+],
+"号": [
+{
+"word": "記号",
+"reading": "きごう",
+"meaning": "Kí hiệu"
+}
+],
+"数": [
+{
+"word": "数える",
+"reading": "かぞえる",
+"meaning": "Đếm"
+}
+],
+"速": [
+{
+"word": "速度",
+"reading": "そくど",
+"meaning": "Tốc độ"
+},
+{
+"word": "高速",
+"reading": "こうそく",
+"meaning": "Cao tốc, tốc độ cao"
+}
+],
+"度": [
+{
+"word": "速度",
+"reading": "そくど",
+"meaning": "Tốc độ"
+}
+],
+"高": [
+{
+"word": "高速",
+"reading": "こうそく",
+"meaning": "Cao tốc, tốc độ cao"
+}
+],
+"遅": [
+{
+"word": "遅れる",
+"reading": "おくれる",
+"meaning": "Muộn"
+}
+],
+"静": [
+{
+"word": "静かな",
+"reading": "しずかな",
+"meaning": "Yên tĩnh"
+}
+],
+"乗": [
+{
+"word": "乗馬",
+"reading": "じょうば",
+"meaning": "Cưỡi ngựa"
+},
+{
+"word": "乗客",
+"reading": "じょうきゃく",
+"meaning": "Hành khách"
+}
+],
+"馬": [
+{
+"word": "乗馬",
+"reading": "じょうば",
+"meaning": "Cưỡi ngựa"
+}
+],
+"石": [
+{
+"word": "石けん",
+"reading": "せっけん",
+"meaning": "Xà phòng"
+}
+],
+"夫": [
+{
+"word": "夫妻",
+"reading": "ふさい",
+"meaning": "Vợ chồng"
+},
+{
+"word": "夫人",
+"reading": "ふじん",
+"meaning": "Phu nhân"
+}
+],
+"妻": [
+{
+"word": "夫妻",
+"reading": "ふさい",
+"meaning": "Vợ chồng"
+}
+],
+"登": [
+{
+"word": "登場",
+"reading": "とうじょう",
+"meaning": "Đăng tải, ra mắt"
+},
+{
+"word": "登山",
+"reading": "とざん",
+"meaning": "Leo núi"
+},
+{
+"word": "登る",
+"reading": "のぼる",
+"meaning": "Leo trèo"
+}
+],
+"場": [
+{
+"word": "登場",
+"reading": "とうじょう",
+"meaning": "Đăng tải, ra mắt"
+}
+],
+"山": [
+{
+"word": "登山",
+"reading": "とざん",
+"meaning": "Leo núi"
+}
+],
+"人": [
+{
+"word": "夫人",
+"reading": "ふじん",
+"meaning": "Phu nhân"
+}
+],
+"決": [
+{
+"word": "決める",
+"reading": "きめる",
+"meaning": "Quyết định"
+},
+{
+"word": "決心",
+"reading": "けっしん",
+"meaning": "Quyết tâm"
+}
+],
+"心": [
+{
+"word": "決心",
+"reading": "けっしん",
+"meaning": "Quyết tâm"
+}
+],
+"育": [
+{
+"word": "育つ",
+"reading": "そだつ",
+"meaning": "Lớn lên"
+},
+{
+"word": "育てる",
+"reading": "そだてる",
+"meaning": "Nuôi lớn"
+}
+],
+"玉": [
+{
+"word": "玉",
+"reading": "たま",
+"meaning": "Bi, viên ngọc"
+},
+{
+"word": "玉ねぎ",
+"reading": "たまねぎ",
+"meaning": "Củ hành"
+}
+],
+"丸": [
+{
+"word": "丸い",
+"reading": "まるい",
+"meaning": "Tròn"
+}
+],
+"小": [
+{
+"word": "小麦",
+"reading": "こむぎ",
+"meaning": "Lúa mì"
+}
+],
+"麦": [
+{
+"word": "小麦",
+"reading": "こむぎ",
+"meaning": "Lúa mì"
+}
+],
+"寺": [
+{
+"word": "～寺",
+"reading": "てら",
+"meaning": "Chùa"
+},
+{
+"word": "寺院",
+"reading": "じいん",
+"meaning": "Chùa chiền"
+}
+],
+"院": [
+{
+"word": "寺院",
+"reading": "じいん",
+"meaning": "Chùa chiền"
+}
+],
+"皿": [
+{
+"word": "皿",
+"reading": "さら",
+"meaning": "Đĩa"
+}
+],
+"晴": [
+{
+"word": "晴れる",
+"reading": "はれる",
+"meaning": "Nắng"
+}
+],
+"住": [
+{
+"word": "住宅",
+"reading": "じゅうたく",
+"meaning": "Nhà ở"
+}
+],
+"宅": [
+{
+"word": "住宅",
+"reading": "じゅうたく",
+"meaning": "Nhà ở"
+},
+{
+"word": "帰宅する",
+"reading": "きたくする",
+"meaning": "Về nhà, trở về nhà"
+}
+],
+"帰": [
+{
+"word": "帰宅する",
+"reading": "きたくする",
+"meaning": "Về nhà, trở về nhà"
+}
+],
+"様": [
+{
+"word": "～様",
+"reading": "～さま",
+"meaning": "Ngài"
+}
+],
+"客": [
+{
+"word": "客",
+"reading": "きゃく",
+"meaning": "Khách hàng"
+},
+{
+"word": "乗客",
+"reading": "じょうきゃく",
+"meaning": "Hành khách"
+}
+],
+"然": [
+{
+"word": "当然",
+"reading": "とうぜん",
+"meaning": "Đương nhiên"
+},
+{
+"word": "天然",
+"reading": "てんねん",
+"meaning": "Thiên nhiên"
+}
+],
+"天": [
+{
+"word": "天然",
+"reading": "てんねん",
+"meaning": "Thiên nhiên"
+}
+],
+"女": [
+{
+"word": "女王",
+"reading": "じょおう",
+"meaning": "Hoàng hậu"
+}
+],
+"王": [
+{
+"word": "女王",
+"reading": "じょおう",
+"meaning": "Hoàng hậu"
+}
+],
+"置": [
+{
+"word": "置く",
+"reading": "おく",
+"meaning": "Đặt, để"
+}
+],
+"進": [
+{
+"word": "進む",
+"reading": "すすむ",
+"meaning": "Tiến triển, tiến bộ"
+},
+{
+"word": "進歩する",
+"reading": "しんぽする",
+"meaning": "Tiến bộ"
+}
+],
+"歩": [
+{
+"word": "進歩する",
+"reading": "しんぽする",
+"meaning": "Tiến bộ"
+}
+],
+"葉": [
+{
+"word": "葉",
+"reading": "は",
+"meaning": "Lá cây"
+}
+],
+"事": [
+{
+"word": "事実",
+"reading": "じじつ",
+"meaning": "Sự thực, thật sự"
+}
+],
+"実": [
+{
+"word": "事実",
+"reading": "じじつ",
+"meaning": "Sự thực, thật sự"
+},
+{
+"word": "実る",
+"reading": "みのる",
+"meaning": "Ra quả, chín"
+}
+],
+"原": [
+{
+"word": "原料",
+"reading": "げんりょう",
+"meaning": "Nguyên liệu"
+}
+],
+"料": [
+{
+"word": "原料",
+"reading": "げんりょう",
+"meaning": "Nguyên liệu"
+}
+],
+"反": [
+{
+"word": "反対する",
+"reading": "はんたい",
+"meaning": "Phản đối, ngược lại"
+}
+],
+"対": [
+{
+"word": "反対する",
+"reading": "はんたい",
+"meaning": "Phản đối, ngược lại"
+}
+],
+"船": [
+{
+"word": "船便",
+"reading": "ふなびん",
+"meaning": "Gửi bằng đường biển"
+}
+],
+"便": [
+{
+"word": "船便",
+"reading": "ふなびん",
+"meaning": "Gửi bằng đường biển"
+}
+],
+"明": [
+{
+"word": "明治",
+"reading": "めいじ",
+"meaning": "Thời đại Minh Trị"
+}
+],
+"治": [
+{
+"word": "明治",
+"reading": "めいじ",
+"meaning": "Thời đại Minh Trị"
+},
+{
+"word": "治る",
+"reading": "なおる",
+"meaning": "Khỏi, được chữa"
+},
+{
+"word": "治す",
+"reading": "なおす",
+"meaning": "Chữa, trị bệnh"
+},
+{
+"word": "治める",
+"reading": "おさめる",
+"meaning": "Cai trị"
+}
+],
+"済": [
+{
+"word": "済む",
+"reading": "すむ",
+"meaning": "Hoàn thành, kết thúc"
+}
+]
+}

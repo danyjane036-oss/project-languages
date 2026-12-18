@@ -1,0 +1,78 @@
+[
+{"title":"Bị động · cho phép tôi làm","intro":"Thể bị động (người ta nói/làm…, bị làm phiền) và させてください xin phép.",
+"points":[
+{"p":"V-(ら)れる (bị động khách quan)","m":"được …, người ta …","f":"Nhóm I: 書く→書かれる ・ Nhóm II: 見る→見られる ・ Nhóm III: する→される, 来る→来られる",
+"x":["Dùng khi không cần nói ai làm: thông báo, sự kiện, tin tức.","Hay gặp: ～と言われている (người ta nói rằng), ～と思われている (người ta cho rằng)."],
+"e":[["入学式はこのホールで行われます。","Lễ nhập học được tổ chức ở hội trường này."],["この寺は八百年前に建てられたと言われている。","Người ta nói ngôi chùa này được xây cách đây 800 năm."]]},
+{"p":"V-(ら)れる (bị động làm phiền)","m":"bị … (thấy phiền, khó xử)","f":"N に V-(ら)れる",
+"x":["Chủ ngữ là người chịu ảnh hưởng xấu từ hành động của người khác hoặc hiện tượng.","Dùng được cả với tự động từ: 雨に降られる, 泣かれる."],
+"e":[["帰り道で雨に降られて、服がぬれてしまった。","Trên đường về bị mưa, quần áo ướt hết."],["夜中に隣の赤ちゃんに泣かれて、眠れなかった。","Nửa đêm em bé nhà bên khóc, tôi không ngủ được."]]},
+{"p":"V-(さ)せてください／させてもらえますか","m":"xin cho phép tôi …","f":"V thể sai khiến (て) + ください／もらえますか／もらえませんか",
+"x":["Người nói xin phép được làm hành động của chính mình.","もらえませんか lịch sự hơn ください."],
+"n":["Shinkanzen: ～させていただきたい／させてもらいたい cũng là xin phép, dùng khi nói với cấp trên."],
+"e":[["少し気分が悪いので、早く帰らせてください。","Tôi hơi mệt, xin cho tôi về sớm."],["その仕事、私にやらせてもらえませんか。","Việc đó, anh cho tôi làm được không?"]]}
+]},
+{"title":"Văn nói rút gọn","intro":"ないと／なくちゃ, ちゃう／じゃう, とく／どく: cách nói tắt trong hội thoại.",
+"points":[
+{"p":"V-ないと／V-なくちゃ","m":"phải … (thôi)","f":"V-ない → ないと ・ ない → なくちゃ (＝ないといけない／なくてはいけない)",
+"x":["Văn nói, vế sau いけない bị lược.","Hay nói với chính mình: もう寝ないと。"],
+"e":[["明日は早いから、もう寝ないと。","Mai phải dậy sớm nên phải ngủ thôi."],["田中さんにメールの返事をしなくちゃ。","Phải trả lời mail cho anh Tanaka."]]},
+{"p":"V-ちゃう／V-じゃう","m":"… mất rồi / làm luôn (＝てしまう)","f":"てしまう→ちゃう ・ でしまう→じゃう ・ てしまった→ちゃった",
+"x":["Nghĩa giống てしまう: làm xong hết, hoặc lỡ làm (tiếc).","Chỉ dùng trong văn nói thân mật."],
+"e":[["机の上のチョコ、食べちゃった。","Tôi lỡ ăn mất thanh sô-cô-la trên bàn rồi."],["試験が終わった！今日は飲んじゃおう。","Thi xong rồi! Hôm nay uống luôn thôi."]]},
+{"p":"V-とく／V-どく","m":"làm sẵn … (＝ておく)","f":"ておく→とく ・ でおく→どく ・ ておかない→とかない",
+"x":["Nghĩa giống ておく đã học ở N4: chuẩn bị trước, để nguyên.","Văn nói."],
+"e":[["間違えたところをノートに書いとこう。","Ghi lại chỗ sai vào vở thôi."],["トイレットペーパーがもうないから、買っとかないと。","Hết giấy vệ sinh rồi, phải mua sẵn."]]}
+]},
+{"title":"Giống như · đúng chất · hơi hơi","intro":"みたいだ, N らしい N, っぽい.",
+"points":[
+{"p":"～みたいだ／みたいな N／みたいに V","m":"giống như …; hình như …","f":"V／Aい (thường) ・ Aな／N + みたいだ (bỏ だ)",
+"x":["Văn nói của ようだ (N4).","Hai nghĩa: so sánh (giống như) và phán đoán (hình như)."],
+"n":["Ôn lại N4: ようだ (văn viết), らしい (nghe nói), そうだ (trông có vẻ) — nên so sánh cả nhóm."],
+"e":[["あの雲、羊みたいだね。","Đám mây kia trông như con cừu nhỉ."],["このアパートは誰も住んでいないみたいだ。","Hình như căn hộ này không có ai ở."]]},
+{"p":"N1 らしい N2","m":"N2 đúng chất N1, ra dáng N1","f":"N + らしい (biến đổi như Aい: らしく, らしくない)",
+"x":["Diễn tả đặc trưng điển hình của N1.","Khác らしい 'nghe nói' (N4)."],
+"e":[["今日は春らしい暖かい日だった。","Hôm nay là một ngày ấm áp đúng kiểu mùa xuân."],["最近、子どもらしい遊びをする子が少ない。","Gần đây ít trẻ chơi những trò đúng chất trẻ con."]]},
+{"p":"～っぽい","m":"hơi có vẻ …, hay …","f":"N／V-ます／Aい (bỏ い) + っぽい",
+"x":["Mang cảm giác hơi giống, thường hơi tiêu cực.","忘れっぽい (hay quên), 怒りっぽい (dễ nổi nóng), 子どもっぽい (trẻ con)."],
+"e":[["この料理は油っぽくて、あまり食べられない。","Món này nhiều dầu quá, tôi không ăn nhiều được."],["年を取って、忘れっぽくなった。","Có tuổi rồi nên hay quên."]]}
+]},
+{"title":"ように (1)","intro":"ようにする (cố gắng), ように (để mà), ようになる (trở nên).",
+"points":[
+{"p":"V-る／V-ない + ようにする","m":"cố gắng (duy trì) làm / không làm …","f":"V-る／V-ない + ようにする／ようにしている",
+"x":["Thói quen cố tạo ra; ようにしている = đang duy trì."],
+"n":["Shinkanzen: ことにする = quyết định dứt khoát; ようにする = cố gắng hết sức để thành thói quen."],
+"e":[["毎食後、歯を磨くようにしています。","Tôi cố gắng đánh răng sau mỗi bữa ăn."],["夜遅く甘い物を食べないようにしている。","Tôi cố không ăn đồ ngọt vào buổi tối muộn."]]},
+{"p":"V-る／V-ない／V-れる + ように、～","m":"để (cho) …","f":"V (khả năng, tự động từ, ない) + ように、V2",
+"x":["Vế trước là mục đích, thường là trạng thái (khả năng, không chủ ý): 聞こえる, 忘れない….","Khác ために: ために đi với động từ ý chí cùng chủ ngữ."],
+"e":[["後ろの人にも聞こえるように、大きな声で話してください。","Hãy nói to để người phía sau cũng nghe được."],["忘れないように、手帳に書いておこう。","Ghi vào sổ để khỏi quên."]]},
+{"p":"V-る／V-れる + ようになる","m":"trở nên (có thể) …","f":"V-る／thể khả năng + ようになる ・ V-なく + なる",
+"x":["Biểu thị sự thay đổi năng lực hay thói quen theo thời gian."],
+"e":[["日本に来て、納豆が食べられるようになった。","Sang Nhật tôi đã ăn được natto."],["ここの電気は人が通るとつくようになっています。","Đèn ở đây được làm để hễ có người đi qua là sáng."]]}
+]},
+{"title":"ように (2)","intro":"Theo như, lời dặn nhẹ, lời cầu mong.",
+"points":[
+{"p":"N の／V-る・V-た + ように","m":"theo như …, như …","f":"N の ように ・ V-る／V-た ように",
+"x":["Hay dùng mở đầu khi giải thích: ご存じのように (như mọi người đã biết)."],
+"e":[["皆様ご存じのように、来年から試験の内容が変わります。","Như mọi người đã biết, từ năm sau nội dung thi sẽ thay đổi."],["ここに書いてあるように、木曜日は午前中だけです。","Như ghi ở đây, thứ năm chỉ học buổi sáng."]]},
+{"p":"V-る／V-ない + ように (cuối câu)","m":"hãy … / đừng … (dặn nhẹ)","f":"V-る／V-ない + ように（してください／言われた）",
+"x":["Mệnh lệnh nhẹ, thầy nói với trò, cấp trên với cấp dưới.","Cũng dùng để thuật lại lời dặn: 早く来るように言われた."],
+"e":[["明日はもっと早く来るように。","Mai hãy đến sớm hơn nhé."],["医者にお酒を飲まないように言われた。","Tôi bị bác sĩ dặn đừng uống rượu."]]},
+{"p":"V-ます／V-ません + ように","m":"mong sao …, cầu cho …","f":"V-ます／V-ません + ように",
+"x":["Lời cầu nguyện, mong ước (viết lên ema ở đền)."],
+"e":[["試験に合格しますように。","Mong sao thi đỗ."],["インフルエンザにかかりませんように。","Cầu cho không bị cúm."]]}
+]},
+{"title":"Định làm","intro":"(よ)うと思う, (よ)うとする, (よ)うとしない.",
+"points":[
+{"p":"V-(よ)う + と思う","m":"định …, tính …","f":"V thể ý chí + と思う／と思っている",
+"x":["と思っている: dự định đã có từ trước và còn đang giữ."],
+"e":[["来年、国に帰ろうと思っています。","Tôi định năm sau về nước."],["週末は部屋を片付けようと思う。","Cuối tuần tôi định dọn phòng."]]},
+{"p":"V-(よ)う + とする","m":"định …, sắp … (thì); cố …","f":"V thể ý chí + とする／とした時",
+"x":["Hành động sắp bắt đầu thì có chuyện xảy ra (～ようとした時).","Hoặc cố làm một việc khó."],
+"n":["Shinkanzen: ようとする mang tính tức thời, khác ようにする (thói quen lâu dài)."],
+"e":[["電車に乗ろうとした時、ドアが閉まってしまった。","Vừa định lên tàu thì cửa đóng mất."],["赤ちゃんが立とうとしている。","Em bé đang cố đứng dậy."]]},
+{"p":"V-(よ)う + としない","m":"không chịu …","f":"V thể ý chí + としない",
+"x":["Dùng cho người khác (ngôi 3), không có ý định làm dù nên làm."],
+"e":[["犬が全然ご飯を食べようとしない。","Con chó không chịu ăn chút nào."],["彼は自分のことを何も話そうとしない。","Anh ấy không chịu kể gì về bản thân."]]}
+]}
+]
