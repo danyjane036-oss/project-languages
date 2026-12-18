@@ -264,3 +264,50 @@ export async function playWord(w: { hanzi: string; num: string; audio?: boolean 
 export function speakZh(text: string, rate = 0.8) {
   speak(text, 'zh-CN', rate)
 }
+
+/** Loại từ tiếng Trung, ký hiệu giống bên tiếng Nhật (N, V, A, Adv…). Màu theo nhóm n/v/a/d. */
+const ZH_POS: Record<string, { label: string; pos: 'n' | 'v' | 'a' | 'd' }> = {
+  n: { label: 'N', pos: 'n' },
+  nr: { label: 'N', pos: 'n' },
+  ns: { label: 'N', pos: 'n' },
+  nz: { label: 'N', pos: 'n' },
+  t: { label: 'N', pos: 'n' },
+  f: { label: 'N', pos: 'n' },
+  s: { label: 'N', pos: 'n' },
+  v: { label: 'V', pos: 'v' },
+  vn: { label: 'V', pos: 'v' },
+  a: { label: 'A', pos: 'a' },
+  an: { label: 'A', pos: 'a' },
+  ad: { label: 'A', pos: 'a' },
+  b: { label: 'A', pos: 'a' },
+  d: { label: 'Adv', pos: 'd' },
+  r: { label: 'Đại từ', pos: 'd' },
+  m: { label: 'Số từ', pos: 'd' },
+  mq: { label: 'Số từ', pos: 'd' },
+  q: { label: 'Lượng từ', pos: 'd' },
+  qt: { label: 'Lượng từ', pos: 'd' },
+  qv: { label: 'Lượng từ', pos: 'd' },
+  p: { label: 'Giới từ', pos: 'd' },
+  c: { label: 'Liên từ', pos: 'd' },
+  cc: { label: 'Liên từ', pos: 'd' },
+  u: { label: 'Trợ từ', pos: 'd' },
+  y: { label: 'Trợ từ', pos: 'd' },
+  e: { label: 'Thán từ', pos: 'd' },
+  l: { label: 'Cụm từ', pos: 'd' },
+  i: { label: 'Cụm từ', pos: 'd' },
+  k: { label: 'Hậu tố', pos: 'd' },
+}
+
+export function zhWordClass(w: Pick<ZhWord, 'pos'>): { label: string; pos: 'n' | 'v' | 'a' | 'd' }[] {
+  const out: { label: string; pos: 'n' | 'v' | 'a' | 'd' }[] = []
+  for (const p of w.pos) {
+    const c = ZH_POS[p]
+    if (c && !out.some((x) => x.label === c.label)) out.push(c)
+  }
+  return out.slice(0, 3)
+}
+
+export const zhWordClassText = (w: Pick<ZhWord, 'pos'>) =>
+  zhWordClass(w)
+    .map((c) => c.label)
+    .join(', ')

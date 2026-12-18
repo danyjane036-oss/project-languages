@@ -1,7 +1,7 @@
 import { db, getSetting, type Card } from './db'
 import { applyEdit, exampleOf, getLesson, kanji as kanjiDb, kanjiGroups, lessons, topics, vocab, type Example } from './ja'
 import type { WordEdit } from './db'
-import { hanzi, lessonView, wordsOfLesson, zhLesson, zhWord, zhWords, type ZhWord } from './zh'
+import { hanzi, lessonName, lessonView, zhWordClassText, wordsOfLesson, zhLesson, zhWord, zhWords, type ZhWord } from './zh'
 
 /* ───────── Tiếng Trung ───────── */
 
@@ -17,7 +17,7 @@ function zhWordItem(w: ZhWord): Item {
     audio: w.audio,
     meaning: w.vi,
     hanviet: w.hanviet,
-    sub: [w.trad && `phồn thể ${w.trad}`, w.classifiers.length ? `lượng từ ${w.classifiers.join('、')}` : '', `HSK 1 · bài ${w.lesson}`].filter(Boolean).join(' · '),
+    sub: [zhWordClassText(w), w.trad && `phồn thể ${w.trad}`, w.classifiers.length ? `lượng từ ${w.classifiers.join('、')}` : '', lessonName(w.lesson)].filter(Boolean).join(' · '),
     v3: w.v3,
     not3: w.not3,
   }

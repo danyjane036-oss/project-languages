@@ -7,8 +7,9 @@ import { db, logActivity, setSetting, type WritingAttempt } from '../../lib/db'
 import { useCardMap, useSetting } from '../../lib/hooks'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
 import { review } from '../../lib/srs'
-import { hanzi, lessonName, lessonView, wordsOfLesson, zhLesson, zhLessons, type ZhExercise, type ZhLesson as Lesson, type ZhText } from '../../lib/zh'
+import { hanzi, lessonName, lessonView, wordsOfLesson, zhLesson, zhLessons, zhWordClass, type ZhExercise, type ZhWord, type ZhLesson as Lesson, type ZhText } from '../../lib/zh'
 import { ZH_STAGES, zhProgress } from './ZhOverview'
+import { POS_TEXT } from '../../lib/ja'
 
 type Tab = (typeof ZH_STAGES)[number]['key']
 
@@ -170,6 +171,20 @@ function CharsTab({ n, chars }: { n: number; chars: string[] }) {
   )
 }
 
+/** Cột "Loại từ": ký hiệu như bên tiếng Nhật (N, V, A, Adv…), chữ theo màu loại từ. */
+function ZhClassCell({ w }: { w: ZhWord }) {
+  const cls = zhWordClass(w)
+  return (
+    <div className="order-3 col-span-2 flex flex-wrap items-baseline gap-x-1.5 text-sm font-extrabold sm:order-none sm:col-span-1 sm:flex-col">
+      {cls.map((c) => (
+        <span key={c.label} className={POS_TEXT[c.pos]}>
+          {c.label}
+        </span>
+      ))}
+    </div>
+  )
+}
+
 function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
   const words = wordsOfLesson(n, show3)
   const cards = useCardMap('vocab')
@@ -184,18 +199,28 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
         <PillLink to={`/vocab?deck=zl:${n}`}>Học flashcard</PillLink>
       </div>
       <div className="flex flex-col">
+        <div className="hidden grid-cols-[minmax(170px,1fr)_96px_minmax(180px,1.6fr)_auto] gap-x-4 border-b-2 border-line pb-2 text-xs font-extrabold text-muted sm:grid">
+          <span>Từ</span>
+          <span>Loại từ</span>
+          <span>Nghĩa</span>
+          <span>Trạng thái</span>
+        </div>
         {words.map((w) => {
           const c = cards?.get(`z:${w.id}`)
           return (
-            <div key={w.id} className="grid grid-cols-[minmax(170px,1fr)_minmax(180px,1.6fr)_auto] items-center gap-4 border-b border-[#ECE6DF] py-3">
-              <div className="flex items-center gap-3">
+            <div
+              key={w.id}
+              className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 border-b border-[#ECE6DF] py-3 sm:grid-cols-[minmax(170px,1fr)_96px_minmax(180px,1.6fr)_auto]"
+            >
+              <div className="order-1 flex items-center gap-3 sm:order-none">
                 <PlayButton word={w} />
                 <div className="flex flex-col">
                   <HanziColored hanzi={w.hanzi} num={w.num} color={toneColor} className="text-2xl font-bold" />
                   <Pinyin num={w.num} color={toneColor} className="text-sm font-bold" />
                 </div>
               </div>
-              <div className="flex flex-col gap-0.5">
+              <ZhClassCell w={w} />
+              <div className="order-4 col-span-2 flex flex-col gap-0.5 sm:order-none sm:col-span-1">
                 <span className="flex items-center gap-2 font-semibold">
                   {w.vi}
                   <VerTag v3={w.v3} not3={w.not3} />
@@ -205,7 +230,7 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
                 </span>
               </div>
               <span
-                className={`rounded-full px-2.5 py-1 text-[11px] font-extrabold ${!c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'}`}
+                className={`order-2 justify-self-end rounded-full px-2.5 py-1 text-[11px] font-extrabold sm:order-none ${!c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'}`}
               >
                 {!c || c.reps === 0 ? 'mới' : c.state === 'review' ? `ôn sau ${c.interval}n` : 'đang học'}
               </span>
