@@ -4,7 +4,6 @@ import jitadouRaw from '../data/ja/jitadou.json'
 import similarRaw from '../data/ja/similar.json'
 import { db, setSetting } from './db'
 import { useSetting } from './hooks'
-import { grammarLessons } from './grammar'
 
 export interface Ex {
   ja: string // có furigana {漢字|かな}, «…» là phần tô màu
@@ -81,43 +80,12 @@ export const jitaOf = (word: string) => jitaMap.get(word.replace(/[（(].*?[)）
 /* ───────── Đánh sao ngữ pháp ───────── */
 
 const STAR_KEY = 'ja.grammarStars'
-/** id: "sim:<id>" cho ngữ pháp tương đồng, hoặc id ngữ pháp trong bài (vd n5-1-g1). */
+/** id: "group:<id>" cho cả một nhóm ngữ pháp tương đồng. */
 export const useStars = () => useSetting<string[]>(STAR_KEY, [])
 export async function toggleStar(id: string) {
   const cur = ((await db.settings.get(STAR_KEY))?.value as string[] | undefined) ?? []
   await setSetting(STAR_KEY, cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id])
 }
 
-export interface StarredEntry {
-  id: string
-  pattern: string
-  meaning: string
-  level: string
-  where: string
-  to: string
-}
-const lessonPoints = new Map<string, StarredEntry>()
-for (const l of grammarLessons) {
-  const [level, num] = l.key.split(':')
-  for (const p of l.points)
-    lessonPoints.set(p.id, {
-      id: p.id,
-      pattern: p.pattern,
-      meaning: p.meaning,
-      level,
-      where: `Bài ${num}`,
-      to: `/ja/lesson/${level}/${num}?tab=grammar`,
-    })
-}
-const simPoints = new Map<string, StarredEntry>()
-for (const g of similarGroups)
-  for (const it of g.items)
-    simPoints.set(`sim:${it.id}`, {
-      id: `sim:${it.id}`,
-      pattern: it.pattern,
-      meaning: it.meaning,
-      level: it.level,
-      where: g.title,
-      to: `/ja/similar/${g.level}#${g.id}`,
-    })
-export const starredEntry = (id: string) => lessonPoints.get(id) ?? simPoints.get(id)
+/** Nhóm ngữ pháp tương đồng theo id đã đánh sao (id dạng "group:<id>"). */
+export const starredGroup = (id: string) => (id.startsWith('group:') ? similarGroups.find((g) => `group:${g.id}` === id) : undefined)
