@@ -6,6 +6,9 @@ import JaLesson from './pages/JaLesson'
 import KanjiPage from './pages/KanjiPage'
 import VocabPage from './pages/VocabPage'
 import WritingPage from './pages/WritingPage'
+import KeigoPage from './pages/ja/KeigoPage'
+import JitadouPage from './pages/ja/JitadouPage'
+import SimilarPage from './pages/ja/SimilarPage'
 import ListeningPage from './pages/ListeningPage'
 import SettingsPage from './pages/SettingsPage'
 import Placeholder from './pages/Placeholder'
@@ -25,6 +28,10 @@ const router = createBrowserRouter([
       { path: 'ja/kanji/:char', element: <KanjiPage /> },
       { path: 'ja/writing', element: <WritingPage /> },
       { path: 'ja/listening', element: <ListeningPage /> },
+      { path: 'ja/keigo', element: <KeigoPage /> },
+      { path: 'ja/jitadou', element: <JitadouPage /> },
+      { path: 'ja/similar', element: <SimilarPage /> },
+      { path: 'ja/similar/:level', element: <SimilarPage /> },
       { path: 'vocab', element: <VocabPage /> },
       { path: 'settings', element: <SettingsPage /> },
       { path: 'en', element: <Placeholder lang="en" /> },

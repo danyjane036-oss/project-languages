@@ -1,0 +1,831 @@
+{
+ "levels": [
+  {
+   "id": "tei",
+   "name": "Lịch sự",
+   "jp": "丁寧語",
+   "who": "Nói với người không thân, người lớn hơn, người lạ.",
+   "how": "Dùng です・ます, ございます. Thêm お／ご trước danh từ.",
+   "ex": {
+    "ja": "トイレはあちらに«ございます»。",
+    "vi": "Nhà vệ sinh ở đằng kia ạ."
+   }
+  },
+  {
+   "id": "son",
+   "name": "Tôn kính",
+   "jp": "尊敬語",
+   "who": "Khi NGƯỜI KIA (khách, thầy cô, sếp) làm hành động.",
+   "how": "Nâng hành động của họ lên: từ đặc biệt hoặc お＋Vます＋になる.",
+   "ex": {
+    "ja": "{先生|せんせい}は{明日|あした}{学校|がっこう}に«いらっしゃいます»。",
+    "vi": "Ngày mai thầy sẽ đến trường."
+   }
+  },
+  {
+   "id": "ken",
+   "name": "Khiêm nhường",
+   "jp": "謙譲語",
+   "who": "Khi MÌNH (hoặc người phe mình) làm hành động hướng tới người kia.",
+   "how": "Hạ hành động của mình xuống: từ đặc biệt hoặc お＋Vます＋する.",
+   "ex": {
+    "ja": "{明日|あした}、{私|わたし}が{先生|せんせい}のお{宅|たく}に«{伺|うかが}います»。",
+    "vi": "Ngày mai em sẽ đến nhà thầy ạ."
+   }
+  }
+ ],
+ "rules": [
+  "Chỉ cần hỏi: AI làm hành động? Người kia làm → tôn kính. Mình làm → khiêm nhường.",
+  "Không bao giờ dùng tôn kính cho việc của chính mình: ×私はいらっしゃいます.",
+  "Nói với người ngoài (khách, công ty khác) về người phe mình (sếp, đồng nghiệp, bố mẹ): coi họ như mình, dùng khiêm nhường và bỏ さん: 田中はただいま席を外しております。",
+  "Không dùng kính ngữ hai lần: ×おっしゃられる, ×お召し上がりになる.",
+  "Kính ngữ chỉ dùng cho động từ. Tính từ và danh từ chỉ cần です／でございます và お／ご."
+ ],
+ "order": [
+  "Nắm chắc です・ます trước.",
+  "Thuộc khoảng 12 động từ đặc biệt (bảng Từ đặc biệt).",
+  "Học 2 công thức: お〜になる (tôn kính), お〜する (khiêm nhường).",
+  "Học câu cố định theo tình huống: cửa hàng, điện thoại, công ty."
+ ],
+ "special": [
+  {
+   "plain": "{行|い}く",
+   "read": "いく",
+   "vi": "đi",
+   "son": "いらっしゃる",
+   "ken": "{参|まい}る・{伺|うかが}う",
+   "exSon": {
+    "ja": "{社長|しゃちょう}は{明日|あした}{大阪|おおさか}へ«いらっしゃいます»。",
+    "vi": "Ngày mai giám đốc đi Osaka."
+   },
+   "exKen": {
+    "ja": "{明日|あした}、{私|わたし}がそちらへ«{参|まい}ります»。",
+    "vi": "Ngày mai tôi sẽ đến chỗ anh/chị."
+   }
+  },
+  {
+   "plain": "{来|く}る",
+   "read": "くる",
+   "vi": "đến",
+   "son": "いらっしゃる・お{見|み}えになる",
+   "ken": "{参|まい}る",
+   "exSon": {
+    "ja": "{先生|せんせい}は{何時|なんじ}に«いらっしゃいますか»。",
+    "vi": "Thầy mấy giờ sẽ đến ạ?"
+   },
+   "exKen": {
+    "ja": "{来週|らいしゅう}また«{参|まい}ります»。",
+    "vi": "Tuần sau tôi lại đến."
+   }
+  },
+  {
+   "plain": "いる",
+   "read": "いる",
+   "vi": "ở, có (người)",
+   "son": "いらっしゃる",
+   "ken": "おる",
+   "exSon": {
+    "ja": "{部長|ぶちょう}は{今|いま}、{会議|かいぎ}{室|しつ}に«いらっしゃいます»。",
+    "vi": "Trưởng phòng bây giờ đang ở phòng họp."
+   },
+   "exKen": {
+    "ja": "{明日|あした}は{一日中|いちにちじゅう}うちに«おります»。",
+    "vi": "Ngày mai tôi ở nhà cả ngày."
+   }
+  },
+  {
+   "plain": "{食|た}べる・{飲|の}む",
+   "read": "たべる・のむ",
+   "vi": "ăn, uống",
+   "son": "{召|め}し{上|あ}がる",
+   "ken": "いただく",
+   "exSon": {
+    "ja": "どうぞ«{召|め}し{上|あ}がってください»。",
+    "vi": "Mời anh/chị dùng."
+   },
+   "exKen": {
+    "ja": "では、«いただきます»。",
+    "vi": "Vậy tôi xin phép ăn ạ."
+   }
+  },
+  {
+   "plain": "{言|い}う",
+   "read": "いう",
+   "vi": "nói",
+   "son": "おっしゃる",
+   "ken": "{申|もう}す・{申|もう}し{上|あ}げる",
+   "exSon": {
+    "ja": "{先生|せんせい}が«おっしゃった»とおり、テストは{難|むずか}しかったです。",
+    "vi": "Đúng như thầy nói, bài kiểm tra khó."
+   },
+   "exKen": {
+    "ja": "はじめまして。リンと«{申|もう}します»。",
+    "vi": "Xin chào, tôi tên là Linh."
+   }
+  },
+  {
+   "plain": "{見|み}る",
+   "read": "みる",
+   "vi": "xem, nhìn",
+   "son": "ご{覧|らん}になる",
+   "ken": "{拝見|はいけん}する",
+   "exSon": {
+    "ja": "{部長|ぶちょう}、この{資料|しりょう}を«ご{覧|らん}になりましたか»。",
+    "vi": "Trưởng phòng đã xem tài liệu này chưa ạ?"
+   },
+   "exKen": {
+    "ja": "{先生|せんせい}の{作品|さくひん}を«{拝見|はいけん}しました»。",
+    "vi": "Em đã xem tác phẩm của thầy ạ."
+   }
+  },
+  {
+   "plain": "する",
+   "read": "する",
+   "vi": "làm",
+   "son": "なさる",
+   "ken": "いたす",
+   "exSon": {
+    "ja": "{週末|しゅうまつ}は{何|なん}を«なさいますか»。",
+    "vi": "Cuối tuần anh/chị làm gì ạ?"
+   },
+   "exKen": {
+    "ja": "{私|わたし}がご{説明|せつめい}«いたします»。",
+    "vi": "Tôi xin phép giải thích."
+   }
+  },
+  {
+   "plain": "{知|し}っている",
+   "read": "しっている",
+   "vi": "biết",
+   "son": "ご{存|ぞん}じだ",
+   "ken": "{存|ぞん}じている",
+   "exSon": {
+    "ja": "{田中|たなか}さんの{電話|でんわ}{番号|ばんごう}を«ご{存|ぞん}じですか»。",
+    "vi": "Anh/chị có biết số điện thoại của anh Tanaka không ạ?"
+   },
+   "exKen": {
+    "ja": "はい、«{存|ぞん}じております»。",
+    "vi": "Vâng, tôi biết ạ."
+   }
+  },
+  {
+   "plain": "{聞|き}く",
+   "read": "きく",
+   "vi": "nghe, hỏi",
+   "son": "お{聞|き}きになる",
+   "ken": "{伺|うかが}う",
+   "exSon": {
+    "ja": "このニュースを«お{聞|き}きになりましたか»。",
+    "vi": "Anh/chị đã nghe tin này chưa ạ?"
+   },
+   "exKen": {
+    "ja": "{先生|せんせい}、ちょっと«{伺|うかが}っても»いいですか。",
+    "vi": "Thầy ơi, em hỏi một chút được không ạ?"
+   }
+  },
+  {
+   "plain": "{訪|たず}ねる",
+   "read": "たずねる",
+   "vi": "thăm, ghé",
+   "son": "いらっしゃる",
+   "ken": "{伺|うかが}う",
+   "exSon": {
+    "ja": "{先週|せんしゅう}、{山田|やまだ}{様|さま}が{会社|かいしゃ}に«いらっしゃいました»。",
+    "vi": "Tuần trước ông Yamada đã ghé công ty."
+   },
+   "exKen": {
+    "ja": "{明日|あした}、{先生|せんせい}のお{宅|たく}に«{伺|うかが}います»。",
+    "vi": "Ngày mai em sẽ đến thăm nhà thầy."
+   }
+  },
+  {
+   "plain": "{会|あ}う",
+   "read": "あう",
+   "vi": "gặp",
+   "son": "お{会|あ}いになる",
+   "ken": "お{目|め}にかかる",
+   "exSon": {
+    "ja": "{社長|しゃちょう}はもう{新|あたら}しい{社員|しゃいん}に«お{会|あ}いになりましたか»。",
+    "vi": "Giám đốc đã gặp nhân viên mới chưa ạ?"
+   },
+   "exKen": {
+    "ja": "{先生|せんせい}に«お{目|め}にかかれて»うれしいです。",
+    "vi": "Em rất vui được gặp thầy."
+   }
+  },
+  {
+   "plain": "くれる",
+   "read": "くれる",
+   "vi": "(người khác) cho mình",
+   "son": "くださる",
+   "ken": "",
+   "exSon": {
+    "ja": "{先生|せんせい}が{辞書|じしょ}を«くださいました»。",
+    "vi": "Thầy đã cho em quyển từ điển."
+   }
+  },
+  {
+   "plain": "もらう",
+   "read": "もらう",
+   "vi": "nhận",
+   "son": "",
+   "ken": "いただく",
+   "exKen": {
+    "ja": "{部長|ぶちょう}に{本|ほん}を«いただきました»。",
+    "vi": "Tôi được trưởng phòng tặng sách."
+   }
+  },
+  {
+   "plain": "あげる",
+   "read": "あげる",
+   "vi": "cho, tặng",
+   "son": "",
+   "ken": "{差|さ}し{上|あ}げる",
+   "exKen": {
+    "ja": "{先生|せんせい}にお{土産|みやげ}を«{差|さ}し{上|あ}げました»。",
+    "vi": "Em đã tặng thầy quà."
+   }
+  },
+  {
+   "plain": "{寝|ね}る",
+   "read": "ねる",
+   "vi": "ngủ",
+   "son": "お{休|やす}みになる",
+   "ken": "",
+   "exSon": {
+    "ja": "お{客|きゃく}{様|さま}はもう«お{休|やす}みになりました»。",
+    "vi": "Khách đã đi ngủ rồi."
+   }
+  },
+  {
+   "plain": "{座|すわ}る",
+   "read": "すわる",
+   "vi": "ngồi",
+   "son": "おかけになる",
+   "ken": "",
+   "exSon": {
+    "ja": "どうぞ、こちらに«おかけください»。",
+    "vi": "Xin mời ngồi đây ạ."
+   }
+  },
+  {
+   "plain": "{思|おも}う",
+   "read": "おもう",
+   "vi": "nghĩ",
+   "son": "お{思|おも}いになる",
+   "ken": "{存|ぞん}じる",
+   "exKen": {
+    "ja": "{来月|らいげつ}、{国|くに}へ{帰|かえ}ろうと«{存|ぞん}じます»。",
+    "vi": "Tôi định tháng sau về nước."
+   }
+  }
+ ],
+ "polite": [
+  [
+   "ある",
+   "ございます",
+   "có"
+  ],
+  [
+   "です",
+   "でございます",
+   "là"
+  ],
+  [
+   "いい",
+   "よろしい",
+   "được, tốt"
+  ],
+  [
+   "ここ・そこ・あそこ",
+   "こちら・そちら・あちら",
+   "chỗ này, chỗ đó, chỗ kia"
+  ],
+  [
+   "{誰|だれ}",
+   "どなた・どちら{様|さま}",
+   "ai"
+  ],
+  [
+   "{今|いま}",
+   "ただいま",
+   "bây giờ"
+  ],
+  [
+   "さっき",
+   "{先|さき}ほど",
+   "lúc nãy"
+  ],
+  [
+   "あとで",
+   "{後|のち}ほど",
+   "lát nữa"
+  ],
+  [
+   "すみません",
+   "{申|もう}し{訳|わけ}ございません",
+   "xin lỗi"
+  ],
+  [
+   "{分|わ}かりました",
+   "かしこまりました・{承知|しょうち}しました",
+   "tôi hiểu rồi"
+  ]
+ ],
+ "formulas": [
+  {
+   "kind": "son",
+   "name": "お＋Vます＋になる",
+   "form": "お＋Vます＋になる",
+   "explain": "Cách tôn kính chung cho động từ không có từ đặc biệt. Không dùng với động từ chỉ có 1 âm như 見る, いる, 寝る.",
+   "ex": [
+    {
+     "ja": "{部長|ぶちょう}はもう«お{帰|かえ}りになりました»。",
+     "vi": "Trưởng phòng đã về rồi."
+    },
+    {
+     "ja": "この{本|ほん}を«お{読|よ}みになりましたか»。",
+     "vi": "Anh/chị đã đọc cuốn sách này chưa ạ?"
+    }
+   ]
+  },
+  {
+   "kind": "son",
+   "name": "Vられる (giống bị động)",
+   "form": "Vれる／Vられる",
+   "explain": "Tôn kính nhẹ hơn お〜になる, hay dùng ở công ty. Chia giống thể bị động.",
+   "ex": [
+    {
+     "ja": "{社長|しゃちょう}は{毎朝|まいあさ}{新聞|しんぶん}を«{読|よ}まれます»。",
+     "vi": "Giám đốc sáng nào cũng đọc báo."
+    },
+    {
+     "ja": "{先生|せんせい}は{何時|なんじ}に«{来|こ}られますか»。",
+     "vi": "Thầy mấy giờ đến ạ?"
+    }
+   ]
+  },
+  {
+   "kind": "son",
+   "name": "お＋Vます＋ください",
+   "form": "お＋Vます＋ください／ご＋N＋ください",
+   "explain": "Nhờ, mời lịch sự hơn Vてください. Dùng nhiều ở cửa hàng, nhà ga.",
+   "ex": [
+    {
+     "ja": "こちらで{少々|しょうしょう}«お{待|ま}ちください»。",
+     "vi": "Xin vui lòng đợi ở đây một chút."
+    },
+    {
+     "ja": "{足元|あしもと}に«ご{注意|ちゅうい}ください»。",
+     "vi": "Xin chú ý dưới chân."
+    }
+   ]
+  },
+  {
+   "kind": "ken",
+   "name": "お＋Vます＋する／いたす",
+   "form": "お＋Vます＋する（いたす）",
+   "explain": "Mình làm việc gì đó CHO người kia. いたす khiêm nhường hơn する.",
+   "ex": [
+    {
+     "ja": "{重|おも}そうですね。{荷物|にもつ}を«お{持|も}ちします»。",
+     "vi": "Có vẻ nặng nhỉ. Để tôi xách đồ giúp."
+    },
+    {
+     "ja": "{後|あと}で«お{電話|でんわ}いたします»。",
+     "vi": "Lát nữa tôi sẽ gọi điện cho anh/chị."
+    }
+   ]
+  },
+  {
+   "kind": "ken",
+   "name": "ご＋N＋する／いたす",
+   "form": "ご＋N（漢語）＋する（いたす）",
+   "explain": "Giống trên, dùng với danh từ gốc Hán: 案内, 説明, 連絡, 紹介.",
+   "ex": [
+    {
+     "ja": "{会議|かいぎ}{室|しつ}まで«ご{案内|あんない}します»。",
+     "vi": "Tôi xin dẫn anh/chị đến phòng họp."
+    },
+    {
+     "ja": "{新|あたら}しい{社員|しゃいん}を«ご{紹介|しょうかい}いたします»。",
+     "vi": "Tôi xin giới thiệu nhân viên mới."
+    }
+   ]
+  },
+  {
+   "kind": "ken",
+   "name": "Vさせていただく",
+   "form": "Vさせていただく",
+   "explain": "Xin phép được làm (nhờ sự cho phép của người kia). Rất hay gặp ở công ty.",
+   "ex": [
+    {
+     "ja": "{今日|きょう}は{早|はや}く«{帰|かえ}らせていただきます»。",
+     "vi": "Hôm nay tôi xin phép về sớm."
+    },
+    {
+     "ja": "{資料|しりょう}を«コピーさせていただいても»よろしいですか。",
+     "vi": "Tôi photo tài liệu này được không ạ?"
+    }
+   ]
+  },
+  {
+   "kind": "tei",
+   "name": "お／ご＋danh từ",
+   "form": "お＋từ gốc Nhật／ご＋từ gốc Hán",
+   "explain": "Làm danh từ lịch sự. お名前, お仕事, お電話 / ご家族, ご住所, ご連絡. Không thêm vào từ ngoại lai.",
+   "ex": [
+    {
+     "ja": "«お{名前|なまえ}»と«ご{住所|じゅうしょ}»をここに{書|か}いてください。",
+     "vi": "Xin ghi họ tên và địa chỉ vào đây."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "title": "Ở cửa hàng",
+   "note": "Nhân viên nói với khách. Khách làm → tôn kính, nhân viên làm → khiêm nhường.",
+   "lines": [
+    {
+     "kind": "son",
+     "vi": "Anh/chị chọn món gì?",
+     "plain": "{何|なん}にする？",
+     "polite": "{何|なん}にしますか。",
+     "keigo": "{何|なん}に«なさいますか»。"
+    },
+    {
+     "kind": "son",
+     "vi": "Xin đợi một chút.",
+     "plain": "ちょっと{待|ま}って。",
+     "polite": "ちょっと{待|ま}ってください。",
+     "keigo": "{少々|しょうしょう}«お{待|ま}ちください»。"
+    },
+    {
+     "kind": "tei",
+     "vi": "Cái này được chưa ạ?",
+     "plain": "これでいい？",
+     "polite": "これでいいですか。",
+     "keigo": "«こちら»で«よろしいでしょうか»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Để tôi xách đồ giúp.",
+     "plain": "{荷物|にもつ}、{持|も}つよ。",
+     "polite": "{荷物|にもつ}を{持|も}ちます。",
+     "keigo": "お{荷物|にもつ}を«お{持|も}ちします»。"
+    },
+    {
+     "kind": "tei",
+     "vi": "Nhà vệ sinh ở đằng kia.",
+     "plain": "トイレはあそこにある。",
+     "polite": "トイレはあそこにあります。",
+     "keigo": "お{手洗|てあら}いは«あちら»に«ございます»。"
+    }
+   ]
+  },
+  {
+   "title": "Gọi điện đến công ty",
+   "note": "Khi nói về đồng nghiệp với người ngoài: khiêm nhường, bỏ さん.",
+   "lines": [
+    {
+     "kind": "ken",
+     "vi": "Tôi là Linh của công ty ABC.",
+     "plain": "ABC{社|しゃ}のリンだけど。",
+     "polite": "ABC{社|しゃ}のリンです。",
+     "keigo": "ABC{社|しゃ}のリンと«{申|もう}します»。"
+    },
+    {
+     "kind": "son",
+     "vi": "Anh Tanaka có ở đó không ạ?",
+     "plain": "{田中|たなか}さん、いる？",
+     "polite": "{田中|たなか}さんはいますか。",
+     "keigo": "{田中|たなか}{様|さま}は«いらっしゃいますか»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Anh Tanaka bây giờ không có ở chỗ ngồi.",
+     "plain": "{田中|たなか}は{今|いま}いないよ。",
+     "polite": "{田中|たなか}は{今|いま}いません。",
+     "keigo": "{田中|たなか}は«ただいま»{席|せき}を{外|はず}して«おります»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Lát nữa tôi sẽ gọi lại.",
+     "plain": "あとでまた{電話|でんわ}する。",
+     "polite": "あとでまた{電話|でんわ}します。",
+     "keigo": "«{後|のち}ほど»また«お{電話|でんわ}いたします»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Tôi nhắn lại giúp nhé?",
+     "plain": "{伝|つた}えようか。",
+     "polite": "{伝|つた}えましょうか。",
+     "keigo": "«お{伝|つた}えしましょうか»。"
+    }
+   ]
+  },
+  {
+   "title": "Ở công ty với sếp",
+   "note": "Sếp làm → tôn kính. Mình xin phép → させていただく.",
+   "lines": [
+    {
+     "kind": "son",
+     "vi": "Trưởng phòng đã xem tài liệu này chưa ạ?",
+     "plain": "{部長|ぶちょう}、この{資料|しりょう}{見|み}た？",
+     "polite": "{部長|ぶちょう}、この{資料|しりょう}を{見|み}ましたか。",
+     "keigo": "{部長|ぶちょう}、この{資料|しりょう}を«ご{覧|らん}になりましたか»。"
+    },
+    {
+     "kind": "son",
+     "vi": "Như trưởng phòng đã nói…",
+     "plain": "{部長|ぶちょう}が{言|い}ったように…",
+     "polite": "{部長|ぶちょう}が{言|い}ったように…",
+     "keigo": "{部長|ぶちょう}が«おっしゃった»ように…"
+    },
+    {
+     "kind": "ken",
+     "vi": "Ngày mai tôi xin nghỉ được không ạ?",
+     "plain": "{明日|あした}、{休|やす}んでもいい？",
+     "polite": "{明日|あした}、{休|やす}んでもいいですか。",
+     "keigo": "{明日|あした}、«{休|やす}ませていただいても»«よろしいでしょうか»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Việc đó để tôi làm.",
+     "plain": "それ、{私|わたし}がやる。",
+     "polite": "それは{私|わたし}がします。",
+     "keigo": "それは{私|わたし}が«いたします»。"
+    }
+   ]
+  },
+  {
+   "title": "Với thầy cô",
+   "note": "Thầy cô làm → tôn kính. Mình làm cho thầy cô → khiêm nhường.",
+   "lines": [
+    {
+     "kind": "son",
+     "vi": "Thầy ngày mai có đến không ạ?",
+     "plain": "{先生|せんせい}、{明日|あした}{来|く}る？",
+     "polite": "{先生|せんせい}、{明日|あした}{来|き}ますか。",
+     "keigo": "{先生|せんせい}、{明日|あした}«いらっしゃいますか»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Em hỏi một chút được không ạ?",
+     "plain": "ちょっと{聞|き}いてもいい？",
+     "polite": "ちょっと{聞|き}いてもいいですか。",
+     "keigo": "ちょっと«{伺|うかが}っても»«よろしいですか»。"
+    },
+    {
+     "kind": "son",
+     "vi": "Quyển sách thầy đã cho em",
+     "plain": "{先生|せんせい}がくれた{本|ほん}",
+     "polite": "{先生|せんせい}がくれた{本|ほん}",
+     "keigo": "{先生|せんせい}が«くださった»{本|ほん}"
+    },
+    {
+     "kind": "ken",
+     "vi": "Em đã nhận được thư của thầy.",
+     "plain": "{先生|せんせい}の{手紙|てがみ}、もらった。",
+     "polite": "{先生|せんせい}から{手紙|てがみ}をもらいました。",
+     "keigo": "{先生|せんせい}からお{手紙|てがみ}を«いただきました»。"
+    }
+   ]
+  },
+  {
+   "title": "Tiếp khách ở nhà",
+   "note": "Khách làm → tôn kính. Những câu chào là câu cố định, học thuộc.",
+   "lines": [
+    {
+     "kind": "son",
+     "vi": "Mời anh/chị ngồi.",
+     "plain": "{座|すわ}って。",
+     "polite": "{座|すわ}ってください。",
+     "keigo": "どうぞ«おかけください»。"
+    },
+    {
+     "kind": "son",
+     "vi": "Mời anh/chị dùng.",
+     "plain": "どうぞ、{食|た}べて。",
+     "polite": "どうぞ、{食|た}べてください。",
+     "keigo": "どうぞ«{召|め}し{上|あ}がってください»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Vậy tôi xin phép ăn.",
+     "plain": "じゃ、{食|た}べるね。",
+     "polite": "では、{食|た}べます。",
+     "keigo": "では、«いただきます»。"
+    },
+    {
+     "kind": "ken",
+     "vi": "Tôi xin phép về.",
+     "plain": "もう{帰|かえ}るね。",
+     "polite": "そろそろ{帰|かえ}ります。",
+     "keigo": "そろそろ«{失礼|しつれい}します»。"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "ctx": "Thầy giáo là người uống.",
+   "q": "{先生|せんせい}はコーヒーを＿＿か。",
+   "options": [
+    "{召|め}し{上|あ}がります",
+    "いただきます",
+    "{申|もう}します"
+   ],
+   "answer": 0,
+   "why": "Thầy làm hành động → tôn kính 召し上がる. いただく là khiêm nhường (mình ăn)."
+  },
+  {
+   "ctx": "Bạn tự giới thiệu.",
+   "q": "はじめまして。グエンと＿＿。",
+   "options": [
+    "{申|もう}します",
+    "おっしゃいます",
+    "なさいます"
+   ],
+   "answer": 0,
+   "why": "Mình nói → khiêm nhường 申す. おっしゃる chỉ dùng khi người kia nói."
+  },
+  {
+   "ctx": "Bạn hỏi giám đốc đã xem giấy tờ chưa.",
+   "q": "{社長|しゃちょう}、この{書類|しょるい}を＿＿か。",
+   "options": [
+    "ご{覧|らん}になりました",
+    "{拝見|はいけん}しました",
+    "お{見|み}せしました"
+   ],
+   "answer": 0,
+   "why": "Giám đốc xem → tôn kính ご覧になる. 拝見する là khi mình xem."
+  },
+  {
+   "ctx": "Bạn kể đã xem tranh của thầy.",
+   "q": "{先生|せんせい}の{絵|え}を＿＿。とてもすてきでした。",
+   "options": [
+    "{拝見|はいけん}しました",
+    "ご{覧|らん}になりました",
+    "{見|み}られました"
+   ],
+   "answer": 0,
+   "why": "Mình xem → khiêm nhường 拝見する."
+  },
+  {
+   "ctx": "Nhân viên cửa hàng trả lời khách về cửa hàng trưởng (người phe mình).",
+   "q": "{店長|てんちょう}はただいま{事務|じむ}{所|しょ}に＿＿。",
+   "options": [
+    "おります",
+    "いらっしゃいます",
+    "おいでになります"
+   ],
+   "answer": 0,
+   "why": "Nói với khách về người trong công ty mình → coi như mình, dùng khiêm nhường おる."
+  },
+  {
+   "ctx": "Thầy giáo sẽ về nhà.",
+   "q": "{先生|せんせい}は{何時|なんじ}ごろ＿＿か。",
+   "options": [
+    "お{帰|かえ}りになります",
+    "お{帰|かえ}りします",
+    "{帰|かえ}らせます"
+   ],
+   "answer": 0,
+   "why": "Thầy làm → お〜になる. お〜する là khiêm nhường."
+  },
+  {
+   "ctx": "Bạn đề nghị xách đồ cho khách.",
+   "q": "{重|おも}そうですね。{荷物|にもつ}を＿＿。",
+   "options": [
+    "お{持|も}ちします",
+    "お{持|も}ちになります",
+    "{持|も}たれます"
+   ],
+   "answer": 0,
+   "why": "Mình làm cho người kia → お〜する."
+  },
+  {
+   "ctx": "Thông báo ở cửa hàng.",
+   "q": "こちらで{少々|しょうしょう}＿＿ください。",
+   "options": [
+    "お{待|ま}ち",
+    "ご{待|ま}ち",
+    "{待|ま}ち"
+   ],
+   "answer": 0,
+   "why": "待つ là từ gốc Nhật → dùng お: お待ちください."
+  },
+  {
+   "ctx": "Bạn dẫn khách đến phòng họp.",
+   "q": "{会議|かいぎ}{室|しつ}まで＿＿します。",
+   "options": [
+    "ご{案内|あんない}",
+    "お{案内|あんない}",
+    "{案内|あんない}に"
+   ],
+   "answer": 0,
+   "why": "案内 là từ gốc Hán → ご: ご案内します."
+  },
+  {
+   "ctx": "Thầy cho bạn từ điển.",
+   "q": "{先生|せんせい}が{辞書|じしょ}を＿＿。",
+   "options": [
+    "くださいました",
+    "いただきました",
+    "{差|さ}し{上|あ}げました"
+   ],
+   "answer": 0,
+   "why": "Chủ ngữ là thầy (が), thầy cho mình → くださる."
+  },
+  {
+   "ctx": "Bạn nhận từ điển từ thầy.",
+   "q": "{先生|せんせい}に{辞書|じしょ}を＿＿。",
+   "options": [
+    "いただきました",
+    "くださいました",
+    "{召|め}し{上|あ}がりました"
+   ],
+   "answer": 0,
+   "why": "Mình nhận từ thầy (先生に) → いただく."
+  },
+  {
+   "ctx": "Bạn tặng quà cho thầy.",
+   "q": "{先生|せんせい}にお{土産|みやげ}を＿＿。",
+   "options": [
+    "{差|さ}し{上|あ}げました",
+    "くださいました",
+    "いただきました"
+   ],
+   "answer": 0,
+   "why": "Mình cho người trên → 差し上げる."
+  },
+  {
+   "ctx": "Bạn sẽ đến nhà thầy.",
+   "q": "{明日|あした}、{先生|せんせい}のお{宅|たく}に＿＿。",
+   "options": [
+    "{伺|うかが}います",
+    "いらっしゃいます",
+    "おいでになります"
+   ],
+   "answer": 0,
+   "why": "Mình đến chỗ người trên → 伺う."
+  },
+  {
+   "ctx": "Bạn hỏi trưởng phòng có biết chuyện này không.",
+   "q": "{部長|ぶちょう}はこのことを＿＿か。",
+   "options": [
+    "ご{存|ぞん}じです",
+    "{存|ぞん}じております",
+    "{知|し}っております"
+   ],
+   "answer": 0,
+   "why": "Trưởng phòng biết → tôn kính ご存じだ."
+  },
+  {
+   "ctx": "Bạn hỏi khách cuối tuần làm gì.",
+   "q": "{週末|しゅうまつ}は{何|なん}を＿＿か。",
+   "options": [
+    "なさいます",
+    "いたします",
+    "させていただきます"
+   ],
+   "answer": 0,
+   "why": "Khách làm → なさる. いたす là khi mình làm."
+  },
+  {
+   "ctx": "Thầy đã nói. Câu nào đúng?",
+   "q": "{先生|せんせい}が＿＿。",
+   "options": [
+    "おっしゃいました",
+    "おっしゃられました",
+    "{申|もう}されました"
+   ],
+   "answer": 0,
+   "why": "おっしゃられる là kính ngữ hai lần (sai). 申す là khiêm nhường nên không dùng cho thầy."
+  },
+  {
+   "ctx": "Khách hỏi nhà vệ sinh ở đâu (nói về đồ vật).",
+   "q": "お{手洗|てあら}いはあちらに＿＿。",
+   "options": [
+    "ございます",
+    "いらっしゃいます",
+    "おります"
+   ],
+   "answer": 0,
+   "why": "Đồ vật, nơi chốn → ございます (lịch sự của ある). いらっしゃる, おる dùng cho người."
+  },
+  {
+   "ctx": "Bạn xin phép về sớm.",
+   "q": "{今日|きょう}は{早|はや}く＿＿。",
+   "options": [
+    "{帰|かえ}らせていただきます",
+    "お{帰|かえ}りになります",
+    "{帰|かえ}られます"
+   ],
+   "answer": 0,
+   "why": "Mình xin phép làm → させていただく. Hai cái còn lại là tôn kính."
+  }
+ ]
+}
