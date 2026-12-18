@@ -1,0 +1,6955 @@
+[
+{
+"char": "圧",
+"hanviet": "ÁP",
+"gloss": "áp chế",
+"words": [
+{
+"word": "血圧",
+"reading": "けつあつ",
+"meaning": "Huyết áp"
+},
+{
+"word": "圧力",
+"reading": "あつりょく",
+"meaning": "Áp lực"
+},
+{
+"word": "気圧",
+"reading": "きあつ",
+"meaning": "Khí áp/Áp suất"
+}
+]
+},
+{
+"char": "囲",
+"hanviet": "VI",
+"gloss": "phạm vi",
+"words": [
+{
+"word": "囲む",
+"reading": "かこむ",
+"meaning": "Bao quanh"
+},
+{
+"word": "周囲",
+"reading": "しゅうい",
+"meaning": "Chu vi/Xung quanh"
+},
+{
+"word": "範囲",
+"reading": "はんい",
+"meaning": "Phạm vi"
+}
+]
+},
+{
+"char": "易",
+"hanviet": "DỊCH",
+"gloss": "mậu dịch",
+"words": [
+{
+"word": "易しい",
+"reading": "やさしい",
+"meaning": "Dễ"
+},
+{
+"word": "貿易",
+"reading": "ぼうえき",
+"meaning": "Mậu dịch/Thương mại"
+},
+{
+"word": "容易",
+"reading": "ようい",
+"meaning": "Dễ dàng"
+}
+]
+},
+{
+"char": "移",
+"hanviet": "DI",
+"gloss": "di chuyển",
+"words": [
+{
+"word": "移る",
+"reading": "うつる",
+"meaning": "Di chuyển/Lây nhiễm"
+},
+{
+"word": "移動",
+"reading": "いどう",
+"meaning": "Di chuyển"
+}
+]
+},
+{
+"char": "因",
+"hanviet": "NHÂN",
+"gloss": "nguyên nhân",
+"words": [
+{
+"word": "原因",
+"reading": "げんいん",
+"meaning": "Nguyên nhân"
+}
+]
+},
+{
+"char": "営",
+"hanviet": "DOANH",
+"gloss": "kinh doanh",
+"words": [
+{
+"word": "営業",
+"reading": "えいぎょう",
+"meaning": "Kinh doanh"
+},
+{
+"word": "経営",
+"reading": "けいえい",
+"meaning": "Quản lý/Điều hành"
+}
+]
+},
+{
+"char": "永",
+"hanviet": "VĨNH",
+"gloss": "vĩnh cửu",
+"words": [
+{
+"word": "永久",
+"reading": "えいきゅう",
+"meaning": "Vĩnh cửu"
+},
+{
+"word": "永遠",
+"reading": "えいえん",
+"meaning": "Vĩnh viễn"
+}
+]
+},
+{
+"char": "衛",
+"hanviet": "VỆ",
+"gloss": "vệ tinh, phòng vệ",
+"words": [
+{
+"word": "衛星",
+"reading": "えいせい",
+"meaning": "Vệ tinh"
+},
+{
+"word": "防衛",
+"reading": "ぼうえい",
+"meaning": "Phòng vệ"
+},
+{
+"word": "衛生",
+"reading": "えいせい",
+"meaning": "Vệ sinh"
+}
+]
+},
+{
+"char": "液",
+"hanviet": "DỊCH",
+"gloss": "dung dịch",
+"words": [
+{
+"word": "液体",
+"reading": "えきたい",
+"meaning": "Chất lỏng"
+},
+{
+"word": "血液",
+"reading": "けつえき",
+"meaning": "Máu"
+}
+]
+},
+{
+"char": "益",
+"hanviet": "ÍCH",
+"gloss": "lợi ích",
+"words": [
+{
+"word": "利益",
+"reading": "りえき",
+"meaning": "Lợi ích/Lợi nhuận"
+}
+]
+},
+{
+"char": "演",
+"hanviet": "DIỄN",
+"gloss": "diễn xuất",
+"words": [
+{
+"word": "講演",
+"reading": "こうえん",
+"meaning": "Bài giảng/Diễn thuyết"
+},
+{
+"word": "演技",
+"reading": "えんぎ",
+"meaning": "Diễn xuất"
+}
+]
+},
+{
+"char": "往",
+"hanviet": "VÃNG",
+"gloss": "dĩ vãng, đã qua",
+"words": [
+{
+"word": "往復",
+"reading": "おうふく",
+"meaning": "Khứ hồi"
+}
+]
+},
+{
+"char": "応",
+"hanviet": "ỨNG",
+"gloss": "phản ứng",
+"words": [
+{
+"word": "応援",
+"reading": "おうえん",
+"meaning": "Cổ vũ"
+},
+{
+"word": "反応",
+"reading": "はんのう",
+"meaning": "Phản ứng"
+},
+{
+"word": "応用",
+"reading": "おうよう",
+"meaning": "Ứng dụng"
+}
+]
+},
+{
+"char": "仮",
+"hanviet": "GIẢ",
+"gloss": "giả thuyết, giả định",
+"words": [
+{
+"word": "仮名",
+"reading": "かな",
+"meaning": "Chữ Kana"
+},
+{
+"word": "仮定",
+"reading": "かてい",
+"meaning": "Giả định"
+}
+]
+},
+{
+"char": "価",
+"hanviet": "GIÁ",
+"gloss": "giá cả",
+"words": [
+{
+"word": "価格",
+"reading": "かかく",
+"meaning": "Giá cả"
+},
+{
+"word": "価値",
+"reading": "かち",
+"meaning": "Giá trị"
+},
+{
+"word": "物価",
+"reading": "ぶっか",
+"meaning": "Vật giá"
+}
+]
+},
+{
+"char": "可",
+"hanviet": "KHẢ",
+"gloss": "khả năng",
+"words": [
+{
+"word": "可愛い",
+"reading": "かわいい",
+"meaning": "Dễ thương"
+},
+{
+"word": "可能",
+"reading": "かのう",
+"meaning": "Khả năng"
+},
+{
+"word": "許可",
+"reading": "きょか",
+"meaning": "Cho phép"
+}
+]
+},
+{
+"char": "河",
+"hanviet": "HÀ",
+"gloss": "sông",
+"words": [
+{
+"word": "河",
+"reading": "かわ",
+"meaning": "Sông lớn"
+},
+{
+"word": "運河",
+"reading": "うんが",
+"meaning": "Kênh đào"
+}
+]
+},
+{
+"char": "過",
+"hanviet": "QUÁ",
+"gloss": "quá khứ",
+"words": [
+{
+"word": "過ぎる",
+"reading": "すぎる",
+"meaning": "Quá/Vượt quá"
+},
+{
+"word": "過去",
+"reading": "かこ",
+"meaning": "Quá khứ"
+}
+]
+},
+{
+"char": "解",
+"hanviet": "GIẢI",
+"gloss": "giải quyết",
+"words": [
+{
+"word": "解決",
+"reading": "かいけつ",
+"meaning": "Giải quyết"
+},
+{
+"word": "理解",
+"reading": "りかい",
+"meaning": "Hiểu"
+},
+{
+"word": "解く",
+"reading": "とく",
+"meaning": "Giải đáp/Cởi bỏ"
+}
+]
+},
+{
+"char": "快",
+"hanviet": "KHOÁI",
+"gloss": "khoái thích",
+"words": [
+{
+"word": "快適",
+"reading": "かいてき",
+"meaning": "Sảng khoái/Dễ chịu"
+},
+{
+"word": "快晴",
+"reading": "かいせい",
+"meaning": "Thời tiết đẹp/Quang đãng"
+}
+]
+},
+{
+"char": "格",
+"hanviet": "CÁCH",
+"gloss": "tính cách",
+"words": [
+{
+"word": "性格",
+"reading": "せいかく",
+"meaning": "Tính cách"
+},
+{
+"word": "合格",
+"reading": "ごうかく",
+"meaning": "Thi đậu"
+},
+{
+"word": "資格",
+"reading": "しかく",
+"meaning": "Tư cách/Bằng cấp"
+}
+]
+},
+{
+"char": "確",
+"hanviet": "XÁC",
+"gloss": "xác nhận",
+"words": [
+{
+"word": "確か",
+"reading": "たしか",
+"meaning": "Chắc chắn/Đúng là"
+},
+{
+"word": "確認",
+"reading": "かくにん",
+"meaning": "Xác nhận"
+},
+{
+"word": "正確",
+"reading": "せいかく",
+"meaning": "Chính xác"
+}
+]
+},
+{
+"char": "額",
+"hanviet": "NGẠCH",
+"gloss": "cái trán",
+"words": [
+{
+"word": "金額",
+"reading": "きんがく",
+"meaning": "Số tiền"
+},
+{
+"word": "額",
+"reading": "ひたい",
+"meaning": "Cái trán"
+}
+]
+},
+{
+"char": "刊",
+"hanviet": "SAN",
+"gloss": "tập san",
+"words": [
+{
+"word": "週刊",
+"reading": "しゅうかん",
+"meaning": "Tuần san"
+},
+{
+"word": "朝刊",
+"reading": "ちょうかん",
+"meaning": "Báo buổi sáng"
+}
+]
+},
+{
+"char": "幹",
+"hanviet": "CÁN",
+"gloss": "cán bộ",
+"words": [
+{
+"word": "新幹線",
+"reading": "しんかんせん",
+"meaning": "Tàu Shinkansen"
+},
+{
+"word": "幹事",
+"reading": "かんじ",
+"meaning": "Cán sự/Người phụ trách"
+}
+]
+},
+{
+"char": "慣",
+"hanviet": "QUÁN",
+"gloss": "tập quán",
+"words": [
+{
+"word": "慣れる",
+"reading": "なれる",
+"meaning": "Quen với"
+},
+{
+"word": "習慣",
+"reading": "しゅうかん",
+"meaning": "Thói quen/Tập quán"
+}
+]
+},
+{
+"char": "眼",
+"hanviet": "NHÃN",
+"gloss": "con mắt",
+"words": [
+{
+"word": "眼科",
+"reading": "がんか",
+"meaning": "Nhãn khoa"
+},
+{
+"word": "眼鏡",
+"reading": "めがね",
+"meaning": "Kính mắt"
+}
+]
+},
+{
+"char": "喜",
+"hanviet": "HỶ",
+"gloss": "hạnh phúc",
+"words": [
+{
+"word": "喜ぶ",
+"reading": "よろこぶ",
+"meaning": "Vui mừng/Hớn hở"
+}
+]
+},
+{
+"char": "基",
+"hanviet": "CƠ",
+"gloss": "cơ bản",
+"words": [
+{
+"word": "基本",
+"reading": "きほん",
+"meaning": "Cơ bản"
+},
+{
+"word": "基準",
+"reading": "きじゅん",
+"meaning": "Tiêu chuẩn"
+},
+{
+"word": "基地",
+"reading": "きち",
+"meaning": "Căn cứ"
+}
+]
+},
+{
+"char": "寄",
+"hanviet": "KÍ",
+"gloss": "kí gửi, kí túc",
+"words": [
+{
+"word": "寄る",
+"reading": "よる",
+"meaning": "Ghé qua"
+},
+{
+"word": "寄付",
+"reading": "きふ",
+"meaning": "Quyên góp"
+},
+{
+"word": "年寄り",
+"reading": "としより",
+"meaning": "Người già"
+}
+]
+},
+{
+"char": "紀",
+"hanviet": "KỈ",
+"gloss": "thế kỉ",
+"words": [
+{
+"word": "世紀",
+"reading": "せいき",
+"meaning": "Thế kỷ"
+}
+]
+},
+{
+"char": "規",
+"hanviet": "QUY",
+"gloss": "quy tắc",
+"words": [
+{
+"word": "規則",
+"reading": "きそく",
+"meaning": "Quy tắc"
+},
+{
+"word": "規律",
+"reading": "きりつ",
+"meaning": "Quy luật/Kỷ luật"
+}
+]
+},
+{
+"char": "技",
+"hanviet": "KĨ",
+"gloss": "kĩ thuật",
+"words": [
+{
+"word": "技術",
+"reading": "ぎじゅつ",
+"meaning": "Kỹ thuật"
+},
+{
+"word": "特技",
+"reading": "とくぎ",
+"meaning": "Kỹ năng đặc biệt"
+}
+]
+},
+{
+"char": "義",
+"hanviet": "NGHĨA",
+"gloss": "chính nghĩa",
+"words": [
+{
+"word": "義務",
+"reading": "ぎむ",
+"meaning": "Nghĩa vụ"
+},
+{
+"word": "講義",
+"reading": "こうぎ",
+"meaning": "Bài giảng"
+},
+{
+"word": "正義",
+"reading": "せいぎ",
+"meaning": "Chính nghĩa"
+}
+]
+},
+{
+"char": "逆",
+"hanviet": "NGHỊCH",
+"gloss": "phản nghịch",
+"words": [
+{
+"word": "逆",
+"reading": "ぎゃく",
+"meaning": "Ngược lại"
+},
+{
+"word": "逆らう",
+"reading": "さからう",
+"meaning": "Ngược lại/Chống đối"
+}
+]
+},
+{
+"char": "久",
+"hanviet": "CỬU",
+"gloss": "vĩnh cửu",
+"words": [
+{
+"word": "久しぶり",
+"reading": "ひさしぶり",
+"meaning": "Lâu rồi không gặp"
+},
+{
+"word": "永久",
+"reading": "えいきゅう",
+"meaning": "Vĩnh cửu"
+}
+]
+},
+{
+"char": "救",
+"hanviet": "CỨU",
+"gloss": "cấp cứu",
+"words": [
+{
+"word": "救う",
+"reading": "すくう",
+"meaning": "Cứu giúp"
+},
+{
+"word": "救急車",
+"reading": "きゅうきゅうしゃ",
+"meaning": "Xe cấp cứu"
+}
+]
+},
+{
+"char": "旧",
+"hanviet": "CỰU",
+"gloss": "kì cựu",
+"words": [
+{
+"word": "復旧",
+"reading": "ふっきゅう",
+"meaning": "Khôi phục"
+},
+{
+"word": "旧暦",
+"reading": "きゅうれき",
+"meaning": "Âm lịch"
+}
+]
+},
+{
+"char": "居",
+"hanviet": "CƯ",
+"gloss": "cư trú, định cư",
+"words": [
+{
+"word": "居間",
+"reading": "いま",
+"meaning": "Phòng khách"
+},
+{
+"word": "居眠り",
+"reading": "いねむり",
+"meaning": "Ngủ gật"
+},
+{
+"word": "居留守",
+"reading": "いるす",
+"meaning": "Giả vắng nhà"
+}
+]
+},
+{
+"char": "許",
+"hanviet": "HỨA",
+"gloss": "cho phép",
+"words": [
+{
+"word": "許す",
+"reading": "ゆるす",
+"meaning": "Tha thứ"
+},
+{
+"word": "許可",
+"reading": "きょか",
+"meaning": "Cho phép"
+},
+{
+"word": "免許",
+"reading": "めんきょ",
+"meaning": "Giấy phép"
+}
+]
+},
+{
+"char": "境",
+"hanviet": "CẢNH",
+"gloss": "hoàn cảnh",
+"words": [
+{
+"word": "国境",
+"reading": "こっきょう",
+"meaning": "Biên giới"
+},
+{
+"word": "環境",
+"reading": "かんきょう",
+"meaning": "Môi trường"
+}
+]
+},
+{
+"char": "興",
+"hanviet": "HƯNG",
+"gloss": "hưng thịnh",
+"words": [
+{
+"word": "興味",
+"reading": "きょうみ",
+"meaning": "Hứng thú"
+},
+{
+"word": "興奮",
+"reading": "こうふん",
+"meaning": "Hưng phấn"
+}
+]
+},
+{
+"char": "均",
+"hanviet": "QUÂN",
+"gloss": "bình quân",
+"words": [
+{
+"word": "平均",
+"reading": "へいきん",
+"meaning": "Bình quân"
+},
+{
+"word": "均等",
+"reading": "きんとう",
+"meaning": "Cân đối/Đồng đều"
+}
+]
+},
+{
+"char": "禁",
+"hanviet": "CẤM",
+"gloss": "nghiêm cấm",
+"words": [
+{
+"word": "禁止",
+"reading": "きんし",
+"meaning": "Cấm chỉ"
+},
+{
+"word": "禁煙",
+"reading": "きんえん",
+"meaning": "Cấm hút thuốc"
+}
+]
+},
+{
+"char": "句",
+"hanviet": "CÚ",
+"gloss": "câu cú",
+"words": [
+{
+"word": "文句",
+"reading": "もんく",
+"meaning": "Phàn nàn"
+},
+{
+"word": "俳句",
+"reading": "はいく",
+"meaning": "Thơ Haiku"
+}
+]
+},
+{
+"char": "型",
+"hanviet": "HÌNH",
+"gloss": "địa hình",
+"words": [
+{
+"word": "大型",
+"reading": "おおがた",
+"meaning": "Cỡ lớn"
+},
+{
+"word": "典型",
+"reading": "てんけい",
+"meaning": "Điển hình"
+}
+]
+},
+{
+"char": "経",
+"hanviet": "KINH",
+"gloss": "kinh tế",
+"words": [
+{
+"word": "経済",
+"reading": "けいざい",
+"meaning": "Kinh tế"
+},
+{
+"word": "経験",
+"reading": "けいけん",
+"meaning": "Kinh nghiệm"
+},
+{
+"word": "経営",
+"reading": "けいえい",
+"meaning": "Điều hành"
+}
+]
+},
+{
+"char": "潔",
+"hanviet": "KHIẾT",
+"gloss": "thanh khiết",
+"words": [
+{
+"word": "清潔",
+"reading": "せいけつ",
+"meaning": "Sạch sẽ"
+},
+{
+"word": "不潔",
+"reading": "ふけつ",
+"meaning": "Bẩn thỉu"
+}
+]
+},
+{
+"char": "件",
+"hanviet": "KIỆN",
+"gloss": "sự kiện",
+"words": [
+{
+"word": "事件",
+"reading": "じけん",
+"meaning": "Vụ án"
+},
+{
+"word": "条件",
+"reading": "じょうけん",
+"meaning": "Điều kiện"
+},
+{
+"word": "用件",
+"reading": "ようけん",
+"meaning": "Việc cần làm"
+}
+]
+},
+{
+"char": "検",
+"hanviet": "KIỂM",
+"gloss": "kiểm tra",
+"words": [
+{
+"word": "検査",
+"reading": "けんさ",
+"meaning": "Kiểm tra"
+},
+{
+"word": "検討",
+"reading": "けんとう",
+"meaning": "Cân nhắc"
+},
+{
+"word": "検定",
+"reading": "けんてい",
+"meaning": "Kiểm định"
+}
+]
+},
+{
+"char": "険",
+"hanviet": "HIỂM",
+"gloss": "nguy hiểm",
+"words": [
+{
+"word": "危険",
+"reading": "きけん",
+"meaning": "Nguy hiểm"
+},
+{
+"word": "保険",
+"reading": "ほけん",
+"meaning": "Bảo hiểm"
+},
+{
+"word": "険しい",
+"reading": "けわしい",
+"meaning": "Hiểm trở/Dốc"
+}
+]
+},
+{
+"char": "減",
+"hanviet": "GIẢM",
+"gloss": "giảm thiểu",
+"words": [
+{
+"word": "減る",
+"reading": "へる",
+"meaning": "Giảm"
+},
+{
+"word": "減少",
+"reading": "げんしょう",
+"meaning": "Giảm thiểu"
+}
+]
+},
+{
+"char": "現",
+"hanviet": "HIỆN",
+"gloss": "hiện thực",
+"words": [
+{
+"word": "現在",
+"reading": "げんざい",
+"meaning": "Hiện tại"
+},
+{
+"word": "表現",
+"reading": "ひょうげん",
+"meaning": "Biểu hiện"
+},
+{
+"word": "現れる",
+"reading": "あらわれる",
+"meaning": "Xuất hiện"
+}
+]
+},
+{
+"char": "限",
+"hanviet": "HẠN",
+"gloss": "giới hạn",
+"words": [
+{
+"word": "限る",
+"reading": "かぎる",
+"meaning": "Giới hạn"
+},
+{
+"word": "限界",
+"reading": "げんかい",
+"meaning": "Giới hạn/Ranh giới"
+},
+{
+"word": "期限",
+"reading": "きげん",
+"meaning": "Kỳ hạn"
+}
+]
+},
+{
+"char": "個",
+"hanviet": "CÁ",
+"gloss": "cá nhân",
+"words": [
+{
+"word": "個人",
+"reading": "こじん",
+"meaning": "Cá nhân"
+},
+{
+"word": "個",
+"reading": "こ",
+"meaning": "Cái (đếm vật nhỏ)"
+},
+{
+"word": "個性",
+"reading": "こせい",
+"meaning": "Cá tính"
+}
+]
+},
+{
+"char": "故",
+"hanviet": "CỐ",
+"gloss": "sự cố",
+"words": [
+{
+"word": "事故",
+"reading": "じこ",
+"meaning": "Tai nạn"
+},
+{
+"word": "故障",
+"reading": "こしょう",
+"meaning": "Hỏng hóc"
+},
+{
+"word": "故郷",
+"reading": "こきょう",
+"meaning": "Quê hương"
+}
+]
+},
+{
+"char": "護",
+"hanviet": "HỘ",
+"gloss": "bảo vệ",
+"words": [
+{
+"word": "看護",
+"reading": "かんご",
+"meaning": "Chăm sóc (bệnh nhân)"
+},
+{
+"word": "保護",
+"reading": "ほご",
+"meaning": "Bảo hộ/Bảo vệ"
+},
+{
+"word": "弁護士",
+"reading": "べんごし",
+"meaning": "Luật sư"
+}
+]
+},
+{
+"char": "効",
+"hanviet": "HIỆU",
+"gloss": "hiệu quả",
+"words": [
+{
+"word": "効果",
+"reading": "こうか",
+"meaning": "Hiệu quả"
+},
+{
+"word": "有効",
+"reading": "ゆうこう",
+"meaning": "Hữu hiệu/Có hiệu lực"
+},
+{
+"word": "効く",
+"reading": "きく",
+"meaning": "Có tác dụng"
+}
+]
+},
+{
+"char": "厚",
+"hanviet": "HẬU",
+"gloss": "bề dày",
+"words": [
+{
+"word": "厚い",
+"reading": "あつい",
+"meaning": "Dày"
+},
+{
+"word": "濃厚",
+"reading": "のうこう",
+"meaning": "Đậm đà"
+}
+]
+},
+{
+"char": "構",
+"hanviet": "CẤU",
+"gloss": "cấu tạo",
+"words": [
+{
+"word": "結構",
+"reading": "けっこう",
+"meaning": "Khá là/Được rồi"
+},
+{
+"word": "構う",
+"reading": "かまう",
+"meaning": "Quan tâm/Để ý"
+}
+]
+},
+{
+"char": "耕",
+"hanviet": "CANH",
+"gloss": "canh tác",
+"words": [
+{
+"word": "耕す",
+"reading": "たがやす",
+"meaning": "Cày cấy"
+},
+{
+"word": "農耕",
+"reading": "のうこう",
+"meaning": "Canh tác nông nghiệp"
+}
+]
+},
+{
+"char": "航",
+"hanviet": "HÀNG",
+"gloss": "hàng hải",
+"words": [
+{
+"word": "航空",
+"reading": "こうくう",
+"meaning": "Hàng không"
+},
+{
+"word": "航海",
+"reading": "こうかい",
+"meaning": "Hàng hải"
+}
+]
+},
+{
+"char": "講",
+"hanviet": "GIẢNG",
+"gloss": "cắt nghĩa",
+"words": [
+{
+"word": "講演",
+"reading": "こうえん",
+"meaning": "Diễn thuyết"
+},
+{
+"word": "講義",
+"reading": "こうぎ",
+"meaning": "Bài giảng"
+},
+{
+"word": "休講",
+"reading": "きゅうこう",
+"meaning": "Nghỉ dạy"
+}
+]
+},
+{
+"char": "鉱",
+"hanviet": "KHOÁNG",
+"gloss": "khoáng sản",
+"words": [
+{
+"word": "鉱物",
+"reading": "こうぶつ",
+"meaning": "Khoáng vật"
+},
+{
+"word": "炭鉱",
+"reading": "たんこう",
+"meaning": "Mỏ than"
+}
+]
+},
+{
+"char": "告",
+"hanviet": "CÁO",
+"gloss": "quảng cáo",
+"words": [
+{
+"word": "報告",
+"reading": "ほうこく",
+"meaning": "Báo cáo"
+},
+{
+"word": "広告",
+"reading": "こうこく",
+"meaning": "Quảng cáo"
+},
+{
+"word": "告白",
+"reading": "こくはく",
+"meaning": "Thổ lộ/Tỏ tình"
+}
+]
+},
+{
+"char": "混",
+"hanviet": "HỖN",
+"gloss": "hỗn loạn",
+"words": [
+{
+"word": "混雑",
+"reading": "こんざつ",
+"meaning": "Đông đúc/Hỗn loạn"
+},
+{
+"word": "混ぜる",
+"reading": "まぜる",
+"meaning": "Trộn"
+},
+{
+"word": "混じる",
+"reading": "まじる",
+"meaning": "Lẫn lộn"
+}
+]
+},
+{
+"char": "査",
+"hanviet": "TRA",
+"gloss": "điều tra",
+"words": [
+{
+"word": "調査",
+"reading": "ちょうさ",
+"meaning": "Điều tra"
+},
+{
+"word": "検査",
+"reading": "けんさ",
+"meaning": "Kiểm tra"
+}
+]
+},
+{
+"char": "再",
+"hanviet": "TÁI",
+"gloss": "làm lại, tái tạo",
+"words": [
+{
+"word": "再来週",
+"reading": "さらいしゅう",
+"meaning": "Tuần sau nữa"
+},
+{
+"word": "再生",
+"reading": "さいせい",
+"meaning": "Tái sinh"
+}
+]
+},
+{
+"char": "妻",
+"hanviet": "THÊ",
+"gloss": "vợ",
+"words": [
+{
+"word": "妻",
+"reading": "つま",
+"meaning": "Vợ"
+},
+{
+"word": "夫妻",
+"reading": "ふさい",
+"meaning": "Vợ chồng"
+}
+]
+},
+{
+"char": "採",
+"hanviet": "THÁI",
+"gloss": "hái, chọn nhặt",
+"words": [
+{
+"word": "採用",
+"reading": "さいよう",
+"meaning": "Tuyển dụng"
+},
+{
+"word": "採点",
+"reading": "さいてん",
+"meaning": "Chấm điểm"
+},
+{
+"word": "採る",
+"reading": "とる",
+"meaning": "Hái"
+}
+]
+},
+{
+"char": "災",
+"hanviet": "TAI",
+"gloss": "tai họa",
+"words": [
+{
+"word": "火災",
+"reading": "かさい",
+"meaning": "Hỏa hoạn"
+},
+{
+"word": "災害",
+"reading": "さいがい",
+"meaning": "Thảm họa"
+}
+]
+},
+{
+"char": "際",
+"hanviet": "TẾ",
+"gloss": "quốc tế",
+"words": [
+{
+"word": "国際",
+"reading": "こくさい",
+"meaning": "Quốc tế"
+},
+{
+"word": "実際",
+"reading": "じっさい",
+"meaning": "Thực tế"
+},
+{
+"word": "交際",
+"reading": "こうさい",
+"meaning": "Giao du/Hẹn hò"
+}
+]
+},
+{
+"char": "在",
+"hanviet": "TẠI",
+"gloss": "tồn tại",
+"words": [
+{
+"word": "現在",
+"reading": "げんざい",
+"meaning": "Hiện tại"
+},
+{
+"word": "存在",
+"reading": "そんざい",
+"meaning": "Tồn tại"
+},
+{
+"word": "在留",
+"reading": "ざいりゅう",
+"meaning": "Lưu trú"
+}
+]
+},
+{
+"char": "罪",
+"hanviet": "TỘI",
+"gloss": "tội lỗi",
+"words": [
+{
+"word": "犯罪",
+"reading": "はんざい",
+"meaning": "Tội phạm"
+},
+{
+"word": "罪",
+"reading": "つみ",
+"meaning": "Tội lỗi"
+},
+{
+"word": "有罪",
+"reading": "ゆうざい",
+"meaning": "Có tội"
+}
+]
+},
+{
+"char": "財",
+"hanviet": "TÀI",
+"gloss": "tài chính, tiền tài",
+"words": [
+{
+"word": "財布",
+"reading": "さいふ",
+"meaning": "Cái ví"
+},
+{
+"word": "財産",
+"reading": "ざいさん",
+"meaning": "Tài sản"
+}
+]
+},
+{
+"char": "桜",
+"hanviet": "ANH",
+"gloss": "anh đào",
+"words": [
+{
+"word": "桜",
+"reading": "さくら",
+"meaning": "Hoa anh đào"
+}
+]
+},
+{
+"char": "殺",
+"hanviet": "SÁT",
+"gloss": "sát nhân",
+"words": [
+{
+"word": "自殺",
+"reading": "じさつ",
+"meaning": "Tự sát"
+},
+{
+"word": "殺す",
+"reading": "ころす",
+"meaning": "Giết"
+},
+{
+"word": "殺人",
+"reading": "さつじん",
+"meaning": "Sát nhân"
+}
+]
+},
+{
+"char": "雑",
+"hanviet": "TẠP",
+"gloss": "phức tạp, tạp chí",
+"words": [
+{
+"word": "雑誌",
+"reading": "ざっし",
+"meaning": "Tạp chí"
+},
+{
+"word": "複雑",
+"reading": "ふくざつ",
+"meaning": "Phức tạp"
+},
+{
+"word": "雑音",
+"reading": "ざつおん",
+"meaning": "Tạp âm"
+}
+]
+},
+{
+"char": "賛",
+"hanviet": "TÁN",
+"gloss": "tán thành",
+"words": [
+{
+"word": "賛成",
+"reading": "さんせい",
+"meaning": "Tán thành"
+},
+{
+"word": "賛美",
+"reading": "さんび",
+"meaning": "Tán dương, ca ngợi"
+}
+]
+},
+{
+"char": "酸",
+"hanviet": "TOAN",
+"gloss": "chua, axit",
+"words": [
+{
+"word": "酸素",
+"reading": "さんそ",
+"meaning": "Oxy"
+},
+{
+"word": "酸っぱい",
+"reading": "すっぱい",
+"meaning": "Chua"
+}
+]
+},
+{
+"char": "史",
+"hanviet": "SỬ",
+"gloss": "lịch sử",
+"words": [
+{
+"word": "歴史",
+"reading": "れきし",
+"meaning": "Lịch sử"
+},
+{
+"word": "日本史",
+"reading": "にほんし",
+"meaning": "Lịch sử Nhật Bản"
+}
+]
+},
+{
+"char": "士",
+"hanviet": "SĨ",
+"gloss": "kẻ sĩ",
+"words": [
+{
+"word": "富士山",
+"reading": "ふじさん",
+"meaning": "Núi Phú Sĩ"
+},
+{
+"word": "弁護士",
+"reading": "べんごし",
+"meaning": "Luật sư"
+},
+{
+"word": "博士",
+"reading": "はかせ",
+"meaning": "Tiến sĩ"
+}
+]
+},
+{
+"char": "師",
+"hanviet": "SƯ",
+"gloss": "thầy giáo",
+"words": [
+{
+"word": "教師",
+"reading": "きょうし",
+"meaning": "Giáo viên"
+},
+{
+"word": "医師",
+"reading": "いし",
+"meaning": "Bác sĩ"
+},
+{
+"word": "看護師",
+"reading": "かんごし",
+"meaning": "Y tá"
+}
+]
+},
+{
+"char": "志",
+"hanviet": "CHÍ",
+"gloss": "ý chí",
+"words": [
+{
+"word": "意志",
+"reading": "いし",
+"meaning": "Ý chí"
+},
+{
+"word": "志望",
+"reading": "しぼう",
+"meaning": "Nguyện vọng"
+}
+]
+},
+{
+"char": "支",
+"hanviet": "CHI",
+"gloss": "chi nhánh",
+"words": [
+{
+"word": "支える",
+"reading": "ささえる",
+"meaning": "Nâng đỡ/Hỗ trợ"
+},
+{
+"word": "支店",
+"reading": "してん",
+"meaning": "Chi nhánh"
+},
+{
+"word": "支払う",
+"reading": "しはらう",
+"meaning": "Chi trả"
+}
+]
+},
+{
+"char": "枝",
+"hanviet": "CHI",
+"gloss": "cành cây",
+"words": [
+{
+"word": "枝",
+"reading": "えだ",
+"meaning": "Cành cây"
+}
+]
+},
+{
+"char": "資",
+"hanviet": "TƯ",
+"gloss": "đầu tư, của cải",
+"words": [
+{
+"word": "資料",
+"reading": "しりょう",
+"meaning": "Tài liệu"
+},
+{
+"word": "資源",
+"reading": "しげん",
+"meaning": "Tài nguyên"
+},
+{
+"word": "資格",
+"reading": "しかく",
+"meaning": "Bằng cấp/Tư cách"
+}
+]
+},
+{
+"char": "飼",
+"hanviet": "TỰ",
+"gloss": "nuôi",
+"words": [
+{
+"word": "飼う",
+"reading": "かう",
+"meaning": "Nuôi (động vật)"
+},
+{
+"word": "飼い主",
+"reading": "かいぬし",
+"meaning": "Chủ nuôi"
+}
+]
+},
+{
+"char": "似",
+"hanviet": "TỰ",
+"gloss": "tương tự",
+"words": [
+{
+"word": "似る",
+"reading": "にる",
+"meaning": "Giống"
+},
+{
+"word": "真似",
+"reading": "まね",
+"meaning": "Bắt chước"
+},
+{
+"word": "類似",
+"reading": "るいじ",
+"meaning": "Tương tự"
+}
+]
+},
+{
+"char": "示",
+"hanviet": "THỊ",
+"gloss": "biểu thị",
+"words": [
+{
+"word": "示す",
+"reading": "しめす",
+"meaning": "Biểu thị/Xuất trình"
+},
+{
+"word": "指示",
+"reading": "しじ",
+"meaning": "Chỉ thị"
+},
+{
+"word": "展示",
+"reading": "てんじ",
+"meaning": "Trưng bày"
+}
+]
+},
+{
+"char": "識",
+"hanviet": "THỨC",
+"gloss": "tri thức",
+"words": [
+{
+"word": "知識",
+"reading": "ちしき",
+"meaning": "Tri thức/Kiến thức"
+},
+{
+"word": "意識",
+"reading": "いしき",
+"meaning": "Ý thức"
+},
+{
+"word": "常識",
+"reading": "じょうしき",
+"meaning": "Thường thức"
+}
+]
+},
+{
+"char": "質",
+"hanviet": "CHẤT",
+"gloss": "hỏi, chất vấn",
+"words": [
+{
+"word": "質問",
+"reading": "しつもん",
+"meaning": "Câu hỏi"
+},
+{
+"word": "性質",
+"reading": "せいしつ",
+"meaning": "Tính chất"
+},
+{
+"word": "品質",
+"reading": "ひんしつ",
+"meaning": "Chất lượng"
+}
+]
+},
+{
+"char": "舎",
+"hanviet": "XÁ",
+"gloss": "phố xá",
+"words": [
+{
+"word": "校舎",
+"reading": "こうしゃ",
+"meaning": "Khu học xá"
+},
+{
+"word": "宿舎",
+"reading": "しゅくしゃ",
+"meaning": "Ký túc xá"
+}
+]
+},
+{
+"char": "謝",
+"hanviet": "TẠ",
+"gloss": "cảm tạ",
+"words": [
+{
+"word": "感謝",
+"reading": "かんしゃ",
+"meaning": "Cảm tạ"
+},
+{
+"word": "謝る",
+"reading": "あやまる",
+"meaning": "Xin lỗi"
+}
+]
+},
+{
+"char": "授",
+"hanviet": "THỤ",
+"gloss": "truyền đi, trao đi",
+"words": [
+{
+"word": "授業",
+"reading": "じゅぎょう",
+"meaning": "Giờ học"
+},
+{
+"word": "教授",
+"reading": "きょうじゅ",
+"meaning": "Giáo sư"
+}
+]
+},
+{
+"char": "修",
+"hanviet": "TU",
+"gloss": "tu sửa, tu nghiệp",
+"words": [
+{
+"word": "修理",
+"reading": "しゅうり",
+"meaning": "Sửa chữa"
+},
+{
+"word": "研修",
+"reading": "けんしゅう",
+"meaning": "Đào tạo"
+},
+{
+"word": "修士",
+"reading": "しゅうし",
+"meaning": "Thạc sĩ"
+}
+]
+},
+{
+"char": "術",
+"hanviet": "THUẬT",
+"gloss": "kỹ thuật",
+"words": [
+{
+"word": "技術",
+"reading": "ぎじゅつ",
+"meaning": "Kỹ thuật"
+},
+{
+"word": "手術",
+"reading": "しゅじゅつ",
+"meaning": "Phẫu thuật"
+},
+{
+"word": "美術",
+"reading": "びじゅつ",
+"meaning": "Mỹ thuật"
+}
+]
+},
+{
+"char": "述",
+"hanviet": "THUẬT",
+"gloss": "nêu ra, thuật ra",
+"words": [
+{
+"word": "述べる",
+"reading": "のべる",
+"meaning": "Bày tỏ/Kể lại"
+},
+{
+"word": "記述",
+"reading": "きじゅつ",
+"meaning": "Ghi chép/Mô tả"
+}
+]
+},
+{
+"char": "準",
+"hanviet": "CHUẨN",
+"gloss": "chuẩn bị",
+"words": [
+{
+"word": "準備",
+"reading": "じゅんび",
+"meaning": "Chuẩn bị"
+},
+{
+"word": "準決勝",
+"reading": "じゅんけっしょう",
+"meaning": "Bán kết"
+}
+]
+},
+{
+"char": "序",
+"hanviet": "TỰ",
+"gloss": "thứ tự, tựa đề",
+"words": [
+{
+"word": "順序",
+"reading": "じゅんじょ",
+"meaning": "Thứ tự"
+},
+{
+"word": "序文",
+"reading": "じょぶん",
+"meaning": "Lời mở đầu"
+}
+]
+},
+{
+"char": "招",
+"hanviet": "CHIÊU",
+"gloss": "mời, vẫy",
+"words": [
+{
+"word": "招待",
+"reading": "しょうたい",
+"meaning": "Chiêu đãi/Mời"
+},
+{
+"word": "招く",
+"reading": "まねく",
+"meaning": "Mời/Gây ra"
+}
+]
+},
+{
+"char": "証",
+"hanviet": "CHỨNG",
+"gloss": "chứng minh",
+"words": [
+{
+"word": "証明",
+"reading": "しょうめい",
+"meaning": "Chứng minh"
+},
+{
+"word": "免許証",
+"reading": "めんきょしょう",
+"meaning": "Giấy phép"
+}
+]
+},
+{
+"char": "象",
+"hanviet": "TƯỢNG",
+"gloss": "con voi",
+"words": [
+{
+"word": "印象",
+"reading": "いんしょう",
+"meaning": "Ấn tượng"
+},
+{
+"word": "対象",
+"reading": "たいしょう",
+"meaning": "Đối tượng"
+},
+{
+"word": "象",
+"reading": "ぞう",
+"meaning": "Con voi"
+}
+]
+},
+{
+"char": "賞",
+"hanviet": "THƯỞNG",
+"gloss": "tán thưởng",
+"words": [
+{
+"word": "賞金",
+"reading": "しょうきん",
+"meaning": "Tiền thưởng"
+},
+{
+"word": "賞品",
+"reading": "しょうひん",
+"meaning": "Phần thưởng"
+}
+]
+},
+{
+"char": "常",
+"hanviet": "THƯỜNG",
+"gloss": "bình thường",
+"words": [
+{
+"word": "非常",
+"reading": "ひじょう",
+"meaning": "Khẩn cấp/Bất thường"
+},
+{
+"word": "日常",
+"reading": "にちじょう",
+"meaning": "Thường ngày"
+}
+]
+},
+{
+"char": "情",
+"hanviet": "TÌNH",
+"gloss": "tình cảm",
+"words": [
+{
+"word": "情報",
+"reading": "じょうほう",
+"meaning": "Thông tin"
+},
+{
+"word": "感情",
+"reading": "かんじょう",
+"meaning": "Cảm xúc"
+}
+]
+},
+{
+"char": "条",
+"hanviet": "ĐIỀU",
+"gloss": "điều kiện",
+"words": [
+{
+"word": "条件",
+"reading": "じょうけん",
+"meaning": "Điều kiện"
+},
+{
+"word": "第五条",
+"reading": "だいごじょう",
+"meaning": "Điều thứ 5"
+}
+]
+},
+{
+"char": "状",
+"hanviet": "TRẠNG",
+"gloss": "trạng thái",
+"words": [
+{
+"word": "状態",
+"reading": "じょうたい",
+"meaning": "Trạng thái"
+},
+{
+"word": "招待状",
+"reading": "しょうたいじょう",
+"meaning": "Thiệp mời"
+}
+]
+},
+{
+"char": "織",
+"hanviet": "CHỨC",
+"gloss": "dệt vải",
+"words": [
+{
+"word": "組織",
+"reading": "そしき",
+"meaning": "Tổ chức"
+},
+{
+"word": "織る",
+"reading": "おる",
+"meaning": "Dệt (vải)"
+}
+]
+},
+{
+"char": "職",
+"hanviet": "CHỨC",
+"gloss": "chức vụ",
+"words": [
+{
+"word": "職業",
+"reading": "しょくぎょう",
+"meaning": "Nghề nghiệp"
+},
+{
+"word": "就職",
+"reading": "しゅうしょく",
+"meaning": "Tìm việc"
+}
+]
+},
+{
+"char": "制",
+"hanviet": "CHẾ",
+"gloss": "chế độ",
+"words": [
+{
+"word": "制度",
+"reading": "せいど",
+"meaning": "Chế độ"
+},
+{
+"word": "制服",
+"reading": "せいふく",
+"meaning": "Đồng phục"
+},
+{
+"word": "制作",
+"reading": "せいさく",
+"meaning": "Chế tác/Sản xuất"
+}
+]
+},
+{
+"char": "勢",
+"hanviet": "THẾ",
+"gloss": "thế lực",
+"words": [
+{
+"word": "姿勢",
+"reading": "しせい",
+"meaning": "Tư thế/Thái độ"
+},
+{
+"word": "勢い",
+"reading": "いきおい",
+"meaning": "Khí thế/Mạnh mẽ"
+}
+]
+},
+{
+"char": "性",
+"hanviet": "TÍNH",
+"gloss": "tính cách",
+"words": [
+{
+"word": "性格",
+"reading": "せいかく",
+"meaning": "Tính cách"
+},
+{
+"word": "女性",
+"reading": "じょせい",
+"meaning": "Nữ giới"
+},
+{
+"word": "男性",
+"reading": "だんせい",
+"meaning": "Nam giới"
+}
+]
+},
+{
+"char": "政",
+"hanviet": "CHÍNH",
+"gloss": "chính sách, chính trị",
+"words": [
+{
+"word": "政治",
+"reading": "せいじ",
+"meaning": "Chính trị"
+},
+{
+"word": "政府",
+"reading": "せいふ",
+"meaning": "Chính phủ"
+}
+]
+},
+{
+"char": "精",
+"hanviet": "TINH",
+"gloss": "tinh luyện",
+"words": [
+{
+"word": "精神",
+"reading": "せいしん",
+"meaning": "Tinh thần"
+},
+{
+"word": "精算",
+"reading": "せいさん",
+"meaning": "Thanh toán/Quyết toán"
+}
+]
+},
+{
+"char": "製",
+"hanviet": "CHẾ",
+"gloss": "chế tạo, chế phẩm",
+"words": [
+{
+"word": "製品",
+"reading": "せいひん",
+"meaning": "Sản phẩm"
+},
+{
+"word": "日本製",
+"reading": "にほんせい",
+"meaning": "Hàng Nhật"
+}
+]
+},
+{
+"char": "税",
+"hanviet": "THUẾ",
+"gloss": "tiền thuế",
+"words": [
+{
+"word": "税金",
+"reading": "ぜいきん",
+"meaning": "Tiền thuế"
+},
+{
+"word": "消費税",
+"reading": "しょうひぜい",
+"meaning": "Thuế tiêu dùng"
+}
+]
+},
+{
+"char": "績",
+"hanviet": "TÍCH",
+"gloss": "thành tích",
+"words": [
+{
+"word": "成績",
+"reading": "せいせき",
+"meaning": "Thành tích"
+},
+{
+"word": "実績",
+"reading": "じっせき",
+"meaning": "Thành tựu thực tế"
+}
+]
+},
+{
+"char": "責",
+"hanviet": "TRÁCH",
+"gloss": "trách nhiệm",
+"words": [
+{
+"word": "責任",
+"reading": "せきにん",
+"meaning": "Trách nhiệm"
+},
+{
+"word": "責める",
+"reading": "せめる",
+"meaning": "Đổ lỗi/Trách móc"
+}
+]
+},
+{
+"char": "接",
+"hanviet": "TIẾP",
+"gloss": "tiếp xúc",
+"words": [
+{
+"word": "面接",
+"reading": "めんせつ",
+"meaning": "Phỏng vấn"
+},
+{
+"word": "直接",
+"reading": "ちょくせつ",
+"meaning": "Trực tiếp"
+},
+{
+"word": "接続",
+"reading": "せつぞく",
+"meaning": "Kết nối"
+}
+]
+},
+{
+"char": "設",
+"hanviet": "THIẾT",
+"gloss": "thiết lập",
+"words": [
+{
+"word": "設計",
+"reading": "せっけい",
+"meaning": "Thiết kế"
+},
+{
+"word": "建設",
+"reading": "けんせつ",
+"meaning": "Kiến thiết/Xây dựng"
+},
+{
+"word": "設備",
+"reading": "せつび",
+"meaning": "Thiết bị"
+}
+]
+},
+{
+"char": "絶",
+"hanviet": "TUYỆT",
+"gloss": "cự tuyệt",
+"words": [
+{
+"word": "絶対",
+"reading": "ぜったい",
+"meaning": "Tuyệt đối"
+},
+{
+"word": "絶滅",
+"reading": "ぜつめつ",
+"meaning": "Tuyệt chủng"
+}
+]
+},
+{
+"char": "祖",
+"hanviet": "TỔ",
+"gloss": "tổ tiên",
+"words": [
+{
+"word": "祖父",
+"reading": "そふ",
+"meaning": "Ông (mình)"
+},
+{
+"word": "祖母",
+"reading": "そぼ",
+"meaning": "Bà (mình)"
+},
+{
+"word": "先祖",
+"reading": "せんぞ",
+"meaning": "Tổ tiên"
+}
+]
+},
+{
+"char": "素",
+"hanviet": "TỐ",
+"gloss": "yếu tố, nguyên tố",
+"words": [
+{
+"word": "素敵",
+"reading": "すてき",
+"meaning": "Tuyệt vời"
+},
+{
+"word": "要素",
+"reading": "ようそ",
+"meaning": "Yếu tố"
+},
+{
+"word": "素直",
+"reading": "すなお",
+"meaning": "Ngoan ngoãn"
+}
+]
+},
+{
+"char": "総",
+"hanviet": "TỔNG",
+"gloss": "tổng hợp",
+"words": [
+{
+"word": "総合",
+"reading": "そうごう",
+"meaning": "Tổng hợp"
+},
+{
+"word": "総理",
+"reading": "そうり",
+"meaning": "Thủ tướng"
+}
+]
+},
+{
+"char": "像",
+"hanviet": "TƯỢNG",
+"gloss": "hình tượng",
+"words": [
+{
+"word": "想像",
+"reading": "そうぞう",
+"meaning": "Tưởng tượng"
+},
+{
+"word": "画像",
+"reading": "がぞう",
+"meaning": "Hình ảnh"
+}
+]
+},
+{
+"char": "増",
+"hanviet": "TĂNG",
+"gloss": "tăng lên",
+"words": [
+{
+"word": "増える",
+"reading": "ふえる",
+"meaning": "Tăng lên"
+},
+{
+"word": "増加",
+"reading": "ぞうか",
+"meaning": "Gia tăng"
+}
+]
+},
+{
+"char": "造",
+"hanviet": "TẠO",
+"gloss": "chế tạo",
+"words": [
+{
+"word": "製造",
+"reading": "せいぞう",
+"meaning": "Chế tạo"
+},
+{
+"word": "造る",
+"reading": "つくる",
+"meaning": "Chế tạo/Tạo ra"
+},
+{
+"word": "改造",
+"reading": "かいぞう",
+"meaning": "Cải tạo"
+}
+]
+},
+{
+"char": "則",
+"hanviet": "TẮC",
+"gloss": "quy tắc",
+"words": [
+{
+"word": "規則",
+"reading": "きそく",
+"meaning": "Quy tắc"
+},
+{
+"word": "原則",
+"reading": "げんそく",
+"meaning": "Nguyên tắc"
+}
+]
+},
+{
+"char": "測",
+"hanviet": "TRẮC",
+"gloss": "đo lường",
+"words": [
+{
+"word": "測定",
+"reading": "そくてい",
+"meaning": "Đo đạc"
+},
+{
+"word": "測る",
+"reading": "はかる",
+"meaning": "Đo (chiều dài/cân nặng)"
+},
+{
+"word": "予測",
+"reading": "よそく",
+"meaning": "Dự đoán"
+}
+]
+},
+{
+"char": "属",
+"hanviet": "THUỘC",
+"gloss": "phụ thuộc",
+"words": [
+{
+"word": "所属",
+"reading": "しょぞく",
+"meaning": "Trực thuộc"
+},
+{
+"word": "金属",
+"reading": "きんぞく",
+"meaning": "Kim loại"
+}
+]
+},
+{
+"char": "損",
+"hanviet": "TỔN",
+"gloss": "tổn hại",
+"words": [
+{
+"word": "損害",
+"reading": "そんがい",
+"meaning": "Tổn hại"
+},
+{
+"word": "損",
+"reading": "そん",
+"meaning": "Lỗ/Thiệt"
+},
+{
+"word": "損得",
+"reading": "そんとく",
+"meaning": "Lỗ lãi/Được mất"
+}
+]
+},
+{
+"char": "態",
+"hanviet": "THÁI",
+"gloss": "trạng thái",
+"words": [
+{
+"word": "態度",
+"reading": "たいど",
+"meaning": "Thái độ"
+},
+{
+"word": "状態",
+"reading": "じょうたい",
+"meaning": "Trạng thái"
+},
+{
+"word": "事態",
+"reading": "じたい",
+"meaning": "Tình hình"
+}
+]
+},
+{
+"char": "貸",
+"hanviet": "THẢI",
+"gloss": "cho mượn",
+"words": [
+{
+"word": "貸す",
+"reading": "かす",
+"meaning": "Cho mượn"
+},
+{
+"word": "貸し出し",
+"reading": "かしだし",
+"meaning": "Việc cho vay/mượn"
+}
+]
+},
+{
+"char": "団",
+"hanviet": "ĐOÀN",
+"gloss": "đoàn thể",
+"words": [
+{
+"word": "団体",
+"reading": "だんたい",
+"meaning": "Đoàn thể"
+},
+{
+"word": "集団",
+"reading": "しゅうだん",
+"meaning": "Tập thể"
+},
+{
+"word": "団地",
+"reading": "だんち",
+"meaning": "Khu chung cư"
+}
+]
+},
+{
+"char": "断",
+"hanviet": "ĐOẠN",
+"gloss": "đoạn tuyệt",
+"words": [
+{
+"word": "判断",
+"reading": "はんだん",
+"meaning": "Phán đoán"
+},
+{
+"word": "断る",
+"reading": "ことわる",
+"meaning": "Từ chối"
+},
+{
+"word": "横断",
+"reading": "おうだん",
+"meaning": "Băng qua"
+}
+]
+},
+{
+"char": "築",
+"hanviet": "TRÚC",
+"gloss": "kiến trúc",
+"words": [
+{
+"word": "建築",
+"reading": "けんちく",
+"meaning": "Kiến trúc"
+},
+{
+"word": "新築",
+"reading": "しんちく",
+"meaning": "Mới xây"
+}
+]
+},
+{
+"char": "貯",
+"hanviet": "TRỮ",
+"gloss": "tích trữ",
+"words": [
+{
+"word": "貯金",
+"reading": "ちょきん",
+"meaning": "Tiền tiết kiệm"
+},
+{
+"word": "貯蓄",
+"reading": "ちょちく",
+"meaning": "Tích trữ (tiền, tài sản)"
+}
+]
+},
+{
+"char": "張",
+"hanviet": "TRƯƠNG",
+"gloss": "kéo dài",
+"words": [
+{
+"word": "頑張る",
+"reading": "がんばる",
+"meaning": "Cố gắng"
+},
+{
+"word": "緊張",
+"reading": "きんちょう",
+"meaning": "Căng thẳng"
+}
+]
+},
+{
+"char": "停",
+"hanviet": "ĐÌNH",
+"gloss": "dừng lại",
+"words": [
+{
+"word": "停電",
+"reading": "ていでん",
+"meaning": "Mất điện"
+},
+{
+"word": "停車",
+"reading": "ていしゃ",
+"meaning": "Dừng xe"
+}
+]
+},
+{
+"char": "提",
+"hanviet": "ĐỀ",
+"gloss": "đề cử",
+"words": [
+{
+"word": "提案",
+"reading": "ていあん",
+"meaning": "Đề xuất"
+},
+{
+"word": "提出",
+"reading": "ていしゅつ",
+"meaning": "Nộp"
+},
+{
+"word": "提供",
+"reading": "ていきょう",
+"meaning": "Cung cấp"
+}
+]
+},
+{
+"char": "程",
+"hanviet": "TRÌNH",
+"gloss": "trình độ",
+"words": [
+{
+"word": "程度",
+"reading": "ていど",
+"meaning": "Mức độ/Trình độ"
+},
+{
+"word": "日程",
+"reading": "にってい",
+"meaning": "Lịch trình"
+},
+{
+"word": "過程",
+"reading": "かてい",
+"meaning": "Quá trình"
+}
+]
+},
+{
+"char": "適",
+"hanviet": "THÍCH",
+"gloss": "thích hợp",
+"words": [
+{
+"word": "適切",
+"reading": "てきせつ",
+"meaning": "Phù hợp"
+},
+{
+"word": "適度",
+"reading": "てきど",
+"meaning": "Điều độ"
+}
+]
+},
+{
+"char": "統",
+"hanviet": "THỐNG",
+"gloss": "truyền thống",
+"words": [
+{
+"word": "統一",
+"reading": "とういつ",
+"meaning": "Thống nhất"
+},
+{
+"word": "伝統",
+"reading": "でんとう",
+"meaning": "Truyền thống"
+}
+]
+},
+{
+"char": "堂",
+"hanviet": "ĐƯỜNG",
+"gloss": "thực đường",
+"words": [
+{
+"word": "食堂",
+"reading": "しょくどう",
+"meaning": "Nhà ăn"
+},
+{
+"word": "講堂",
+"reading": "こうどう",
+"meaning": "Giảng đường"
+}
+]
+},
+{
+"char": "導",
+"hanviet": "ĐẠO",
+"gloss": "chỉ đạo",
+"words": [
+{
+"word": "指導",
+"reading": "しどう",
+"meaning": "Chỉ đạo"
+},
+{
+"word": "導く",
+"reading": "みちびく",
+"meaning": "Dẫn dắt"
+}
+]
+},
+{
+"char": "銅",
+"hanviet": "ĐỒNG",
+"gloss": "chất đồng",
+"words": [
+{
+"word": "銅",
+"reading": "どう",
+"meaning": "Đồng"
+},
+{
+"word": "銅像",
+"reading": "どうぞう",
+"meaning": "Tượng đồng"
+}
+]
+},
+{
+"char": "得",
+"hanviet": "ĐẮC",
+"gloss": "đắc ý",
+"words": [
+{
+"word": "得意",
+"reading": "とくい",
+"meaning": "Giỏi"
+},
+{
+"word": "納得",
+"reading": "なっとく",
+"meaning": "Hiểu và chấp nhận"
+},
+{
+"word": "得る",
+"reading": "える",
+"meaning": "Đạt được"
+}
+]
+},
+{
+"char": "毒",
+"hanviet": "ĐỘC",
+"gloss": "độc dược",
+"words": [
+{
+"word": "毒",
+"reading": "どく",
+"meaning": "Độc"
+},
+{
+"word": "気の毒",
+"reading": "きのどく",
+"meaning": "Đáng thương"
+},
+{
+"word": "中毒",
+"reading": "ちゅうどく",
+"meaning": "Trúng độc/Nghiện"
+}
+]
+},
+{
+"char": "独",
+"hanviet": "ĐỘC",
+"gloss": "độc thân",
+"words": [
+{
+"word": "独特",
+"reading": "どくとく",
+"meaning": "Độc đáo"
+},
+{
+"word": "独身",
+"reading": "どくしん",
+"meaning": "Độc thân"
+},
+{
+"word": "独り言",
+"reading": "ひとりごと",
+"meaning": "Nói một mình"
+}
+]
+},
+{
+"char": "任",
+"hanviet": "NHIỆM",
+"gloss": "trách nhiệm",
+"words": [
+{
+"word": "責任",
+"reading": "せきにん",
+"meaning": "Trách nhiệm"
+},
+{
+"word": "任せる",
+"reading": "まかせる",
+"meaning": "Giao phó"
+},
+{
+"word": "辞任",
+"reading": "じにん",
+"meaning": "Từ chức"
+}
+]
+},
+{
+"char": "燃",
+"hanviet": "NHIÊN",
+"gloss": "nhiên liệu",
+"words": [
+{
+"word": "燃える",
+"reading": "もえる",
+"meaning": "Cháy"
+},
+{
+"word": "燃料",
+"reading": "ねんりょう",
+"meaning": "Nhiên liệu"
+}
+]
+},
+{
+"char": "能",
+"hanviet": "NĂNG",
+"gloss": "năng lực",
+"words": [
+{
+"word": "能力",
+"reading": "のうりょく",
+"meaning": "Năng lực"
+},
+{
+"word": "可能",
+"reading": "かのう",
+"meaning": "Khả năng"
+}
+]
+},
+{
+"char": "破",
+"hanviet": "PHÁ",
+"gloss": "xé rách",
+"words": [
+{
+"word": "破れる",
+"reading": "やぶれる",
+"meaning": "Bị rách"
+},
+{
+"word": "破る",
+"reading": "やぶる",
+"meaning": "Làm rách"
+},
+{
+"word": "破壊",
+"reading": "はかい",
+"meaning": "Phá hoại"
+}
+]
+},
+{
+"char": "判",
+"hanviet": "PHÁN",
+"gloss": "phán đoán",
+"words": [
+{
+"word": "判断",
+"reading": "はんだん",
+"meaning": "Phán đoán"
+},
+{
+"word": "判子",
+"reading": "はんこ",
+"meaning": "Con dấu"
+}
+]
+},
+{
+"char": "版",
+"hanviet": "BẢN",
+"gloss": "xuất bản",
+"words": [
+{
+"word": "出版",
+"reading": "しゅっぱん",
+"meaning": "Xuất bản"
+},
+{
+"word": "版画",
+"reading": "はんが",
+"meaning": "Tranh khắc (gỗ, đá...)"
+}
+]
+},
+{
+"char": "犯",
+"hanviet": "PHẠM",
+"gloss": "tội phạm",
+"words": [
+{
+"word": "犯罪",
+"reading": "はんざい",
+"meaning": "Tội phạm"
+},
+{
+"word": "犯人",
+"reading": "はんにん",
+"meaning": "Hung thủ"
+},
+{
+"word": "犯す",
+"reading": "おかす",
+"meaning": "Vi phạm"
+}
+]
+},
+{
+"char": "比",
+"hanviet": "TỶ",
+"gloss": "tỷ đối",
+"words": [
+{
+"word": "比べる",
+"reading": "くらべる",
+"meaning": "So sánh"
+},
+{
+"word": "比較",
+"reading": "ひかく",
+"meaning": "So sánh"
+}
+]
+},
+{
+"char": "肥",
+"hanviet": "PHÌ",
+"gloss": "màu mỡ",
+"words": [
+{
+"word": "肥料",
+"reading": "ひりょう",
+"meaning": "Phân bón"
+},
+{
+"word": "肥満",
+"reading": "ひまん",
+"meaning": "Béo phì"
+}
+]
+},
+{
+"char": "費",
+"hanviet": "PHÍ",
+"gloss": "tiêu phí",
+"words": [
+{
+"word": "費用",
+"reading": "ひよう",
+"meaning": "Chi phí"
+},
+{
+"word": "消費",
+"reading": "しょうひ",
+"meaning": "Tiêu dùng"
+},
+{
+"word": "会費",
+"reading": "かいひ",
+"meaning": "Hội phí"
+}
+]
+},
+{
+"char": "非",
+"hanviet": "PHI",
+"gloss": "phi thường",
+"words": [
+{
+"word": "非常",
+"reading": "ひじょう",
+"meaning": "Khẩn cấp"
+},
+{
+"word": "非難",
+"reading": "ひなん",
+"meaning": "Chỉ trích/Phê bình"
+}
+]
+},
+{
+"char": "備",
+"hanviet": "BỊ",
+"gloss": "chuẩn bị",
+"words": [
+{
+"word": "準備",
+"reading": "じゅんび",
+"meaning": "Chuẩn bị"
+},
+{
+"word": "設備",
+"reading": "せつび",
+"meaning": "Thiết bị"
+},
+{
+"word": "備える",
+"reading": "そなえる",
+"meaning": "Chuẩn bị/Lắp đặt"
+}
+]
+},
+{
+"char": "評",
+"hanviet": "BÌNH",
+"gloss": "bình luận",
+"words": [
+{
+"word": "評判",
+"reading": "ひょうばん",
+"meaning": "Đánh giá/Danh tiếng"
+},
+{
+"word": "評価",
+"reading": "ひょうか",
+"meaning": "Đánh giá"
+}
+]
+},
+{
+"char": "貧",
+"hanviet": "BẦN",
+"gloss": "nghèo đói",
+"words": [
+{
+"word": "貧しい",
+"reading": "まずしい",
+"meaning": "Nghèo"
+},
+{
+"word": "貧乏",
+"reading": "びんぼう",
+"meaning": "Bần cùng/Nghèo khó"
+}
+]
+},
+{
+"char": "婦",
+"hanviet": "PHỤ",
+"gloss": "phụ nữ",
+"words": [
+{
+"word": "主婦",
+"reading": "しゅふ",
+"meaning": "Vợ/Nội trợ"
+},
+{
+"word": "婦人",
+"reading": "ふじん",
+"meaning": "Phụ nữ"
+}
+]
+},
+{
+"char": "布",
+"hanviet": "BỐ",
+"gloss": "vải",
+"words": [
+{
+"word": "布",
+"reading": "ぬの",
+"meaning": "Vải"
+},
+{
+"word": "毛布",
+"reading": "もうふ",
+"meaning": "Chăn lông"
+},
+{
+"word": "布団",
+"reading": "ふとん",
+"meaning": "Chăn đệm"
+}
+]
+},
+{
+"char": "武",
+"hanviet": "VŨ",
+"gloss": "vũ khí",
+"words": [
+{
+"word": "武器",
+"reading": "ぶき",
+"meaning": "Vũ khí"
+},
+{
+"word": "武士",
+"reading": "ぶし",
+"meaning": "Võ sĩ"
+}
+]
+},
+{
+"char": "復",
+"hanviet": "PHỤC",
+"gloss": "phục hồi",
+"words": [
+{
+"word": "回復",
+"reading": "かいふく",
+"meaning": "Hồi phục"
+},
+{
+"word": "復習",
+"reading": "ふくしゅう",
+"meaning": "Ôn tập"
+},
+{
+"word": "往復",
+"reading": "おうふく",
+"meaning": "Khứ hồi"
+}
+]
+},
+{
+"char": "複",
+"hanviet": "PHỨC",
+"gloss": "phức tạp",
+"words": [
+{
+"word": "複雑",
+"reading": "ふくざつ",
+"meaning": "Phức tạp"
+},
+{
+"word": "複数",
+"reading": "ふくすう",
+"meaning": "Số nhiều"
+}
+]
+},
+{
+"char": "仏",
+"hanviet": "PHẬT",
+"gloss": "phật giáo",
+"words": [
+{
+"word": "仏教",
+"reading": "ぶっきょう",
+"meaning": "Phật giáo"
+},
+{
+"word": "仏像",
+"reading": "ぶつぞう",
+"meaning": "Tượng phật"
+}
+]
+},
+{
+"char": "粉",
+"hanviet": "PHẤN",
+"gloss": "phấn hoa",
+"words": [
+{
+"word": "粉",
+"reading": "こな",
+"meaning": "Bột"
+},
+{
+"word": "花粉",
+"reading": "かふん",
+"meaning": "Phấn hoa"
+},
+{
+"word": "小麦粉",
+"reading": "こむぎこ",
+"meaning": "Bột mì"
+}
+]
+},
+{
+"char": "編",
+"hanviet": "BIÊN",
+"gloss": "biên tập",
+"words": [
+{
+"word": "編集",
+"reading": "へんしゅう",
+"meaning": "Biên tập"
+},
+{
+"word": "編む",
+"reading": "あむ",
+"meaning": "Đan/Dệt"
+}
+]
+},
+{
+"char": "弁",
+"hanviet": "BIỆN",
+"gloss": "biện luận",
+"words": [
+{
+"word": "弁当",
+"reading": "べんとう",
+"meaning": "Cơm hộp"
+},
+{
+"word": "弁護士",
+"reading": "べんごし",
+"meaning": "Luật sư"
+}
+]
+},
+{
+"char": "保",
+"hanviet": "BẢO",
+"gloss": "bảo đảm",
+"words": [
+{
+"word": "保険",
+"reading": "ほけん",
+"meaning": "Bảo hiểm"
+},
+{
+"word": "保証",
+"reading": "ほしょう",
+"meaning": "Bảo đảm"
+},
+{
+"word": "保存",
+"reading": "ほぞん",
+"meaning": "Bảo tồn/Lưu trữ"
+}
+]
+},
+{
+"char": "墓",
+"hanviet": "MỘ",
+"gloss": "mộ phần",
+"words": [
+{
+"word": "墓",
+"reading": "はか",
+"meaning": "Mộ"
+},
+{
+"word": "墓地",
+"reading": "ぼち",
+"meaning": "Nghĩa trang"
+}
+]
+},
+{
+"char": "報",
+"hanviet": "BÁO",
+"gloss": "báo cáo",
+"words": [
+{
+"word": "報告",
+"reading": "ほうこく",
+"meaning": "Báo cáo"
+},
+{
+"word": "情報",
+"reading": "じょうほう",
+"meaning": "Thông tin"
+},
+{
+"word": "予報",
+"reading": "よほう",
+"meaning": "Dự báo"
+}
+]
+},
+{
+"char": "豊",
+"hanviet": "PHONG",
+"gloss": "phong phú",
+"words": [
+{
+"word": "豊か",
+"reading": "ゆたか",
+"meaning": "Phong phú/Giàu có"
+},
+{
+"word": "豊富",
+"reading": "ほうふ",
+"meaning": "Phong phú"
+}
+]
+},
+{
+"char": "暴",
+"hanviet": "BẠO",
+"gloss": "bạo lộ",
+"words": [
+{
+"word": "暴力",
+"reading": "ぼうりょく",
+"meaning": "Bạo lực"
+},
+{
+"word": "暴れる",
+"reading": "あばれる",
+"meaning": "Nổi giận/Quậy phá"
+}
+]
+},
+{
+"char": "貿",
+"hanviet": "MẬU",
+"gloss": "mậu dịch",
+"words": [
+{
+"word": "貿易",
+"reading": "ぼうえき",
+"meaning": "Thương mại/Mậu dịch"
+}
+]
+},
+{
+"char": "防",
+"hanviet": "PHÒNG",
+"gloss": "phòng chống",
+"words": [
+{
+"word": "予防",
+"reading": "よぼう",
+"meaning": "Dự phòng"
+},
+{
+"word": "防ぐ",
+"reading": "ふせぐ",
+"meaning": "Đề phòng"
+}
+]
+},
+{
+"char": "脈",
+"hanviet": "MẠCH",
+"gloss": "huyết mạch",
+"words": [
+{
+"word": "文脈",
+"reading": "ぶんみゃく",
+"meaning": "Văn cảnh/Mạch văn"
+},
+{
+"word": "山脈",
+"reading": "さんみゃく",
+"meaning": "Dãy núi"
+}
+]
+},
+{
+"char": "務",
+"hanviet": "VỤ",
+"gloss": "sự vụ",
+"words": [
+{
+"word": "義務",
+"reading": "ぎむ",
+"meaning": "Nghĩa vụ"
+},
+{
+"word": "務める",
+"reading": "つとめる",
+"meaning": "Đảm nhiệm/Làm việc"
+}
+]
+},
+{
+"char": "夢",
+"hanviet": "MỘNG",
+"gloss": "giấc mơ",
+"words": [
+{
+"word": "夢",
+"reading": "ゆめ",
+"meaning": "Giấc mơ"
+},
+{
+"word": "夢中",
+"reading": "むちゅう",
+"meaning": "Say mê"
+}
+]
+},
+{
+"char": "迷",
+"hanviet": "MÊ",
+"gloss": "lạc, mê cung",
+"words": [
+{
+"word": "迷う",
+"reading": "まよう",
+"meaning": "Lạc đường/Phân vân"
+},
+{
+"word": "迷惑",
+"reading": "めいわく",
+"meaning": "Làm phiền"
+},
+{
+"word": "迷子",
+"reading": "まいご",
+"meaning": "Trẻ lạc"
+}
+]
+},
+{
+"char": "綿",
+"hanviet": "MIÊN",
+"gloss": "bông vải",
+"words": [
+{
+"word": "綿",
+"reading": "わた",
+"meaning": "Bông"
+},
+{
+"word": "木綿",
+"reading": "もめん",
+"meaning": "Vải bông/Cotton"
+}
+]
+},
+{
+"char": "輸",
+"hanviet": "THÂU",
+"gloss": "nhập khẩu",
+"words": [
+{
+"word": "輸出",
+"reading": "ゆしゅつ",
+"meaning": "Xuất khẩu"
+},
+{
+"word": "輸入",
+"reading": "ゆにゅう",
+"meaning": "Nhập khẩu"
+},
+{
+"word": "輸送",
+"reading": "ゆそう",
+"meaning": "Vận chuyển"
+}
+]
+},
+{
+"char": "余",
+"hanviet": "DƯ",
+"gloss": "dư thừa",
+"words": [
+{
+"word": "余る",
+"reading": "あまる",
+"meaning": "Dư thừa"
+},
+{
+"word": "余分",
+"reading": "よぶん",
+"meaning": "Phần thừa"
+},
+{
+"word": "余裕",
+"reading": "よゆう",
+"meaning": "Dư dả"
+}
+]
+},
+{
+"char": "容",
+"hanviet": "DUNG",
+"gloss": "nội dung",
+"words": [
+{
+"word": "内容",
+"reading": "ないよう",
+"meaning": "Nội dung"
+},
+{
+"word": "容器",
+"reading": "ようき",
+"meaning": "Đồ đựng"
+}
+]
+},
+{
+"char": "率",
+"hanviet": "SUẤT",
+"gloss": "năng suất",
+"words": [
+{
+"word": "確率",
+"reading": "かくりつ",
+"meaning": "Xác suất"
+},
+{
+"word": "能率",
+"reading": "のうりつ",
+"meaning": "Năng suất"
+},
+{
+"word": "効率",
+"reading": "こうりつ",
+"meaning": "Hiệu suất"
+}
+]
+},
+{
+"char": "略",
+"hanviet": "LƯỢC",
+"gloss": "sơ lược",
+"words": [
+{
+"word": "省略",
+"reading": "しょうりゃく",
+"meaning": "Giản lược"
+},
+{
+"word": "略す",
+"reading": "りゃくす",
+"meaning": "Lược bỏ"
+}
+]
+},
+{
+"char": "留",
+"hanviet": "LƯU",
+"gloss": "lưu lại, lưu trú",
+"words": [
+{
+"word": "留学",
+"reading": "りゅうがく",
+"meaning": "Du học"
+},
+{
+"word": "留守",
+"reading": "るす",
+"meaning": "Vắng nhà"
+},
+{
+"word": "書留",
+"reading": "かきとめ",
+"meaning": "Gửi bảo đảm"
+}
+]
+},
+{
+"char": "領",
+"hanviet": "LÃNH",
+"gloss": "lãnh đạo",
+"words": [
+{
+"word": "領収書",
+"reading": "りょうしゅうしょ",
+"meaning": "Biên lai/Hóa đơn"
+},
+{
+"word": "大統領",
+"reading": "だいとうりょう",
+"meaning": "Tổng thống"
+}
+]
+},
+{
+"char": "歴",
+"hanviet": "LỊCH",
+"gloss": "lý lịch",
+"words": [
+{
+"word": "歴史",
+"reading": "れきし",
+"meaning": "Lịch sử"
+},
+{
+"word": "学歴",
+"reading": "がくれき",
+"meaning": "Học vấn/Bằng cấp"
+}
+]
+},
+{
+"char": "異",
+"hanviet": "DỊ",
+"gloss": "khác thường",
+"words": [
+{
+"word": "異なる",
+"reading": "ことなる",
+"meaning": "Khác biệt"
+},
+{
+"word": "異常",
+"reading": "いじょう",
+"meaning": "Bất thường"
+}
+]
+},
+{
+"char": "胃",
+"hanviet": "VỊ",
+"gloss": "dạ dày",
+"words": [
+{
+"word": "胃",
+"reading": "い",
+"meaning": "Dạ dày"
+},
+{
+"word": "胃腸",
+"reading": "いちょう",
+"meaning": "Dạ dày và ruột"
+}
+]
+},
+{
+"char": "遺",
+"hanviet": "DI",
+"gloss": "di chúc",
+"words": [
+{
+"word": "遺伝",
+"reading": "いでん",
+"meaning": "Di truyền"
+},
+{
+"word": "遺産",
+"reading": "いさん",
+"meaning": "Di sản"
+},
+{
+"word": "遺言",
+"reading": "ゆいごん",
+"meaning": "Di chúc"
+}
+]
+},
+{
+"char": "域",
+"hanviet": "VỰC",
+"gloss": "khu vực",
+"words": [
+{
+"word": "地域",
+"reading": "ちいき",
+"meaning": "Khu vực"
+},
+{
+"word": "区域",
+"reading": "くいき",
+"meaning": "Phạm vi/Khu vực"
+}
+]
+},
+{
+"char": "宇",
+"hanviet": "VŨ",
+"gloss": "vũ trụ",
+"words": [
+{
+"word": "宇宙",
+"reading": "うちゅう",
+"meaning": "Vũ trụ"
+}
+]
+},
+{
+"char": "映",
+"hanviet": "ÁNH",
+"gloss": "phản ánh",
+"words": [
+{
+"word": "映画",
+"reading": "えいが",
+"meaning": "Phim"
+},
+{
+"word": "映る",
+"reading": "うつる",
+"meaning": "Được chiếu/Phản chiếu"
+},
+{
+"word": "映す",
+"reading": "うつす",
+"meaning": "Chiếu/Soi"
+}
+]
+},
+{
+"char": "延",
+"hanviet": "DUYÊN",
+"gloss": "kéo dài",
+"words": [
+{
+"word": "延期",
+"reading": "えんき",
+"meaning": "Hoãn lại"
+},
+{
+"word": "延長",
+"reading": "えんちょう",
+"meaning": "Kéo dài"
+},
+{
+"word": "延びる",
+"reading": "のびる",
+"meaning": "Kéo dài/Giãn ra"
+}
+]
+},
+{
+"char": "沿",
+"hanviet": "DUYÊN",
+"gloss": "dọc theo",
+"words": [
+{
+"word": "沿う",
+"reading": "そう",
+"meaning": "Dọc theo/Men theo"
+},
+{
+"word": "沿線",
+"reading": "えんせん",
+"meaning": "Dọc tuyến đường (tàu)"
+}
+]
+},
+{
+"char": "恩",
+"hanviet": "ÂN",
+"gloss": "ân nhân",
+"words": [
+{
+"word": "恩",
+"reading": "おん",
+"meaning": "Ơn nghĩa"
+},
+{
+"word": "恩恵",
+"reading": "おんけい",
+"meaning": "Ân huệ"
+}
+]
+},
+{
+"char": "我",
+"hanviet": "NGÃ",
+"gloss": "bản ngã",
+"words": [
+{
+"word": "我慢",
+"reading": "がまん",
+"meaning": "Chịu đựng"
+},
+{
+"word": "我々",
+"reading": "われわれ",
+"meaning": "Chúng tôi/Chúng ta"
+}
+]
+},
+{
+"char": "灰",
+"hanviet": "HÔI",
+"gloss": "tro",
+"words": [
+{
+"word": "灰",
+"reading": "はい",
+"meaning": "Tro"
+},
+{
+"word": "灰色",
+"reading": "はいいろ",
+"meaning": "Màu xám"
+},
+{
+"word": "灰皿",
+"reading": "はいざら",
+"meaning": "Gạt tàn"
+}
+]
+},
+{
+"char": "拡",
+"hanviet": "KHUẾCH",
+"gloss": "khuếch tán",
+"words": [
+{
+"word": "拡大",
+"reading": "かくだい",
+"meaning": "Mở rộng/Phóng to"
+},
+{
+"word": "拡張",
+"reading": "かくちょう",
+"meaning": "Mở rộng (quy mô)"
+}
+]
+},
+{
+"char": "閣",
+"hanviet": "CÁC",
+"gloss": "nội các",
+"words": [
+{
+"word": "内閣",
+"reading": "ないかく",
+"meaning": "Nội các"
+}
+]
+},
+{
+"char": "革",
+"hanviet": "CÁCH",
+"gloss": "cải cách",
+"words": [
+{
+"word": "革",
+"reading": "かわ",
+"meaning": "Da (động vật đã thuộc)"
+},
+{
+"word": "改革",
+"reading": "かいかく",
+"meaning": "Cải cách"
+},
+{
+"word": "革靴",
+"reading": "かわぐつ",
+"meaning": "Giày da"
+}
+]
+},
+{
+"char": "割",
+"hanviet": "CÁT",
+"gloss": "đập, phân chia",
+"words": [
+{
+"word": "割れる",
+"reading": "われる",
+"meaning": "Vỡ/Bể"
+},
+{
+"word": "割引",
+"reading": "わりびき",
+"meaning": "Giảm giá"
+},
+{
+"word": "割合",
+"reading": "わりあい",
+"meaning": "Tỷ lệ"
+}
+]
+},
+{
+"char": "株",
+"hanviet": "CHU",
+"gloss": "gốc cây",
+"words": [
+{
+"word": "株",
+"reading": "かぶ",
+"meaning": "Cổ phiếu/Gốc cây"
+},
+{
+"word": "株式会社",
+"reading": "かぶしきがいしゃ",
+"meaning": "Công ty cổ phần"
+}
+]
+},
+{
+"char": "巻",
+"hanviet": "QUYỂN",
+"gloss": "quyển sách",
+"words": [
+{
+"word": "巻く",
+"reading": "まく",
+"meaning": "Cuộn/Quấn"
+},
+{
+"word": "のり巻き",
+"reading": "のりまき",
+"meaning": "Cơm cuộn rong biển"
+}
+]
+},
+{
+"char": "干",
+"hanviet": "CAN",
+"gloss": "khô",
+"words": [
+{
+"word": "干す",
+"reading": "ほす",
+"meaning": "Phơi"
+},
+{
+"word": "干物",
+"reading": "ひもの",
+"meaning": "Đồ khô (cá khô)"
+},
+{
+"word": "若干",
+"reading": "じゃっかん",
+"meaning": "Một chút"
+}
+]
+},
+{
+"char": "看",
+"hanviet": "KHÁN",
+"gloss": "trông coi, giữ gìn",
+"words": [
+{
+"word": "看板",
+"reading": "かんばん",
+"meaning": "Biển hiệu"
+},
+{
+"word": "看護師",
+"reading": "かんごし",
+"meaning": "Y tá"
+}
+]
+},
+{
+"char": "簡",
+"hanviet": "GIẢN",
+"gloss": "đơn giản",
+"words": [
+{
+"word": "簡単",
+"reading": "かんたん",
+"meaning": "Đơn giản"
+},
+{
+"word": "簡潔",
+"reading": "かんけつ",
+"meaning": "Ngắn gọn/Súc tích"
+}
+]
+},
+{
+"char": "危",
+"hanviet": "NGUY",
+"gloss": "nguy hiểm",
+"words": [
+{
+"word": "危ない",
+"reading": "あぶない",
+"meaning": "Nguy hiểm"
+},
+{
+"word": "危険",
+"reading": "きけん",
+"meaning": "Sự nguy hiểm"
+}
+]
+},
+{
+"char": "揮",
+"hanviet": "HUY",
+"gloss": "chỉ huy",
+"words": [
+{
+"word": "発揮",
+"reading": "はっき",
+"meaning": "Phát huy"
+},
+{
+"word": "指揮",
+"reading": "しき",
+"meaning": "Chỉ huy"
+}
+]
+},
+{
+"char": "机",
+"hanviet": "KỶ",
+"gloss": "cái bàn",
+"words": [
+{
+"word": "机",
+"reading": "つくえ",
+"meaning": "Cái bàn"
+}
+]
+},
+{
+"char": "貴",
+"hanviet": "QUÝ",
+"gloss": "quý tộc",
+"words": [
+{
+"word": "貴重",
+"reading": "きちょう",
+"meaning": "Quý giá"
+},
+{
+"word": "貴族",
+"reading": "きぞく",
+"meaning": "Quý tộc"
+}
+]
+},
+{
+"char": "疑",
+"hanviet": "NGHI",
+"gloss": "nghi vấn",
+"words": [
+{
+"word": "疑う",
+"reading": "うたがう",
+"meaning": "Nghi ngờ"
+},
+{
+"word": "疑問",
+"reading": "ぎもん",
+"meaning": "Nghi vấn/Thắc mắc"
+}
+]
+},
+{
+"char": "吸",
+"hanviet": "HẤP",
+"gloss": "hấp thụ, hô hấp",
+"words": [
+{
+"word": "吸う",
+"reading": "すう",
+"meaning": "Hút/Hít"
+},
+{
+"word": "呼吸",
+"reading": "こきゅう",
+"meaning": "Hô hấp"
+},
+{
+"word": "吸収",
+"reading": "きゅうしゅう",
+"meaning": "Hấp thụ"
+}
+]
+},
+{
+"char": "供",
+"hanviet": "CUNG",
+"gloss": "cung cấp",
+"words": [
+{
+"word": "子供",
+"reading": "こども",
+"meaning": "Trẻ con"
+},
+{
+"word": "提供",
+"reading": "ていきょう",
+"meaning": "Cung cấp/Tài trợ"
+}
+]
+},
+{
+"char": "胸",
+"hanviet": "HUNG",
+"gloss": "ngực",
+"words": [
+{
+"word": "胸",
+"reading": "むね",
+"meaning": "Ngực/Lồng ngực"
+}
+]
+},
+{
+"char": "郷",
+"hanviet": "HƯƠNG",
+"gloss": "quê hương",
+"words": [
+{
+"word": "故郷",
+"reading": "こきょう",
+"meaning": "Quê hương"
+}
+]
+},
+{
+"char": "勤",
+"hanviet": "CẦN",
+"gloss": "cần cù",
+"words": [
+{
+"word": "勤める",
+"reading": "つとめる",
+"meaning": "Làm việc (tại...)"
+},
+{
+"word": "通勤",
+"reading": "つうきん",
+"meaning": "Đi làm"
+}
+]
+},
+{
+"char": "筋",
+"hanviet": "CÂN",
+"gloss": "bắp thịt",
+"words": [
+{
+"word": "筋肉",
+"reading": "きんにく",
+"meaning": "Cơ bắp"
+},
+{
+"word": "筋",
+"reading": "すじ",
+"meaning": "Gân/Cốt truyện"
+}
+]
+},
+{
+"char": "敬",
+"hanviet": "KÍNH",
+"gloss": "tôn kính",
+"words": [
+{
+"word": "敬語",
+"reading": "けいご",
+"meaning": "Kính ngữ"
+},
+{
+"word": "尊敬",
+"reading": "そんけい",
+"meaning": "Tôn kính"
+},
+{
+"word": "敬う",
+"reading": "うやまう",
+"meaning": "Kính trọng"
+}
+]
+},
+{
+"char": "系",
+"hanviet": "HỆ",
+"gloss": "hệ thống",
+"words": [
+{
+"word": "文系",
+"reading": "ぶんけい",
+"meaning": "Khối xã hội"
+},
+{
+"word": "理系",
+"reading": "りけい",
+"meaning": "Khối tự nhiên"
+}
+]
+},
+{
+"char": "警",
+"hanviet": "CẢNH",
+"gloss": "cảnh sát",
+"words": [
+{
+"word": "警察",
+"reading": "けいさつ",
+"meaning": "Cảnh sát"
+},
+{
+"word": "警備",
+"reading": "けいび",
+"meaning": "Bảo vệ/Cảnh bị"
+},
+{
+"word": "警告",
+"reading": "けいこく",
+"meaning": "Cảnh cáo"
+}
+]
+},
+{
+"char": "劇",
+"hanviet": "KỊCH",
+"gloss": "vở kịch",
+"words": [
+{
+"word": "劇場",
+"reading": "げきじょう",
+"meaning": "Nhà hát"
+},
+{
+"word": "演劇",
+"reading": "えんげき",
+"meaning": "Vở kịch/Diễn kịch"
+},
+{
+"word": "劇的",
+"reading": "げきてき",
+"meaning": "Kịch tính"
+}
+]
+},
+{
+"char": "激",
+"hanviet": "KHÍCH/ KÍCH",
+"gloss": "cảm kích",
+"words": [
+{
+"word": "激しい",
+"reading": "はげしい",
+"meaning": "Mãnh liệt/Dữ dội"
+},
+{
+"word": "感激",
+"reading": "かんげき",
+"meaning": "Cảm kích"
+}
+]
+},
+{
+"char": "穴",
+"hanviet": "HUYỆT",
+"gloss": "cái hố",
+"words": [
+{
+"word": "穴",
+"reading": "あな",
+"meaning": "Cái lỗ/Hang"
+}
+]
+},
+{
+"char": "券",
+"hanviet": "KHOÁN",
+"gloss": "chứng khoán",
+"words": [
+{
+"word": "乗車券",
+"reading": "じょうしゃけん",
+"meaning": "Vé xe"
+},
+{
+"word": "定期券",
+"reading": "ていきけん",
+"meaning": "Vé tháng"
+}
+]
+},
+{
+"char": "憲",
+"hanviet": "HIẾN",
+"gloss": "hiến pháp",
+"words": [
+{
+"word": "憲法",
+"reading": "けんぽう",
+"meaning": "Hiến pháp"
+}
+]
+},
+{
+"char": "権",
+"hanviet": "QUYỀN",
+"gloss": "quyền lợi",
+"words": [
+{
+"word": "権利",
+"reading": "けんり",
+"meaning": "Quyền lợi"
+},
+{
+"word": "権力",
+"reading": "けんりょく",
+"meaning": "Quyền lực"
+},
+{
+"word": "政権",
+"reading": "せいけん",
+"meaning": "Chính quyền"
+}
+]
+},
+{
+"char": "絹",
+"hanviet": "QUYÊN",
+"gloss": "lụa",
+"words": [
+{
+"word": "絹",
+"reading": "きぬ",
+"meaning": "Lụa"
+}
+]
+},
+{
+"char": "厳",
+"hanviet": "NGHIÊM",
+"gloss": "nghiêm khắc",
+"words": [
+{
+"word": "厳しい",
+"reading": "きびしい",
+"meaning": "Nghiêm khắc"
+},
+{
+"word": "厳重",
+"reading": "げんじゅう",
+"meaning": "Nghiêm ngặt"
+}
+]
+},
+{
+"char": "源",
+"hanviet": "NGUYÊN",
+"gloss": "nguyên thủy",
+"words": [
+{
+"word": "資源",
+"reading": "しげん",
+"meaning": "Tài nguyên"
+},
+{
+"word": "電源",
+"reading": "でんげん",
+"meaning": "Nguồn điện"
+}
+]
+},
+{
+"char": "呼",
+"hanviet": "HÔ",
+"gloss": "hô hấp",
+"words": [
+{
+"word": "呼ぶ",
+"reading": "よぶ",
+"meaning": "Gọi"
+},
+{
+"word": "呼吸",
+"reading": "こきゅう",
+"meaning": "Hô hấp"
+}
+]
+},
+{
+"char": "己",
+"hanviet": "KỶ",
+"gloss": "bản thân",
+"words": [
+{
+"word": "自己",
+"reading": "じこ",
+"meaning": "Tự mình"
+},
+{
+"word": "自己紹介",
+"reading": "じこしょうかい",
+"meaning": "Tự giới thiệu"
+}
+]
+},
+{
+"char": "誤",
+"hanviet": "NGỘ",
+"gloss": "ngộ nhận",
+"words": [
+{
+"word": "誤解",
+"reading": "ごかい",
+"meaning": "Hiểu lầm"
+},
+{
+"word": "誤り",
+"reading": "あやまり",
+"meaning": "Lỗi sai"
+}
+]
+},
+{
+"char": "后",
+"hanviet": "HẬU",
+"gloss": "hoàng hậu",
+"words": [
+{
+"word": "皇后",
+"reading": "こうごう",
+"meaning": "Hoàng hậu"
+},
+{
+"word": "皇太后",
+"reading": "こうたいごう",
+"meaning": "Hoàng thái hậu"
+}
+]
+},
+{
+"char": "孝",
+"hanviet": "HIẾU",
+"gloss": "hiếu thảo",
+"words": [
+{
+"word": "親孝行",
+"reading": "おやこうこう",
+"meaning": "Hiếu thảo"
+}
+]
+},
+{
+"char": "皇",
+"hanviet": "HOÀNG",
+"gloss": "hoàng đế",
+"words": [
+{
+"word": "天皇",
+"reading": "てんのう",
+"meaning": "Thiên hoàng"
+},
+{
+"word": "皇居",
+"reading": "こうきょ",
+"meaning": "Hoàng cung"
+}
+]
+},
+{
+"char": "紅",
+"hanviet": "HỒNG",
+"gloss": "màu đỏ",
+"words": [
+{
+"word": "紅茶",
+"reading": "こうちゃ",
+"meaning": "Hồng trà"
+},
+{
+"word": "口紅",
+"reading": "くちべに",
+"meaning": "Son môi"
+},
+{
+"word": "紅葉",
+"reading": "こうよう",
+"meaning": "Lá đỏ"
+}
+]
+},
+{
+"char": "鋼",
+"hanviet": "CƯƠNG",
+"gloss": "thép",
+"words": [
+{
+"word": "鉄鋼",
+"reading": "てっこう",
+"meaning": "Sắt thép"
+}
+]
+},
+{
+"char": "降",
+"hanviet": "GIÁNG",
+"gloss": "rơi, xuống xe",
+"words": [
+{
+"word": "降りる",
+"reading": "おりる",
+"meaning": "Xuống (xe)"
+},
+{
+"word": "以降",
+"reading": "いこう",
+"meaning": "Sau đó/Kể từ"
+}
+]
+},
+{
+"char": "刻",
+"hanviet": "KHẮC",
+"gloss": "điêu khắc",
+"words": [
+{
+"word": "遅刻",
+"reading": "ちこく",
+"meaning": "Đến muộn"
+},
+{
+"word": "時刻",
+"reading": "じこく",
+"meaning": "Thời khắc"
+},
+{
+"word": "刻む",
+"reading": "きざむ",
+"meaning": "Thái/Khắc"
+}
+]
+},
+{
+"char": "穀",
+"hanviet": "CỐC",
+"gloss": "ngũ cốc",
+"words": [
+{
+"word": "穀物",
+"reading": "こくもつ",
+"meaning": "Ngũ cốc"
+}
+]
+},
+{
+"char": "骨",
+"hanviet": "CỐT",
+"gloss": "xương",
+"words": [
+{
+"word": "骨",
+"reading": "ほね",
+"meaning": "Xương"
+},
+{
+"word": "骨折",
+"reading": "こっせつ",
+"meaning": "Gãy xương"
+}
+]
+},
+{
+"char": "困",
+"hanviet": "KHỐN",
+"gloss": "khó khăn",
+"words": [
+{
+"word": "困る",
+"reading": "こまる",
+"meaning": "Khốn đốn/Khó khăn"
+},
+{
+"word": "困難",
+"reading": "こんなん",
+"meaning": "Gian khổ/Khó khăn"
+}
+]
+},
+{
+"char": "砂",
+"hanviet": "SA",
+"gloss": "cát",
+"words": [
+{
+"word": "砂糖",
+"reading": "さとう",
+"meaning": "Đường"
+},
+{
+"word": "砂",
+"reading": "すな",
+"meaning": "Cát"
+},
+{
+"word": "砂漠",
+"reading": "さばく",
+"meaning": "Sa mạc"
+}
+]
+},
+{
+"char": "座",
+"hanviet": "TỌA",
+"gloss": "ngồi",
+"words": [
+{
+"word": "座る",
+"reading": "すわる",
+"meaning": "Ngồi"
+},
+{
+"word": "口座",
+"reading": "こうざ",
+"meaning": "Tài khoản"
+},
+{
+"word": "星座",
+"reading": "せいざ",
+"meaning": "Chòm sao"
+}
+]
+},
+{
+"char": "済",
+"hanviet": "TẾ",
+"gloss": "kinh tế",
+"words": [
+{
+"word": "経済",
+"reading": "けいざい",
+"meaning": "Kinh tế"
+},
+{
+"word": "済む",
+"reading": "すむ",
+"meaning": "Xong/Kết thúc"
+},
+{
+"word": "返済",
+"reading": "へんさい",
+"meaning": "Hoàn trả (tiền)"
+}
+]
+},
+{
+"char": "裁",
+"hanviet": "TÀI",
+"gloss": "trọng tài, phán xét",
+"words": [
+{
+"word": "裁判",
+"reading": "さいばん",
+"meaning": "Xét xử"
+},
+{
+"word": "裁く",
+"reading": "さばく",
+"meaning": "Xét xử, phán quyết"
+}
+]
+},
+{
+"char": "策",
+"hanviet": "SÁCH",
+"gloss": "sách lược",
+"words": [
+{
+"word": "対策",
+"reading": "たいさく",
+"meaning": "Đối sách"
+},
+{
+"word": "政策",
+"reading": "せいさく",
+"meaning": "Chính sách"
+}
+]
+},
+{
+"char": "冊",
+"hanviet": "SÁCH",
+"gloss": "quyển sách",
+"words": [
+{
+"word": "冊数",
+"reading": "さっすう",
+"meaning": "Số cuốn"
+},
+{
+"word": "～冊",
+"reading": "～さつ",
+"meaning": "Cuốn/Quyển (đơn vị đếm)"
+}
+]
+},
+{
+"char": "蚕",
+"hanviet": "TÀM",
+"gloss": "con tằm",
+"words": [
+{
+"word": "蚕",
+"reading": "かいこ",
+"meaning": "Con tằm"
+}
+]
+},
+{
+"char": "姿",
+"hanviet": "TƯ",
+"gloss": "tư thế",
+"words": [
+{
+"word": "姿",
+"reading": "すがた",
+"meaning": "Dáng vẻ"
+},
+{
+"word": "姿勢",
+"reading": "しせい",
+"meaning": "Tư thế"
+}
+]
+},
+{
+"char": "私",
+"hanviet": "TƯ",
+"gloss": "riêng tư",
+"words": [
+{
+"word": "私",
+"reading": "わたし",
+"meaning": "Tôi"
+},
+{
+"word": "私立",
+"reading": "しりつ",
+"meaning": "Tư lập/Dân lập"
+},
+{
+"word": "私鉄",
+"reading": "してつ",
+"meaning": "Đường sắt tư nhân"
+}
+]
+},
+{
+"char": "至",
+"hanviet": "CHÍ",
+"gloss": "đến",
+"words": [
+{
+"word": "至る",
+"reading": "いたる",
+"meaning": "Đến/Đạt tới"
+},
+{
+"word": "至急",
+"reading": "しきゅう",
+"meaning": "Khẩn cấp"
+}
+]
+},
+{
+"char": "視",
+"hanviet": "THỊ",
+"gloss": "thị sát",
+"words": [
+{
+"word": "視力",
+"reading": "しりょく",
+"meaning": "Thị lực"
+},
+{
+"word": "無視",
+"reading": "むし",
+"meaning": "Phớt lờ"
+},
+{
+"word": "視察",
+"reading": "しさつ",
+"meaning": "Thị sát"
+}
+]
+},
+{
+"char": "詞",
+"hanviet": "TỪ",
+"gloss": "từ ngữ",
+"words": [
+{
+"word": "歌詞",
+"reading": "かし",
+"meaning": "Lời bài hát"
+},
+{
+"word": "動詞",
+"reading": "どうし",
+"meaning": "Động từ"
+},
+{
+"word": "名詞",
+"reading": "めいし",
+"meaning": "Danh từ"
+}
+]
+},
+{
+"char": "誌",
+"hanviet": "CHÍ",
+"gloss": "tạp chí",
+"words": [
+{
+"word": "雑誌",
+"reading": "ざっし",
+"meaning": "Tạp chí"
+}
+]
+},
+{
+"char": "磁",
+"hanviet": "TỪ",
+"gloss": "từ trường",
+"words": [
+{
+"word": "磁石",
+"reading": "じしゃく",
+"meaning": "Nam châm"
+}
+]
+},
+{
+"char": "射",
+"hanviet": "XẠ",
+"gloss": "bắn",
+"words": [
+{
+"word": "注射",
+"reading": "ちゅうしゃ",
+"meaning": "Tiêm"
+},
+{
+"word": "反射",
+"reading": "はんしゃ",
+"meaning": "Phản xạ"
+},
+{
+"word": "発射",
+"reading": "はっしゃ",
+"meaning": "Phóng/Bắn"
+}
+]
+},
+{
+"char": "捨",
+"hanviet": "XẢ",
+"gloss": "vứt",
+"words": [
+{
+"word": "捨てる",
+"reading": "すてる",
+"meaning": "Vứt bỏ"
+},
+{
+"word": "使い捨て",
+"reading": "つかいすて",
+"meaning": "Dùng một lần rồi bỏ"
+}
+]
+},
+{
+"char": "尺",
+"hanviet": "XÍCH",
+"gloss": "đơn vị đo",
+"words": [
+{
+"word": "縮尺",
+"reading": "しゅくしゃく",
+"meaning": "Tỷ lệ thu nhỏ (bản đồ)"
+},
+{
+"word": "巻尺",
+"reading": "まきじゃく",
+"meaning": "Thước dây"
+}
+]
+},
+{
+"char": "若",
+"hanviet": "NHƯỢC",
+"gloss": "trẻ",
+"words": [
+{
+"word": "若い",
+"reading": "わかい",
+"meaning": "Trẻ"
+},
+{
+"word": "若者",
+"reading": "わかもの",
+"meaning": "Giới trẻ"
+}
+]
+},
+{
+"char": "樹",
+"hanviet": "THỤ",
+"gloss": "cổ thụ",
+"words": [
+{
+"word": "樹木",
+"reading": "じゅもく",
+"meaning": "Cây cối"
+},
+{
+"word": "植樹",
+"reading": "しょくじゅ",
+"meaning": "Trồng cây"
+}
+]
+},
+{
+"char": "収",
+"hanviet": "THU",
+"gloss": "thu nhập",
+"words": [
+{
+"word": "収入",
+"reading": "しゅうにゅう",
+"meaning": "Thu nhập"
+},
+{
+"word": "収める",
+"reading": "おさめる",
+"meaning": "Thu được/Gặt hái"
+}
+]
+},
+{
+"char": "宗",
+"hanviet": "TÔNG",
+"gloss": "tôn giáo",
+"words": [
+{
+"word": "宗教",
+"reading": "しゅうきょう",
+"meaning": "Tôn giáo"
+}
+]
+},
+{
+"char": "就",
+"hanviet": "TỰU",
+"gloss": "thành tựu",
+"words": [
+{
+"word": "就職",
+"reading": "しゅうしょく",
+"meaning": "Tìm việc"
+},
+{
+"word": "就く",
+"reading": "つく",
+"meaning": "Đảm nhiệm/Đi làm"
+}
+]
+},
+{
+"char": "衆",
+"hanviet": "CHÚNG",
+"gloss": "quần chúng",
+"words": [
+{
+"word": "大衆",
+"reading": "たいしゅう",
+"meaning": "Đại chúng"
+},
+{
+"word": "観衆",
+"reading": "かんしゅう",
+"meaning": "Khán giả/Quần chúng"
+}
+]
+},
+{
+"char": "従",
+"hanviet": "TÒNG",
+"gloss": "làm theo",
+"words": [
+{
+"word": "従う",
+"reading": "したがう",
+"meaning": "Tuân theo/Căn cứ vào"
+},
+{
+"word": "従業員",
+"reading": "じゅうぎょういん",
+"meaning": "Nhân viên"
+}
+]
+},
+{
+"char": "縦",
+"hanviet": "TUNG",
+"gloss": "trục tung",
+"words": [
+{
+"word": "縦",
+"reading": "たて",
+"meaning": "Chiều dọc"
+}
+]
+},
+{
+"char": "縮",
+"hanviet": "SÚC",
+"gloss": "co lại",
+"words": [
+{
+"word": "縮小",
+"reading": "しゅくしょう",
+"meaning": "Thu nhỏ"
+},
+{
+"word": "縮む",
+"reading": "ちぢむ",
+"meaning": "Co lại/Rút ngắn"
+},
+{
+"word": "圧縮",
+"reading": "あっしゅく",
+"meaning": "Nén"
+}
+]
+},
+{
+"char": "熟",
+"hanviet": "THỤC",
+"gloss": "thành thục",
+"words": [
+{
+"word": "熟語",
+"reading": "じゅくご",
+"meaning": "Thành ngữ"
+},
+{
+"word": "未熟",
+"reading": "みじゅく",
+"meaning": "Chưa thành thạo/Non nớt"
+}
+]
+},
+{
+"char": "純",
+"hanviet": "THUẦN",
+"gloss": "đơn thuần",
+"words": [
+{
+"word": "純粋",
+"reading": "じゅんすい",
+"meaning": "Thuần túy/Trong sáng"
+},
+{
+"word": "単純",
+"reading": "たんじゅん",
+"meaning": "Đơn giản"
+}
+]
+},
+{
+"char": "処",
+"hanviet": "XỬ",
+"gloss": "xử lý",
+"words": [
+{
+"word": "処理",
+"reading": "しょり",
+"meaning": "Xử lý"
+},
+{
+"word": "処分",
+"reading": "しょぶん",
+"meaning": "Vứt bỏ/Xử phạt"
+}
+]
+},
+{
+"char": "署",
+"hanviet": "THỰ",
+"gloss": "dinh thự",
+"words": [
+{
+"word": "署名",
+"reading": "しょめい",
+"meaning": "Chữ ký"
+},
+{
+"word": "警察署",
+"reading": "けいさつしょ",
+"meaning": "Đồn cảnh sát"
+}
+]
+},
+{
+"char": "諸",
+"hanviet": "CHƯ",
+"gloss": "chư hầu",
+"words": [
+{
+"word": "諸国",
+"reading": "しょこく",
+"meaning": "Các nước"
+},
+{
+"word": "諸君",
+"reading": "しょくん",
+"meaning": "Kính thưa quý vị (lịch sự)"
+}
+]
+},
+{
+"char": "除",
+"hanviet": "TRỪ",
+"gloss": "trừ bỏ",
+"words": [
+{
+"word": "掃除",
+"reading": "そうじ",
+"meaning": "Dọn dẹp"
+},
+{
+"word": "除く",
+"reading": "のぞく",
+"meaning": "Loại trừ"
+},
+{
+"word": "削除",
+"reading": "さくじょ",
+"meaning": "Xóa bỏ"
+}
+]
+},
+{
+"char": "傷",
+"hanviet": "THƯƠNG",
+"gloss": "vết thương",
+"words": [
+{
+"word": "傷",
+"reading": "きず",
+"meaning": "Vết thương"
+},
+{
+"word": "負傷",
+"reading": "ふしょう",
+"meaning": "Bị thương"
+}
+]
+},
+{
+"char": "将",
+"hanviet": "TƯƠNG",
+"gloss": "tương lai",
+"words": [
+{
+"word": "将来",
+"reading": "しょうらい",
+"meaning": "Tương lai"
+},
+{
+"word": "将軍",
+"reading": "しょうぐん",
+"meaning": "Tướng quân"
+}
+]
+},
+{
+"char": "承",
+"hanviet": "THỪA",
+"gloss": "thừa nhận",
+"words": [
+{
+"word": "承知",
+"reading": "しょうち",
+"meaning": "Hiểu rõ/Chấp nhận"
+},
+{
+"word": "了承",
+"reading": "りょうしょう",
+"meaning": "Thừa nhận/Thông cảm"
+}
+]
+},
+{
+"char": "障",
+"hanviet": "CHƯỚNG",
+"gloss": "chướng ngại",
+"words": [
+{
+"word": "故障",
+"reading": "こしょう",
+"meaning": "Hỏng hóc"
+},
+{
+"word": "障害",
+"reading": "しょうがい",
+"meaning": "Trở ngại/Khuyết tật"
+}
+]
+},
+{
+"char": "蒸",
+"hanviet": "CHƯNG",
+"gloss": "chưng cất",
+"words": [
+{
+"word": "蒸気",
+"reading": "じょうき",
+"meaning": "Hơi nước"
+},
+{
+"word": "蒸発",
+"reading": "じょうはつ",
+"meaning": "Bốc hơi"
+},
+{
+"word": "蒸す",
+"reading": "むす",
+"meaning": "Hấp"
+}
+]
+},
+{
+"char": "針",
+"hanviet": "CHÂM",
+"gloss": "cái kim, phương châm",
+"words": [
+{
+"word": "針",
+"reading": "はり",
+"meaning": "Cái kim"
+},
+{
+"word": "方針",
+"reading": "ほうしん",
+"meaning": "Phương châm"
+}
+]
+},
+{
+"char": "仁",
+"hanviet": "NHÂN",
+"gloss": "nhân nghĩa",
+"words": [
+{
+"word": "仁義",
+"reading": "じんぎ",
+"meaning": "Nhân nghĩa"
+}
+]
+},
+{
+"char": "垂",
+"hanviet": "THÙY",
+"gloss": "rủ xuống",
+"words": [
+{
+"word": "垂直",
+"reading": "すいちょく",
+"meaning": "Thẳng đứng/Vuông góc"
+},
+{
+"word": "垂れる",
+"reading": "たれる",
+"meaning": "Rủ xuống/Chảy nhỏ giọt"
+}
+]
+},
+{
+"char": "推",
+"hanviet": "SUY",
+"gloss": "suy tính",
+"words": [
+{
+"word": "推進",
+"reading": "すいしん",
+"meaning": "Thúc đẩy/Đẩy mạnh"
+},
+{
+"word": "推薦",
+"reading": "すいせん",
+"meaning": "Tiến cử"
+}
+]
+},
+{
+"char": "寸",
+"hanviet": "THỐN",
+"gloss": "đơn vị đo",
+"words": [
+{
+"word": "寸法",
+"reading": "すんぽう",
+"meaning": "Kích thước/Số đo"
+}
+]
+},
+{
+"char": "盛",
+"hanviet": "THỊNH",
+"gloss": "thịnh vượng",
+"words": [
+{
+"word": "盛ん",
+"reading": "さかん",
+"meaning": "Thịnh hành/Phổ biến"
+},
+{
+"word": "大盛り",
+"reading": "おおもり",
+"meaning": "Suất ăn lớn"
+}
+]
+},
+{
+"char": "聖",
+"hanviet": "THÁNH",
+"gloss": "thần thánh",
+"words": [
+{
+"word": "聖書",
+"reading": "せいしょ",
+"meaning": "Kinh thánh"
+},
+{
+"word": "神聖",
+"reading": "しんせい",
+"meaning": "Thần thánh"
+}
+]
+},
+{
+"char": "誠",
+"hanviet": "THÀNH",
+"gloss": "thành thục",
+"words": [
+{
+"word": "誠実",
+"reading": "せいじつ",
+"meaning": "Thành thực"
+},
+{
+"word": "誠に",
+"reading": "まことに",
+"meaning": "Thực sự/Chân thành (kính ngữ)"
+}
+]
+},
+{
+"char": "舌",
+"hanviet": "THIỆT",
+"gloss": "cái lưỡi",
+"words": [
+{
+"word": "舌",
+"reading": "した",
+"meaning": "Cái lưỡi"
+},
+{
+"word": "毒舌",
+"reading": "どくぜつ",
+"meaning": "Lời cay độc"
+}
+]
+},
+{
+"char": "宣",
+"hanviet": "TUYÊN",
+"gloss": "tuyên truyền",
+"words": [
+{
+"word": "宣言",
+"reading": "せんげん",
+"meaning": "Tuyên ngôn"
+},
+{
+"word": "宣伝",
+"reading": "せんでん",
+"meaning": "Tuyên truyền"
+}
+]
+},
+{
+"char": "専",
+"hanviet": "CHUYÊN",
+"gloss": "chuyên môn",
+"words": [
+{
+"word": "専門",
+"reading": "せんもん",
+"meaning": "Chuyên môn"
+},
+{
+"word": "専攻",
+"reading": "せんこう",
+"meaning": "Chuyên ngành"
+}
+]
+},
+{
+"char": "泉",
+"hanviet": "TUYỀN",
+"gloss": "dòng suối",
+"words": [
+{
+"word": "温泉",
+"reading": "おんせん",
+"meaning": "Suối nước nóng"
+},
+{
+"word": "泉",
+"reading": "いずみ",
+"meaning": "Suối"
+}
+]
+},
+{
+"char": "洗",
+"hanviet": "TIỂN",
+"gloss": "tẩy rửa",
+"words": [
+{
+"word": "洗う",
+"reading": "あらう",
+"meaning": "Rửa"
+},
+{
+"word": "洗濯",
+"reading": "せんたく",
+"meaning": "Giặt giũ"
+},
+{
+"word": "洗剤",
+"reading": "せんざい",
+"meaning": "Chất tẩy rửa"
+}
+]
+},
+{
+"char": "染",
+"hanviet": "NHIỄM",
+"gloss": "ô nghiễm",
+"words": [
+{
+"word": "汚染",
+"reading": "おせん",
+"meaning": "Ô nhiễm"
+},
+{
+"word": "伝染",
+"reading": "でんせん",
+"meaning": "Truyền nhiễm"
+},
+{
+"word": "染める",
+"reading": "そめる",
+"meaning": "Nhuộm"
+}
+]
+},
+{
+"char": "銭",
+"hanviet": "TIỀN",
+"gloss": "tiền bạc",
+"words": [
+{
+"word": "小銭",
+"reading": "こぜに",
+"meaning": "Tiền lẻ"
+},
+{
+"word": "銭湯",
+"reading": "せんとう",
+"meaning": "Nhà tắm công cộng"
+}
+]
+},
+{
+"char": "善",
+"hanviet": "THIỆN",
+"gloss": "cải thiện",
+"words": [
+{
+"word": "改善",
+"reading": "かいぜん",
+"meaning": "Cải thiện"
+},
+{
+"word": "善良",
+"reading": "ぜんりょう",
+"meaning": "Lương thiện"
+}
+]
+},
+{
+"char": "創",
+"hanviet": "SÁNG",
+"gloss": "sáng tạo",
+"words": [
+{
+"word": "創造",
+"reading": "そうぞう",
+"meaning": "Sáng tạo"
+},
+{
+"word": "創作",
+"reading": "そうさく",
+"meaning": "Sáng tác"
+}
+]
+},
+{
+"char": "奏",
+"hanviet": "TẤU",
+"gloss": "diễn tấu",
+"words": [
+{
+"word": "演奏",
+"reading": "えんそう",
+"meaning": "Biểu diễn (âm nhạc)"
+}
+]
+},
+{
+"char": "層",
+"hanviet": "TẦNG",
+"gloss": "cao tầng",
+"words": [
+{
+"word": "高層",
+"reading": "こうそう",
+"meaning": "Cao tầng"
+},
+{
+"word": "地層",
+"reading": "ちそう",
+"meaning": "Tầng địa chất"
+}
+]
+},
+{
+"char": "操",
+"hanviet": "THAO",
+"gloss": "thao tác",
+"words": [
+{
+"word": "操作",
+"reading": "そうさ",
+"meaning": "Thao tác/Điều khiển"
+},
+{
+"word": "体操",
+"reading": "たいそう",
+"meaning": "Thể dục"
+}
+]
+},
+{
+"char": "窓",
+"hanviet": "SONG",
+"gloss": "cửa sổ",
+"words": [
+{
+"word": "窓",
+"reading": "まど",
+"meaning": "Cửa sổ"
+},
+{
+"word": "窓口",
+"reading": "まどぐち",
+"meaning": "Quầy giao dịch"
+},
+{
+"word": "同窓会",
+"reading": "どうそうかい",
+"meaning": "Họp lớp"
+}
+]
+},
+{
+"char": "装",
+"hanviet": "TRANG",
+"gloss": "trang sức",
+"words": [
+{
+"word": "服装",
+"reading": "ふくそう",
+"meaning": "Trang phục"
+},
+{
+"word": "装置",
+"reading": "そうち",
+"meaning": "Trang thiết bị"
+}
+]
+},
+{
+"char": "臓",
+"hanviet": "TẠNG",
+"gloss": "nội tạng",
+"words": [
+{
+"word": "心臓",
+"reading": "しんぞう",
+"meaning": "Tim"
+},
+{
+"word": "内臓",
+"reading": "ないぞう",
+"meaning": "Nội tạng"
+}
+]
+},
+{
+"char": "蔵",
+"hanviet": "TÀNG",
+"gloss": "tàng trữ",
+"words": [
+{
+"word": "冷蔵庫",
+"reading": "れいぞうこ",
+"meaning": "Tủ lạnh"
+},
+{
+"word": "貯蔵",
+"reading": "ちょぞう",
+"meaning": "Tàng trữ/Lưu trữ"
+}
+]
+},
+{
+"char": "存",
+"hanviet": "TỒN",
+"gloss": "tồn tại",
+"words": [
+{
+"word": "保存",
+"reading": "ほぞん",
+"meaning": "Bảo quản"
+},
+{
+"word": "存在",
+"reading": "そんざい",
+"meaning": "Tồn tại"
+},
+{
+"word": "ご存知",
+"reading": "ごぞんじ",
+"meaning": "Biết (kính ngữ)"
+}
+]
+},
+{
+"char": "尊",
+"hanviet": "TÔN",
+"gloss": "tôn kính",
+"words": [
+{
+"word": "尊敬",
+"reading": "そんけい",
+"meaning": "Tôn kính"
+},
+{
+"word": "尊重",
+"reading": "そんちょう",
+"meaning": "Tôn trọng"
+}
+]
+},
+{
+"char": "退",
+"hanviet": "THOÁI",
+"gloss": "rút lui",
+"words": [
+{
+"word": "退院",
+"reading": "たいいん",
+"meaning": "Xuất viện"
+},
+{
+"word": "退屈",
+"reading": "たいくつ",
+"meaning": "Chán ngắt"
+},
+{
+"word": "退く",
+"reading": "しりぞく",
+"meaning": "Lùi lại/Rút lui"
+}
+]
+},
+{
+"char": "宅",
+"hanviet": "TRẠCH",
+"gloss": "nhà riêng",
+"words": [
+{
+"word": "住宅",
+"reading": "じゅうたく",
+"meaning": "Nhà ở"
+},
+{
+"word": "帰宅",
+"reading": "きたく",
+"meaning": "Về nhà"
+},
+{
+"word": "お宅",
+"reading": "おたく",
+"meaning": "Nhà ông/bà (lịch sự)"
+}
+]
+},
+{
+"char": "担",
+"hanviet": "ĐẢM",
+"gloss": "đảm nhận",
+"words": [
+{
+"word": "担当",
+"reading": "たんとう",
+"meaning": "Phụ trách"
+},
+{
+"word": "負担",
+"reading": "ふたん",
+"meaning": "Gánh vác"
+}
+]
+},
+{
+"char": "探",
+"hanviet": "THÁM",
+"gloss": "tìm kiếm",
+"words": [
+{
+"word": "探す",
+"reading": "さがす",
+"meaning": "Tìm kiếm"
+},
+{
+"word": "探検",
+"reading": "たんけん",
+"meaning": "Thám hiểm"
+}
+]
+},
+{
+"char": "誕",
+"hanviet": "ĐẢN",
+"gloss": "sinh ra",
+"words": [
+{
+"word": "誕生日",
+"reading": "たんじょうび",
+"meaning": "Sinh nhật"
+},
+{
+"word": "誕生",
+"reading": "たんじょう",
+"meaning": "Ra đời"
+}
+]
+},
+{
+"char": "暖",
+"hanviet": "NOÃN",
+"gloss": "ấm",
+"words": [
+{
+"word": "暖かい",
+"reading": "あたたかい",
+"meaning": "Ấm áp (thời tiết)"
+},
+{
+"word": "暖房",
+"reading": "だんぼう",
+"meaning": "Lò sưởi/Máy sưởi"
+}
+]
+},
+{
+"char": "段",
+"hanviet": "ĐOẠN",
+"gloss": "giai đoạn",
+"words": [
+{
+"word": "階段",
+"reading": "かいだん",
+"meaning": "Cầu thang"
+},
+{
+"word": "値段",
+"reading": "ねだん",
+"meaning": "Giá cả"
+}
+]
+},
+{
+"char": "値",
+"hanviet": "TRỊ",
+"gloss": "giá trị",
+"words": [
+{
+"word": "値段",
+"reading": "ねだん",
+"meaning": "Giá cả"
+},
+{
+"word": "価値",
+"reading": "かち",
+"meaning": "Giá trị"
+}
+]
+},
+{
+"char": "宙",
+"hanviet": "TRỤ",
+"gloss": "vũ trụ",
+"words": [
+{
+"word": "宇宙",
+"reading": "うちゅう",
+"meaning": "Vũ trụ"
+}
+]
+},
+{
+"char": "忠",
+"hanviet": "TRUNG",
+"gloss": "trung thực",
+"words": [
+{
+"word": "忠実",
+"reading": "ちゅうじつ",
+"meaning": "Trung thành"
+}
+]
+},
+{
+"char": "著",
+"hanviet": "TRỨ",
+"gloss": "trứ danh",
+"words": [
+{
+"word": "著名",
+"reading": "ちょめい",
+"meaning": "Nổi tiếng"
+},
+{
+"word": "著者",
+"reading": "ちょしゃ",
+"meaning": "Tác giả"
+},
+{
+"word": "著しい",
+"reading": "いちじるしい",
+"meaning": "Đáng kể"
+}
+]
+},
+{
+"char": "庁",
+"hanviet": "SẢNH",
+"gloss": "đại sảnh",
+"words": [
+{
+"word": "県庁",
+"reading": "けんちょう",
+"meaning": "Ủy ban tỉnh"
+},
+{
+"word": "気象庁",
+"reading": "きしょうちょう",
+"meaning": "Cục khí tượng"
+}
+]
+},
+{
+"char": "潮",
+"hanviet": "TRIỀU",
+"gloss": "thủy triều",
+"words": [
+{
+"word": "潮",
+"reading": "しお",
+"meaning": "Thủy triều"
+}
+]
+},
+{
+"char": "腸",
+"hanviet": "TRƯỜNG",
+"gloss": "ruột",
+"words": [
+{
+"word": "胃腸",
+"reading": "いちょう",
+"meaning": "Dạ dày và ruột"
+}
+]
+},
+{
+"char": "頂",
+"hanviet": "ĐỈNH",
+"gloss": "đỉnh cao",
+"words": [
+{
+"word": "頂上",
+"reading": "ちょうじょう",
+"meaning": "Đỉnh núi"
+},
+{
+"word": "頂く",
+"reading": "いただく",
+"meaning": "Xin nhận (khiêm nhường)"
+}
+]
+},
+{
+"char": "賃",
+"hanviet": "NHẪM",
+"gloss": "thuê",
+"words": [
+{
+"word": "家賃",
+"reading": "やちん",
+"meaning": "Tiền thuê nhà"
+},
+{
+"word": "賃金",
+"reading": "ちんぎん",
+"meaning": "Tiền công"
+}
+]
+},
+{
+"char": "痛",
+"hanviet": "THỐNG",
+"gloss": "đau",
+"words": [
+{
+"word": "痛い",
+"reading": "いたい",
+"meaning": "Đau"
+},
+{
+"word": "頭痛",
+"reading": "ずつう",
+"meaning": "Đau đầu"
+},
+{
+"word": "苦痛",
+"reading": "くつう",
+"meaning": "Đau khổ"
+}
+]
+},
+{
+"char": "敵",
+"hanviet": "ĐỊCH",
+"gloss": "địch thủ",
+"words": [
+{
+"word": "敵",
+"reading": "てき",
+"meaning": "Kẻ địch"
+},
+{
+"word": "素敵",
+"reading": "すてき",
+"meaning": "Tuyệt vời"
+}
+]
+},
+{
+"char": "展",
+"hanviet": "TRIỂN",
+"gloss": "phát triển",
+"words": [
+{
+"word": "発展",
+"reading": "はってん",
+"meaning": "Phát triển"
+},
+{
+"word": "展示",
+"reading": "てんじ",
+"meaning": "Triển lãm/Trưng bày"
+}
+]
+},
+{
+"char": "党",
+"hanviet": "ĐẢNG",
+"gloss": "đảng phái",
+"words": [
+{
+"word": "政党",
+"reading": "せいとう",
+"meaning": "Chính đảng"
+},
+{
+"word": "甘党",
+"reading": "あまとう",
+"meaning": "Người thích đồ ngọt"
+}
+]
+},
+{
+"char": "糖",
+"hanviet": "ĐƯỜNG",
+"gloss": "chất đường",
+"words": [
+{
+"word": "砂糖",
+"reading": "さとう",
+"meaning": "Đường"
+}
+]
+},
+{
+"char": "討",
+"hanviet": "THẢO",
+"gloss": "thảo luận",
+"words": [
+{
+"word": "検討",
+"reading": "けんとう",
+"meaning": "Cân nhắc"
+},
+{
+"word": "討論",
+"reading": "とうろん",
+"meaning": "Thảo luận"
+}
+]
+},
+{
+"char": "届",
+"hanviet": "GIỚI",
+"gloss": "gửi đến",
+"words": [
+{
+"word": "届く",
+"reading": "とどく",
+"meaning": "Đến nơi"
+},
+{
+"word": "届ける",
+"reading": "とどける",
+"meaning": "Gửi đến/Đưa đến"
+}
+]
+},
+{
+"char": "難",
+"hanviet": "NAN",
+"gloss": "gian nan",
+"words": [
+{
+"word": "難しい",
+"reading": "むずかしい",
+"meaning": "Khó"
+},
+{
+"word": "困難",
+"reading": "こんなん",
+"meaning": "Khó khăn"
+},
+{
+"word": "避難",
+"reading": "ひなん",
+"meaning": "Lánh nạn"
+}
+]
+},
+{
+"char": "乳",
+"hanviet": "NHŨ",
+"gloss": "sữa",
+"words": [
+{
+"word": "牛乳",
+"reading": "ぎゅうにゅう",
+"meaning": "Sữa bò"
+},
+{
+"word": "母乳",
+"reading": "ぼにゅう",
+"meaning": "Sữa mẹ"
+}
+]
+},
+{
+"char": "認",
+"hanviet": "NHẬN",
+"gloss": "xác nhận",
+"words": [
+{
+"word": "認める",
+"reading": "みとめる",
+"meaning": "Thừa nhận/Chấp nhận"
+},
+{
+"word": "確認",
+"reading": "かくにん",
+"meaning": "Xác nhận"
+}
+]
+},
+{
+"char": "納",
+"hanviet": "NẠP",
+"gloss": "nộp",
+"words": [
+{
+"word": "納豆",
+"reading": "なっとう",
+"meaning": "Món Natto"
+},
+{
+"word": "納める",
+"reading": "おさめる",
+"meaning": "Nộp/Đóng (thuế)"
+}
+]
+},
+{
+"char": "脳",
+"hanviet": "NÃO",
+"gloss": "bộ não",
+"words": [
+{
+"word": "頭脳",
+"reading": "ずのう",
+"meaning": "Đầu óc/Trí tuệ"
+},
+{
+"word": "首脳",
+"reading": "しゅのう",
+"meaning": "Nguyên thủ/Lãnh đạo"
+}
+]
+},
+{
+"char": "派",
+"hanviet": "PHÁI",
+"gloss": "đảng phái",
+"words": [
+{
+"word": "立派",
+"reading": "りっぱ",
+"meaning": "Tuyệt vời, xuất sắc"
+},
+{
+"word": "派手",
+"reading": "はで",
+"meaning": "Lòe loẹt, sặc sỡ"
+}
+]
+},
+{
+"char": "俳",
+"hanviet": "BÀI",
+"gloss": "nghệ sĩ",
+"words": [
+{
+"word": "俳句",
+"reading": "はいく",
+"meaning": "Thơ Haiku"
+},
+{
+"word": "俳優",
+"reading": "はいゆう",
+"meaning": "Diễn viên"
+}
+]
+},
+{
+"char": "拝",
+"hanviet": "BÁI",
+"gloss": "khấn bái",
+"words": [
+{
+"word": "拝見",
+"reading": "はいけん",
+"meaning": "Xem (khiêm nhường)"
+},
+{
+"word": "拝む",
+"reading": "おがむ",
+"meaning": "Chắp tay cầu nguyện"
+}
+]
+},
+{
+"char": "背",
+"hanviet": "BỐI",
+"gloss": "cái lưng",
+"words": [
+{
+"word": "背中",
+"reading": "せなか",
+"meaning": "Lưng"
+},
+{
+"word": "背景",
+"reading": "はいけい",
+"meaning": "Bối cảnh/Phông nền"
+},
+{
+"word": "背",
+"reading": "せ",
+"meaning": "Chiều cao"
+}
+]
+},
+{
+"char": "肺",
+"hanviet": "PHẾ",
+"gloss": "phổi",
+"words": [
+{
+"word": "肺",
+"reading": "はい",
+"meaning": "Phổi"
+},
+{
+"word": "肺炎",
+"reading": "はいえん",
+"meaning": "Viêm phổi"
+}
+]
+},
+{
+"char": "班",
+"hanviet": "BAN",
+"gloss": "nhóm",
+"words": [
+{
+"word": "班",
+"reading": "はん",
+"meaning": "Nhóm/Tổ"
+},
+{
+"word": "班長",
+"reading": "はんちょう",
+"meaning": "Tổ trưởng"
+}
+]
+},
+{
+"char": "晩",
+"hanviet": "VÃN",
+"gloss": "buổi tối",
+"words": [
+{
+"word": "今晩",
+"reading": "こんばん",
+"meaning": "Tối nay"
+},
+{
+"word": "晩ご飯",
+"reading": "ばんごはん",
+"meaning": "Cơm tối"
+},
+{
+"word": "毎晩",
+"reading": "まいばん",
+"meaning": "Mỗi tối"
+}
+]
+},
+{
+"char": "否",
+"hanviet": "PHỦ",
+"gloss": "phủ nhận",
+"words": [
+{
+"word": "否定",
+"reading": "ひてい",
+"meaning": "Phủ định"
+},
+{
+"word": "拒否",
+"reading": "きょひ",
+"meaning": "Cự tuyệt"
+}
+]
+},
+{
+"char": "批",
+"hanviet": "PHÊ",
+"gloss": "phê bình",
+"words": [
+{
+"word": "批判",
+"reading": "ひはん",
+"meaning": "Phê phán"
+},
+{
+"word": "批評",
+"reading": "ひひょう",
+"meaning": "Phê bình"
+}
+]
+},
+{
+"char": "秘",
+"hanviet": "BÍ",
+"gloss": "bí mật",
+"words": [
+{
+"word": "秘密",
+"reading": "ひみつ",
+"meaning": "Bí mật"
+},
+{
+"word": "秘書",
+"reading": "ひしょ",
+"meaning": "Thư ký"
+}
+]
+},
+{
+"char": "俵",
+"hanviet": "BIỂU",
+"gloss": "bao, túi",
+"words": [
+{
+"word": "俵",
+"reading": "たわら",
+"meaning": "Bao rơm/Bao gạo"
+}
+]
+},
+{
+"char": "腹",
+"hanviet": "PHÚC",
+"gloss": "cái bụng",
+"words": [
+{
+"word": "お腹",
+"reading": "おなか",
+"meaning": "Bụng"
+},
+{
+"word": "空腹",
+"reading": "くうふく",
+"meaning": "Đói bụng"
+}
+]
+},
+{
+"char": "奮",
+"hanviet": "PHẤN",
+"gloss": "hưng phấn",
+"words": [
+{
+"word": "興奮",
+"reading": "こうふん",
+"meaning": "Hưng phấn/Kích động"
+},
+{
+"word": "奮闘",
+"reading": "ふんとう",
+"meaning": "Phấn đấu"
+}
+]
+},
+{
+"char": "並",
+"hanviet": "TỊNH",
+"gloss": "xếp hàng",
+"words": [
+{
+"word": "並ぶ",
+"reading": "ならぶ",
+"meaning": "Xếp hàng"
+},
+{
+"word": "並木",
+"reading": "なみき",
+"meaning": "Hàng cây"
+},
+{
+"word": "並べる",
+"reading": "ならべる",
+"meaning": "Sắp xếp/Bày ra"
+}
+]
+},
+{
+"char": "閉",
+"hanviet": "BẾ",
+"gloss": "đóng",
+"words": [
+{
+"word": "閉める",
+"reading": "しめる",
+"meaning": "Đóng"
+},
+{
+"word": "閉じる",
+"reading": "とじる",
+"meaning": "Gấp lại/Nhắm mắt"
+},
+{
+"word": "閉会",
+"reading": "へいかい",
+"meaning": "Bế mạc"
+}
+]
+},
+{
+"char": "陛",
+"hanviet": "BỆ",
+"gloss": "bệ hạ",
+"words": [
+{
+"word": "陛下",
+"reading": "へいか",
+"meaning": "Bệ hạ"
+}
+]
+},
+{
+"char": "片",
+"hanviet": "PHIẾN",
+"gloss": "mảnh, tấm",
+"words": [
+{
+"word": "片付け",
+"reading": "かたづけ",
+"meaning": "Dọn dẹp"
+},
+{
+"word": "片道",
+"reading": "かたみち",
+"meaning": "Đường 1 chiều"
+},
+{
+"word": "破片",
+"reading": "はへん",
+"meaning": "Mảnh vỡ"
+}
+]
+},
+{
+"char": "補",
+"hanviet": "BỔ",
+"gloss": "bổ sung",
+"words": [
+{
+"word": "候補",
+"reading": "こうほ",
+"meaning": "Ứng cử viên"
+},
+{
+"word": "補う",
+"reading": "おぎなう",
+"meaning": "Bổ sung"
+}
+]
+},
+{
+"char": "暮",
+"hanviet": "MỘ",
+"gloss": "trời tối",
+"words": [
+{
+"word": "暮らす",
+"reading": "くらす",
+"meaning": "Sinh sống"
+},
+{
+"word": "夕暮れ",
+"reading": "ゆうぐれ",
+"meaning": "Hoàng hôn/Chiều tà"
+}
+]
+},
+{
+"char": "宝",
+"hanviet": "BẢO",
+"gloss": "quý hiếm",
+"words": [
+{
+"word": "宝物",
+"reading": "たからもの",
+"meaning": "Báu vật"
+},
+{
+"word": "宝石",
+"reading": "ほうせき",
+"meaning": "Đá quý"
+}
+]
+},
+{
+"char": "訪",
+"hanviet": "PHỎNG",
+"gloss": "viếng thăm",
+"words": [
+{
+"word": "訪問",
+"reading": "ほうもん",
+"meaning": "Thăm hỏi"
+},
+{
+"word": "訪ねる",
+"reading": "たずねる",
+"meaning": "Ghé thăm"
+}
+]
+},
+{
+"char": "亡",
+"hanviet": "VONG",
+"gloss": "tử vong",
+"words": [
+{
+"word": "亡くなる",
+"reading": "なくなる",
+"meaning": "Mất/Qua đời"
+},
+{
+"word": "死亡",
+"reading": "しぼう",
+"meaning": "Tử vong"
+}
+]
+},
+{
+"char": "忘",
+"hanviet": "VONG",
+"gloss": "quên",
+"words": [
+{
+"word": "忘れる",
+"reading": "わすれる",
+"meaning": "Quên"
+},
+{
+"word": "忘年会",
+"reading": "ぼうねんかい",
+"meaning": "Tiệc tất niên"
+}
+]
+},
+{
+"char": "棒",
+"hanviet": "BỔNG",
+"gloss": "cái gậy",
+"words": [
+{
+"word": "泥棒",
+"reading": "どろぼう",
+"meaning": "Kẻ trộm"
+},
+{
+"word": "棒",
+"reading": "ぼう",
+"meaning": "Cái gậy"
+}
+]
+},
+{
+"char": "枚",
+"hanviet": "MAI",
+"gloss": "đếm vật mỏng",
+"words": [
+{
+"word": "〜枚",
+"reading": "〜まい",
+"meaning": "Tờ/Tấm (đếm vật mỏng)"
+},
+{
+"word": "枚数",
+"reading": "まいすう",
+"meaning": "Số tờ"
+}
+]
+},
+{
+"char": "幕",
+"hanviet": "MẠC",
+"gloss": "cái rèm, khai mạc",
+"words": [
+{
+"word": "開幕",
+"reading": "かいまく",
+"meaning": "Khai mạc"
+},
+{
+"word": "字幕",
+"reading": "じまく",
+"meaning": "Phụ đề"
+}
+]
+},
+{
+"char": "密",
+"hanviet": "MẬT",
+"gloss": "bí mật",
+"words": [
+{
+"word": "秘密",
+"reading": "ひみつ",
+"meaning": "Bí mật"
+},
+{
+"word": "密度",
+"reading": "みつど",
+"meaning": "Mật độ"
+}
+]
+},
+{
+"char": "盟",
+"hanviet": "MINH",
+"gloss": "đồng mình",
+"words": [
+{
+"word": "同盟",
+"reading": "どうめい",
+"meaning": "Đồng minh"
+},
+{
+"word": "加盟",
+"reading": "かめい",
+"meaning": "Gia nhập"
+}
+]
+},
+{
+"char": "模",
+"hanviet": "MÔ",
+"gloss": "mô hình",
+"words": [
+{
+"word": "模様",
+"reading": "もよう",
+"meaning": "Hoa văn"
+},
+{
+"word": "規模",
+"reading": "きぼ",
+"meaning": "Quy mô"
+},
+{
+"word": "模型",
+"reading": "もけい",
+"meaning": "Mô hình"
+}
+]
+},
+{
+"char": "訳",
+"hanviet": "DỊCH",
+"gloss": "phiên dịch",
+"words": [
+{
+"word": "翻訳",
+"reading": "ほんやく",
+"meaning": "Biên dịch"
+},
+{
+"word": "言い訳",
+"reading": "いいわけ",
+"meaning": "Viện cớ/Lý do"
+},
+{
+"word": "訳",
+"reading": "わけ",
+"meaning": "Lý do/Ý nghĩa"
+}
+]
+},
+{
+"char": "優",
+"hanviet": "ƯU",
+"gloss": "ưu tú",
+"words": [
+{
+"word": "優しい",
+"reading": "やさしい",
+"meaning": "Hiền hậu/Tốt bụng"
+},
+{
+"word": "優勝",
+"reading": "ゆうしょう",
+"meaning": "Vô địch"
+},
+{
+"word": "俳優",
+"reading": "はいゆう",
+"meaning": "Diễn viên"
+}
+]
+},
+{
+"char": "郵",
+"hanviet": "BƯU",
+"gloss": "bưu cục",
+"words": [
+{
+"word": "郵便局",
+"reading": "ゆうびんきょく",
+"meaning": "Bưu điện"
+},
+{
+"word": "郵送",
+"reading": "ゆうそう",
+"meaning": "Gửi qua bưu điện"
+}
+]
+},
+{
+"char": "預",
+"hanviet": "DỰ",
+"gloss": "gửi",
+"words": [
+{
+"word": "預ける",
+"reading": "あずける",
+"meaning": "Gửi/Ký gửi"
+},
+{
+"word": "預金",
+"reading": "よきん",
+"meaning": "Tiền gửi ngân hàng"
+}
+]
+},
+{
+"char": "幼",
+"hanviet": "ẤU",
+"gloss": "ấu thơ",
+"words": [
+{
+"word": "幼児",
+"reading": "ようじ",
+"meaning": "Trẻ thơ"
+},
+{
+"word": "幼い",
+"reading": "おさない",
+"meaning": "Non nớt/Bé bỏng"
+}
+]
+},
+{
+"char": "欲",
+"hanviet": "DỤC",
+"gloss": "dục vọng",
+"words": [
+{
+"word": "欲しい",
+"reading": "ほしい",
+"meaning": "Muốn"
+},
+{
+"word": "食欲",
+"reading": "しょくよく",
+"meaning": "Thèm ăn"
+},
+{
+"word": "意欲",
+"reading": "いよく",
+"meaning": "Ý muốn"
+}
+]
+},
+{
+"char": "翌",
+"hanviet": "DỰC",
+"gloss": "ngày mai",
+"words": [
+{
+"word": "翌日",
+"reading": "よくじつ",
+"meaning": "Ngày hôm sau"
+},
+{
+"word": "翌年",
+"reading": "よくねん",
+"meaning": "Năm sau đó"
+}
+]
+},
+{
+"char": "乱",
+"hanviet": "LOẠN",
+"gloss": "rối loạn",
+"words": [
+{
+"word": "混乱",
+"reading": "こんらん",
+"meaning": "Hỗn loạn"
+},
+{
+"word": "乱暴",
+"reading": "らんぼう",
+"meaning": "Thô bạo"
+},
+{
+"word": "乱れる",
+"reading": "みだれる",
+"meaning": "Rối loạn"
+}
+]
+},
+{
+"char": "卵",
+"hanviet": "NOÃN",
+"gloss": "trứng",
+"words": [
+{
+"word": "卵",
+"reading": "たまご",
+"meaning": "Trứng"
+}
+]
+},
+{
+"char": "覧",
+"hanviet": "LÃM",
+"gloss": "triển lãm",
+"words": [
+{
+"word": "ご覧になる",
+"reading": "ごらんになる",
+"meaning": "Xem (kính ngữ)"
+},
+{
+"word": "展覧会",
+"reading": "てんらんかい",
+"meaning": "Triển lãm"
+}
+]
+},
+{
+"char": "裏",
+"hanviet": "LÝ",
+"gloss": "mặt trái",
+"words": [
+{
+"word": "裏",
+"reading": "うら",
+"meaning": "Mặt sau"
+},
+{
+"word": "裏切る",
+"reading": "うらぎる",
+"meaning": "Phản bội"
+},
+{
+"word": "裏口",
+"reading": "うらぐち",
+"meaning": "Cửa sau"
+}
+]
+},
+{
+"char": "律",
+"hanviet": "LUẬT",
+"gloss": "luật pháp",
+"words": [
+{
+"word": "法律",
+"reading": "ほうりつ",
+"meaning": "Pháp luật"
+},
+{
+"word": "規律",
+"reading": "きりつ",
+"meaning": "Kỷ luật"
+}
+]
+},
+{
+"char": "臨",
+"hanviet": "LÂM",
+"gloss": "lâm thời",
+"words": [
+{
+"word": "臨時",
+"reading": "りんじ",
+"meaning": "Tạm thời"
+}
+]
+},
+{
+"char": "朗",
+"hanviet": "LÃNG",
+"gloss": "chiếu sáng",
+"words": [
+{
+"word": "朗らか",
+"reading": "ほがらか",
+"meaning": "Vui vẻ/Sáng sủa"
+}
+]
+},
+{
+"char": "論",
+"hanviet": "LUẬN",
+"gloss": "thảo luận",
+"words": [
+{
+"word": "論文",
+"reading": "ろんぶん",
+"meaning": "Luận văn"
+},
+{
+"word": "結論",
+"reading": "けつろん",
+"meaning": "Kết luận"
+},
+{
+"word": "議論",
+"reading": "ぎろん",
+"meaning": "Thảo luận"
+}
+]
+}
+]
