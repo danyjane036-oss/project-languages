@@ -191,6 +191,24 @@ export const posOf = (id: string): Pos => {
 }
 export const POS_TEXT: Record<Pos, string> = { n: 'text-pos-n', v: 'text-pos-v', a: 'text-pos-a', d: 'text-pos-d' }
 export const POS_LABEL: Record<Pos, string> = { n: 'Danh từ', v: 'Động từ', a: 'Tính từ', d: 'Phó từ, cụm khác' }
+/** Loại từ hiển thị ở cột "Loại từ": nhãn, màu, và nhóm nếu là động từ (I/II/III) hoặc kiểu tính từ (い/な). */
+export function wordClass(w: Pick<Word, 'id' | 'word' | 'reading' | 'type' | 'group'>): { pos: Pos; label: string; sub?: string } {
+  const pos = posOf(w.id)
+  const g = w.group.replace(/Nhóm\s*/i, '').trim()
+  if (pos === 'v') {
+    const base = w.word.replace(/いて$/, 'く').replace(/って$/, 'う')
+    const group = g === 'I' || g === 'II' || g === 'III' ? g : toVerb(base, base === w.word ? w.reading : base, w.group)?.group
+    return { pos, label: 'Động từ', sub: group ? `nhóm ${group}` : undefined }
+  }
+  if (pos === 'a') {
+    const kind = g === 'い' || g === 'な' ? g : /な[)）]?$|「な」/.test(w.word) ? 'な' : /い$/.test(w.word.replace(/[（(].*?[)）]/g, '')) ? 'い' : /[一-鿿]$/.test(w.word) ? 'な' : undefined
+    return { pos, label: 'Tính từ', sub: kind ? `đuôi ${kind}` : undefined }
+  }
+  if (pos === 'n') return { pos, label: w.type === 'từ để hỏi' ? 'Từ để hỏi' : 'Danh từ' }
+  const special: Record<string, string> = { Adv: 'Phó từ', Exp: 'Cụm từ', Conj: 'Liên từ', Pref: 'Tiền tố', 'từ để hỏi': 'Từ để hỏi' }
+  return { pos, label: special[w.type] ?? (posMap[w.id] === 'd' ? 'Phó từ' : 'Cụm từ') }
+}
+
 export interface WordMark {
   form: string
   pos: Pos
@@ -201,16 +219,21 @@ export function newWordForms(lessonKey: string): WordMark[] {
   const l = getLesson(lessonKey)
   if (!l) return []
   const out = new Map<string, Pos>()
-  for (const w of l.words) {
-    const pos = posOf(w.id)
-    for (const raw of w.word.split(/[、,，/／・]/)) {
-      const v = raw.replace(/[（(].*?[)）]/g, '').replace(/「.*?」/g, '').replace(/[〜~～\s]/g, '')
-      if (!v) continue
-      const hasKanji = /[一-鿿々]/.test(v)
-      if (!hasKanji && v.length < 2) continue
-      if (!out.has(v)) out.set(v, pos)
-      if (v.length > 1 && /[るうくぐすつぬぶむいた]$/.test(v) && (hasKanji || v.length > 2) && !out.has(v.slice(0, -1))) out.set(v.slice(0, -1), pos)
-    }
-  }
+  for (const w of l.words) for (const m of wordForms(w)) if (!out.has(m.form)) out.set(m.form, m.pos)
   return [...out].map(([form, pos]) => ({ form, pos }))
+}
+
+/** Các dạng chữ của một từ (bỏ chú thích, thêm gốc khi chia) kèm loại từ. */
+export function wordForms(w: Pick<Word, 'id' | 'word'>): WordMark[] {
+  const pos = posOf(w.id)
+  const out: WordMark[] = []
+  for (const raw of w.word.split(/[、,，/／・]/)) {
+    const v = raw.replace(/[（(].*?[)）]/g, '').replace(/「.*?」/g, '').replace(/[〜~～\s]/g, '')
+    if (!v) continue
+    const hasKanji = /[一-鿿々]/.test(v)
+    if (!hasKanji && v.length < 2) continue
+    out.push({ form: v, pos })
+    if (v.length > 1 && /[るうくぐすつぬぶむいた]$/.test(v) && (hasKanji || v.length > 2)) out.push({ form: v.slice(0, -1), pos })
+  }
+  return out
 }

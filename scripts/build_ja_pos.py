@@ -49,13 +49,21 @@ def guess(word: str) -> str:
     return "o"
 
 
+# Sửa tay những từ đoán sai (theo chữ của từ).
+OVERRIDE = {
+    "お守り": "n", "読み方": "n", "センチ": "n", "ソフト": "n", "有名人": "n", "いい天気": "n",
+    "細かいお金": "n", "強い言葉": "n", "おかえり(なさい)": "o", "どんな～": "o", "大変ですね": "o",
+    "いいですよ": "o", "～や": "o", "~おめでとう": "o", "たくさん": "d", "早く": "d", "そんなに": "d",
+}
+
+
 def main():
     vocab = json.loads(VOCAB.read_text(encoding="utf-8"))
     out = {}
     for w in vocab:
         if w["level"] not in ("N5", "N4"):
             continue
-        out[w["id"]] = TYPE_MAP.get(w["type"].strip()) or guess(w["word"])
+        out[w["id"]] = OVERRIDE.get(w["word"]) or TYPE_MAP.get(w["type"].strip()) or guess(w["word"])
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
     from collections import Counter
     print(len(out), Counter(out.values()))

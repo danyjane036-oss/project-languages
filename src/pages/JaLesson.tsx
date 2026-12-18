@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useParams } from 'react-router'
 import { BackLink, Bar, Card, LANG_COLOR, PillLink, Ruby, SpeakButton } from '../components/ui'
 import { useCardMap, useEdits, useKnownKanji, useSetting } from '../lib/hooks'
-import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, posOf, type Word } from '../lib/ja'
+import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, wordClass, wordForms, POS_TEXT, type Word } from '../lib/ja'
 import { lessonProgress, setLessonFlag, useCurrentLesson, useLessonFlags } from '../lib/progress'
 import { db, logActivity, setSetting } from '../lib/db'
 import { JaGrammarTab } from '../components/JaGrammar'
@@ -210,6 +210,17 @@ function useCardPhotoCounts() {
   }, [])
 }
 
+/** Cột "Loại từ": chữ theo màu loại từ, động từ kèm nhóm, tính từ kèm đuôi い/な. */
+function WordClassCell({ w }: { w: Word }) {
+  const c = wordClass(w)
+  return (
+    <div className={`order-3 col-span-2 flex flex-wrap items-baseline gap-x-1.5 text-sm font-extrabold sm:order-none sm:col-span-1 sm:flex-col sm:pt-1 ${POS_TEXT[c.pos]}`}>
+      <span>{c.label}</span>
+      {c.sub && <span className="text-xs">{c.sub}</span>}
+    </div>
+  )
+}
+
 function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
   const edits = useEdits()
   const known = useKnownKanji()
@@ -267,30 +278,35 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
         </div>
       </div>
       <div className="flex flex-col">
+        <div className="hidden grid-cols-[minmax(150px,1fr)_110px_minmax(200px,2fr)_auto] gap-x-4 border-b-2 border-line pb-2 text-xs font-extrabold text-muted sm:grid">
+          <span>Từ</span>
+          <span>Loại từ</span>
+          <span>Nghĩa</span>
+          <span>Trạng thái</span>
+        </div>
         {list.map((w) => {
           const ex = exampleOf(w.word)
           const fl = flags[w.word]
           const c = cards?.get(`v:${w.id}`)
           return (
-            <div key={w.id} className="grid grid-cols-[minmax(150px,1.1fr)_minmax(150px,1.6fr)_auto] items-start gap-4 border-b border-[#ECE6DF] py-3.5">
-              <div className="flex items-start gap-2">
+            <div key={w.id} className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-4 gap-y-2 border-b border-[#ECE6DF] py-3.5 sm:grid-cols-[minmax(150px,1fr)_110px_minmax(200px,2fr)_auto]">
+              <div className="order-1 flex items-start gap-2 sm:order-none">
                 <SpeakButton text={w.reading || w.word} />
                 <div className="flex flex-col">
                   <span className="font-jp text-xl font-bold">{w.word}</span>
                   {w.reading && w.reading !== w.word && <span className="font-jp text-sm text-muted">{w.reading}</span>}
                 </div>
               </div>
-              <div className="flex flex-col gap-1">
+              <WordClassCell w={w} />
+              <div className="order-4 col-span-2 flex flex-col gap-1 sm:order-none sm:col-span-1">
                 <span className="font-semibold">{w.meaning}</span>
-                <span className="text-xs font-bold text-muted">
-                  {[w.hanviet, w.type, w.group && `nhóm ${w.group}`].filter(Boolean).join(' · ')}
-                </span>
+                {w.hanviet && <span className="text-xs font-bold text-muted">{w.hanviet}</span>}
                 {showEx && ex && (
                   <div className="mt-1 flex items-start gap-2 rounded-2xl bg-paper px-3 py-2">
                     <SpeakButton text={ex.ja} />
                     <div className="flex flex-col">
                       <span className="text-[17px] leading-loose">
-                        <Ruby text={ex.ja} mode={furi} known={known} highlight={w.word.replace(/[（(].*?[)）]/g, '').slice(0, 2)} highlightPos={posOf(w.id)} />
+                        <Ruby text={ex.ja} mode={furi} known={known} words={wordForms(w)} />
                       </span>
                       <span className="text-sm text-muted">{ex.vi}</span>
                     </div>
@@ -311,7 +327,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
                 )}
               </div>
               <span
-                className={`rounded-full px-2.5 py-1 text-[11px] font-extrabold ${
+                className={`order-2 justify-self-end rounded-full px-2.5 py-1 text-[11px] font-extrabold sm:order-none ${
                   !c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'
                 }`}
               >
