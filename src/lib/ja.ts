@@ -175,3 +175,25 @@ export function parseRuby(s: string): { base: string; ruby?: string }[] {
 }
 
 export const KANJI_RE = /[一-鿿々]/g
+
+/**
+ * Các dạng chữ để tô "từ mới" của một bài trong câu tiếng Nhật.
+ * Lấy chữ gốc (bỏ phần trong ngoặc, dấu 〜), thêm gốc của động từ/tính từ (食べる → 食べ) để khớp cả khi đã chia.
+ * Bỏ từ chỉ gồm 1 chữ kana vì dễ khớp nhầm.
+ */
+export function newWordForms(lessonKey: string): string[] {
+  const l = getLesson(lessonKey)
+  if (!l) return []
+  const out = new Set<string>()
+  for (const w of l.words) {
+    for (const raw of w.word.split(/[、,，/／・]/)) {
+      const v = raw.replace(/[（(].*?[)）]/g, '').replace(/「.*?」/g, '').replace(/[〜~～\s]/g, '')
+      if (!v) continue
+      const hasKanji = /[一-鿿々]/.test(v)
+      if (!hasKanji && v.length < 2) continue
+      out.add(v)
+      if (v.length > 1 && /[るうくぐすつぬぶむいた]$/.test(v) && (hasKanji || v.length > 2)) out.add(v.slice(0, -1))
+    }
+  }
+  return [...out]
+}

@@ -59,23 +59,35 @@ export function SpeakButton({ text, lang = 'ja-JP' }: { text: string; lang?: 'ja
 /**
  * Hiển thị câu có furigana {漢字|かな}.
  * mode "smart": chỉ hiện furigana cho chữ có kanji bạn chưa học.
+ * highlight: tô một chuỗi. words: tô các từ mới (khớp trên chữ gốc, kể cả khi từ nằm qua nhiều cụm furigana).
  */
 export function Ruby({
   text,
   mode = 'smart',
   known,
   highlight,
+  words,
 }: {
   text: string
   mode?: 'all' | 'smart' | 'none'
   known?: Set<string>
   highlight?: string
+  words?: string[]
 }) {
+  const parts = parseRuby(text)
+  const marks = words?.length ? markRanges(parts.map((p) => p.base).join(''), words) : null
+  let pos = 0
   return (
     <span className="font-jp">
-      {parseRuby(text).map((p, i) => {
-        const hl = highlight && p.base.includes(highlight)
-        const body = hl ? <mark className="rounded bg-sun px-0.5">{p.base}</mark> : p.base
+      {parts.map((p, i) => {
+        const start = pos
+        pos += p.base.length
+        let body: ReactNode = p.base
+        if (marks) {
+          if (p.ruby) {
+            if (marks.slice(start, pos).some(Boolean)) body = <mark className="rounded bg-sun/70 px-0.5 text-ink">{p.base}</mark>
+          } else body = splitMarks(p.base, marks.slice(start, pos))
+        } else if (highlight && p.base.includes(highlight)) body = <mark className="rounded bg-sun px-0.5">{p.base}</mark>
         if (!p.ruby || mode === 'none') return <span key={i}>{body}</span>
         if (mode === 'smart' && known) {
           const ks = p.base.match(KANJI_RE) ?? []
@@ -90,6 +102,33 @@ export function Ruby({
       })}
     </span>
   )
+}
+
+/** Đánh dấu từng ký tự thuộc một từ trong danh sách (ưu tiên từ dài). */
+function markRanges(plain: string, words: string[]): boolean[] {
+  const m = new Array<boolean>(plain.length).fill(false)
+  for (const w of [...words].sort((a, b) => b.length - a.length)) {
+    let i = plain.indexOf(w)
+    while (i >= 0) {
+      for (let k = i; k < i + w.length; k++) m[k] = true
+      i = plain.indexOf(w, i + w.length)
+    }
+  }
+  return m
+}
+
+function splitMarks(s: string, m: boolean[]): ReactNode {
+  if (!m.some(Boolean)) return s
+  const out: ReactNode[] = []
+  let k = 0
+  while (k < s.length) {
+    let j = k
+    while (j < s.length && m[j] === m[k]) j++
+    const chunk = s.slice(k, j)
+    out.push(m[k] ? <mark key={k} className="rounded bg-sun/70 px-0.5 text-ink">{chunk}</mark> : chunk)
+    k = j
+  }
+  return out
 }
 
 export function BackLink({ to, children }: { to: string; children: ReactNode }) {

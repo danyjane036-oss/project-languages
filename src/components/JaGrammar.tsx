@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { Card, Ruby, SpeakButton } from './ui'
 import { setSetting } from '../lib/db'
 import { useKnownKanji, useSetting } from '../lib/hooks'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
+import { newWordForms } from '../lib/ja'
 import { READING_LINKS } from '../lib/links'
 
 type Furi = 'all' | 'smart' | 'none'
@@ -11,6 +12,7 @@ type Sub = 'points' | 'reading' | 'drills'
 /** Tab "Ngữ pháp + Đọc hiểu" của một bài tiếng Nhật. */
 export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string; done: boolean; onToggle: (v: boolean) => void }) {
   const L = grammarOf(lessonKey)
+  const words = useMemo(() => newWordForms(lessonKey), [lessonKey])
   const [sub, setSub] = useState<Sub>('points')
   const furi = useSetting<Furi>('ja.furigana', 'smart')
   const known = useKnownKanji()
@@ -67,8 +69,9 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
       {sub === 'points' && (
         <>
           <Card className="flex flex-col px-6 py-3 sm:px-8">
+            <Legend />
             {L.points.map((p, i) => (
-              <PointRow key={p.id} p={p} index={i + 1} furi={furi} known={known} />
+              <PointRow key={p.id} p={p} index={i + 1} furi={furi} known={known} words={words} />
             ))}
           </Card>
           <Card className="flex flex-wrap items-center justify-between gap-4 px-8 py-5">
@@ -81,7 +84,7 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
       )}
       {sub === 'reading' && (
         <>
-          {L.reading ? <ReadingCard r={L.reading} furi={furi} known={known} /> : <Card className="px-8 py-6 text-muted">Bài này chưa có bài đọc.</Card>}
+          {L.reading ? <ReadingCard r={L.reading} furi={furi} known={known} words={words} /> : <Card className="px-8 py-6 text-muted">Bài này chưa có bài đọc.</Card>}
           <Card className="flex flex-wrap items-center justify-between gap-4 px-8 py-5">
             <DoneToggle done={done} onToggle={onToggle} />
             <span className="flex flex-wrap gap-2 text-sm">
@@ -113,7 +116,42 @@ function DoneToggle({ done, onToggle }: { done: boolean; onToggle: (v: boolean) 
 
 /* ───────── Một điểm ngữ pháp (bản gọn) ───────── */
 
-function PointRow({ p, index, furi, known }: { p: GrammarPoint; index: number; furi: Furi; known?: Set<string> }) {
+function Legend() {
+  return (
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-[#ECE6DF] py-3 text-xs font-bold text-muted">
+      <span className="inline-flex items-center gap-1.5">
+        <span className="h-3.5 w-6 rounded-full bg-mint" /> Cấu trúc
+      </span>
+      <span className="inline-flex items-center gap-1.5">
+        <span className="h-3.5 w-6 rounded-full bg-sand" /> Câu ví dụ
+      </span>
+      <span className="inline-flex items-center gap-1.5">
+        <mark className="rounded bg-sun/70 px-1 font-jp text-ink">新</mark> Từ mới của bài
+      </span>
+    </div>
+  )
+}
+
+/** Tô các chỗ trống trong cấu trúc (N, N1, V, Aい, Aな…) thành ô trắng để nổi lên trên nền mint. */
+function FormText({ form }: { form: string }) {
+  const out: ReactNode[] = []
+  const re = /(N[1-3]?|V|A[いな])(?![a-zA-Zà-ỹÀ-Ỹ])/g
+  let last = 0
+  let m: RegExpExecArray | null
+  while ((m = re.exec(form))) {
+    if (m.index > last) out.push(form.slice(last, m.index))
+    out.push(
+      <span key={m.index} className="mx-0.5 inline-block rounded-lg bg-white px-1.5 font-sans text-base font-extrabold leading-snug">
+        {m[1]}
+      </span>,
+    )
+    last = m.index + m[0].length
+  }
+  if (last < form.length) out.push(form.slice(last))
+  return <>{out}</>
+}
+
+function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: Furi; known?: Set<string>; words: string[] }) {
   const [open, setOpen] = useState(false)
   const ex = p.examples[0]
   return (
@@ -124,17 +162,20 @@ function PointRow({ p, index, furi, known }: { p: GrammarPoint; index: number; f
         <span className="font-extrabold">→ {p.meaning}</span>
       </div>
       {p.form && (
-        <div className="self-start rounded-2xl border-2 border-dashed border-line px-4 py-2 font-jp text-lg">
-          <span className="mr-2 font-sans text-xs font-extrabold text-muted">CẤU TRÚC</span>
-          {p.form}
+        <div className="flex flex-col gap-1 self-start rounded-2xl bg-mint px-4 py-2.5">
+          <span className="text-[11px] font-extrabold tracking-[.08em] text-[#1F3D33]">CẤU TRÚC</span>
+          <span className="font-jp text-lg font-bold leading-relaxed">
+            <FormText form={p.form} />
+          </span>
         </div>
       )}
       {ex && (
-        <div className="flex items-start gap-2">
+        <div className="flex items-start gap-2 rounded-2xl bg-sand px-3 py-2">
           <SpeakButton text={ex.ja} />
           <div className="flex flex-col">
+            <span className="text-[11px] font-extrabold tracking-[.08em] text-muted">VÍ DỤ</span>
             <span className="text-lg leading-[2]">
-              <Ruby text={ex.ja} mode={furi} known={known} />
+              <Ruby text={ex.ja} mode={furi} known={known} words={words} />
             </span>
             <span className="text-sm text-muted">{ex.vi}</span>
           </div>
@@ -169,17 +210,24 @@ function ReadingCard({
   r,
   furi,
   known,
+  words,
 }: {
   r: NonNullable<ReturnType<typeof grammarOf>>['reading'] & object
   furi: Furi
   known?: Set<string>
+  words: string[]
 }) {
   const [showVi, setShowVi] = useState(false)
   const [picked, setPicked] = useState<Record<number, number>>({})
   return (
     <Card className="flex flex-col gap-5 px-8 py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <span className="lbl">Bài đọc</span>
+        <span className="flex flex-wrap items-center gap-3">
+          <span className="lbl">Bài đọc</span>
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-muted">
+            <mark className="rounded bg-sun/70 px-1 font-jp text-ink">新</mark> Từ mới của bài
+          </span>
+        </span>
         <div className="flex items-center gap-2">
           <SpeakButton text={r.paragraphs.join('')} />
           <button onClick={() => setShowVi(!showVi)} className="rounded-full border-2 border-line px-4 py-2 text-sm font-bold">
@@ -193,7 +241,7 @@ function ReadingCard({
       <div className="flex flex-col gap-3 rounded-[22px] bg-paper px-6 py-5 text-xl leading-[2.3]">
         {r.paragraphs.map((p, i) => (
           <p key={i} className="m-0 indent-[1em]">
-            <Ruby text={p} mode={furi} known={known} />
+            <Ruby text={p} mode={furi} known={known} words={words} />
           </p>
         ))}
       </div>
