@@ -221,6 +221,16 @@ async function apply(uid: string, rows: RemoteRow[], initial: boolean) {
             continue
           }
         }
+        if (initial && r.tbl === 'lessons') {
+          // cờ "đã xong" của hai máy được gộp lại
+          const local = await t.get(r.rid)
+          if (local) {
+            const merged = { ...r.data!, grammarDone: !!(local.grammarDone || r.data!.grammarDone), writingDone: !!(local.writingDone || r.data!.writingDone) }
+            if (merged.grammarDone !== !!r.data!.grammarDone || merged.writingDone !== !!r.data!.writingDone) keepLocal.push(r)
+            await t.put(merged)
+            continue
+          }
+        }
         await t.put(r.data!)
         continue
       }
