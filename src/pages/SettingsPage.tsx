@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Card } from '../components/ui'
+import { SyncCard } from '../components/SyncCard'
 import { db, setSetting, todayKey } from '../lib/db'
 
 const TABLES = ['cards', 'activity', 'writing', 'videos', 'lessons', 'edits', 'settings'] as const
@@ -66,11 +67,12 @@ export default function SettingsPage() {
 
   return (
     <>
+      <SyncCard />
       <Card className="flex flex-col gap-5 px-8 py-7">
         <h1 className="m-0 text-3xl font-extrabold">Sao lưu &amp; khôi phục</h1>
         <p className="m-0 max-w-[680px] leading-relaxed text-muted">
-          Toàn bộ tiến độ (thẻ ôn, điểm, nhật ký, ảnh bài viết tay, video) được lưu trong trình duyệt của máy này. Nếu xoá dữ liệu trình duyệt
-          hoặc đổi máy sẽ mất, nên hãy tải file sao lưu định kỳ (ví dụ mỗi tuần) và cất vào Google Drive.
+          Toàn bộ tiến độ (thẻ ôn, điểm, nhật ký, ảnh bài viết tay, video) được lưu trong trình duyệt của máy này và, khi đã đăng nhập đồng bộ,
+          cả trên mạng. Vẫn nên tải file sao lưu định kỳ (ví dụ mỗi tuần) và cất vào Google Drive để phòng khi cần.
         </p>
         <div className="flex flex-wrap gap-3 text-sm">
           {counts &&

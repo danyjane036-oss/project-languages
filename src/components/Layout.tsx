@@ -44,7 +44,7 @@ export function Layout() {
           <Outlet />
         </main>
         <footer className="pb-4 text-center text-xs text-[#5C5751]">
-          Dữ liệu học được lưu ngay trên trình duyệt của máy này. Nhớ vào mục “Sao lưu” để tải file sao lưu định kỳ.
+          Dữ liệu học được lưu trên máy này. Vào mục “Sao lưu” để đăng nhập đồng bộ giữa các máy và tải file sao lưu định kỳ.
         </footer>
       </div>
     </div>
