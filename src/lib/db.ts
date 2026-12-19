@@ -72,6 +72,13 @@ export interface WordEdit {
   group?: string
 }
 
+/** Món đã mua ở cửa hàng (mỗi món một lần). id = id của món trong src/lib/shop.ts. */
+export interface Purchase {
+  id: string
+  price: number
+  at: number
+}
+
 export interface Setting {
   key: string
   value: unknown
@@ -86,6 +93,7 @@ export const db = new Dexie('eika') as Dexie & {
   lessons: EntityTable<LessonFlag, 'id'>
   edits: EntityTable<WordEdit, 'id'>
   settings: EntityTable<Setting, 'key'>
+  purchases: EntityTable<Purchase, 'id'>
 }
 
 db.version(1).stores({
@@ -98,6 +106,7 @@ db.version(1).stores({
   edits: 'id',
   settings: 'key',
 })
+db.version(2).stores({ purchases: 'id, at' })
 
 export function todayKey(d = new Date()): string {
   const y = d.getFullYear()

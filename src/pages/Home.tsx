@@ -234,13 +234,13 @@ export default function Home() {
             Cách tính điểm: +1 mỗi thẻ ôn, +5 mỗi ảnh bài viết tay, +3 mỗi câu luyện viết, +10 mỗi video nghe xong.
           </span>
         </Card>
-        <Card className="flex flex-col gap-3 !bg-mint px-7 py-6">
+        <Link to="/account" className="card flex flex-col gap-3 !bg-mint px-7 py-6 no-underline transition-transform hover:-translate-y-0.5">
           <span className="lbl !text-[#24423A]">Phần thưởng</span>
-          <span className="text-xl font-extrabold leading-snug">Đổi điểm hoa lấy trang phục mới cho 英花</span>
-          <span className="text-sm leading-relaxed text-[#24423A]">
-            Cửa hàng phần thưởng sẽ mở ở bước sau. Điểm bạn tích từ hôm nay vẫn được giữ.
+          <span className="text-xl font-extrabold leading-snug">Dùng điểm hoa mua món ăn và vật phẩm của 4 nước</span>
+          <span className="inline-flex items-center gap-2 text-sm font-bold text-[#24423A]">
+            Vào cửa hàng <ArrowDot small />
           </span>
-        </Card>
+        </Link>
       </div>
     </>
   )

@@ -4,7 +4,7 @@ import { Card } from '../components/ui'
 import { SyncCard } from '../components/SyncCard'
 import { db, setSetting, todayKey } from '../lib/db'
 
-const TABLES = ['cards', 'activity', 'writing', 'videos', 'lessons', 'edits', 'settings'] as const
+const TABLES = ['cards', 'activity', 'writing', 'videos', 'lessons', 'edits', 'settings', 'purchases'] as const
 
 function blobToDataUrl(b: Blob): Promise<string> {
   return new Promise((res, rej) => {
