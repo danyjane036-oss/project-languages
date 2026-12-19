@@ -1,4 +1,5 @@
-import { NavLink } from 'react-router'
+import { NavLink, useLocation } from 'react-router'
+import type React from 'react'
 import { LANG_COLOR } from './ui'
 
 // Menu nổi ở cuối màn hình, chỉ hiện trên điện thoại (dưới md).
@@ -47,48 +48,73 @@ function BigBenIcon() {
   )
 }
 
-// Đám mây có mũi tên: sao lưu / đồng bộ.
-function BackupIcon() {
+// Gấu trúc: tiếng Trung.
+function PandaIcon() {
   return (
-    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" {...stroke}>
-      <path d="M7 18.5h-.5a4 4 0 0 1-.6-7.95 6 6 0 0 1 11.6-1.3A4.5 4.5 0 0 1 17.5 18.5H17" />
-      <path d="M12 20v-7.5M9 15l3-3 3 3" />
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" {...stroke}>
+      <circle cx="6" cy="6.5" r="2.6" fill="currentColor" stroke="none" />
+      <circle cx="18" cy="6.5" r="2.6" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="13" r="8" fill="var(--btn-bg, #FBF8F5)" />
+      <ellipse cx="8.6" cy="12.4" rx="1.9" ry="2.5" transform="rotate(-25 8.6 12.4)" fill="currentColor" stroke="none" />
+      <ellipse cx="15.4" cy="12.4" rx="1.9" ry="2.5" transform="rotate(25 15.4 12.4)" fill="currentColor" stroke="none" />
+      <ellipse cx="12" cy="16" rx="1.3" ry="0.9" fill="currentColor" stroke="none" />
     </svg>
   )
 }
 
-const ITEMS = [
+// Người: trang tài khoản.
+function AccountIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" {...stroke}>
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4.5 20.5c.8-4 3.8-6 7.5-6s6.7 2 7.5 6" />
+    </svg>
+  )
+}
+
+const ITEMS: { to: string; label: string; end?: boolean; color: string; Icon: () => React.JSX.Element; also?: string[] }[] = [
   { to: '/', label: 'Trang chủ', end: true, color: '#FFE59A', Icon: HomeIcon },
   { to: '/ja', label: 'Tiếng Nhật', color: LANG_COLOR.ja, Icon: SushiIcon },
   { to: '/en', label: 'English', color: LANG_COLOR.en, Icon: BigBenIcon },
-  { to: '/settings', label: 'Sao lưu', color: LANG_COLOR.zh, Icon: BackupIcon },
+  { to: '/zh', label: '中文 · Tiếng Trung', color: LANG_COLOR.zh, Icon: PandaIcon },
+  { to: '/account', label: 'Tài khoản', color: '#F2EDE7', Icon: AccountIcon, also: ['/settings', '/vocab'] },
 ]
 
 export function BottomNav() {
+  const { pathname } = useLocation()
   return (
     <nav
       aria-label="Menu nhanh"
       className="fixed inset-x-0 bottom-0 z-40 flex justify-center px-4 md:hidden"
       style={{ paddingBottom: 'max(12px, env(safe-area-inset-bottom))' }}
     >
-      <div className="flex items-center gap-1.5 rounded-full border-2 border-line bg-paper p-1.5">
-        {ITEMS.map(({ to, label, end, color, Icon }) => (
+      <div className="flex items-center gap-1 rounded-full border-2 border-line bg-paper p-1.5">
+        {ITEMS.map(({ to, label, end, color, Icon, also }) => {
+          // Từ vựng và Sao lưu nằm trong trang Tài khoản nên cũng sáng nút này.
+          const extra = also?.some((p) => pathname.startsWith(p)) ?? false
+          return (
           <NavLink
             key={to}
             to={to}
             end={end}
             aria-label={label}
             title={label}
-            className={({ isActive }) =>
-              `flex h-14 w-14 items-center justify-center rounded-full border-2 text-ink transition-colors ${
+            className={({ isActive: a }) => {
+              const isActive = a || extra
+              return `flex h-[52px] w-[52px] items-center justify-center rounded-full border-2 text-ink transition-colors ${
                 isActive ? 'border-ink' : 'border-transparent active:bg-sand'
               }`
+            }}
+            style={({ isActive }) =>
+              isActive || extra
+                ? ({ background: color, '--btn-bg': color } as React.CSSProperties)
+                : undefined
             }
-            style={({ isActive }) => (isActive ? { background: color } : undefined)}
           >
             <Icon />
           </NavLink>
-        ))}
+          )
+        })}
       </div>
     </nav>
   )
