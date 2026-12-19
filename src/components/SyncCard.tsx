@@ -1,6 +1,6 @@
 import { useState, useSyncExternalStore } from 'react'
 import { Card } from './ui'
-import { signIn, signOut, signUp, syncNow, syncStore } from '../lib/sync'
+import { signIn, signOut, syncNow, syncStore } from '../lib/sync'
 
 const STATUS: Record<string, string> = {
   off: 'Chưa bật',
@@ -12,7 +12,6 @@ const STATUS: Record<string, string> = {
 const ERRORS: Record<string, string> = {
   'Invalid login credentials': 'Sai email hoặc mật khẩu.',
   'Email not confirmed': 'Email chưa được xác nhận. Mở thư xác nhận trong hộp thư rồi đăng nhập lại.',
-  'User already registered': 'Email này đã có tài khoản, hãy bấm "Đăng nhập".',
 }
 
 export function SyncCard() {
@@ -82,8 +81,7 @@ export function SyncCard() {
           }}
         >
           <p className="m-0 max-w-[680px] leading-relaxed text-muted">
-            Đăng nhập cùng một tài khoản trên mọi máy để tiến độ học tự đồng bộ. Lần đầu dùng, nhập email và mật khẩu rồi bấm "Tạo tài khoản". Dữ
-            liệu đang có trên máy này sẽ được gộp lên, không bị mất.
+            Đăng nhập tài khoản của bạn trên mọi máy để tiến độ học tự đồng bộ. Dữ liệu đang có trên máy này sẽ được gộp lên, không bị mất.
           </p>
           <div className="flex flex-wrap gap-3">
             <label className="flex flex-[1_1_240px] flex-col gap-1.5">
@@ -113,21 +111,6 @@ export function SyncCard() {
           <div className="flex flex-wrap gap-3">
             <button type="submit" disabled={busy} className="rounded-full bg-ink px-6 py-3 font-bold text-white hover:bg-[#2a2a2a] disabled:opacity-60">
               Đăng nhập
-            </button>
-            <button
-              type="button"
-              disabled={busy}
-              onClick={(e) => {
-                const form = (e.target as HTMLElement).closest('form')!
-                if (!form.reportValidity()) return
-                run(async () => {
-                  const signedIn = await signUp(email.trim(), password)
-                  if (!signedIn) setMsg('Đã tạo tài khoản. Mở thư xác nhận trong hộp thư email, sau đó quay lại đây đăng nhập.')
-                })
-              }}
-              className="rounded-full border-2 border-ink px-6 py-3 font-bold"
-            >
-              Tạo tài khoản
             </button>
           </div>
         </form>
