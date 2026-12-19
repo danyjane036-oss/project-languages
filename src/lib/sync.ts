@@ -2,7 +2,7 @@
  * Đồng bộ dữ liệu học (IndexedDB "eika") với Supabase để dùng chung giữa laptop, tablet, điện thoại.
  *
  * - Mỗi hàng của mỗi bảng Dexie = một hàng trong bảng public.sync_rows (user_id, tbl, rid, data, deleted, updated_at).
- * - Bảng có khóa tự đặt (cards, lessons, edits, settings): rid = khóa.
+ * - Bảng có khóa tự đặt (cards, lessons, edits, settings, purchases): rid = khóa.
  * - Bảng khóa tự tăng (activity, writing, videos, photos): id mỗi máy một khác, nên mỗi hàng có thêm trường `sid`
  *   (uuid, không cần index) làm rid. Ảnh lưu ở Storage bucket "photos/<user>/<sid>".
  * - Mọi thay đổi trên máy được ghi vào "hộp thư đi" (database riêng "eika-sync") nhờ hook của Dexie,
@@ -15,7 +15,7 @@ import type { Session } from '@supabase/supabase-js'
 import { db } from './db'
 import { supabase } from './supabase'
 
-const KEYED = ['cards', 'lessons', 'edits', 'settings'] as const
+const KEYED = ['cards', 'lessons', 'edits', 'settings', 'purchases'] as const
 const AUTO = ['activity', 'writing', 'videos', 'photos'] as const
 const ALL: readonly string[] = [...KEYED, ...AUTO]
 const isAuto = (t: string) => (AUTO as readonly string[]).includes(t)
