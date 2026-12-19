@@ -11,6 +11,7 @@ import JitadouPage from './pages/ja/JitadouPage'
 import SimilarPage from './pages/ja/SimilarPage'
 import ListeningPage from './pages/ListeningPage'
 import SettingsPage from './pages/SettingsPage'
+import AccountPage from './pages/AccountPage'
 import Placeholder from './pages/Placeholder'
 import ZhOverview from './pages/zh/ZhOverview'
 import ZhPinyin, { ZhPractice } from './pages/zh/ZhPinyin'
@@ -34,6 +35,7 @@ const router = createBrowserRouter([
       { path: 'ja/similar/:level', element: <SimilarPage /> },
       { path: 'vocab', element: <VocabPage /> },
       { path: 'settings', element: <SettingsPage /> },
+      { path: 'account', element: <AccountPage /> },
       { path: 'en', element: <Placeholder lang="en" /> },
       { path: 'zh', element: <ZhOverview /> },
       { path: 'zh/pinyin', element: <ZhPinyin /> },
