@@ -95,7 +95,7 @@ export function KanjiStrokeSteps({ ch }: { ch: string }) {
               ))}
             </g>
           </svg>
-          <span className="text-[11px] font-bold text-muted">{i + 1}</span>
+          <span className="text-2xs font-bold text-muted">{i + 1}</span>
         </div>
       ))}
     </div>

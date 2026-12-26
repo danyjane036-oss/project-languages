@@ -20,8 +20,8 @@ export function Layout() {
           <Link to="/" className="flex items-center gap-3 no-underline">
             <LogoFace size={42} />
             <span className="flex flex-col leading-tight">
-              <span className="font-jp text-[22px] font-bold tracking-[.06em]">英花</span>
-              <span className="text-[10px] font-extrabold tracking-[.24em] text-[#5C5751]">EIKA · LANGUAGE ROOM</span>
+              <span className="font-jp text-2xl font-bold tracking-[.06em]">英花</span>
+              <span className="text-3xs font-extrabold tracking-[.24em] text-[#5C5751]">EIKA · LANGUAGE ROOM</span>
             </span>
           </Link>
           <nav aria-label="Điều hướng chính" className="hidden flex-wrap items-center gap-1 md:flex">
@@ -37,7 +37,7 @@ export function Layout() {
                 }
               >
                 {n.label}
-                {n.soon && <span className="ml-1.5 rounded-full bg-mint px-2 py-0.5 text-[11px] text-ink">sắp có</span>}
+                {n.soon && <span className="ml-1.5 rounded-full bg-mint px-2 py-0.5 text-2xs text-ink">sắp có</span>}
               </NavLink>
             ))}
           </nav>

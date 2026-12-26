@@ -17,7 +17,7 @@ const MODES: { id: Mode; name: string }[] = [
 ]
 
 function Chip({ kind }: { kind: JiTa }) {
-  return <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${JT_BG[kind]}`}>{JT_NAME[kind]}</span>
+  return <span className={`rounded-full px-2.5 py-0.5 text-2xs font-extrabold ${JT_BG[kind]}`}>{JT_NAME[kind]}</span>
 }
 
 export default function JitadouPage() {
@@ -112,7 +112,7 @@ function Side({ kind, word, read, vi, ex }: { kind: JiTa; word: string; read: st
       </div>
       <span className="text-sm font-semibold">{vi}</span>
       <div className="rounded-2xl bg-sand px-3 py-1.5">
-        <div className="text-[15px] leading-[1.9]">
+        <div className="text-sm leading-[1.9]">
           <MarkText text={ex[0]} cls={JT_TEXT[kind]} />
         </div>
         <div className="text-xs text-muted">{ex[1]}</div>

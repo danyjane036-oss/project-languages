@@ -154,7 +154,7 @@ export default function ZhOverview() {
             ].map(([n, t]) => (
               <div key={t} className="rounded-2xl bg-white/60 px-2 py-3">
                 <div className="text-2xl font-extrabold">{n}</div>
-                <div className="text-[11px] font-bold text-[#24423A]">{t}</div>
+                <div className="text-2xs font-bold text-[#24423A]">{t}</div>
               </div>
             ))}
           </div>
@@ -170,7 +170,7 @@ export default function ZhOverview() {
         </Card>
       </div>
 
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-4">
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-4">
         {[
           {
             to: "/zh/practice",
@@ -202,7 +202,7 @@ export default function ZhOverview() {
             />
             <span className="flex min-w-0 flex-1 flex-col">
               <span className="font-extrabold">{q.t}</span>
-              <span className="text-[13px] text-muted">{q.s}</span>
+              <span className="text-xs text-muted">{q.s}</span>
             </span>
             <ArrowDot small />
           </Link>
@@ -301,7 +301,7 @@ export default function ZhOverview() {
                       <div className="flex flex-col gap-1.5">
                         {ZH_STAGES.map((s) => (
                           <div key={s.key} className="flex items-center gap-2">
-                            <span className="w-[72px] shrink-0 text-[11px] font-bold text-muted">
+                            <span className="w-[88px] shrink-0 text-2xs font-bold text-muted">
                               {s.name}
                             </span>
                             <div className="flex-1">
@@ -318,7 +318,7 @@ export default function ZhOverview() {
                           {p?.done ?? 0}/4 chặng
                         </span>
                         {isCur ? (
-                          <span className="rounded-full bg-sun px-2.5 py-1 text-[11px] font-extrabold">
+                          <span className="rounded-full bg-sun px-2.5 py-1 text-2xs font-extrabold">
                             Đang học
                           </span>
                         ) : (
@@ -327,7 +327,7 @@ export default function ZhOverview() {
                               await setSetting("zh.currentLesson", l.n);
                               navigate(`/zh/lesson/${l.n}`);
                             }}
-                            className="rounded-full px-2.5 py-1 text-[11px] font-extrabold text-muted hover:bg-sand"
+                            className="rounded-full px-2.5 py-1 text-2xs font-extrabold text-muted hover:bg-sand"
                           >
                             Học bài này
                           </button>
