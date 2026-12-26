@@ -148,7 +148,7 @@ export function Switch({ on, onChange, title, children }: { on: boolean; onChang
       aria-checked={on}
       title={title}
       onClick={() => onChange(!on)}
-      className="flex min-h-10 items-center gap-2 rounded-full bg-sand py-1 pl-2 pr-3 text-sm font-bold"
+      className="flex min-h-10 w-fit items-center gap-2 rounded-full bg-sand py-1 pl-2 pr-3 text-sm font-bold"
     >
       <span className={`relative h-6 w-10 shrink-0 rounded-full transition-colors ${on ? 'bg-ink' : 'bg-[#D9D1C8]'}`}>
         <span className={`absolute top-1 h-4 w-4 rounded-full bg-white transition-all ${on ? 'left-5' : 'left-1'}`} />
