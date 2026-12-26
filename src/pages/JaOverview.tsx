@@ -160,7 +160,7 @@ export default function JaOverview() {
                 <div className="flex flex-col gap-1.5">
                   {STAGES.map((s) => (
                     <div key={s.key} className="flex items-center gap-2">
-                      <span className="w-[116px] shrink-0 text-2xs font-bold text-muted max-sm:hidden">{s.name}</span>
+                      <span className="w-[8.5em] shrink-0 text-2xs font-bold text-muted max-sm:hidden">{s.name}</span>
                       <div className="flex-1" title={s.name}>
                         <Bar pct={(p?.[s.key] ?? 0) * 100} color={s.color} />
                       </div>

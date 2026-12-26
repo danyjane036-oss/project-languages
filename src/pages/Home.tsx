@@ -129,7 +129,7 @@ export default function Home() {
             <div className="h-2.5 rounded-full bg-[#FFF6D6]">
               <div className="h-full rounded-full bg-ink" style={{ width: `${stats?.levelPct ?? 0}%` }} />
             </div>
-            <div className="flex justify-between text-xs font-semibold">
+            <div className="flex flex-wrap justify-between gap-x-3 text-2xs font-semibold">
               <span>+{stats?.today ?? 0} điểm hôm nay</span>
               <span>Còn {stats?.toNext ?? 200} điểm lên cấp</span>
             </div>

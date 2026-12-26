@@ -31,7 +31,7 @@ export function Layout() {
                 to={n.to}
                 end={n.end}
                 className={({ isActive }) =>
-                  `rounded-full px-4 py-2.5 text-sm font-bold no-underline ${
+                  `rounded-full px-3 py-2.5 text-xs font-bold no-underline lg:px-4 lg:text-sm ${
                     isActive ? 'bg-ink text-white' : 'hover:bg-sand'
                   } ${n.soon ? 'text-[#5C5751]' : ''}`
                 }
