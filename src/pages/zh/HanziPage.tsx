@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import HanziWriter from 'hanzi-writer'
 import { ArrowDot, BackLink, Card } from '../../components/ui'
-import { HanziColored, Pinyin, PinyinToggle, PlayButton, VerTag, useZhPrefs } from '../../components/zh'
+import { HanziColored, Pinyin, PinyinOptions, PlayButton, VerTag, useZhPrefs } from '../../components/zh'
 import { PhotoSection } from '../../components/PhotoSection'
 import { db } from '../../lib/db'
 import { previewLabel, review, type Grade } from '../../lib/srs'
@@ -247,7 +247,7 @@ export default function HanziPage() {
       <Card className="flex flex-col gap-3 px-8 py-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <span className="lbl">Từ HSK 1–2 có chữ này</span>
-          <PinyinToggle />
+          <PinyinOptions />
         </div>
         {words.map((w) => (
           <div key={w.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-[#ECE6DF] py-2">

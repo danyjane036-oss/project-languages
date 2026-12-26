@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Bar, Card, PillLink } from '../../components/ui'
-import { HanziColored, Pinyin, PinyinOptions, PinyinToggle, PlayButton, Show3Toggle, VerTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
+import { HanziColored, Pinyin, PinyinOptions, PlayButton, Show3Toggle, ToneColorToggle, VerTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
 import { db, logActivity, setSetting, type WritingAttempt } from '../../lib/db'
 import { useCardMap, useSetting } from '../../lib/hooks'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
@@ -138,7 +138,7 @@ function CharsTab({ n, chars }: { n: number; chars: string[] }) {
           <span className="text-sm text-muted">Bấm vào chữ để xem thứ tự nét, chữ Nhật tương ứng và tải ảnh bài viết tay.</span>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <PinyinToggle />
+          <PinyinOptions />
           <PillLink to={`/vocab?deck=zc:${n}`}>Flashcard chữ Hán</PillLink>
         </div>
       </div>
@@ -201,7 +201,7 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
           <span className="text-sm text-muted">Nút loa: ghi âm người thật (nếu thiếu thì ghép từng âm tiết đã ghi âm).</span>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <PinyinToggle />
+          <PinyinOptions />
           <PillLink to={`/vocab?deck=zl:${n}`}>Học flashcard</PillLink>
         </div>
       </div>
@@ -531,6 +531,7 @@ function ZhExerciseCard({ ex, onNext }: { ex: ZhExercise; onNext?: () => void })
 
   return (
     <Card className="flex flex-col gap-5 px-8 py-7">
+      {ex.type === 'zv' ? <PinyinOptions /> : <ToneColorToggle />}
       {ex.type === 'order' && (
         <>
           <span className="text-sm font-bold text-muted">Xếp các từ thành câu: “{ex.vi}”</span>
@@ -558,7 +559,6 @@ function ZhExerciseCard({ ex, onNext }: { ex: ZhExercise; onNext?: () => void })
       )}
       {ex.type !== 'order' && (
         <>
-          {ex.type === 'zv' && <PinyinToggle />}
           <div className="flex items-start gap-3">
             {ex.type === 'zv' && <PlayButton text={ex.prompt} />}
             {ex.type === 'zv' && ex.py ? (

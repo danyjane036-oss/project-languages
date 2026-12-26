@@ -144,16 +144,22 @@ export function PinyinToggle() {
   return <ReadingToggle name="Pinyin" settingKey="zh.pinyin" mode={pinyin} />
 }
 
-/** Tuỳ chọn hiển thị câu tiếng Trung: pinyin và màu thanh điệu. */
-export function PinyinOptions() {
+/** Nút tắt/mở màu chữ theo thanh điệu (chữ Hán và pinyin); tắt thì chữ màu đen. */
+export function ToneColorToggle() {
   const { toneColor } = useZhPrefs()
+  return (
+    <Switch on={toneColor} onChange={(v) => setSetting('zh.toneColor', v)} title="Tô màu chữ Hán và pinyin theo thanh điệu">
+      Màu chữ
+    </Switch>
+  )
+}
+
+/** Tuỳ chọn hiển thị chữ tiếng Trung: pinyin và màu chữ. */
+export function PinyinOptions() {
   return (
     <div className="flex flex-wrap items-center gap-2">
       <PinyinToggle />
-      <label className="flex items-center gap-2 rounded-full border-2 border-line px-3 py-2 text-sm font-bold">
-        <input type="checkbox" checked={toneColor} onChange={(e) => db.settings.put({ key: 'zh.toneColor', value: e.target.checked })} />
-        Tô màu thanh điệu
-      </label>
+      <ToneColorToggle />
     </div>
   )
 }

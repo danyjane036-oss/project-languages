@@ -6,7 +6,7 @@ import { Blob } from '../components/Mascot'
 import { db, type Card as SrsCard } from '../lib/db'
 import { allDecks, deckName, loadDeck, zhDecks, type Item } from '../lib/decks'
 import { FuriToggle, useFuri } from '../components/topics'
-import { HanziColored, Pinyin, Show3Toggle, VerTag, useZhPrefs } from '../components/zh'
+import { HanziColored, Pinyin, Show3Toggle, ToneColorToggle, VerTag, useZhPrefs } from '../components/zh'
 import { TONE_COLOR, checkPinyin, mark, playSyllable, playWord, toneOf } from '../lib/zh'
 import { useCardMap, useEdits, useSetting } from '../lib/hooks'
 import { newCard, previewLabel, review, type Grade } from '../lib/srs'
@@ -392,7 +392,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
           <input type="checkbox" checked={autoSpeak} onChange={(e) => setSetting('vocab.autoSpeak', e.target.checked)} />
           Tự đọc
         </label>
-        {!zh && <FuriToggle />}
+        {zh ? <ToneColorToggle /> : <FuriToggle />}
       </div>
     </Card>
   )
