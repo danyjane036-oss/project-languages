@@ -80,7 +80,7 @@ export function PhotoSection({ photoKey, lang }: { photoKey: string; lang: Lang 
               upload(t.files).then(() => (t.value = ''))
             }}
           />
-          <button onClick={() => fileRef.current?.click()} className="inline-flex items-center gap-3 rounded-full bg-ink py-3 pl-6 pr-4 text-[15px] font-bold text-white">
+          <button onClick={() => fileRef.current?.click()} className="inline-flex items-center gap-3 rounded-full bg-ink py-3 pl-6 pr-4 text-sm font-bold text-white">
             Tải ảnh lên <span className="text-lg">＋</span>
           </button>
         </div>

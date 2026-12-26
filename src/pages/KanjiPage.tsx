@@ -62,14 +62,14 @@ export default function KanjiPage() {
       </div>
 
       <div className="flex flex-wrap gap-5">
-        <Card className="flex flex-[1_1_320px] flex-col items-center gap-4 !bg-pink px-8 py-8">
+        <Card className="flex flex-[1_1_320px] flex-col items-center gap-4 self-start !bg-pink px-8 py-8">
           <span className="font-jp text-[150px] leading-none">{k}</span>
           <span className="text-3xl font-extrabold tracking-wide">{info.hanviet}</span>
           <span className="text-sm font-bold text-[#4A2830]">
             {info.strokes ? `${info.strokes} nét` : ''} {info.meaningsEn.length ? `· ${info.meaningsEn.slice(0, 3).join(', ')}` : ''}
           </span>
         </Card>
-        <Card className="flex flex-[2_1_480px] flex-col gap-4 px-8 py-7">
+        <Card className="flex min-w-0 flex-[2_1_480px] flex-col gap-4 px-5 py-6 sm:px-8 sm:py-7">
           <div className="grid grid-cols-2 gap-4">
             <div className="flex flex-col gap-1">
               <span className="lbl">Âm On</span>
@@ -88,9 +88,11 @@ export default function KanjiPage() {
             {info.words.map((w) => (
               <div key={w.word + w.reading} className="flex items-center gap-3 border-b border-[#ECE6DF] py-2">
                 <SpeakButton text={w.reading || w.word} />
-                <span className="min-w-[110px] font-jp text-lg font-bold">{w.word}</span>
-                {furi !== 'none' && <span className="min-w-[120px] font-jp text-sm text-muted">{w.reading}</span>}
-                <span className="text-sm">{w.meaning}</span>
+                <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 sm:flex-nowrap">
+                  <span className="font-jp text-lg font-bold sm:min-w-[120px]">{w.word}</span>
+                  {furi !== 'none' && <span className="font-jp text-sm text-muted sm:min-w-[130px]">{w.reading}</span>}
+                  <span className="basis-full text-sm sm:basis-auto">{w.meaning}</span>
+                </div>
               </div>
             ))}
           </div>
@@ -101,7 +103,7 @@ export default function KanjiPage() {
                 <div key={e.word} className="flex items-start gap-2 rounded-2xl bg-paper px-3 py-2">
                   <SpeakButton text={e.ja} />
                   <div className="flex flex-col">
-                    <span className="text-[17px] leading-loose">
+                    <span className="text-lg leading-loose">
                       <Ruby text={e.ja} mode={furi} known={known} highlight={k} />
                     </span>
                     <span className="text-sm text-muted">{e.vi}</span>
@@ -125,7 +127,7 @@ export default function KanjiPage() {
                 style={{ background: g.bg }}
               >
                 {g.name}
-                <span className="text-[10px] font-bold opacity-70">{previewLabel(card, g.g)}</span>
+                <span className="text-3xs font-bold opacity-70">{previewLabel(card, g.g)}</span>
               </button>
             ))}
           </div>

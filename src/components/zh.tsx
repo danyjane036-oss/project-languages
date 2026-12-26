@@ -170,13 +170,13 @@ export { mark }
 export function VerTag({ v3, not3, className = '' }: { v3?: boolean; not3?: boolean; className?: string }) {
   if (v3)
     return (
-      <span title="Chỉ có ở HSK 3.0 (không có trong HSK 2.0 cùng cấp)" className={`inline-flex shrink-0 items-center rounded-full bg-sky px-1.5 py-px align-middle text-[10px] font-bold leading-4 text-ink ${className}`}>
+      <span title="Chỉ có ở HSK 3.0 (không có trong HSK 2.0 cùng cấp)" className={`inline-flex shrink-0 items-center rounded-full bg-sky px-1.5 py-px align-middle text-3xs font-bold leading-4 text-ink ${className}`}>
         3.0
       </span>
     )
   if (not3)
     return (
-      <span title="Từ HSK 2.0, không còn trong danh sách HSK 3.0 cùng cấp" className={`inline-flex shrink-0 items-center rounded-full border border-[#D9D1C8] px-1.5 py-px align-middle text-[10px] font-semibold leading-4 text-[#8A847E] ${className}`}>
+      <span title="Từ HSK 2.0, không còn trong danh sách HSK 3.0 cùng cấp" className={`inline-flex shrink-0 items-center rounded-full border border-[#D9D1C8] px-1.5 py-px align-middle text-3xs font-semibold leading-4 text-[#8A847E] ${className}`}>
         chỉ 2.0
       </span>
     )

@@ -20,7 +20,7 @@ export function PillLink({ to, children }: { to: string; children: ReactNode }) 
   return (
     <Link
       to={to}
-      className="inline-flex items-center gap-3 rounded-full bg-ink py-3 pl-6 pr-3 text-[15px] font-bold text-white no-underline hover:bg-[#2a2a2a]"
+      className="inline-flex items-center gap-3 rounded-full bg-ink py-3 pl-6 pr-3 text-sm font-bold text-white no-underline hover:bg-[#2a2a2a]"
     >
       {children} <ArrowDot />
     </Link>
