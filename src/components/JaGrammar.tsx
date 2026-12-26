@@ -3,6 +3,7 @@ import { Card, Ruby, SpeakButton } from './ui'
 import { setSetting } from '../lib/db'
 import { useKnownKanji, useSetting } from '../lib/hooks'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
+import { formGroupsOf, type FormGroup, type GroupTone } from '../lib/grammar-groups'
 import { newWordForms, POS_LABEL, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { READING_LINKS } from '../lib/links'
 
@@ -123,6 +124,7 @@ function Legend() {
         <span className="inline-flex items-center gap-1.5">
           <span className="h-3.5 w-6 rounded-full bg-mint" /> Cấu trúc
         </span>
+        <span>Nhiều cách chia: mỗi nhóm một khung màu</span>
         <span className="inline-flex items-center gap-1.5">
           <span className="h-3.5 w-6 rounded-full bg-sand" /> Câu ví dụ
         </span>
@@ -165,11 +167,35 @@ function FormText({ form }: { form: string }) {
   return <>{out}</>
 }
 
+const GROUP_BG: Record<GroupTone, string> = { mint: 'bg-mint', sky: 'bg-sky', sun: 'bg-sun', pink: 'bg-pink' }
+
+/** Cấu trúc có từ 2 cách chia: mỗi nhóm một khung, mỗi khung một màu. */
+function FormGroups({ groups }: { groups: FormGroup[] }) {
+  return (
+    <div className="flex flex-col gap-1.5">
+      <span className="lbl">Cấu trúc</span>
+      <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
+        {groups.map((g) => (
+          <div key={g.label} className={`flex min-w-0 flex-col gap-1 rounded-2xl px-4 py-2.5 ${GROUP_BG[g.tone]}`}>
+            <span className="text-sm font-extrabold">{g.label}</span>
+            {g.lines.map((line) => (
+              <span key={line} className="font-jp text-lg font-bold leading-relaxed">
+                <FormText form={line} />
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 const slotPos = (s: string): Pos => (s[0] === 'N' ? 'n' : s[0] === 'V' ? 'v' : 'a')
 
 function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: Furi; known?: Set<string>; words: WordMark[] }) {
   const [open, setOpen] = useState(false)
   const ex = p.examples[0]
+  const groups = formGroupsOf(p.id)
   return (
     <div className="flex flex-col gap-2 border-b border-[#ECE6DF] py-4 last:border-0">
       <div className="flex items-start gap-2">
@@ -179,7 +205,7 @@ function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: nu
           <span className="font-extrabold">→ {p.meaning}</span>
         </div>
       </div>
-      {p.form && (
+      {groups ? <FormGroups groups={groups} /> : p.form && (
         <div className="flex flex-col gap-1 self-start rounded-2xl bg-mint px-4 py-2.5">
           <span className="text-[11px] font-extrabold tracking-[.08em] text-[#1F3D33]">CẤU TRÚC</span>
           <span className="font-jp text-lg font-bold leading-relaxed">
