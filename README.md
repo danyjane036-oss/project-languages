@@ -24,7 +24,7 @@ python3 scripts/build_ja_data.py --vocab tuvung.xlsx --kanji-n5 kanji_n5.xlsx --
 
 Id từ vựng dựa trên nội dung (cấp-bài-từ) nên tiến độ không mất khi nhập lại.
 
-## Cập nhật dữ liệu tiếng Trung (HSK 1, HSK 2)
+## Cập nhật dữ liệu tiếng Trung (HSK 1, HSK 2, HSK 3)
 
 ```bash
 pip install pypinyin
@@ -32,7 +32,7 @@ python3 scripts/build_zh_data.py --hsk-repo <complete-hsk-vocabulary> --hanviet 
   --strokes <hanzi-writer-data> --audio <audio-cmn>/24k-abr --out src/data/zh --public public/zh
 ```
 
-Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, `scripts/zh/hsk2-vi.tsv`; ngữ pháp + bài luyện trong `scripts/zh/lessons.json` (HSK 1), `scripts/zh/lessons2.json` (HSK 2, bài số 16–30); bài khoá trong `scripts/zh/texts1.json`, `texts2.json`. Script tự tô màu từ mới của bài trong bài khoá và báo từ chưa học (thêm `--check`).
+Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, `scripts/zh/hsk2-vi.tsv`, `scripts/zh/hsk3-vi.tsv`; ngữ pháp + bài luyện trong `scripts/zh/lessons.json` (HSK 1), `scripts/zh/lessons2.json` (HSK 2, bài số 16–30), `scripts/zh/lessons3.json` (HSK 3, bài số 31–50); bài khoá trong `scripts/zh/texts1.json`, `texts2.json`, `texts3.json`. Script tự tô màu từ mới của bài trong bài khoá và báo từ chưa học (thêm `--check`).
 
 ## Cập nhật ngữ pháp tiếng Nhật (N5, N4)
 
@@ -50,7 +50,7 @@ python3 scripts/build_ja_topics.py            # kính ngữ, tự/tha động t�
 
 - Âm On/Kun, số nét, nghĩa tiếng Anh: [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) của EDRDG (CC BY-SA 4.0), qua [kanji-data](https://github.com/davidluzgouveia/kanji-data) (MIT).
 - Âm Hán Việt: [hanviet-pinyin-words](https://www.npmjs.com/package/hanviet-pinyin-words) (MIT), có chỉnh sửa thủ công trong `scripts/hanviet-overrides.json`.
-- Danh sách từ HSK 2.0 cấp 1–2 (làm khung bài) và HSK 3.0 cấp 1–2 (đề cương 2025, phần thêm có nhãn "3.0"): [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), nghĩa tiếng Anh từ CC-CEDICT.
+- Danh sách từ HSK 2.0 cấp 1–3 (làm khung bài) và HSK 3.0 cấp 1–3 (đề cương 2025, phần thêm có nhãn "3.0"): [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), nghĩa tiếng Anh từ CC-CEDICT.
 - Ghi âm người thật (âm tiết + từ): [audio-cmn](https://github.com/hugolpz/audio-cmn) — giọng Chen Wang và Yue Tan, CC BY-SA.
 - Thứ tự nét: [hanzi-writer](https://github.com/chanind/hanzi-writer) (MIT) và hanzi-writer-data (Arphic Public License, dựa trên Make Me a Hanzi).
 - Phiên âm câu ví dụ: [pypinyin](https://github.com/mozillazg/python-pinyin) (MIT).

@@ -233,9 +233,9 @@ export function deckName(deck: string): string {
   const arg = rest.join(':')
   switch (kind) {
     case 'zl':
-      return `HSK 1 · Bài ${arg} · Từ vựng`
+      return `${lessonName(Number(arg))} · Từ vựng`
     case 'zc':
-      return `HSK 1 · Bài ${arg} · Chữ Hán`
+      return `${lessonName(Number(arg))} · Chữ Hán`
     case 'zdue':
       return 'Tiếng Trung · thẻ đến hạn'
     case 'zstar':
