@@ -245,7 +245,7 @@ export default function HanziPage() {
       </div>
 
       <Card className="flex flex-col gap-3 px-8 py-7">
-        <span className="lbl">Từ HSK 1–2 có chữ này</span>
+        <span className="lbl">Từ HSK 1–3 có chữ này</span>
         {words.map((w) => (
           <div key={w.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-[#ECE6DF] py-2">
             <PlayButton word={w} />

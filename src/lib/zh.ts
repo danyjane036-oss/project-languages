@@ -15,7 +15,7 @@ export interface ZhWord {
   pos: string[]
   classifiers: string[]
   hanviet: string
-  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30
+  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30, HSK 3 = 31–50
   level: number
   audio: boolean
   order: number
@@ -85,7 +85,7 @@ export interface ZhReading {
 export interface ZhLesson {
   n: number
   level: number
-  local: number // số bài trong cấp (1–15)
+  local: number // số bài trong cấp (HSK 1, 2: 1–15; HSK 3: 1–20)
   text?: ZhText | null
   reading?: ZhReading
   zh: string
