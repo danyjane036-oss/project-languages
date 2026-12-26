@@ -101,7 +101,7 @@ export default function JaLesson() {
                 <span className="max-sm:hidden">{t.name}</span>
               </span>
               <Bar pct={pctOf(t.id)} color={t.color} />
-              <span className="text-[11px] font-bold text-muted">{Math.round(pctOf(t.id))}%</span>
+              <span className="text-2xs font-bold text-muted">{Math.round(pctOf(t.id))}%</span>
             </button>
           ))}
         </div>
@@ -193,7 +193,7 @@ function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: s
                 <span className="text-sm font-extrabold">{info?.hanviet}</span>
                 <span className="truncate font-jp text-xs text-muted">{info?.on.join('・')}</span>
                 <span className="truncate font-jp text-xs text-muted">{info?.kun.join('・')}</span>
-                <span className="mt-1 text-[11px] font-bold">
+                <span className="mt-1 text-2xs font-bold">
                   {learned(k) ? '✓ đã học' : 'chưa học'}
                   {photos?.get(k) ? ` · ${photos.get(k)} ảnh` : ''}
                 </span>
@@ -314,7 +314,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
                   <div className="mt-1 flex items-start gap-2 rounded-2xl bg-paper px-3 py-2">
                     <SpeakButton text={ex.ja} />
                     <div className="flex flex-col">
-                      <span className="text-[17px] leading-loose">
+                      <span className="text-lg leading-loose">
                         <Ruby text={ex.ja} mode={furi} known={known} words={wordForms(w)} />
                       </span>
                       <span className="text-sm text-muted">{ex.vi}</span>
@@ -336,7 +336,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
                 )}
               </div>
               <span
-                className={`order-2 justify-self-end rounded-full px-2.5 py-1 text-[11px] font-extrabold sm:order-none ${
+                className={`order-2 justify-self-end rounded-full px-2.5 py-1 text-2xs font-extrabold sm:order-none ${
                   !c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'
                 }`}
               >

@@ -24,7 +24,7 @@ function SylButton({ base, tone, label, sub }: { base: string; tone: number; lab
         {label ?? mark(syl)}
       </span>
       {label && <span className="text-xs font-bold" style={{ color: TONE_COLOR[tone] }}>{mark(syl)}</span>}
-      {sub && <span className="text-[11px] text-muted">{sub}</span>}
+      {sub && <span className="text-2xs text-muted">{sub}</span>}
     </button>
   )
 }

@@ -23,7 +23,7 @@ const MODES: { id: Mode; name: string }[] = [
 ]
 
 function KindChip({ kind }: { kind: KeigoKind }) {
-  return <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${KBG[kind]}`}>{KNAME[kind]}</span>
+  return <span className={`rounded-full px-2.5 py-0.5 text-2xs font-extrabold ${KBG[kind]}`}>{KNAME[kind]}</span>
 }
 
 function Legend() {
@@ -139,7 +139,7 @@ function Words() {
           <MarkText text={word} />
         </span>
         {ex && (
-          <span className="text-[15px] leading-[1.9]">
+          <span className="text-sm leading-[1.9]">
             <MarkText text={ex.ja} cls={KTEXT[kind]} />
             <span className="block text-xs text-muted">{ex.vi}</span>
           </span>
@@ -180,11 +180,11 @@ function Words() {
               <span className="text-sm text-muted">{s.vi}</span>
             </div>
             <div className="flex flex-col gap-1">
-              <span className="text-[11px] font-extrabold text-muted sm:hidden">TÔN KÍNH</span>
+              <span className="text-2xs font-extrabold text-muted sm:hidden">TÔN KÍNH</span>
               {cell(`${s.plain}:son`, 'son', s.son, s.exSon)}
             </div>
             <div className="flex flex-col gap-1">
-              <span className="text-[11px] font-extrabold text-muted sm:hidden">KHIÊM NHƯỜNG</span>
+              <span className="text-2xs font-extrabold text-muted sm:hidden">KHIÊM NHƯỜNG</span>
               {cell(`${s.plain}:ken`, 'ken', s.ken, s.exKen)}
             </div>
           </div>

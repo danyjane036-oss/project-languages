@@ -52,7 +52,7 @@ function CountryChips({ value, onChange, all = true }: { value: ShopCountry | 'a
           role="tab"
           aria-selected={value === o.id}
           onClick={() => onChange(o.id)}
-          className={`flex items-center gap-1.5 whitespace-nowrap rounded-full border-2 px-3 py-1.5 text-[13px] font-bold ${
+          className={`flex items-center gap-1.5 whitespace-nowrap rounded-full border-2 px-3 py-1.5 text-xs font-bold ${
             value === o.id ? 'border-ink bg-white' : 'border-line hover:border-ink'
           }`}
         >
@@ -148,12 +148,12 @@ export function ShopView({
                 }`}
               >
                 <ItemCircle item={it} size={52} />
-                <span className={`${FONT[it.country]} text-[13px] font-bold leading-tight`}>{it.name}</span>
-                {it.vi && <span className="text-[11px] leading-tight text-muted">{it.vi}</span>}
+                <span className={`${FONT[it.country]} text-xs font-bold leading-tight`}>{it.name}</span>
+                {it.vi && <span className="text-2xs leading-tight text-muted">{it.vi}</span>}
                 <div className="mt-auto flex w-full items-center justify-between gap-1 px-1 pt-1">
-                  <span className="text-[12px] font-extrabold">{it.price} 花</span>
+                  <span className="whitespace-nowrap text-2xs sm:text-xs font-extrabold">{it.price} 花</span>
                   {has ? (
-                    <span className="text-[11px] font-extrabold text-muted">Đã có</span>
+                    <span className="text-2xs font-extrabold text-muted">Đã có</span>
                   ) : (
                     <button
                       type="button"
@@ -275,8 +275,8 @@ export function BookView({ owned, cart, onAddToCart }: { owned: Map<string, Purc
                         className={`flex flex-col items-center gap-1 rounded-[18px] border-2 px-1 py-2 ${active ? 'border-ink bg-sand' : 'border-transparent hover:bg-sand'}`}
                       >
                         <ItemCircle item={it} size={46} owned={has} />
-                        <span className={`${FONT[country]} text-[12px] font-bold leading-tight ${has ? '' : 'text-muted'}`}>{it.name}</span>
-                        {!has && <span className="text-[10px] font-bold text-muted">{it.price} 花</span>}
+                        <span className={`${FONT[country]} text-xs font-bold leading-tight ${has ? '' : 'text-muted'}`}>{it.name}</span>
+                        {!has && <span className="text-3xs font-bold text-muted">{it.price} 花</span>}
                       </button>
                     )
                   })}

@@ -112,7 +112,7 @@ function StrokeSteps({ ch }: { ch: string }) {
               ))}
             </g>
           </svg>
-          <span className="text-[11px] font-bold text-muted">{i + 1}</span>
+          <span className="text-2xs font-bold text-muted">{i + 1}</span>
         </div>
       ))}
     </div>
@@ -185,7 +185,7 @@ export default function HanziPage() {
       </div>
 
       <div className="flex flex-wrap gap-5">
-        <Card className="flex flex-[1_1_320px] flex-col items-center gap-3 !bg-mint px-8 py-8">
+        <Card className="flex flex-[1_1_320px] flex-col items-center gap-3 self-start !bg-mint px-8 py-8">
           <HanziColored hanzi={ch} num={h.num} color={toneColor} className="text-[130px] leading-none" />
           <div className="flex items-center gap-2">
             <button onClick={() => playSyllable(h.num)} aria-label="Nghe" className="flex h-9 w-9 items-center justify-center rounded-full bg-white/70">
@@ -275,7 +275,7 @@ export default function HanziPage() {
               style={{ background: g.bg }}
             >
               {g.name}
-              <span className="text-[10px] font-bold opacity-70">{previewLabel(card, g.g)}</span>
+              <span className="text-3xs font-bold opacity-70">{previewLabel(card, g.g)}</span>
             </button>
           ))}
         </div>

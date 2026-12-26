@@ -207,7 +207,7 @@ function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: nu
       </div>
       {groups ? <FormGroups groups={groups} /> : p.form && (
         <div className="flex flex-col gap-1 self-start rounded-2xl bg-mint px-4 py-2.5">
-          <span className="text-[11px] font-extrabold tracking-[.08em] text-[#1F3D33]">CẤU TRÚC</span>
+          <span className="text-2xs font-extrabold tracking-[.08em] text-[#1F3D33]">CẤU TRÚC</span>
           <span className="font-jp text-lg font-bold leading-relaxed">
             <FormText form={p.form} />
           </span>
@@ -217,7 +217,7 @@ function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: nu
         <div className="flex items-start gap-2 rounded-2xl bg-sand px-3 py-2">
           <SpeakButton text={ex.ja} />
           <div className="flex flex-col">
-            <span className="text-[11px] font-extrabold tracking-[.08em] text-muted">VÍ DỤ</span>
+            <span className="text-2xs font-extrabold tracking-[.08em] text-muted">VÍ DỤ</span>
             <span className="text-lg leading-[2]">
               <Ruby text={ex.ja} mode={furi} known={known} words={words} />
             </span>

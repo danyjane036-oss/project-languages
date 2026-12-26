@@ -57,10 +57,13 @@ Font tải từ Google Fonts trong `index.html`:
 | `font-jp` | Zen Maru Gothic 500/700 | Mọi chữ tiếng Nhật (kanji, kana, câu ví dụ) |
 | `font-zh` | Noto Sans SC 400/500/700 | Mọi chữ tiếng Trung |
 
+**Thang cỡ chữ** (từ 2026-12-26, lớn hơn mặc định của Tailwind khoảng 2px). Khai báo ở `@theme` trong `src/index.css`; muốn đổi cỡ toàn web thì sửa ở đó, không viết `text-[13px]` lẻ trong trang:
+`text-4xs` 10 · `text-3xs` 12 · `text-2xs` 13 · `text-xs` 14 · `text-sm` 16 · `text-base` 18 · `text-lg` 20 · `text-xl` 22 · `text-2xl` 26 · từ `text-3xl` trở lên giữ mặc định.
+
 Cỡ chữ và độ đậm hay dùng:
 - Tiêu đề trang: `text-3xl`–`text-[40px] font-extrabold`. Tiêu đề thẻ: `text-xl font-extrabold`. Tên mục nhỏ: `font-extrabold`.
-- Nội dung: `text-sm`/`text-base`, `leading-relaxed`. Chữ phụ: `text-[13px] text-muted`, `text-xs`.
-- Nhãn mục: class `.lbl` (12px, đậm 800, chữ hoa, giãn chữ 0.08em, màu `muted`). Ví dụ: "LỘ TRÌNH N3", "ĐANG HỌC".
+- Nội dung: `text-sm`/`text-base`, `leading-relaxed`. Chữ phụ: `text-xs text-muted`, `text-2xs`.
+- Nhãn mục: class `.lbl` (14px, đậm 800, chữ hoa, giãn chữ 0.08em, màu `muted`). Ví dụ: "LỘ TRÌNH N3", "ĐANG HỌC".
 - Độ đậm chủ yếu là `font-bold` và `font-extrabold`. Hạn chế `font-normal` cho tiêu đề.
 - Chữ Nhật/Trung trong ô lớn (thẻ kanji, flashcard): to, ví dụ `text-2xl` đến `text-6xl`.
 
@@ -116,7 +119,7 @@ Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằ
   - Flashcard và kanji: Quên `#FFB5C1` · Khó `#F2EDE7` · Nhớ `#B7E1D1` · Dễ `#A9D3FF`.
   - Đặt câu: Đúng mint · Gần đúng sun · Sai pink.
   - Flashcard có phím tắt 1–4.
-- **Ô kanji / chữ Hán:** `h-14 w-14 rounded-2xl border-2`, chữ to ở giữa, âm Hán Việt cỡ 8px bên dưới.
+- **Ô kanji / chữ Hán:** `h-14 w-14 rounded-2xl border-2`, chữ to ở giữa, âm Hán Việt cỡ 10px bên dưới.
   - Đã học: nền `pink`, không viền. Chưa học: `bg-white border-line`, hover `border-ink`.
 - **Cấu trúc ngữ pháp có từ 2 cách chia** (`src/lib/grammar-groups.ts`): mỗi nhóm một khung riêng, màu cố định theo nhóm. Nhóm I mint, II sky, III sun; V pink, Aい mint, Aな sun, N sky. Các nhóm chia giống nhau thì gộp một khung.
 - **Tô từ mới** trong bài khóa tiếng Trung: HSK 2.0 `bg-sun/70`, phần chỉ có ở HSK 3.0 `bg-sky/70`. Luôn kèm chú thích màu.

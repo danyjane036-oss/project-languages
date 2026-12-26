@@ -84,7 +84,7 @@ export function SyncCard() {
             Đăng nhập tài khoản của bạn trên mọi máy để tiến độ học tự đồng bộ. Dữ liệu đang có trên máy này sẽ được gộp lên, không bị mất.
           </p>
           <div className="flex flex-wrap gap-3">
-            <label className="flex flex-[1_1_240px] flex-col gap-1.5">
+            <label className="flex min-w-0 flex-[1_1_220px] flex-col gap-1.5">
               <span className="lbl">Email</span>
               <input
                 type="email"
@@ -92,10 +92,10 @@ export function SyncCard() {
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="rounded-full border-2 border-line bg-white px-5 py-3 focus:border-ink"
+                className="w-full min-w-0 rounded-full border-2 border-line bg-white px-5 py-3 focus:border-ink"
               />
             </label>
-            <label className="flex flex-[1_1_240px] flex-col gap-1.5">
+            <label className="flex min-w-0 flex-[1_1_220px] flex-col gap-1.5">
               <span className="lbl">Mật khẩu</span>
               <input
                 type="password"
@@ -104,7 +104,7 @@ export function SyncCard() {
                 minLength={6}
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="rounded-full border-2 border-line bg-white px-5 py-3 focus:border-ink"
+                className="w-full min-w-0 rounded-full border-2 border-line bg-white px-5 py-3 focus:border-ink"
               />
             </label>
           </div>

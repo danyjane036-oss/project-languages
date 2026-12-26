@@ -88,7 +88,7 @@ export default function ZhLesson() {
                 {i + 1} · {s.name}
               </span>
               <Bar pct={(p?.[s.key] ?? 0) * 100} color={s.color} />
-              <span className="text-[11px] font-bold text-muted">{Math.round((p?.[s.key] ?? 0) * 100)}%</span>
+              <span className="text-2xs font-bold text-muted">{Math.round((p?.[s.key] ?? 0) * 100)}%</span>
             </button>
           ))}
         </div>
@@ -159,7 +159,7 @@ function CharsTab({ n, chars }: { n: number; chars: string[] }) {
                 <span className="text-xs text-muted">
                   {h.ja ? (h.jaSame ? `= kanji ${h.ja}` : `kanji: ${h.ja}`) : 'không có trong kanji thường dùng'}
                 </span>
-                <span className="mt-1 text-[11px] font-bold">
+                <span className="mt-1 text-2xs font-bold">
                   {learned ? '✓ đã học' : 'chưa học'}
                   {photos?.get(c) ? ` · ${photos.get(c)} ảnh` : ''}
                 </span>
@@ -231,7 +231,7 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
                 </span>
               </div>
               <span
-                className={`order-2 justify-self-end rounded-full px-2.5 py-1 text-[11px] font-extrabold sm:order-none ${!c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'}`}
+                className={`order-2 justify-self-end rounded-full px-2.5 py-1 text-2xs font-extrabold sm:order-none ${!c || c.reps === 0 ? 'bg-sand text-muted' : c.state === 'review' ? 'bg-mint' : 'bg-pink'}`}
               >
                 {!c || c.reps === 0 ? 'mới' : c.state === 'review' ? `ôn sau ${c.interval}n` : 'đang học'}
               </span>
@@ -283,7 +283,7 @@ function TextCard({ text, show3 }: { text: ZhText; show3: boolean }) {
         </div>
       </div>
       <div className="text-center">
-        <ZhSentence py={text.title_py} mode={pinyin} known={known} color={toneColor} className="text-[26px] font-bold leading-[2.2]" />
+        <ZhSentence py={text.title_py} mode={pinyin} known={known} color={toneColor} className="text-[28px] font-bold leading-[2.2]" />
       </div>
       {text.parts.map((part, k) => (
         <div key={k} className="flex flex-col gap-2 rounded-[22px] bg-paper p-5">
@@ -296,7 +296,7 @@ function TextCard({ text, show3 }: { text: ZhText; show3: boolean }) {
                 {l.sp}
               </span>
               <div className="flex min-w-0 flex-1 flex-col">
-                <ZhSentence py={l.py} mode={pinyin} known={known} color={toneColor} marks={marks(l.hl)} className="text-[22px] leading-[2.2]" />
+                <ZhSentence py={l.py} mode={pinyin} known={known} color={toneColor} marks={marks(l.hl)} className="text-2xl leading-[2.2]" />
                 {vi && <span className="text-sm text-muted">{l.vi}</span>}
               </div>
               <span className="mt-2">
@@ -348,18 +348,18 @@ function ReadingCard({ reading, show3 }: { reading: ZhReading; show3: boolean })
       </div>
       <div className="flex flex-col gap-3 rounded-[22px] bg-paper p-5">
         <div className="text-center">
-          <ZhSentence py={reading.title_py} mode={pinyin} known={known} color={toneColor} className="text-[24px] font-bold leading-[2.2]" />
+          <ZhSentence py={reading.title_py} mode={pinyin} known={known} color={toneColor} className="text-2xl font-bold leading-[2.2]" />
           {vi && <div className="text-sm text-muted">{reading.vi_title}</div>}
         </div>
         {vi ? (
           reading.sentences.map((s, i) => (
             <div key={i} className="flex flex-col">
-              <ZhSentence py={s.py} mode={pinyin} known={known} color={toneColor} marks={marks(s.hl)} className="text-[22px] leading-[2.2]" />
+              <ZhSentence py={s.py} mode={pinyin} known={known} color={toneColor} marks={marks(s.hl)} className="text-2xl leading-[2.2]" />
               <span className="text-sm text-muted">{s.vi}</span>
             </div>
           ))
         ) : (
-          <p className="m-0 text-[22px] leading-[2.2]">
+          <p className="m-0 text-2xl leading-[2.2]">
             {reading.sentences.map((s, i) => (
               <ZhSentence key={i} py={s.py} mode={pinyin} known={known} color={toneColor} marks={marks(s.hl)} />
             ))}
@@ -440,7 +440,7 @@ function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean;
             <div key={e.zh} className="flex items-start gap-3 rounded-2xl bg-white px-4 py-3">
               <PlayButton text={e.zh} label="Nghe câu (giọng máy)" />
               <div className="flex flex-col">
-                <ZhSentence py={e.py} mode={pinyin} known={known} color={toneColor} className="text-[22px] leading-[2.2]" />
+                <ZhSentence py={e.py} mode={pinyin} known={known} color={toneColor} className="text-2xl leading-[2.2]" />
                 <span className="text-sm text-muted">{e.vi}</span>
               </div>
             </div>
