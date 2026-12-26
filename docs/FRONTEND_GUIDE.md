@@ -57,13 +57,26 @@ Font tải từ Google Fonts trong `index.html`:
 | `font-jp` | Zen Maru Gothic 500/700 | Mọi chữ tiếng Nhật (kanji, kana, câu ví dụ) |
 | `font-zh` | Noto Sans SC 400/500/700 | Mọi chữ tiếng Trung |
 
-**Thang cỡ chữ** (từ 2026-12-26, lớn hơn mặc định của Tailwind khoảng 2px). Khai báo ở `@theme` trong `src/index.css`; muốn đổi cỡ toàn web thì sửa ở đó, không viết `text-[13px]` lẻ trong trang:
-`text-4xs` 10 · `text-3xs` 12 · `text-2xs` 13 · `text-xs` 14 · `text-sm` 16 · `text-base` 18 · `text-lg` 20 · `text-xl` 22 · `text-2xl` 26 · từ `text-3xl` trở lên giữ mặc định.
+**Thang cỡ chữ** (từ 2026-12-26). Khai báo trong `src/index.css`; muốn đổi cỡ toàn web thì sửa ở đó, không viết `text-[13px]` lẻ trong trang. Class thì giữ nguyên, cỡ tự đổi theo màn hình:
+
+| Class | Điện thoại | Tablet, laptop (từ 768px) | Ngữ pháp tiếng Nhật trên tablet, laptop |
+|---|---|---|---|
+| `text-4xs` | 8 | 11 | 11 |
+| `text-3xs` | 10 | 13 | 13 |
+| `text-2xs` | 11 | 15 | 16 |
+| `text-xs`, `.lbl` | 12 | 16 | 18 |
+| `text-sm` | 14 | 18 | 21 |
+| `text-base` | 16 | 20 | 23 |
+| `text-lg` | 18 | 23 | 27 |
+| `text-xl` | 20 | 25 | 30 |
+| `text-2xl` | 24 | 29 | 34 |
+
+Elena chỉ muốn chữ to trên tablet và desktop, điện thoại giữ cỡ gốc. Phần ngữ pháp trên màn to lớn hơn một bậc nhờ class `text-grammar` đặt ở khối bao ngoài (tab Ngữ pháp trong bài, thẻ Ngữ pháp tương đồng).
 
 Cỡ chữ và độ đậm hay dùng:
 - Tiêu đề trang: `text-3xl`–`text-[40px] font-extrabold`. Tiêu đề thẻ: `text-xl font-extrabold`. Tên mục nhỏ: `font-extrabold`.
 - Nội dung: `text-sm`/`text-base`, `leading-relaxed`. Chữ phụ: `text-xs text-muted`, `text-2xs`.
-- Nhãn mục: class `.lbl` (14px, đậm 800, chữ hoa, giãn chữ 0.08em, màu `muted`). Ví dụ: "LỘ TRÌNH N3", "ĐANG HỌC".
+- Nhãn mục: class `.lbl` (cỡ `text-xs`, đậm 800, chữ hoa, giãn chữ 0.08em, màu `muted`). Ví dụ: "LỘ TRÌNH N3", "ĐANG HỌC".
 - Độ đậm chủ yếu là `font-bold` và `font-extrabold`. Hạn chế `font-normal` cho tiêu đề.
 - Chữ Nhật/Trung trong ô lớn (thẻ kanji, flashcard): to, ví dụ `text-2xl` đến `text-6xl`.
 
@@ -100,6 +113,8 @@ Dùng lại các thành phần này, đừng viết lại:
 - `Bar`: thanh tiến độ cao 10px, nền sand, phần đã đi tô màu ngôn ngữ.
 - `SpeakButton`: nút loa tròn 36px nền sand, đọc bằng giọng trình duyệt (`speak` trong `src/lib/speech.ts`).
 - `Ruby`: hiển thị câu tiếng Nhật có furigana. Chuỗi viết dạng `{漢字|かんじ}`. Chế độ `smart` ẩn furigana của chữ đã học.
+- `Switch`: công tắc bật/tắt có nhãn. `ReadingToggle` (dùng qua `FuriToggle` trong `topics.tsx`, `PinyinToggle` trong `zh.tsx`): nút tắt/mở hiragana / pinyin cho cả web. Chỗ mới nào có cách đọc thì đặt nút này và ẩn cách đọc khi chế độ là `none`; đáp án (mặt sau flashcard, đáp án bài luyện chia động từ, trang từng chữ) vẫn hiện.
+- `ToneColorToggle` (`zh.tsx`): nút tắt/mở màu chữ theo thanh điệu cho mọi trang tiếng Trung. `PinyinOptions` gồm cả nút Pinyin và nút này.
 - `LANG_COLOR`: màu theo ngôn ngữ.
 
 Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằng SVG, **giữ nguyên hình dáng**), `Heatmap.tsx` (lịch hoạt động), `JaGrammar.tsx` (ngữ pháp + bài đọc + luyện tập), `zh.tsx` (pinyin, chữ Hán, `ZhSentence`), `PhotoSection.tsx` (ảnh bài viết tay).

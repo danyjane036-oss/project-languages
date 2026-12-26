@@ -1,13 +1,11 @@
 import { useMemo, useState, type ReactNode } from 'react'
-import { Card, Ruby, SpeakButton } from './ui'
-import { setSetting } from '../lib/db'
-import { useKnownKanji, useSetting } from '../lib/hooks'
+import { Card, Ruby, SpeakButton, type ReadingMode } from './ui'
+import { FuriToggle, useFuri } from './topics'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
 import { formGroupsOf, type FormGroup, type GroupTone } from '../lib/grammar-groups'
 import { newWordForms, POS_LABEL, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { READING_LINKS } from '../lib/links'
 
-type Furi = 'all' | 'smart' | 'none'
 type Sub = 'points' | 'reading' | 'drills'
 
 /** Tab "Ngữ pháp + Đọc hiểu" của một bài tiếng Nhật. */
@@ -15,8 +13,7 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
   const L = grammarOf(lessonKey)
   const words = useMemo(() => newWordForms(lessonKey), [lessonKey])
   const [sub, setSub] = useState<Sub>('points')
-  const furi = useSetting<Furi>('ja.furigana', 'smart')
-  const known = useKnownKanji()
+  const { furi, known } = useFuri()
 
   if (!L)
     return (
@@ -54,16 +51,7 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
               </button>
             ))}
           </div>
-          <select
-            value={furi}
-            onChange={(e) => setSetting('ja.furigana', e.target.value)}
-            className="rounded-full border-2 border-line bg-white px-3 py-2 text-sm font-bold"
-            aria-label="Furigana"
-          >
-            <option value="smart">Furigana: ẩn chữ đã học</option>
-            <option value="all">Furigana: hiện hết</option>
-            <option value="none">Furigana: ẩn hết</option>
-          </select>
+          <FuriToggle />
         </div>
       </Card>
 
@@ -192,7 +180,7 @@ function FormGroups({ groups }: { groups: FormGroup[] }) {
 
 const slotPos = (s: string): Pos => (s[0] === 'N' ? 'n' : s[0] === 'V' ? 'v' : 'a')
 
-function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: Furi; known?: Set<string>; words: WordMark[] }) {
+function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: ReadingMode; known?: Set<string>; words: WordMark[] }) {
   const [open, setOpen] = useState(false)
   const ex = p.examples[0]
   const groups = formGroupsOf(p.id)
@@ -257,14 +245,14 @@ function ReadingCard({
   words,
 }: {
   r: NonNullable<ReturnType<typeof grammarOf>>['reading'] & object
-  furi: Furi
+  furi: ReadingMode
   known?: Set<string>
   words: WordMark[]
 }) {
   const [showVi, setShowVi] = useState(false)
   const [picked, setPicked] = useState<Record<number, number>>({})
   return (
-    <Card className="flex flex-col gap-5 px-8 py-7">
+    <Card className="flex flex-col gap-5 px-5 py-6 sm:px-8 sm:py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <span className="flex flex-wrap items-center gap-3">
           <span className="lbl">Bài đọc</span>
@@ -282,7 +270,7 @@ function ReadingCard({
       <h3 className="m-0 text-center font-jp text-2xl font-bold">
         <Ruby text={r.title} mode={furi} known={known} />
       </h3>
-      <div className="flex flex-col gap-3 rounded-[22px] bg-paper px-6 py-5 text-xl leading-[2.3]">
+      <div className="flex flex-col gap-3 rounded-[22px] bg-paper px-1 py-3 text-xl sm:px-6 sm:py-5 leading-[2.3]">
         {r.paragraphs.map((p, i) => (
           <p key={i} className="m-0 indent-[1em]">
             <Ruby text={p} mode={furi} known={known} words={words} />

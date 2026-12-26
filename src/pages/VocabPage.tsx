@@ -5,9 +5,10 @@ import { ArrowDot, BackLink, Bar, Card, LANG_COLOR, Ruby, SpeakButton } from '..
 import { Blob } from '../components/Mascot'
 import { db, type Card as SrsCard } from '../lib/db'
 import { allDecks, deckName, loadDeck, zhDecks, type Item } from '../lib/decks'
-import { HanziColored, Pinyin, Show3Toggle, VerTag, useZhPrefs } from '../components/zh'
+import { FuriToggle, useFuri } from '../components/topics'
+import { HanziColored, Pinyin, Show3Toggle, ToneColorToggle, VerTag, useZhPrefs } from '../components/zh'
 import { TONE_COLOR, checkPinyin, mark, playSyllable, playWord, toneOf } from '../lib/zh'
-import { useCardMap, useEdits, useKnownKanji, useSetting } from '../lib/hooks'
+import { useCardMap, useEdits, useSetting } from '../lib/hooks'
 import { newCard, previewLabel, review, type Grade } from '../lib/srs'
 import { speak } from '../lib/speech'
 import { setSetting } from '../lib/db'
@@ -230,10 +231,10 @@ function DeckTile({
 function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
   const edits = useEdits()
   const cards = useCardMap()
-  const known = useKnownKanji()
   const lang: 'ja' | 'zh' = deck.startsWith('z') ? 'zh' : 'ja'
   const zh = lang === 'zh'
   const { toneColor } = useZhPrefs()
+  const { furi, known } = useFuri()
   const savedMode = useSetting<Mode>(zh ? 'vocab.zhMode' : 'vocab.mode', 'flip')
   const mode: Mode = !zh && savedMode === 'tone' ? 'flip' : savedMode
   const [tones, setTones] = useState<number[]>([])
@@ -391,6 +392,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
           <input type="checkbox" checked={autoSpeak} onChange={(e) => setSetting('vocab.autoSpeak', e.target.checked)} />
           Tự đọc
         </label>
+        {zh ? <ToneColorToggle /> : <FuriToggle />}
       </div>
     </Card>
   )
@@ -606,7 +608,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                 <SpeakButton text={item.example.ja} />
                 <div className="flex flex-col">
                   <span className="text-lg leading-loose">
-                    <Ruby text={item.example.ja} known={known} />
+                    <Ruby text={item.example.ja} mode={furi} known={known} />
                   </span>
                   <span className="text-sm text-muted">{item.example.vi}</span>
                 </div>

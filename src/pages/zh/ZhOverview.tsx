@@ -301,7 +301,7 @@ export default function ZhOverview() {
                       <div className="flex flex-col gap-1.5">
                         {ZH_STAGES.map((s) => (
                           <div key={s.key} className="flex items-center gap-2">
-                            <span className="w-[88px] shrink-0 text-2xs font-bold text-muted">
+                            <span className="w-[7em] shrink-0 text-2xs font-bold text-muted">
                               {s.name}
                             </span>
                             <div className="flex-1">

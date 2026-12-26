@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Card, Ruby, SpeakButton } from './ui'
 import { db, logActivity, type WritingAttempt } from '../lib/db'
-import { useKnownKanji, useSetting } from '../lib/hooks'
+import { FuriToggle, useFuri } from './topics'
 import { review } from '../lib/srs'
 import type { UseTarget } from '../lib/use-targets'
 
@@ -63,7 +63,8 @@ export function UseWords({ targets, title = 'Luyện dùng từ' }: { targets: U
           </span>
         </div>
         {targets.length > 1 && (
-          <div className="flex items-center gap-1 text-sm font-bold">
+          <div className="flex flex-wrap items-center gap-1 text-sm font-bold">
+            <FuriToggle />
             <button onClick={() => go(-1)} className="rounded-full px-3 py-2 hover:bg-sand" aria-label="Từ trước">
               ←
             </button>
@@ -85,8 +86,7 @@ export function UseWords({ targets, title = 'Luyện dùng từ' }: { targets: U
 }
 
 function UseOne({ t, history, onNext }: { t: UseTarget; history: WritingAttempt[]; onNext?: () => void }) {
-  const known = useKnownKanji()
-  const furi = useSetting<'all' | 'smart' | 'none'>('ja.furigana', 'smart')
+  const { furi, known } = useFuri()
   const [text, setText] = useState('')
   const [checked, setChecked] = useState(false)
   const [graded, setGraded] = useState<WritingAttempt['grade'] | null>(null)
@@ -110,7 +110,7 @@ function UseOne({ t, history, onNext }: { t: UseTarget; history: WritingAttempt[
         <span className="font-jp text-5xl font-bold leading-none">{t.head}</span>
         <div className="flex min-w-0 flex-1 flex-col">
           {t.hanviet && <span className="text-sm font-extrabold">{t.hanviet}</span>}
-          {t.reading && t.reading !== t.head && <span className="font-jp text-muted">{t.reading}</span>}
+          {furi !== 'none' && t.reading && t.reading !== t.head && <span className="font-jp text-muted">{t.reading}</span>}
           <span className="font-bold">{t.meaning}</span>
         </div>
         <SpeakButton text={t.reading || t.head} />

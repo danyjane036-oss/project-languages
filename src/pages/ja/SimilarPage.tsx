@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link, useLocation, useParams } from 'react-router'
 import { Blob } from '../../components/Mascot'
 import { ArrowDot, BackLink, Card, LANG_COLOR } from '../../components/ui'
-import { FuriSelect, MarkText, Quiz, StarButton } from '../../components/topics'
+import { FuriToggle, MarkText, Quiz, StarButton } from '../../components/topics'
 import { similarGroups, starredGroup, useStars, type Level, type SimilarGroup } from '../../lib/topics'
 
 const LEVELS: { id: Level; note: string; color: string }[] = [
@@ -111,7 +111,7 @@ function LevelView({ level }: { level: Level }) {
               </Link>
             ))}
           </div>
-          <FuriSelect />
+          <FuriToggle />
         </div>
         <div className="flex flex-wrap gap-2">
           {groups.map((g) => (
@@ -131,7 +131,7 @@ function LevelView({ level }: { level: Level }) {
 function GroupCard({ g, showLevel }: { g: SimilarGroup; showLevel?: boolean }) {
   const [quiz, setQuiz] = useState(false)
   return (
-    <Card className="flex flex-col gap-4 px-4 py-6 sm:px-8">
+    <Card className="text-grammar flex flex-col gap-4 px-4 py-6 sm:px-8">
       <div className="flex items-start gap-3">
         <div className="flex min-w-0 flex-1 flex-col gap-1">
           {showLevel && <span className="lbl">{g.level}</span>}
