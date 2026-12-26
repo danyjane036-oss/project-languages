@@ -2,11 +2,12 @@ import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { BackLink, Bar, Card, LANG_COLOR, PillLink, Ruby, SpeakButton } from '../components/ui'
-import { useCardMap, useEdits, useKnownKanji, useSetting } from '../lib/hooks'
+import { useCardMap, useEdits } from '../lib/hooks'
 import { applyEdit, exampleOf, flags, getLesson, kanji as kanjiDb, lessons, wordClass, wordForms, POS_TEXT, type Word } from '../lib/ja'
 import { lessonProgress, setLessonFlag, useCurrentLesson, useLessonFlags } from '../lib/progress'
 import { db, logActivity, setSetting } from '../lib/db'
 import { JaGrammarTab } from '../components/JaGrammar'
+import { FuriToggle, useFuri } from '../components/topics'
 import { UseWords } from '../components/UseWords'
 import { kanjiTarget, type UseTarget } from '../lib/use-targets'
 import { jitaOf } from '../lib/topics'
@@ -151,6 +152,7 @@ function SubSwitch({ value, onChange, label, n }: { value: 'learn' | 'use'; onCh
 
 function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: string; learned: (k: string) => boolean }) {
   const photos = useCardPhotoCounts()
+  const { furi } = useFuri()
   const [sub, setSub] = useState<'learn' | 'use'>('learn')
   const targets = useMemo(() => kanji.map(kanjiTarget), [kanji])
   if (kanji.length && sub === 'use')
@@ -177,7 +179,10 @@ function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: s
             Viết tay ra giấy rồi tải ảnh lên trong trang của từng chữ. Học thuộc bằng flashcard để tính tiến độ.
           </span>
         </div>
-        <PillLink to={`/vocab?deck=lk:${lessonKey}`}>Flashcard kanji</PillLink>
+        <div className="flex flex-wrap items-center gap-2">
+          <FuriToggle />
+          <PillLink to={`/vocab?deck=lk:${lessonKey}`}>Flashcard kanji</PillLink>
+        </div>
       </div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fill,minmax(190px,1fr))]">
         {kanji.map((k) => {
@@ -193,8 +198,12 @@ function KanjiTab({ kanji, lessonKey, learned }: { kanji: string[]; lessonKey: s
               <span className="font-jp text-[44px] leading-none">{k}</span>
               <span className="flex min-w-0 flex-col gap-0.5">
                 <span className="text-sm font-extrabold">{info?.hanviet}</span>
-                <span className="truncate font-jp text-xs text-muted">{info?.on.join('・')}</span>
-                <span className="truncate font-jp text-xs text-muted">{info?.kun.join('・')}</span>
+                {furi !== 'none' && (
+                  <>
+                    <span className="truncate font-jp text-xs text-muted">{info?.on.join('・')}</span>
+                    <span className="truncate font-jp text-xs text-muted">{info?.kun.join('・')}</span>
+                  </>
+                )}
                 <span className="mt-1 text-2xs font-bold">
                   {learned(k) ? '✓ đã học' : 'chưa học'}
                   {photos?.get(k) ? ` · ${photos.get(k)} ảnh` : ''}
@@ -234,9 +243,8 @@ function WordClassCell({ w }: { w: Word }) {
 
 function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
   const edits = useEdits()
-  const known = useKnownKanji()
   const cards = useCardMap('vocab')
-  const furi = useSetting<'all' | 'smart' | 'none'>('ja.furigana', 'smart')
+  const { furi, known } = useFuri()
   const [showEx, setShowEx] = useState(true)
   const [sub, setSub] = useState<'learn' | 'use'>('learn')
   const list = useMemo(() => (edits ? words.map((w) => applyEdit(w, edits)) : words), [words, edits])
@@ -272,16 +280,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
           <span className="text-sm text-muted">Câu ví dụ đang có cho một phần từ; mình sẽ bổ sung dần.</span>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <select
-            aria-label="Furigana"
-            value={furi}
-            onChange={(e) => setSetting('ja.furigana', e.target.value)}
-            className="rounded-full border-2 border-line bg-white px-3 py-2 text-sm font-bold"
-          >
-            <option value="smart">Furigana thông minh</option>
-            <option value="all">Luôn hiện furigana</option>
-            <option value="none">Ẩn furigana</option>
-          </select>
+          <FuriToggle />
           <button onClick={() => setShowEx((x) => !x)} className="rounded-full border-2 border-line px-3 py-2 text-sm font-bold">
             {showEx ? 'Ẩn ví dụ' : 'Hiện ví dụ'}
           </button>
@@ -305,7 +304,7 @@ function VocabTab({ words, lessonKey }: { words: Word[]; lessonKey: string }) {
                 <SpeakButton text={w.reading || w.word} />
                 <div className="flex flex-col">
                   <span className="font-jp text-xl font-bold">{w.word}</span>
-                  {w.reading && w.reading !== w.word && <span className="font-jp text-sm text-muted">{w.reading}</span>}
+                  {furi !== 'none' && w.reading && w.reading !== w.word && <span className="font-jp text-sm text-muted">{w.reading}</span>}
                 </div>
               </div>
               <WordClassCell w={w} />

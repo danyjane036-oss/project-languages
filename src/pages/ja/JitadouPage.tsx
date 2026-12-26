@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Blob } from '../../components/Mascot'
 import { BackLink, Card, LANG_COLOR } from '../../components/ui'
-import { FuriSelect, MarkText, Quiz, Tabs } from '../../components/topics'
+import { FuriToggle, MarkText, Quiz, Tabs } from '../../components/topics'
 import { jitadou, type JiTa, type Pair, type QuizItem } from '../../lib/topics'
 
 /** Màu chữ: tự động từ xanh dương đậm, tha động từ hồng đậm (dùng thống nhất cả trang). */
@@ -42,7 +42,7 @@ export default function JitadouPage() {
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <Tabs value={mode} onChange={setMode} items={MODES} label="Phần học tự động từ, tha động từ" />
-          <FuriSelect />
+          <FuriToggle />
         </div>
       </Card>
       {mode === 'learn' && <Learn />}
