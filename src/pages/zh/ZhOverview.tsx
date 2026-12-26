@@ -103,21 +103,21 @@ export default function ZhOverview() {
             </div>
           </div>
           <p className="m-0 max-w-[640px] leading-relaxed text-[#3E3A36]">
-            Bắt đầu từ con số 0: <b>Phát âm → HSK 1 → HSK 2</b>. Khung bài theo{" "}
-            <b>HSK 2.0</b> (mỗi cấp 15 bài như giáo trình chuẩn); phần chỉ có ở{" "}
+            Bắt đầu từ con số 0: <b>Phát âm → HSK 1 → HSK 2 → HSK 3</b>. Khung bài theo{" "}
+            <b>HSK 2.0</b> (HSK 1 và 2 có 15 bài, HSK 3 có 20 bài như giáo trình chuẩn); phần chỉ có ở{" "}
             <b>HSK 3.0</b> (bản 2025) được thêm vào từng bài và gắn nhãn{" "}
             <b className="rounded-full bg-sky px-1.5 text-xs">3.0</b>. Mỗi bài
             đi theo <b>Chữ Hán → Từ vựng → Ngữ pháp → Luyện viết</b>, không khoá
             chặng nào.
           </p>
           <div className="rounded-[20px] bg-paper px-5 py-4 text-sm leading-relaxed">
-            <b>Lợi thế của bạn:</b> trong {totalChars} chữ Hán của HSK 1–2 có{" "}
+            <b>Lợi thế của bạn:</b> trong {totalChars} chữ Hán của HSK 1–3 có{" "}
             <b>{sameAsJa}</b> chữ viết giống hệt kanji tiếng Nhật và{" "}
             <b>{diffJa}</b> chữ có kanji tương ứng nhưng khác dạng (giản thể).
             Mỗi chữ đều có âm Hán Việt.
           </div>
           <div
-            className="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap"
+            className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap"
             role="tablist"
             aria-label="Chọn giai đoạn"
           >
@@ -186,7 +186,7 @@ export default function ZhOverview() {
           },
           {
             to: "/vocab?lang=zh",
-            t: "Flashcard HSK 1–2",
+            t: "Flashcard HSK 1–3",
             s: "Lật thẻ · gõ pinyin · nghe · thanh điệu",
             c: LANG_COLOR.ja,
           },
@@ -253,7 +253,7 @@ export default function ZhOverview() {
                   Giai đoạn {lv} · HSK {lv}
                 </span>
                 <span className="text-xl font-extrabold">
-                  15 bài · {ws.filter((w) => !w.v3).length} từ HSK 2.0
+                  {zhLessons.filter((l) => l.level === lv).length} bài · {ws.filter((w) => !w.v3).length} từ HSK 2.0
                   {show3 ? ` + ${ws.filter((w) => w.v3).length} từ 3.0` : ""}
                 </span>
                 <Show3Toggle />

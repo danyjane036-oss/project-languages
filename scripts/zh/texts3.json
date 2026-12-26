@@ -1,0 +1,249 @@
+{
+"31":{"title":"周末你有什么打算","parts":[
+ {"scene":"Trước cuối tuần","lines":[
+  ["A","周末你有什么打算？","Cuối tuần bạn định làm gì?"],
+  ["B","我早就想好了，请你吃饭、看电影、喝咖啡。","Mình nghĩ xong từ lâu rồi: mời bạn ăn cơm, xem phim, uống cà phê."],
+  ["A","请我？","Mời mình á?"],
+  ["B","是啊，咱们平时都很忙，周末一块儿聊聊天儿吧。","Ừ, ngày thường chúng mình đều bận, cuối tuần cùng trò chuyện đi."],
+  ["A","但是我的作业还没写呢，下周有考试。","Nhưng bài tập mình chưa làm, tuần sau có kiểm tra."],
+  ["B","别着急，周末时间很多。","Đừng sốt ruột, cuối tuần nhiều thời gian mà."]]},
+ {"scene":"Mẹ và con","lines":[
+  ["A","你怎么一直在玩游戏？复习好了吗？","Sao con cứ chơi game suốt thế? Ôn xong bài chưa?"],
+  ["B","都复习好了，妈妈。放假的时候我想去南方旅游。","Con ôn xong hết rồi mẹ. Kỳ nghỉ con muốn đi miền Nam du lịch."],
+  ["A","听说那里的山很漂亮。你跟谁去？","Nghe nói núi ở đó đẹp lắm. Con đi với ai?"],
+  ["B","跟同学去。地图我也带了，一点儿也不着急。","Con đi với bạn học. Bản đồ con cũng mang rồi, chẳng sốt ruột chút nào."]]}]},
+"32":{"title":"他什么时候回来","parts":[
+ {"scene":"Ở văn phòng","lines":[
+  ["A","你好，请问王经理在办公室吗？","Xin chào, cho hỏi giám đốc Vương có ở văn phòng không?"],
+  ["B","他开会去了，不在办公室。","Anh ấy đi họp rồi, không có ở văn phòng."],
+  ["A","他什么时候回来？我有点儿急。","Khi nào anh ấy quay lại? Tôi hơi gấp."],
+  ["B","他开了会就回来，你坐下等一会儿吧。","Họp xong là anh ấy về ngay, bạn ngồi đợi một lát nhé."],
+  ["A","外面下雨了，他带伞了吗？","Ngoài trời mưa rồi, anh ấy có mang ô không?"],
+  ["B","没关系，他的汽车就在楼下。","Không sao, xe ô tô của anh ấy ở ngay dưới lầu."]]},
+ {"scene":"Đi leo núi","lines":[
+  ["A","爬山真累，我的腿和脚都疼了。","Leo núi mệt thật, chân tôi đau hết rồi."],
+  ["B","爬了半天，能不疼吗？","Leo cả buổi, không đau sao được?"],
+  ["A","上来容易，下去难。","Lên thì dễ, xuống mới khó."],
+  ["B","其实下去也不难。你看，那边有树，我们去坐坐吧。","Thật ra xuống cũng không khó. Nhìn kìa, đằng kia có cây, mình ra ngồi chút đi."]]}]},
+"33":{"title":"桌子上放着很多饮料","parts":[
+ {"scene":"Ở nhà bạn","lines":[
+  ["A","桌子上放着很多饮料，你喝什么？","Trên bàn để rất nhiều đồ uống, bạn uống gì?"],
+  ["B","茶或者矿泉水都可以。","Trà hoặc nước khoáng đều được."],
+  ["A","你吃点儿西瓜吧，很新鲜，也很甜。","Ăn chút dưa hấu đi, tươi lắm, cũng rất ngọt."],
+  ["B","好的，谢谢。小心，沙发上还有个瓶子！","Được, cảm ơn. Cẩn thận, trên sofa còn có cái chai!"]]},
+ {"scene":"Ở cửa hàng quần áo","lines":[
+  ["A","你喜欢这条绿裙子还是那条蓝裙子？","Bạn thích cái váy xanh lá này hay cái váy xanh dương kia?"],
+  ["B","我都喜欢。你看，那件黄衬衫怎么样？","Tôi thích cả hai. Bạn xem, chiếc sơ mi vàng kia thế nào?"],
+  ["A","很好看，你去试试吧，会很合适的。","Đẹp lắm, bạn đi thử đi, sẽ hợp đấy."],
+  ["B","我还想要一双鞋和一个帽子。","Tôi còn muốn một đôi giày và một cái mũ nữa."],
+  ["A","买这么多，你带的钱多吗？","Mua nhiều thế, bạn mang nhiều tiền không?"]]}]},
+"34":{"title":"她总是笑着跟客人说话","parts":[
+ {"scene":"Xem ảnh","lines":[
+  ["A","这张照片上的人是谁？又年轻又漂亮。","Người trong bức ảnh này là ai? Vừa trẻ vừa đẹp."],
+  ["B","这是我女儿，她上大学三年级。","Đây là con gái tôi, nó học năm ba đại học."],
+  ["A","旁边那个男生呢？","Còn bạn nam bên cạnh?"],
+  ["B","是她同学，又聪明又努力，篮球比赛第一名。","Là bạn học của nó, vừa thông minh vừa chăm, giải nhất thi đấu bóng rổ."]]},
+ {"scene":"Ở quán ăn","lines":[
+  ["A","我饿了，我们去那家饭馆吃饭吧。","Tôi đói rồi, chúng ta đến quán kia ăn đi."],
+  ["B","好啊，那家的服务员非常热情。","Được đấy, nhân viên quán đó rất nhiệt tình."],
+  ["A","是，她总是笑着跟客人说话，工作也很认真。","Ừ, cô ấy luôn tươi cười nói chuyện với khách, làm việc cũng rất nghiêm túc."],
+  ["B","今天是你生日，我们再买一个蛋糕吧。","Hôm nay sinh nhật bạn, mình mua thêm cái bánh nữa đi."],
+  ["A","太好了，真开心！","Tuyệt quá, vui thật!"]]}]},
+"35":{"title":"我最近越来越胖了","parts":[
+ {"scene":"Bị ốm","lines":[
+  ["A","你身体好点儿了吗？还发烧吗？","Bạn đỡ hơn chưa? Còn sốt không?"],
+  ["B","不发烧了，就是还有点儿感冒。","Hết sốt rồi, chỉ là vẫn hơi cảm."],
+  ["A","要不要我照顾你？","Có cần tôi chăm sóc bạn không?"],
+  ["B","不用了，我妻子在家，当然是她照顾我。","Không cần đâu, vợ tôi ở nhà, đương nhiên là cô ấy chăm tôi."]]},
+ {"scene":"Bốn mùa","lines":[
+  ["A","我最近越来越胖了，去年的裙子都穿不了了。","Dạo này tôi càng ngày càng béo, váy năm ngoái không mặc nổi nữa."],
+  ["B","你不胖，冬天大家都吃得多。","Bạn không béo, mùa đông ai cũng ăn nhiều."],
+  ["A","春天快来了，我要多运动。","Mùa xuân sắp đến rồi, tôi phải vận động nhiều hơn."],
+  ["B","春天草绿了，花也开了，是最好的季节。","Mùa xuân cỏ xanh, hoa nở, là mùa đẹp nhất."],
+  ["A","我还是喜欢秋天，不冷也不热，很凉快。","Tôi vẫn thích mùa thu, không lạnh cũng không nóng, rất mát."]]}]},
+"36":{"title":"眼镜怎么突然找不到了","parts":[
+ {"scene":"Tìm kính","lines":[
+  ["A","我的眼镜呢？怎么突然找不到了？","Kính của tôi đâu? Sao tự nhiên không tìm thấy nữa?"],
+  ["B","刚才我还看见了呢。没有眼镜你看得清楚吗？","Vừa nãy tôi còn thấy mà. Không có kính bạn nhìn rõ không?"],
+  ["A","看不清楚。你帮我找找吧，屋子里到处都是书。","Không rõ. Bạn tìm giúp tôi với, trong phòng chỗ nào cũng là sách."],
+  ["B","你看，在这儿，就在你身边！","Nhìn này, ở đây, ngay bên cạnh bạn!"]]},
+ {"scene":"Nghe giảng, đi công viên","lines":[
+  ["A","老师讲的你都听明白了吗？","Thầy giảng bạn hiểu hết chưa?"],
+  ["B","没有，他说得太快，我听不懂。","Chưa, thầy nói nhanh quá, tôi nghe không hiểu."],
+  ["A","没关系，去公园听听音乐，休息一下。","Không sao, ra công viên nghe nhạc, nghỉ một chút."],
+  ["B","那个地方特别大，我更喜欢在那儿锻炼。","Chỗ đó đặc biệt rộng, tôi lại càng thích tập thể dục ở đó hơn."]]}]},
+"37":{"title":"我跟她都认识五年了","parts":[
+ {"scene":"Hai đồng nghiệp","lines":[
+  ["A","听说你要结婚了？跟谁？","Nghe nói bạn sắp kết hôn? Với ai thế?"],
+  ["B","跟我以前的同事。我跟她都认识五年了。","Với đồng nghiệp cũ của tôi. Tôi quen cô ấy năm năm rồi."],
+  ["A","这么久了！你们是怎么认识的？","Lâu thế! Hai người quen nhau thế nào?"],
+  ["B","我们都在银行工作，她对音乐感兴趣，我也是。","Bọn tôi đều làm ở ngân hàng, cô ấy thích âm nhạc, tôi cũng vậy."],
+  ["A","后来就在一起了？真好！","Rồi về sau thành đôi? Hay quá!"]]},
+ {"scene":"Hẹn gặp","lines":[
+  ["A","现在几点了？","Mấy giờ rồi?"],
+  ["B","差一刻八点。你怎么又迟到了？","Tám giờ kém mười lăm. Sao bạn lại đến muộn nữa?"],
+  ["A","对不起，我去机场接朋友了，飞机晚点了。","Xin lỗi, tôi ra sân bay đón bạn, máy bay trễ giờ."],
+  ["B","以后我们八点半见面吧。","Sau này mình gặp nhau lúc tám rưỡi đi."]]}]},
+"38":{"title":"你去哪儿我就去哪儿","parts":[
+ {"scene":"Xem nhà","lines":[
+  ["A","这个小区很安静，你满意吗？","Khu này rất yên tĩnh, bạn hài lòng không?"],
+  ["B","房子在十八层，没有电梯怎么办？","Nhà ở tầng mười tám, không có thang máy thì làm sao?"],
+  ["A","有两个电梯呢。你害怕坐电梯吗？","Có hai thang máy cơ. Bạn sợ đi thang máy à?"],
+  ["B","不怕。路口还有超市，真不错。","Không sợ. Ngã tư còn có siêu thị, tốt thật."]]},
+ {"scene":"Đi sở thú","lines":[
+  ["A","周末我们去哪儿？","Cuối tuần chúng ta đi đâu?"],
+  ["B","你去哪儿我就去哪儿。","Bạn đi đâu tôi đi đó."],
+  ["A","那我们去动物园看大熊猫吧。","Vậy mình đi sở thú xem gấu trúc đi."],
+  ["B","又去？你几乎每个月都去！","Lại đi nữa? Gần như tháng nào bạn cũng đi!"],
+  ["A","动物园变化很大。对老人来说，走走路，健康很重要。","Sở thú thay đổi nhiều lắm. Với người già, đi bộ chút, sức khoẻ rất quan trọng."]]}]},
+"39":{"title":"她的汉语说得跟中国人一样好","parts":[
+ {"scene":"Ở trường","lines":[
+  ["A","中间那个女生是谁？汉语说得真好。","Bạn nữ ở giữa là ai? Nói tiếng Trung hay thật."],
+  ["B","是我同学，她的汉语说得跟中国人一样好。","Bạn học tôi, cô ấy nói tiếng Trung hay như người Trung Quốc."],
+  ["A","她的普通话水平怎么这么高？","Sao trình độ tiếng phổ thông của cô ấy cao thế?"],
+  ["B","她爸爸对她影响很大，她从小就喜欢学外语。","Bố ảnh hưởng đến cô ấy rất nhiều, cô ấy thích học ngoại ngữ từ nhỏ."]]},
+ {"scene":"Trước cuộc thi","lines":[
+  ["A","我要参加汉语比赛了，越想越担心。","Tôi sắp tham gia cuộc thi tiếng Trung, càng nghĩ càng lo."],
+  ["B","放心吧，你一定没问题。","Yên tâm đi, bạn nhất định không sao đâu."],
+  ["A","有些句子我说得比较慢。","Có vài câu tôi nói hơi chậm."],
+  ["B","先学词语，再练习句子，最后多跟我说。","Trước tiên học từ, rồi luyện câu, cuối cùng nói với tôi nhiều vào."],
+  ["A","好，汉语真是越学越有意思。","Được, tiếng Trung đúng là càng học càng thú vị."]]}]},
+"40":{"title":"数学比历史难多了","parts":[
+ {"scene":"Sau kỳ kiểm tra","lines":[
+  ["A","这个学期你的成绩怎么样？","Học kỳ này điểm của con thế nào?"],
+  ["B","历史和体育都很好，数学不太好。","Lịch sử và thể dục đều tốt, toán không tốt lắm."],
+  ["A","数学比历史难吗？","Toán khó hơn sử à?"],
+  ["B","难多了！我做了七八个题，错了一半。","Khó hơn nhiều! Con làm bảy tám câu, sai một nửa."]]},
+ {"scene":"Chuyển nhà","lines":[
+  ["A","你为什么要搬家？","Sao bạn muốn chuyển nhà?"],
+  ["B","主要是因为孩子，新家附近有个学校。","Chủ yếu là vì con, gần nhà mới có một trường học."],
+  ["A","环境怎么样？","Môi trường thế nào?"],
+  ["B","比这儿安静一点儿，还有体育馆，可以打羽毛球。","Yên tĩnh hơn ở đây một chút, còn có nhà thi đấu, chơi cầu lông được."],
+  ["A","那这辆旧自行车呢？","Thế chiếc xe đạp cũ này thì sao?"],
+  ["B","我想换一辆新的，骑车上班比坐车快多了。","Tôi muốn đổi chiếc mới, đạp xe đi làm nhanh hơn đi xe buýt nhiều."]]}]},
+"41":{"title":"别忘了把空调关了","parts":[
+ {"scene":"Ở công ty","lines":[
+  ["A","会议结束了，你先走吧。","Họp xong rồi, bạn về trước đi."],
+  ["B","好的。离开的时候别忘了把灯和空调关了。","Vâng. Lúc về đừng quên tắt đèn và điều hoà nhé."],
+  ["A","放心，我不会忘记的。我还要写几个邮件。","Yên tâm, tôi không quên đâu. Tôi còn phải viết mấy email."],
+  ["B","你习惯这么晚下班吗？","Bạn quen tan làm muộn thế này à?"],
+  ["A","习惯了，我每天八点左右下班。","Quen rồi, ngày nào tôi cũng tan làm khoảng tám giờ."]]},
+ {"scene":"Ở thư viện","lines":[
+  ["A","你好，我想借这本词典。","Xin chào, tôi muốn mượn quyển từ điển này."],
+  ["B","对不起，词典不能借走。","Xin lỗi, từ điển không được mượn về."],
+  ["A","那我在图书馆看吧，查几个词就可以了。","Vậy tôi đọc ở thư viện vậy, tra vài từ là được."],
+  ["B","请把手机关机，这里要安静。","Xin tắt điện thoại, ở đây cần yên tĩnh."]]}]},
+"42":{"title":"把重要的东西放在我这儿吧","parts":[
+ {"scene":"Ở sân bay","lines":[
+  ["A","你怎么现在才到？我七点就来了。","Sao giờ bạn mới đến? Tôi đến từ bảy giờ rồi."],
+  ["B","别生气，司机走错了方向。","Đừng giận, tài xế đi nhầm hướng."],
+  ["A","飞机几点起飞？","Máy bay mấy giờ cất cánh?"],
+  ["B","九点。我的护照呢？","Chín giờ. Hộ chiếu của tôi đâu?"],
+  ["A","在行李箱里呢。把重要的东西放在我这儿吧。","Ở trong va li kìa. Để đồ quan trọng ở chỗ tôi đi."]]},
+ {"scene":"Trong lớp học","lines":[
+  ["A","老师，太阳是从东边出来的吗？","Thưa cô, mặt trời mọc từ phía đông ạ?"],
+  ["B","对，从东边出来，从西边下去。你把这两个字写在黑板上吧。","Đúng, mọc phía đông, lặn phía tây. Em viết hai chữ này lên bảng nhé."],
+  ["A","我发现，中国的城市真多。","Em phát hiện Trung Quốc nhiều thành phố thật."],
+  ["B","是啊，这个国家很大。坐高铁去旅游，也需要很多时间。","Ừ, đất nước này rất rộng. Đi tàu cao tốc du lịch cũng cần nhiều thời gian."]]}]},
+"43":{"title":"我是走回来的","parts":[
+ {"scene":"Hai vợ chồng","lines":[
+  ["A","你终于回来了！我以为你还在公司呢。","Cuối cùng anh cũng về! Em tưởng anh vẫn ở công ty."],
+  ["B","街上车太多，我是走回来的。","Trên phố nhiều xe quá, anh đi bộ về."],
+  ["A","你手里拿的是什么？","Tay anh cầm gì thế?"],
+  ["B","送你的礼物！祝你节日快乐！","Quà tặng em! Chúc em ngày lễ vui vẻ!"],
+  ["A","谢谢！我很愿意每天都过节。","Cảm ơn anh! Em rất muốn ngày nào cũng là ngày lễ."]]},
+ {"scene":"Ở trường","lines":[
+  ["A","那个走过来的人是谁？","Người đang đi lại đây là ai?"],
+  ["B","是我们校长。他一般一边走一边跟学生聊天儿。","Là hiệu trưởng của chúng tôi. Thầy thường vừa đi vừa trò chuyện với học sinh."],
+  ["A","我昨天也遇到他了，他还记得我的名字。","Hôm qua tôi cũng gặp thầy, thầy vẫn nhớ tên tôi."],
+  ["B","那你应该给他写封信，新年快到了。","Vậy bạn nên viết cho thầy một lá thư, sắp năm mới rồi."]]}]},
+"44":{"title":"你把水果拿过来","parts":[
+ {"scene":"Chuẩn bị đón khách","lines":[
+  ["A","叔叔和阿姨要来了，房间打扫干净了吗？","Chú và cô sắp đến rồi, phòng dọn sạch chưa?"],
+  ["B","打扫干净了。盘子和碗也洗好了。","Dọn sạch rồi. Đĩa và bát cũng rửa xong rồi."],
+  ["A","你把水果拿过来，在厨房的冰箱里。","Con mang hoa quả lại đây, ở trong tủ lạnh trong bếp."],
+  ["B","苹果和香蕉都拿吗？","Lấy cả táo và chuối ạ?"],
+  ["A","都拿。先放在桌子上，然后你去洗澡。","Lấy hết. Để lên bàn trước đã, sau đó con đi tắm."]]},
+ {"scene":"Buổi tối","lines":[
+  ["A","外面刮风了，你听，那是什么声音？","Bên ngoài nổi gió rồi, nghe xem, tiếng gì thế?"],
+  ["B","好像是电视里的声音，奶奶在看节目。","Hình như là tiếng trong tivi, bà đang xem chương trình."],
+  ["A","今天的月亮像一个大盘子。","Trăng hôm nay giống một cái đĩa to."],
+  ["B","爷爷讲过一个月亮的故事，很简单，也很好听。","Ông từng kể một câu chuyện về mặt trăng, rất đơn giản mà hay."]]}]},
+"45":{"title":"其他都没什么问题","parts":[
+ {"scene":"Hỏi thầy giáo","lines":[
+  ["A","老师，我的汉语水平提高了吗？","Thưa thầy, trình độ tiếng Trung của em có tiến bộ không ạ?"],
+  ["B","提高了很多。除了写字有点儿慢，其他都没什么问题。","Tiến bộ nhiều. Ngoài việc viết chữ hơi chậm, còn lại không có vấn đề gì."],
+  ["A","我应该注意什么？","Em nên chú ý gì ạ?"],
+  ["B","每天完成练习，除了课文，还要看看中文新闻。","Mỗi ngày làm xong bài luyện tập, ngoài bài khoá còn nên xem tin tức tiếng Trung."],
+  ["A","您能发给我几个有用的网站吗？","Thầy gửi cho em vài trang web hữu ích được không ạ?"]]},
+ {"scene":"Lễ hội văn hoá","lines":[
+  ["A","学校要举行世界文化节，你参加吗？","Trường sắp tổ chức lễ hội văn hoá thế giới, bạn tham gia không?"],
+  ["B","参加。有什么要求吗？","Có. Có yêu cầu gì không?"],
+  ["A","没什么要求。除了你，大家都有节目了。","Không có yêu cầu gì. Trừ bạn, mọi người đều có tiết mục rồi."],
+  ["B","那我表演唱歌吧。去年的晚会好看极了！","Vậy tôi biểu diễn hát đi. Dạ hội năm ngoái hay cực!"]]}]},
+"46":{"title":"我现在累得下了班就想睡觉","parts":[
+ {"scene":"Ở bệnh viện","lines":[
+  ["A","医生，我最近累得下了班就想睡觉。","Thưa bác sĩ, dạo này tôi mệt đến mức tan làm chỉ muốn ngủ."],
+  ["B","我给你检查一下。鼻子和耳朵疼吗？","Để tôi khám cho. Mũi và tai có đau không?"],
+  ["A","不疼，就是嘴里总是很渴。","Không đau, chỉ là miệng lúc nào cũng khát."],
+  ["B","如果觉得渴，就多喝水，别喝咖啡。","Nếu thấy khát thì uống nhiều nước, đừng uống cà phê."],
+  ["A","好的。跟工作有关系吗？","Vâng. Có liên quan đến công việc không ạ?"],
+  ["B","有关系。如果不休息，身体会越来越差的。","Có. Nếu không nghỉ ngơi, sức khoẻ sẽ càng ngày càng kém."]]},
+ {"scene":"Nói về con gái","lines":[
+  ["A","你女儿真可爱，大大的眼睛，短短的头发。","Con gái bạn đáng yêu thật, mắt to to, tóc ngắn ngắn."],
+  ["B","她吃饱了就去刷牙，不用别人说。","Nó ăn no xong là đi đánh răng, không cần ai nhắc."],
+  ["A","她有多高了？","Cháu cao bao nhiêu rồi?"],
+  ["B","一米二。她认为自己太矮，每天喝牛奶。","Một mét hai. Nó cho rằng mình thấp quá, ngày nào cũng uống sữa."]]}]},
+"47":{"title":"谁都有办法","parts":[
+ {"scene":"Xin nghỉ","lines":[
+  ["A","经理，我想请两天假。","Thưa giám đốc, tôi muốn xin nghỉ hai ngày."],
+  ["B","怎么了？","Sao thế?"],
+  ["A","孩子病了，医生说必须在家休息休息。","Con tôi ốm, bác sĩ nói bắt buộc phải nghỉ ngơi ở nhà."],
+  ["B","好，工作的事你别担心，谁都有办法做好。","Được, chuyện công việc bạn đừng lo, ai cũng có cách làm tốt."],
+  ["A","谢谢！为了照顾他，我一个星期没睡好了。","Cảm ơn anh! Để chăm cháu, một tuần nay tôi ngủ không ngon."]]},
+ {"scene":"Hàng xóm đi chợ","lines":[
+  ["A","你家邻居今天买什么了？","Hôm nay hàng xóm nhà bạn mua gì?"],
+  ["B","面条、葡萄、果汁和糖，一共八十块。","Mì sợi, nho, nước ép và kẹo, tổng cộng tám mươi tệ."],
+  ["A","我决定不了买什么，什么都想吃。","Tôi không quyết được mua gì, cái gì cũng muốn ăn."],
+  ["B","你尝尝这个葡萄，很甜。选这个吧。","Bạn nếm thử nho này đi, ngọt lắm. Chọn cái này đi."],
+  ["A","好，来两斤！","Được, lấy hai cân (1 kg)!"]]}]},
+"48":{"title":"我相信他们会同意的","parts":[
+ {"scene":"Cơ hội đi học","lines":[
+  ["A","公司给我一个机会，去北京学习一年。","Công ty cho tôi một cơ hội đi Bắc Kinh học một năm."],
+  ["B","太好了！你爸爸妈妈同意吗？","Tuyệt quá! Bố mẹ bạn đồng ý không?"],
+  ["A","我还不敢告诉他们。","Tôi vẫn chưa dám nói với bố mẹ."],
+  ["B","只要你说清楚，我相信他们会同意的。","Chỉ cần bạn nói rõ, tôi tin họ sẽ đồng ý."]]},
+ {"scene":"Ở vườn hoa","lines":[
+  ["A","奇怪，这种花我没见过。","Lạ thật, loại hoa này tôi chưa thấy bao giờ."],
+  ["B","这种花不但漂亮，而且很有名。","Loại hoa này không những đẹp mà còn rất nổi tiếng."],
+  ["A","你怎么知道？","Sao bạn biết?"],
+  ["B","我看过一本关于花园的书，里面有一段介绍它。","Tôi từng đọc một quyển sách về vườn hoa, trong đó có một đoạn giới thiệu nó."],
+  ["A","画家们一定很喜爱这个地方。","Các hoạ sĩ chắc chắn rất yêu thích nơi này."]]}]},
+"49":{"title":"你没看出来吗","parts":[
+ {"scene":"Xem ảnh cũ","lines":[
+  ["A","照片上哭的这个孩子是谁？","Đứa bé đang khóc trong ảnh này là ai?"],
+  ["B","你没看出来吗？是我啊！","Bạn không nhận ra à? Là tôi đấy!"],
+  ["A","真看不出来！在哪儿照的？","Không nhận ra thật! Chụp ở đâu thế?"],
+  ["B","在一条河旁边，后面是我们住的宾馆。","Bên một con sông, phía sau là khách sạn chúng tôi ở."],
+  ["A","那时候你为什么这么难过？","Lúc đó sao bạn buồn thế?"],
+  ["B","我想起来了，因为爸爸的照相机坏了。","Tôi nhớ ra rồi, vì máy ảnh của bố bị hỏng."]]},
+ {"scene":"Gọi điện","lines":[
+  ["A","后天你经过图书馆吗？","Ngày kia bạn có đi qua thư viện không?"],
+  ["B","经过，很方便。什么事？","Có, tiện lắm. Có việc gì thế?"],
+  ["A","老师叫我把书还了，我去不了。","Thầy bảo tôi trả sách, mà tôi không đi được."],
+  ["B","没问题。看来你最近很忙啊。","Không vấn đề gì. Xem ra dạo này bạn bận lắm."],
+  ["A","是啊，有你帮忙，多么好啊！","Ừ, có bạn giúp thật tốt biết bao!"]]}]},
+"50":{"title":"我被他影响了","parts":[
+ {"scene":"Thói quen mới","lines":[
+  ["A","你最近怎么每天都跑步？","Dạo này sao ngày nào bạn cũng chạy bộ thế?"],
+  ["B","我被大卫影响了，他坚持跑了两年。","Tôi bị David ảnh hưởng, cậu ấy kiên trì chạy hai năm rồi."],
+  ["A","有作用吗？","Có tác dụng không?"],
+  ["B","当然有，只有坚持锻炼，身体才会好。","Đương nhiên có, chỉ có kiên trì tập luyện thì cơ thể mới khoẻ."],
+  ["A","那你最好也叫上我！","Vậy tốt nhất bạn rủ cả tôi nữa!"]]},
+ {"scene":"Chuyện nhỏ ở nhà","lines":[
+  ["A","我放在这儿的蛋糕呢？","Cái bánh tôi để ở đây đâu rồi?"],
+  ["B","蛋糕被弟弟吃了，只有铅笔还在。","Bánh bị em trai ăn rồi, chỉ còn bút chì ở đây."],
+  ["A","又发生这种事！怎么解决？","Lại xảy ra chuyện này! Giải quyết sao đây?"],
+  ["B","别生气，他说放学以后给你买一个新的。","Đừng giận, nó nói tan học sẽ mua cho bạn cái mới."],
+  ["A","好吧，谢谢他的关心。","Thôi được, cảm ơn nó đã quan tâm."]]}]}
+}

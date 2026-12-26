@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Tạo dữ liệu tiếng Trung (HSK 1, HSK 2) cho trang 英花.
+"""Tạo dữ liệu tiếng Trung (HSK 1, HSK 2, HSK 3) cho trang 英花.
 
-Khung bài theo HSK 2.0 (mỗi cấp 15 bài); từ/ngữ pháp chỉ có ở HSK 3.0 cùng cấp được gắn nhãn "3.0".
+Khung bài theo HSK 2.0 (HSK 1, 2: 15 bài; HSK 3: 20 bài); từ/ngữ pháp chỉ có ở HSK 3.0 cùng cấp được gắn nhãn "3.0".
 Bài khoá (texts*.json) tự soạn, chỉ dùng từ đã học; từ mới của bài được tô màu.
 
 Chạy:
@@ -10,12 +10,12 @@ Chạy:
         --audio <thư mục audio-cmn/24k-abr> --out src/data/zh --public public/zh
 
 Nguồn:
-- complete-hsk-vocabulary: drkameleon/complete-hsk-vocabulary (MIT) — complete.json + wordlists/exclusive/{old,newest}/{1,2}.json
+- complete-hsk-vocabulary: drkameleon/complete-hsk-vocabulary (MIT) — complete.json + wordlists/exclusive/{old,newest}/{1,2,3}.json
 - hanvietData.js: gói npm hanviet-pinyin-words (MIT)
 - kanji-data.json: davidluzgouveia/kanji-data (MIT; dữ liệu KANJIDIC2 của EDRDG, CC BY-SA 4.0)
 - hanzi-writer-data (Arphic Public License) — dữ liệu thứ tự nét
 - hugolpz/audio-cmn (CC BY-SA) — ghi âm người thật
-- scripts/zh/hsk{1,2}-vi.tsv, lessons*.json, texts*.json: nghĩa tiếng Việt, chia bài, ngữ pháp, bài khoá (tự soạn)
+- scripts/zh/hsk{1,2,3}-vi.tsv, lessons*.json, texts*.json: nghĩa tiếng Việt, chia bài, ngữ pháp, bài khoá (tự soạn)
 - pypinyin (MIT): phiên âm cho câu ví dụ
 """
 import argparse
@@ -30,12 +30,27 @@ from pypinyin import Style, pinyin
 HERE = Path(__file__).parent
 TONE_MARKS = {"a": "āáǎà", "e": "ēéěè", "i": "īíǐì", "o": "ōóǒò", "u": "ūúǔù", "ü": "ǖǘǚǜ"}
 # phồn thể chuẩn cho vài chữ mà dữ liệu chọn sai dạng
-TRAD_FIX = {"和": "和", "岁": "歲", "听": "聽", "里": "裡", "家": "家", "几": "幾", "只": "只", "后": "後"}
+TRAD_FIX = {"和": "和", "岁": "歲", "听": "聽", "里": "裡", "家": "家", "几": "幾", "只": "只", "后": "後",
+            "春": "春", "草": "草", "碗": "碗", "遍": "遍"}
 # phồn thể -> chữ Nhật (bổ sung cho bảng SHINJITAI của script tiếng Nhật)
 JA_EXTRA = {"兩": "両", "錢": "銭", "歲": "歳", "沒": "没", "雞": "鶏", "聽": "聴", "麵": "麺", "歡": "歓", "條": "条",
-            "鐘": "鐘", "後": "後", "裡": "裏", "幾": "幾", "飯": "飯", "腦": "脳", "邊": "辺", "樣": "様", "東": "東"}
+            "鐘": "鐘", "後": "後", "裡": "裏", "幾": "幾", "飯": "飯", "腦": "脳", "邊": "辺", "樣": "様", "東": "東",
+            "總": "総", "輕": "軽", "舉": "挙", "鄰": "隣", "聰": "聡", "礦": "鉱", "查": "査", "冰": "氷", "假": "仮"}
 HAN = re.compile(r"[一-鿿]")
 ERHUA = {"这儿", "那儿", "哪儿", "点儿", "会儿", "玩儿", "条儿", "孩儿", "块儿", "边儿", "事儿", "空儿"}
+
+
+# pypinyin đọc sai trong câu: (mẫu quanh chữ, vị trí chữ trong mẫu, âm sai, âm đúng)
+PINYIN_FIX = [
+    (re.compile(r"得(?![到分])"), 0, "dé", "de"),  # bổ ngữ: 说得好
+    (re.compile(r"天假"), 1, "jiǎ", "jià"),  # 请两天假
+    (re.compile(r"[这那哪几]种"), 1, "zhòng", "zhǒng"),
+    (re.compile(r"[书典]还了"), 1, "hái", "huán"),  # 把书还了
+    (re.compile(r"妻子"), 1, "zǐ", "zi"),
+    (re.compile(r"行李"), 0, "háng", "xíng"),
+]
+# loại từ cho vài từ mà danh sách HSK bỏ trống (ký hiệu như trường pos của nguồn)
+POS_EXTRA = {"聊天儿": ["v"], "银行卡": ["n"], "高铁": ["n"], "外卖": ["n"]}
 
 
 def mark(syl: str) -> str:
@@ -95,6 +110,8 @@ def load_hanviet(path: Path) -> dict:
 
 
 def hv_of(ch: str, trad: str, syl: str, hv: dict, overrides: dict) -> str:
+    if ch + syl in overrides:  # chữ nhiều âm, vd 要yao1
+        return overrides[ch + syl]
     if ch in overrides:
         return overrides[ch]
     key = syl.replace("ü", "v") if syl else ""
@@ -129,6 +146,10 @@ def sentence(zh: str) -> list[list[str]]:
         if ch == "儿" and i and any(zh[max(0, i - len(w) + 1) : i + 1] == w for w in ERHUA):
             tone = "r"
         out.append([ch, tone])
+    for pat, k, wrong, right in PINYIN_FIX:
+        for m in pat.finditer(zh):
+            if out[m.start() + k][1] == wrong:
+                out[m.start() + k][1] = right
     return out
 
 
@@ -136,6 +157,7 @@ LEVELS = [
     # cấp, file nghĩa, file bài, file bài khoá, bài bắt đầu (số toàn cục), tiền tố id
     (1, "hsk1-vi.tsv", "lessons.json", "texts1.json", 0, "zh1-"),
     (2, "hsk2-vi.tsv", "lessons2.json", "texts2.json", 15, "zh2-"),
+    (3, "hsk3-vi.tsv", "lessons3.json", "texts3.json", 30, "zh3-"),
 ]
 HAN_ONLY = re.compile(r"^[一-鿿]+$")
 
@@ -249,7 +271,7 @@ def main():
                     "num": num,
                     "vi": vi,
                     "en": form["meanings"][:2],
-                    "pos": src.get("pos", []),
+                    "pos": src.get("pos") or POS_EXTRA.get(w, []),
                     "classifiers": form.get("classifiers", []),
                     "hanviet": " ".join(h for h in hv_word if h),
                     "lesson": gl,
