@@ -111,14 +111,16 @@ export default function JaLesson() {
       {tab === 'kanji' && <KanjiTab kanji={lesson.kanji} lessonKey={key} learned={(k) => (cards?.get(`k:${k}`)?.reps ?? 0) > 0} />}
       {tab === 'vocab' && <VocabTab words={lesson.words} lessonKey={key} />}
       {tab === 'grammar' && (
-        <JaGrammarTab
-          lessonKey={key}
-          done={!!flag?.grammarDone}
-          onToggle={async (v) => {
-            await setLessonFlag(`ja:${key}`, { grammarDone: v })
-            if (v) await logActivity('ja', 'lesson', 1, 10)
-          }}
-        />
+        <div className="text-grammar flex flex-col gap-5">
+          <JaGrammarTab
+            lessonKey={key}
+            done={!!flag?.grammarDone}
+            onToggle={async (v) => {
+              await setLessonFlag(`ja:${key}`, { grammarDone: v })
+              if (v) await logActivity('ja', 'lesson', 1, 10)
+            }}
+          />
+        </div>
       )}
     </>
   )

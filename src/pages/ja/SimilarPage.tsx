@@ -131,7 +131,7 @@ function LevelView({ level }: { level: Level }) {
 function GroupCard({ g, showLevel }: { g: SimilarGroup; showLevel?: boolean }) {
   const [quiz, setQuiz] = useState(false)
   return (
-    <Card className="flex flex-col gap-4 px-4 py-6 sm:px-8">
+    <Card className="text-grammar flex flex-col gap-4 px-4 py-6 sm:px-8">
       <div className="flex items-start gap-3">
         <div className="flex min-w-0 flex-1 flex-col gap-1">
           {showLevel && <span className="lbl">{g.level}</span>}

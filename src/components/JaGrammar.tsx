@@ -226,7 +226,7 @@ function ReadingCard({
   const [showVi, setShowVi] = useState(false)
   const [picked, setPicked] = useState<Record<number, number>>({})
   return (
-    <Card className="flex flex-col gap-5 px-8 py-7">
+    <Card className="flex flex-col gap-5 px-5 py-6 sm:px-8 sm:py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <span className="flex flex-wrap items-center gap-3">
           <span className="lbl">Bài đọc</span>
@@ -244,7 +244,7 @@ function ReadingCard({
       <h3 className="m-0 text-center font-jp text-2xl font-bold">
         <Ruby text={r.title} mode={furi} known={known} />
       </h3>
-      <div className="flex flex-col gap-3 rounded-[22px] bg-paper px-6 py-5 text-xl leading-[2.3]">
+      <div className="flex flex-col gap-3 rounded-[22px] bg-paper px-1 py-3 text-xl sm:px-6 sm:py-5 leading-[2.3]">
         {r.paragraphs.map((p, i) => (
           <p key={i} className="m-0 indent-[1em]">
             <Ruby text={p} mode={furi} known={known} words={words} />
