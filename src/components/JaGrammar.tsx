@@ -1,12 +1,10 @@
 import { useMemo, useState, type ReactNode } from 'react'
-import { Card, Ruby, SpeakButton } from './ui'
-import { setSetting } from '../lib/db'
-import { useKnownKanji, useSetting } from '../lib/hooks'
+import { Card, Ruby, SpeakButton, type ReadingMode } from './ui'
+import { FuriToggle, useFuri } from './topics'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
 import { newWordForms, POS_LABEL, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { READING_LINKS } from '../lib/links'
 
-type Furi = 'all' | 'smart' | 'none'
 type Sub = 'points' | 'reading' | 'drills'
 
 /** Tab "Ngữ pháp + Đọc hiểu" của một bài tiếng Nhật. */
@@ -14,8 +12,7 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
   const L = grammarOf(lessonKey)
   const words = useMemo(() => newWordForms(lessonKey), [lessonKey])
   const [sub, setSub] = useState<Sub>('points')
-  const furi = useSetting<Furi>('ja.furigana', 'smart')
-  const known = useKnownKanji()
+  const { furi, known } = useFuri()
 
   if (!L)
     return (
@@ -53,16 +50,7 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
               </button>
             ))}
           </div>
-          <select
-            value={furi}
-            onChange={(e) => setSetting('ja.furigana', e.target.value)}
-            className="rounded-full border-2 border-line bg-white px-3 py-2 text-sm font-bold"
-            aria-label="Furigana"
-          >
-            <option value="smart">Furigana: ẩn chữ đã học</option>
-            <option value="all">Furigana: hiện hết</option>
-            <option value="none">Furigana: ẩn hết</option>
-          </select>
+          <FuriToggle />
         </div>
       </Card>
 
@@ -167,7 +155,7 @@ function FormText({ form }: { form: string }) {
 
 const slotPos = (s: string): Pos => (s[0] === 'N' ? 'n' : s[0] === 'V' ? 'v' : 'a')
 
-function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: Furi; known?: Set<string>; words: WordMark[] }) {
+function PointRow({ p, index, furi, known, words }: { p: GrammarPoint; index: number; furi: ReadingMode; known?: Set<string>; words: WordMark[] }) {
   const [open, setOpen] = useState(false)
   const ex = p.examples[0]
   return (
@@ -231,7 +219,7 @@ function ReadingCard({
   words,
 }: {
   r: NonNullable<ReturnType<typeof grammarOf>>['reading'] & object
-  furi: Furi
+  furi: ReadingMode
   known?: Set<string>
   words: WordMark[]
 }) {

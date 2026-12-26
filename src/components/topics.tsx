@@ -1,32 +1,19 @@
 /** Thành phần dùng chung cho các trang chủ đề tiếng Nhật (kính ngữ, tự/tha động từ, ngữ pháp tương đồng). */
 import { useState, type ReactNode } from 'react'
-import { Ruby } from './ui'
-import { setSetting } from '../lib/db'
+import { ReadingToggle, Ruby, type ReadingMode } from './ui'
 import { useKnownKanji, useSetting } from '../lib/hooks'
 import { toggleStar, useStars, type QuizItem } from '../lib/topics'
 
-export type Furi = 'all' | 'smart' | 'none'
-
 export function useFuri() {
-  const furi = useSetting<Furi>('ja.furigana', 'smart')
+  const furi = useSetting<ReadingMode>('ja.furigana', 'smart')
   const known = useKnownKanji()
   return { furi, known }
 }
 
-export function FuriSelect() {
+/** Nút tắt/mở hiragana trên chữ kanji (dùng chung cho mọi trang tiếng Nhật). */
+export function FuriToggle() {
   const { furi } = useFuri()
-  return (
-    <select
-      aria-label="Furigana"
-      value={furi}
-      onChange={(e) => setSetting('ja.furigana', e.target.value)}
-      className="rounded-full border-2 border-line bg-white px-3 py-2 text-sm font-bold"
-    >
-      <option value="smart">Furigana: ẩn chữ đã học</option>
-      <option value="all">Luôn hiện furigana</option>
-      <option value="none">Ẩn furigana</option>
-    </select>
-  )
+  return <ReadingToggle name="Hiragana" settingKey="ja.furigana" mode={furi} />
 }
 
 /** Câu tiếng Nhật có furigana; phần trong «…» đổi màu chữ theo `cls`. */

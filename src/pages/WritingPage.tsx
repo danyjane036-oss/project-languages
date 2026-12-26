@@ -9,7 +9,8 @@ import { getLesson, verbsUpTo, writing, type WritingExercise } from '../lib/ja'
 import { FORMS, checkAnswer, conjugate, type Form } from '../lib/conjugate'
 import { review } from '../lib/srs'
 import { useCurrentLesson } from '../lib/progress'
-import { useKnownKanji, useSetting } from '../lib/hooks'
+import { useSetting } from '../lib/hooks'
+import { FuriToggle, useFuri } from '../components/topics'
 import { setSetting } from '../lib/db'
 
 const TYPE_NAME: Record<WritingExercise['type'], string> = {
@@ -49,6 +50,7 @@ export default function WritingPage() {
             <h1 className="m-0 text-3xl font-extrabold">Luyện viết</h1>
           </div>
         </div>
+        {mode !== 'diary' && <FuriToggle />}
         <div className="flex flex-wrap rounded-full bg-sand p-1" role="tablist">
           {MODES.map((m) => (
             <button
@@ -138,7 +140,7 @@ function Exercises() {
 }
 
 function ExerciseCard({ ex, onNext }: { ex: WritingExercise; onNext?: () => void }) {
-  const known = useKnownKanji()
+  const { furi, known } = useFuri()
   const [answer, setAnswer] = useState('')
   const [placed, setPlaced] = useState<number[]>([])
   const [shown, setShown] = useState(false)
@@ -198,7 +200,7 @@ function ExerciseCard({ ex, onNext }: { ex: WritingExercise; onNext?: () => void
           <div className="flex items-start gap-2">
             {ex.type === 'jv' && ex.prompt && <SpeakButton text={ex.prompt} />}
             <span className={`text-2xl font-bold leading-relaxed ${ex.type === 'jv' ? 'font-jp' : ''}`}>
-              {ex.type === 'jv' && ex.prompt ? <Ruby text={ex.prompt} known={known} /> : ex.prompt}
+              {ex.type === 'jv' && ex.prompt ? <Ruby text={ex.prompt} mode={furi} known={known} /> : ex.prompt}
             </span>
           </div>
           {ex.hints && ex.hints.length > 0 && (
@@ -250,7 +252,7 @@ function ExerciseCard({ ex, onNext }: { ex: WritingExercise; onNext?: () => void
               <div key={a} className="flex items-start gap-2">
                 {ex.type !== 'jv' && <SpeakButton text={a} />}
                 <span className={`text-lg leading-loose ${ex.type !== 'jv' ? 'font-jp' : ''}`}>
-                  <Ruby text={a} known={known} />
+                  <Ruby text={a} mode={furi} known={known} />
                 </span>
               </div>
             ))}
@@ -295,6 +297,7 @@ function ExerciseCard({ ex, onNext }: { ex: WritingExercise; onNext?: () => void
 /* ───────────── Chia động từ ───────────── */
 
 function ConjDrill() {
+  const { furi } = useFuri()
   const current = useCurrentLesson()
   const level = useSetting<string>('conj.level', 'N4')
   const forms = useSetting<Form[]>('conj.forms', ['te', 'ta', 'nai', 'potential'])
@@ -376,7 +379,7 @@ function ConjDrill() {
               <span className="font-jp text-6xl font-bold">{v.word}</span>
             </div>
             <span className="text-muted">
-              <span className="font-jp">{v.reading}</span> · nhóm {v.group} · {v.meaning}
+              {furi !== 'none' && <><span className="font-jp">{v.reading}</span> · </>}nhóm {v.group} · {v.meaning}
             </span>
             <form
               onSubmit={(e) => {
@@ -475,7 +478,7 @@ function Diary() {
 
 function Mistakes() {
   const [, setParams] = useSearchParams()
-  const known = useKnownKanji()
+  const { furi, known } = useFuri()
   const attempts = useLiveQuery(() => db.writing.orderBy('at').reverse().toArray(), [])
   // chỉ giữ lần làm gần nhất của mỗi bài; hiện các bài mà lần gần nhất chưa đúng
   const latest = new Map<string, WritingAttempt>()
@@ -510,7 +513,7 @@ function Mistakes() {
             <span className="text-sm">
               <b>Đáp án:</b>{' '}
               <span className="font-jp">
-                <Ruby text={ex.answers[0]} known={known} />
+                <Ruby text={ex.answers[0]} mode={furi} known={known} />
               </span>
             </span>
           </div>

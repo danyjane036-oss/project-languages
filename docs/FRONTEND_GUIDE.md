@@ -100,6 +100,8 @@ Dùng lại các thành phần này, đừng viết lại:
 - `Bar`: thanh tiến độ cao 10px, nền sand, phần đã đi tô màu ngôn ngữ.
 - `SpeakButton`: nút loa tròn 36px nền sand, đọc bằng giọng trình duyệt (`speak` trong `src/lib/speech.ts`).
 - `Ruby`: hiển thị câu tiếng Nhật có furigana. Chuỗi viết dạng `{漢字|かんじ}`. Chế độ `smart` ẩn furigana của chữ đã học.
+- `Switch`: công tắc bật/tắt có nhãn. `ReadingToggle` (dùng qua `FuriToggle` trong `topics.tsx`, `PinyinToggle` trong `zh.tsx`): nút tắt/mở hiragana / pinyin cho cả web. Chỗ mới nào có cách đọc thì đặt nút này và ẩn cách đọc khi chế độ là `none`; đáp án (mặt sau flashcard, đáp án bài luyện chia động từ, trang từng chữ) vẫn hiện.
+- `ToneColorToggle` (`zh.tsx`): nút tắt/mở màu chữ theo thanh điệu cho mọi trang tiếng Trung. `PinyinOptions` gồm cả nút Pinyin và nút này.
 - `LANG_COLOR`: màu theo ngôn ngữ.
 
 Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằng SVG, **giữ nguyên hình dáng**), `Heatmap.tsx` (lịch hoạt động), `JaGrammar.tsx` (ngữ pháp + bài đọc + luyện tập), `zh.tsx` (pinyin, chữ Hán, `ZhSentence`), `PhotoSection.tsx` (ảnh bài viết tay).
