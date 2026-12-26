@@ -174,7 +174,7 @@ function FormGroups({ groups }: { groups: FormGroup[] }) {
   return (
     <div className="flex flex-col gap-1.5">
       <span className="lbl">Cấu trúc</span>
-      <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
+      <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-start">
         {groups.map((g) => (
           <div key={g.label} className={`flex min-w-0 flex-col gap-1 rounded-2xl px-4 py-2.5 ${GROUP_BG[g.tone]}`}>
             <span className="text-sm font-extrabold">{g.label}</span>
