@@ -59,19 +59,19 @@ Font tải từ Google Fonts trong `index.html`:
 
 **Thang cỡ chữ** (từ 2026-12-26). Khai báo trong `src/index.css`; muốn đổi cỡ toàn web thì sửa ở đó, không viết `text-[13px]` lẻ trong trang. Class thì giữ nguyên, cỡ tự đổi theo màn hình:
 
-| Class | Điện thoại | Tablet, laptop (từ 768px) | Ngữ pháp tiếng Nhật (điện thoại / laptop) |
+| Class | Điện thoại | Tablet, laptop (từ 768px) | Ngữ pháp tiếng Nhật trên tablet, laptop |
 |---|---|---|---|
-| `text-4xs` | 10 | 11 | như bên trái |
-| `text-3xs` | 12 | 13 | như bên trái |
-| `text-2xs` | 13 | 15 | 14 / 16 |
-| `text-xs`, `.lbl` | 14 | 16 | 16 / 18 |
-| `text-sm` | 16 | 18 | 18 / 21 |
-| `text-base` | 18 | 20 | 19 / 23 |
-| `text-lg` | 20 | 23 | 22 / 27 |
-| `text-xl` | 22 | 25 | 24 / 30 |
-| `text-2xl` | 26 | 29 | 28 / 34 |
+| `text-4xs` | 8 | 11 | 11 |
+| `text-3xs` | 10 | 13 | 13 |
+| `text-2xs` | 11 | 15 | 16 |
+| `text-xs`, `.lbl` | 12 | 16 | 18 |
+| `text-sm` | 14 | 18 | 21 |
+| `text-base` | 16 | 20 | 23 |
+| `text-lg` | 18 | 23 | 27 |
+| `text-xl` | 20 | 25 | 30 |
+| `text-2xl` | 24 | 29 | 34 |
 
-Phần ngữ pháp lớn hơn một bậc nhờ class `text-grammar` đặt ở khối bao ngoài (tab Ngữ pháp trong bài, thẻ Ngữ pháp tương đồng).
+Elena chỉ muốn chữ to trên tablet và desktop, điện thoại giữ cỡ gốc. Phần ngữ pháp trên màn to lớn hơn một bậc nhờ class `text-grammar` đặt ở khối bao ngoài (tab Ngữ pháp trong bài, thẻ Ngữ pháp tương đồng).
 
 Cỡ chữ và độ đậm hay dùng:
 - Tiêu đề trang: `text-3xl`–`text-[40px] font-extrabold`. Tiêu đề thẻ: `text-xl font-extrabold`. Tên mục nhỏ: `font-extrabold`.
