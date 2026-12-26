@@ -215,7 +215,7 @@ function DeckTile({
     >
       <span className="flex min-w-0 flex-col gap-1">
         <span className="text-xl font-extrabold leading-tight">{head}</span>
-        {sub && <span className="line-clamp-2 text-[13px] font-bold leading-snug text-muted">{sub}</span>}
+        {sub && <span className="line-clamp-2 text-xs font-bold leading-snug text-muted">{sub}</span>}
       </span>
       <span className="flex flex-col gap-1.5">
         <Bar pct={learned != null && count ? (learned / count) * 100 : 0} color={done ? '#111' : color} />
@@ -628,7 +628,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                   style={{ background: g.bg }}
                 >
                   {g.name}
-                  <span className="text-[11px] font-bold opacity-70">
+                  <span className="text-2xs font-bold opacity-70">
                     {g.key} · {previewLabel(card, g.g)}
                   </span>
                 </button>

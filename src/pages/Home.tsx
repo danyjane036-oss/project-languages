@@ -82,7 +82,7 @@ export default function Home() {
             </p>
             <div className="mt-1 flex flex-wrap items-center gap-3">
               <PillLink to={lesson ? `/ja/lesson/${lesson.level}/${lesson.number}` : '/ja'}>Tiếp tục học</PillLink>
-              <Link to="/vocab?deck=due" className="rounded-full border-2 border-ink px-5 py-3 text-[15px] font-bold no-underline">
+              <Link to="/vocab?deck=due" className="rounded-full border-2 border-ink px-5 py-3 text-sm font-bold no-underline">
                 Ôn thẻ ({due?.length ?? 0})
               </Link>
             </div>
@@ -113,12 +113,12 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <span className="text-[13px] text-muted">Kỷ lục: {stats?.best ?? 0} ngày</span>
+            <span className="text-xs text-muted">Kỷ lục: {stats?.best ?? 0} ngày</span>
           </Card>
           <Card className="flex flex-col gap-3 !bg-sun px-7 py-6">
             <div className="flex items-center justify-between">
               <span className="lbl !text-[#3A352C]">Điểm hoa 花</span>
-              <span className="text-[13px] font-bold">
+              <span className="text-xs font-bold">
                 Cấp {stats?.level ?? 1} · {stats?.levelName}
               </span>
             </div>
@@ -129,7 +129,7 @@ export default function Home() {
             <div className="h-2.5 rounded-full bg-[#FFF6D6]">
               <div className="h-full rounded-full bg-ink" style={{ width: `${stats?.levelPct ?? 0}%` }} />
             </div>
-            <div className="flex justify-between text-[13px] font-semibold">
+            <div className="flex justify-between text-xs font-semibold">
               <span>+{stats?.today ?? 0} điểm hôm nay</span>
               <span>Còn {stats?.toNext ?? 200} điểm lên cấp</span>
             </div>
@@ -147,8 +147,8 @@ export default function Home() {
             <Blob color={LANG_COLOR.ja} />
             <div className="flex min-w-0 flex-1 flex-col gap-1.5">
               <span className="text-xs font-extrabold text-muted">日本語 · {lesson?.level}</span>
-              <span className="text-[17px] font-extrabold">Bài {lesson?.number}</span>
-              <span className="text-[13px] text-muted">{prog ? `${prog.done}/3 chặng hoàn thành` : '…'}</span>
+              <span className="text-lg font-extrabold">Bài {lesson?.number}</span>
+              <span className="text-xs text-muted">{prog ? `${prog.done}/3 chặng hoàn thành` : '…'}</span>
               <div className="mt-1.5 flex items-center gap-2.5">
                 <div className="flex-1">
                   <Bar pct={lessonPct} />
@@ -161,8 +161,8 @@ export default function Home() {
             <Blob color={LANG_COLOR.en} />
             <div className="flex flex-col gap-1.5">
               <span className="text-xs font-extrabold text-muted">English · Speaking &amp; Writing</span>
-              <span className="text-[17px] font-extrabold">Sẽ làm ở bước sau</span>
-              <span className="text-[13px] text-muted">Trang tiếng Anh dùng giao diện tiếng Anh</span>
+              <span className="text-lg font-extrabold">Sẽ làm ở bước sau</span>
+              <span className="text-xs text-muted">Trang tiếng Anh dùng giao diện tiếng Anh</span>
             </div>
           </Link>
           <Link
@@ -172,10 +172,10 @@ export default function Home() {
             <Blob color={LANG_COLOR.zh} />
             <div className="flex min-w-0 flex-1 flex-col gap-1.5">
               <span className="text-xs font-extrabold text-muted">中文 · HSK {zhLesson(zhCur)?.level ?? 1}</span>
-              <span className="text-[17px] font-extrabold">
+              <span className="text-lg font-extrabold">
                 {zhPinyinDone < PINYIN_LESSONS.length ? `Phát âm · ${zhPinyinDone}/${PINYIN_LESSONS.length} bài` : lessonName(zhCur)}
               </span>
-              <span className="text-[13px] text-muted">
+              <span className="text-xs text-muted">
                 {zhPinyinDone < PINYIN_LESSONS.length ? 'Pinyin và thanh điệu trước' : zhLesson(zhCur)?.title}
               </span>
               <div className="mt-1.5 flex items-center gap-2.5">
@@ -215,7 +215,7 @@ export default function Home() {
             <div key={l} className="flex items-center gap-3.5 border-b border-[#ECE6DF] py-3">
               <span className="h-3 w-3 rounded-full" style={{ background: LANG_COLOR[l] }} />
               <span className="flex-1 font-bold">{name}</span>
-              <span className="text-[13px] text-muted">{sub}</span>
+              <span className="text-xs text-muted">{sub}</span>
               <span className="min-w-8 text-right text-lg font-extrabold">{due?.filter((c) => c.lang === l).length ?? 0}</span>
             </div>
           ))}
@@ -230,7 +230,7 @@ export default function Home() {
             <span className="font-bold text-muted">/ {DAILY_GOAL} điểm</span>
           </div>
           <Bar pct={((stats?.today ?? 0) / DAILY_GOAL) * 100} color={LANG_COLOR.ja} />
-          <span className="text-[13px] leading-relaxed text-muted">
+          <span className="text-xs leading-relaxed text-muted">
             Cách tính điểm: +1 mỗi thẻ ôn, +5 mỗi ảnh bài viết tay, +3 mỗi câu luyện viết, +10 mỗi video nghe xong.
           </span>
         </Card>

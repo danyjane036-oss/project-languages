@@ -20,6 +20,22 @@
   --font-jp: 'Zen Maru Gothic', 'Nunito', sans-serif;
   --font-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --radius-card: 28px;
+  /* Cỡ chữ: lớn hơn mặc định của Tailwind khoảng 2px. Đổi cỡ chữ toàn web ở đây. */
+  --text-4xs: 10px;
+  --text-3xs: 12px;
+  --text-2xs: 13px;
+  --text-xs: 14px;
+  --text-xs--line-height: 20px;
+  --text-sm: 16px;
+  --text-sm--line-height: 24px;
+  --text-base: 18px;
+  --text-base--line-height: 28px;
+  --text-lg: 20px;
+  --text-lg--line-height: 30px;
+  --text-xl: 22px;
+  --text-xl--line-height: 30px;
+  --text-2xl: 26px;
+  --text-2xl--line-height: 34px;
 }
 
 html,
@@ -27,6 +43,10 @@ body {
   background: var(--color-sand);
   color: var(--color-ink);
   font-family: var(--font-sans);
+}
+
+body {
+  font-size: var(--text-base);
 }
 
 rt {
@@ -40,7 +60,7 @@ rt {
 }
 
 .lbl {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;

@@ -55,7 +55,7 @@ function Home() {
                 <span className="h-11 w-11 shrink-0 rounded-full" style={{ background: l.color }} />
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="text-2xl font-extrabold">{l.id}</span>
-                  <span className="text-[13px] text-muted">{gs.length} nhóm so sánh</span>
+                  <span className="text-xs text-muted">{gs.length} nhóm so sánh</span>
                 </span>
                 <ArrowDot small />
               </div>
@@ -149,7 +149,7 @@ function GroupCard({ g, showLevel }: { g: SimilarGroup; showLevel?: boolean }) {
                 <span className="flex flex-wrap items-center gap-2">
                   <span className="rounded-2xl bg-mint px-3 py-1 font-jp text-lg font-bold">{it.pattern}</span>
                   {it.level !== g.level && (
-                    <span className="rounded-full bg-sand px-2 py-0.5 text-[11px] font-extrabold text-muted">đã học ở {it.level}</span>
+                    <span className="rounded-full bg-sand px-2 py-0.5 text-2xs font-extrabold text-muted">đã học ở {it.level}</span>
                   )}
                 </span>
                 <span className="font-extrabold">→ {it.meaning}</span>
@@ -157,7 +157,7 @@ function GroupCard({ g, showLevel }: { g: SimilarGroup; showLevel?: boolean }) {
             </div>
             <span className="text-sm leading-relaxed text-[#3E3A36]">{it.use}</span>
             <div className="rounded-2xl bg-sand px-3 py-2">
-              <div className="text-[17px] leading-[1.9]">
+              <div className="text-lg leading-[1.9]">
                 <MarkText text={it.ex.ja} />
               </div>
               <div className="text-xs text-muted">{it.ex.vi}</div>

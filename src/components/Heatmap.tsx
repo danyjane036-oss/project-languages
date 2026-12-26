@@ -57,7 +57,7 @@ export function HeatmapLegend() {
     ['#E8E1D9', 'Nghỉ'],
   ]
   return (
-    <div className="flex flex-wrap gap-3.5 text-[13px] font-bold">
+    <div className="flex flex-wrap gap-3.5 text-xs font-bold">
       {items.map(([c, n]) => (
         <span key={n} className="flex items-center gap-1.5">
           <span className="h-3.5 w-3.5 rounded" style={{ background: c }} />

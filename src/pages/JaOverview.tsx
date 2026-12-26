@@ -71,12 +71,12 @@ export default function JaOverview() {
                 aria-selected={lv === l.id}
                 disabled={l.disabled}
                 onClick={() => setLevel(l.id)}
-                className={`flex flex-col items-start rounded-[18px] border-2 px-3 py-2.5 text-left sm:px-5 ${
+                className={`flex flex-col items-start min-w-0 rounded-[18px] border-2 px-2.5 py-2.5 text-left sm:px-5 ${
                   lv === l.id ? 'border-ink bg-ink text-white' : 'border-line bg-white'
                 } disabled:cursor-not-allowed disabled:opacity-50`}
               >
                 <span className="text-lg font-extrabold">{l.id}</span>
-                <span className={`text-xs font-semibold ${lv === l.id ? 'text-[#ddd]' : 'text-muted'}`}>{l.note}</span>
+                <span className={`text-2xs sm:text-xs font-semibold ${lv === l.id ? 'text-[#ddd]' : 'text-muted'}`}>{l.note}</span>
               </button>
             ))}
           </div>
@@ -94,7 +94,7 @@ export default function JaOverview() {
             ].map(([n, t]) => (
               <div key={t} className="rounded-2xl bg-white/60 px-2 py-3">
                 <div className="text-2xl font-extrabold">{n}</div>
-                <div className="text-[11px] font-bold text-[#4A2830]">{t}</div>
+                <div className="text-2xs font-bold text-[#4A2830]">{t}</div>
               </div>
             ))}
           </div>
@@ -102,7 +102,7 @@ export default function JaOverview() {
         </Card>
       </div>
 
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-4">
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-4">
         {[
           { to: '/vocab?deck=due', t: 'Ôn thẻ đến hạn', s: `${due?.length ?? 0} thẻ · flashcard`, c: LANG_COLOR.mix },
           { to: '/vocab', t: 'Flashcard từ vựng', s: 'Lật thẻ · gõ cách đọc · nghe chọn', c: LANG_COLOR.ja },
@@ -116,7 +116,7 @@ export default function JaOverview() {
             <span className="h-11 w-11 shrink-0 rounded-full" style={{ background: q.c }} />
             <span className="flex min-w-0 flex-1 flex-col">
               <span className="font-extrabold">{q.t}</span>
-              <span className="text-[13px] text-muted">{q.s}</span>
+              <span className="text-xs text-muted">{q.s}</span>
             </span>
             <ArrowDot small />
           </Link>
@@ -160,7 +160,7 @@ export default function JaOverview() {
                 <div className="flex flex-col gap-1.5">
                   {STAGES.map((s) => (
                     <div key={s.key} className="flex items-center gap-2">
-                      <span className="w-[92px] shrink-0 text-[11px] font-bold text-muted max-sm:hidden">{s.name}</span>
+                      <span className="w-[116px] shrink-0 text-2xs font-bold text-muted max-sm:hidden">{s.name}</span>
                       <div className="flex-1" title={s.name}>
                         <Bar pct={(p?.[s.key] ?? 0) * 100} color={s.color} />
                       </div>
@@ -170,14 +170,14 @@ export default function JaOverview() {
                 <div className="flex flex-wrap items-center justify-between gap-1">
                   <span className="text-xs font-extrabold">{p?.done ?? 0}/3 chặng</span>
                   {isCur ? (
-                    <span className="rounded-full bg-sun px-2.5 py-1 text-[11px] font-extrabold">Đang học</span>
+                    <span className="rounded-full bg-sun px-2.5 py-1 text-2xs font-extrabold">Đang học</span>
                   ) : (
                     <button
                       onClick={async () => {
                         await setSetting('ja.currentLesson', l.key)
                         navigate(`/ja/lesson/${l.level}/${l.number}`)
                       }}
-                      className="rounded-full px-2.5 py-1 text-[11px] font-extrabold text-muted hover:bg-sand"
+                      className="rounded-full px-2.5 py-1 text-2xs font-extrabold text-muted hover:bg-sand"
                     >
                       Học bài này
                     </button>
@@ -240,7 +240,7 @@ export default function JaOverview() {
                   }`}
                 >
                   <span className="font-jp text-2xl leading-none">{k}</span>
-                  <span className="mt-0.5 text-[8px] font-extrabold text-muted">{kanjiDb[k]?.hanviet}</span>
+                  <span className="mt-0.5 text-4xs font-extrabold text-muted">{kanjiDb[k]?.hanviet}</span>
                 </Link>
               )
             })}
@@ -279,7 +279,7 @@ export default function JaOverview() {
             >
               <span className="flex flex-col">
                 <span className="font-bold">{r.name}</span>
-                <span className="text-[13px] text-muted">{r.note}</span>
+                <span className="text-xs text-muted">{r.note}</span>
               </span>
               <span className="text-sm font-bold">↗</span>
             </a>

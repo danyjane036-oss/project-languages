@@ -32,17 +32,17 @@ export default function AccountPage() {
   return (
     <>
       <Card className="flex flex-col gap-4 px-5 py-5 sm:px-7 sm:py-6">
-        <div className="flex flex-wrap items-center gap-4">
-          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sun sm:h-14 sm:w-14">
-            <LogoFace size={36} />
+        <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sun sm:h-14 sm:w-14">
+            <LogoFace size={30} />
           </span>
           <div className="flex min-w-0 flex-1 flex-col">
-            <span className="lbl">Tài khoản</span>
-            <span className="text-2xl font-extrabold leading-tight">Cấp {stats?.level ?? 1}</span>
-            <span className="text-[13px] font-bold text-muted">{stats?.levelName}</span>
+            <span className="lbl whitespace-nowrap max-sm:!text-xs max-sm:!tracking-normal">Tài khoản</span>
+            <span className="whitespace-nowrap text-xl font-extrabold leading-tight sm:text-2xl">Cấp {stats?.level ?? 1}</span>
+            <span className="whitespace-nowrap text-2xs font-bold text-muted sm:text-xs">{stats?.levelName}</span>
           </div>
-          <div className="flex flex-col rounded-[20px] bg-sun px-4 py-2.5 sm:px-5">
-            <span className="text-[11px] font-extrabold text-[#3A352C]">ĐIỂM HOA CÒN LẠI</span>
+          <div className="flex flex-col rounded-[20px] bg-sun px-3.5 py-2.5 sm:px-5">
+            <span className="text-3xs font-extrabold text-[#3A352C] sm:text-2xs">ĐIỂM HOA CÒN LẠI</span>
             <span className="text-xl font-extrabold sm:text-2xl">{balance.toLocaleString('vi-VN')} 花</span>
           </div>
         </div>
@@ -74,7 +74,7 @@ export default function AccountPage() {
             ))}
           </div>
         </div>
-        <span className="text-[13px] text-muted">
+        <span className="text-xs text-muted">
           Điểm hoa tích được khi học, dùng để mua món ăn và vật phẩm của 4 nước. Mua xong, món được dán vào Sổ sưu tầm. Cấp độ tính theo tổng điểm đã tích, không giảm khi mua.
         </span>
       </Card>
