@@ -136,6 +136,7 @@ Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằ
   - Flashcard có phím tắt 1–4.
 - **Ô kanji / chữ Hán:** `h-14 w-14 rounded-2xl border-2`, chữ to ở giữa, âm Hán Việt cỡ 10px bên dưới.
   - Đã học: nền `pink`, không viền. Chưa học: `bg-white border-line`, hover `border-ink`.
+- **Cấu trúc ngữ pháp có từ 2 cách chia** (`src/lib/grammar-groups.ts`): mỗi nhóm một khung riêng, màu cố định theo nhóm. Nhóm I mint, II sky, III sun; V pink, Aい mint, Aな sun, N sky. Các nhóm chia giống nhau thì gộp một khung.
 - **Tô từ mới** trong bài khóa tiếng Trung: HSK 2.0 `bg-sun/70`, phần chỉ có ở HSK 3.0 `bg-sky/70`. Luôn kèm chú thích màu.
 - **Ô bấm được dạng thẻ (link):** `card` + `hover:-translate-y-0.5 transition-transform`, có `ArrowDot small` bên phải.
 - **Focus khi dùng bàn phím:** viền đen 3px (`:focus-visible` trong `index.css`). Không được tắt.
