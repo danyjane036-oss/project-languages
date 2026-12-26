@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Bar, Card, PillLink } from '../../components/ui'
-import { HanziColored, Pinyin, PinyinModeSelect, PlayButton, Show3Toggle, VerTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
+import { HanziColored, Pinyin, PinyinOptions, PinyinToggle, PlayButton, Show3Toggle, VerTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
 import { db, logActivity, setSetting, type WritingAttempt } from '../../lib/db'
 import { useCardMap, useSetting } from '../../lib/hooks'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
@@ -124,7 +124,7 @@ export default function ZhLesson() {
 
 function CharsTab({ n, chars }: { n: number; chars: string[] }) {
   const cards = useCardMap('kanji')
-  const { toneColor } = useZhPrefs()
+  const { pinyin, toneColor } = useZhPrefs()
   const photos = useLiveQuery(async () => {
     const m = new Map<string, number>()
     await db.photos.where('kanji').startsWith('zh:').each((p) => m.set(p.kanji.slice(3), (m.get(p.kanji.slice(3)) ?? 0) + 1))
@@ -137,7 +137,10 @@ function CharsTab({ n, chars }: { n: number; chars: string[] }) {
           <span className="lbl">Chữ Hán mới của bài</span>
           <span className="text-sm text-muted">Bấm vào chữ để xem thứ tự nét, chữ Nhật tương ứng và tải ảnh bài viết tay.</span>
         </div>
-        <PillLink to={`/vocab?deck=zc:${n}`}>Flashcard chữ Hán</PillLink>
+        <div className="flex flex-wrap items-center gap-2">
+          <PinyinToggle />
+          <PillLink to={`/vocab?deck=zc:${n}`}>Flashcard chữ Hán</PillLink>
+        </div>
       </div>
       <div className="grid grid-cols-[repeat(auto-fill,minmax(180px,1fr))] gap-3">
         {chars.map((c) => {
@@ -151,7 +154,7 @@ function CharsTab({ n, chars }: { n: number; chars: string[] }) {
             >
               <HanziColored hanzi={c} num={h.num} color={toneColor} className="text-[44px] leading-none" />
               <span className="flex min-w-0 flex-col gap-0.5">
-                <Pinyin num={h.num} color={toneColor} className="text-sm font-extrabold" />
+                {pinyin !== 'none' && <Pinyin num={h.num} color={toneColor} className="text-sm font-extrabold" />}
                 <span className="flex items-center gap-1.5 text-sm font-extrabold">
                   {h.hanviet}
                   <VerTag v3={h.v3} />
@@ -189,7 +192,7 @@ function ZhClassCell({ w }: { w: ZhWord }) {
 function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
   const words = wordsOfLesson(n, show3)
   const cards = useCardMap('vocab')
-  const { toneColor } = useZhPrefs()
+  const { pinyin, toneColor } = useZhPrefs()
   return (
     <Card className="flex flex-col gap-5 px-8 py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -197,7 +200,10 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
           <span className="lbl">Từ vựng · {words.length} từ</span>
           <span className="text-sm text-muted">Nút loa: ghi âm người thật (nếu thiếu thì ghép từng âm tiết đã ghi âm).</span>
         </div>
-        <PillLink to={`/vocab?deck=zl:${n}`}>Học flashcard</PillLink>
+        <div className="flex flex-wrap items-center gap-2">
+          <PinyinToggle />
+          <PillLink to={`/vocab?deck=zl:${n}`}>Học flashcard</PillLink>
+        </div>
       </div>
       <div className="flex flex-col">
         <div className="hidden grid-cols-[minmax(170px,1fr)_96px_minmax(180px,1.6fr)_auto] gap-x-4 border-b-2 border-line pb-2 text-xs font-extrabold text-muted sm:grid">
@@ -217,7 +223,7 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
                 <PlayButton word={w} />
                 <div className="flex flex-col">
                   <HanziColored hanzi={w.hanzi} num={w.num} color={toneColor} className="text-2xl font-bold" />
-                  <Pinyin num={w.num} color={toneColor} className="text-sm font-bold" />
+                  {pinyin !== 'none' && <Pinyin num={w.num} color={toneColor} className="text-sm font-bold" />}
                 </div>
               </div>
               <ZhClassCell w={w} />
@@ -275,7 +281,7 @@ function TextCard({ text, show3 }: { text: ZhText; show3: boolean }) {
           </span>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <PinyinModeSelect />
+          <PinyinOptions />
           <PlayButton text={all} label="Nghe cả bài (giọng máy)" />
           <button onClick={() => setVi(!vi)} className="rounded-full border-2 border-line px-4 py-2 text-sm font-bold hover:border-ink">
             {vi ? 'Ẩn bản dịch' : 'Xem bản dịch'}
@@ -339,7 +345,7 @@ function ReadingCard({ reading, show3 }: { reading: ZhReading; show3: boolean })
           </span>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <PinyinModeSelect />
+          <PinyinOptions />
           <PlayButton text={all} label="Nghe cả đoạn (giọng máy)" />
           <button onClick={() => setVi(!vi)} className="rounded-full border-2 border-line px-4 py-2 text-sm font-bold hover:border-ink">
             {vi ? 'Ẩn bản dịch' : 'Xem bản dịch'}
@@ -427,7 +433,7 @@ function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean;
     <Card className="flex flex-col gap-6 px-8 py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <span className="lbl">Ngữ pháp</span>
-        <PinyinModeSelect />
+        <PinyinOptions />
       </div>
       {lesson.grammar.map((g) => (
         <div key={g.pattern} className="flex flex-col gap-3 rounded-[22px] bg-paper p-5">
@@ -552,6 +558,7 @@ function ZhExerciseCard({ ex, onNext }: { ex: ZhExercise; onNext?: () => void })
       )}
       {ex.type !== 'order' && (
         <>
+          {ex.type === 'zv' && <PinyinToggle />}
           <div className="flex items-start gap-3">
             {ex.type === 'zv' && <PlayButton text={ex.prompt} />}
             {ex.type === 'zv' && ex.py ? (

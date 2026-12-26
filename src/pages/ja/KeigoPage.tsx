@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { Blob } from '../../components/Mascot'
 import { BackLink, Card, LANG_COLOR } from '../../components/ui'
-import { FuriSelect, MarkText, Quiz, Tabs } from '../../components/topics'
+import { FuriToggle, MarkText, Quiz, Tabs } from '../../components/topics'
 import { keigo, type KeigoKind } from '../../lib/topics'
 import { verbsUpTo } from '../../lib/ja'
 import { conjugate } from '../../lib/conjugate'
@@ -58,7 +58,7 @@ export default function KeigoPage() {
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <Tabs value={mode} onChange={setMode} items={MODES} label="Phần học kính ngữ" />
-          <FuriSelect />
+          <FuriToggle />
         </div>
       </Card>
       {mode === 'learn' && <Learn />}

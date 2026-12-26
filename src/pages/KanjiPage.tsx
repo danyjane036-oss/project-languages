@@ -8,7 +8,7 @@ import { KanjiStrokeAnimation, KanjiStrokeSteps } from '../components/KanjiStrok
 import { UseWords } from '../components/UseWords'
 import { kanjiTarget } from '../lib/use-targets'
 import { examplesWithKanji, kanji as kanjiDb, kanjiGroups } from '../lib/ja'
-import { useKnownKanji } from '../lib/hooks'
+import { FuriToggle, useFuri } from '../components/topics'
 import { previewLabel, review, type Grade } from '../lib/srs'
 
 const GRADES: { g: Grade; name: string; bg: string }[] = [
@@ -22,7 +22,7 @@ export default function KanjiPage() {
   const { char = '' } = useParams()
   const k = decodeURIComponent(char)
   const info = kanjiDb[k]
-  const known = useKnownKanji()
+  const { furi, known } = useFuri()
   const card = useLiveQuery(() => db.cards.get(`k:${k}`), [k])
   const [justGraded, setJustGraded] = useState<string | null>(null)
 
@@ -80,13 +80,16 @@ export default function KanjiPage() {
               <span className="font-jp text-xl">{info.kun.join('、') || '—'}</span>
             </div>
           </div>
-          <span className="lbl">Từ trong file của bạn</span>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <span className="lbl">Từ trong file của bạn</span>
+            <FuriToggle />
+          </div>
           <div className="flex flex-col">
             {info.words.map((w) => (
               <div key={w.word + w.reading} className="flex items-center gap-3 border-b border-[#ECE6DF] py-2">
                 <SpeakButton text={w.reading || w.word} />
                 <span className="min-w-[110px] font-jp text-lg font-bold">{w.word}</span>
-                <span className="min-w-[120px] font-jp text-sm text-muted">{w.reading}</span>
+                {furi !== 'none' && <span className="min-w-[120px] font-jp text-sm text-muted">{w.reading}</span>}
                 <span className="text-sm">{w.meaning}</span>
               </div>
             ))}
@@ -99,7 +102,7 @@ export default function KanjiPage() {
                   <SpeakButton text={e.ja} />
                   <div className="flex flex-col">
                     <span className="text-[17px] leading-loose">
-                      <Ruby text={e.ja} known={known} highlight={k} />
+                      <Ruby text={e.ja} mode={furi} known={known} highlight={k} />
                     </span>
                     <span className="text-sm text-muted">{e.vi}</span>
                   </div>

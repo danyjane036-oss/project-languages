@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link, useLocation, useParams } from 'react-router'
 import { Blob } from '../../components/Mascot'
 import { ArrowDot, BackLink, Card, LANG_COLOR } from '../../components/ui'
-import { FuriSelect, MarkText, Quiz, StarButton } from '../../components/topics'
+import { FuriToggle, MarkText, Quiz, StarButton } from '../../components/topics'
 import { similarGroups, starredGroup, useStars, type Level, type SimilarGroup } from '../../lib/topics'
 
 const LEVELS: { id: Level; note: string; color: string }[] = [
@@ -111,7 +111,7 @@ function LevelView({ level }: { level: Level }) {
               </Link>
             ))}
           </div>
-          <FuriSelect />
+          <FuriToggle />
         </div>
         <div className="flex flex-wrap gap-2">
           {groups.map((g) => (

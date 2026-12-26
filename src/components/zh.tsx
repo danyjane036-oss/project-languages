@@ -1,9 +1,10 @@
 import { useLiveQuery } from 'dexie-react-hooks'
+import { ReadingToggle, Switch, type ReadingMode } from './ui'
 import { db, setSetting } from '../lib/db'
 import { useSetting } from '../lib/hooks'
 import { TONE_COLOR, mark, playWord, speakZh, syllablesOf, toneOf, type PySentence } from '../lib/zh'
 
-export type PinyinMode = 'all' | 'smart' | 'none'
+export type PinyinMode = ReadingMode
 
 /** Chữ Hán đã học (thẻ chữ đã ôn ít nhất 1 lần) — dùng cho pinyin thông minh. */
 export function useKnownHanzi() {
@@ -137,20 +138,18 @@ export function PlayButton({
   )
 }
 
-export function PinyinModeSelect() {
-  const { pinyin, toneColor } = useZhPrefs()
+/** Nút tắt/mở pinyin (dùng chung cho mọi trang tiếng Trung). */
+export function PinyinToggle() {
+  const { pinyin } = useZhPrefs()
+  return <ReadingToggle name="Pinyin" settingKey="zh.pinyin" mode={pinyin} />
+}
+
+/** Tuỳ chọn hiển thị câu tiếng Trung: pinyin và màu thanh điệu. */
+export function PinyinOptions() {
+  const { toneColor } = useZhPrefs()
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <select
-        aria-label="Hiện pinyin"
-        value={pinyin}
-        onChange={(e) => db.settings.put({ key: 'zh.pinyin', value: e.target.value })}
-        className="rounded-full border-2 border-line bg-white px-3 py-2 text-sm font-bold"
-      >
-        <option value="all">Luôn hiện pinyin</option>
-        <option value="smart">Pinyin thông minh</option>
-        <option value="none">Ẩn pinyin</option>
-      </select>
+      <PinyinToggle />
       <label className="flex items-center gap-2 rounded-full border-2 border-line px-3 py-2 text-sm font-bold">
         <input type="checkbox" checked={toneColor} onChange={(e) => db.settings.put({ key: 'zh.toneColor', value: e.target.checked })} />
         Tô màu thanh điệu
@@ -182,16 +181,8 @@ export function VerTag({ v3, not3, className = '' }: { v3?: boolean; not3?: bool
 export function Show3Toggle() {
   const show3 = useSetting<boolean>('zh.show3', true)
   return (
-    <button
-      onClick={() => setSetting('zh.show3', !show3)}
-      aria-pressed={show3}
-      title="Nền là HSK 2.0. Bật để học thêm phần chỉ có ở HSK 3.0 (có nhãn 3.0)."
-      className="flex items-center gap-2 self-start rounded-full bg-sand py-1 pl-1 pr-3 text-sm font-bold"
-    >
-      <span className={`relative h-6 w-10 rounded-full transition-colors ${show3 ? 'bg-ink' : 'bg-[#D9D1C8]'}`}>
-        <span className={`absolute top-1 h-4 w-4 rounded-full bg-white transition-all ${show3 ? 'left-5' : 'left-1'}`} />
-      </span>
+    <Switch on={show3} onChange={(v) => setSetting('zh.show3', v)} title="Nền là HSK 2.0. Bật để học thêm phần chỉ có ở HSK 3.0 (có nhãn 3.0).">
       Thêm phần HSK 3.0 <VerTag v3 />
-    </button>
+    </Switch>
   )
 }

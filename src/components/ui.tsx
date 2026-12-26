@@ -2,6 +2,8 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { parseRuby, KANJI_RE, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { speak, plainText } from '../lib/speech'
+import { setSetting } from '../lib/db'
+import { useSetting } from '../lib/hooks'
 
 export function ArrowDot({ small = false }: { small?: boolean }) {
   const s = small ? 'h-6 w-6' : 'h-7 w-7'
@@ -71,7 +73,7 @@ export function Ruby({
   words,
 }: {
   text: string
-  mode?: 'all' | 'smart' | 'none'
+  mode?: ReadingMode
   known?: Set<string>
   highlight?: string
   highlightPos?: Pos
@@ -135,6 +137,58 @@ function splitMarks(s: string, m: (Pos | null)[]): ReactNode {
     k = j
   }
   return out
+}
+
+/** Công tắc bật/tắt có nhãn. */
+export function Switch({ on, onChange, title, children }: { on: boolean; onChange: (v: boolean) => void; title?: string; children: ReactNode }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      title={title}
+      onClick={() => onChange(!on)}
+      className="flex min-h-10 items-center gap-2 rounded-full bg-sand py-1 pl-2 pr-3 text-sm font-bold"
+    >
+      <span className={`relative h-6 w-10 shrink-0 rounded-full transition-colors ${on ? 'bg-ink' : 'bg-[#D9D1C8]'}`}>
+        <span className={`absolute top-1 h-4 w-4 rounded-full bg-white transition-all ${on ? 'left-5' : 'left-1'}`} />
+      </span>
+      {children}
+    </button>
+  )
+}
+
+export type ReadingMode = 'all' | 'smart' | 'none'
+
+/**
+ * Nút tắt/mở phiên âm trên chữ (hiragana hoặc pinyin), kèm lựa chọn chỉ hiện ở chữ chưa học.
+ * `settingKey` lưu chế độ; `${settingKey}On` nhớ chế độ đang dùng trước khi tắt để mở lại đúng như cũ.
+ */
+export function ReadingToggle({ name, settingKey, mode }: { name: string; settingKey: string; mode: ReadingMode }) {
+  const last = useSetting<ReadingMode>(`${settingKey}On`, 'all')
+  const on = mode !== 'none'
+  const toggle = async (v: boolean) => {
+    if (!v) await setSetting(`${settingKey}On`, mode)
+    await setSetting(settingKey, v ? last : 'none')
+  }
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      <Switch on={on} onChange={toggle}>
+        {name}
+      </Switch>
+      {on && (
+        <button
+          type="button"
+          aria-pressed={mode === 'smart'}
+          aria-label={`${name}: chỉ hiện ở chữ chưa học`}
+          onClick={() => setSetting(settingKey, mode === 'smart' ? 'all' : 'smart')}
+          className={`min-h-10 rounded-full border-2 px-3 py-1.5 text-sm font-bold ${mode === 'smart' ? 'border-ink bg-ink text-white' : 'border-line bg-white hover:border-ink'}`}
+        >
+          Chỉ chữ chưa học
+        </button>
+      )}
+    </div>
+  )
 }
 
 export function BackLink({ to, children }: { to: string; children: ReactNode }) {
