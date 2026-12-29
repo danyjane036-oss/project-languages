@@ -1,0 +1,9118 @@
+{
+ "tokyo": [
+  {
+   "id": "nerima",
+   "name": "Nerima",
+   "ja": "{練馬|ねりま}",
+   "ward": "13120",
+   "icon": "carrot",
+   "theme": "Rau củ và đi chợ",
+   "short": "Rau củ",
+   "tip": "Nerima nổi tiếng với củ cải trắng {練馬大根|ねりまだいこん} và vẫn còn nhiều ruộng rau trong thành phố.",
+   "groups": [
+    {
+     "name": "Củ",
+     "words": [
+      {
+       "ja": "{大根|だいこん}",
+       "vi": "củ cải trắng",
+       "cls": "N"
+      },
+      {
+       "ja": "にんじん",
+       "vi": "cà rốt",
+       "cls": "N"
+      },
+      {
+       "ja": "じゃがいも",
+       "vi": "khoai tây",
+       "cls": "N"
+      },
+      {
+       "ja": "さつまいも",
+       "vi": "khoai lang",
+       "cls": "N"
+      },
+      {
+       "ja": "{玉|たま}ねぎ",
+       "vi": "hành tây",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "ごぼう",
+       "vi": "ngưu bàng",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Rau lá",
+     "words": [
+      {
+       "ja": "キャベツ",
+       "vi": "bắp cải",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{白菜|はくさい}",
+       "vi": "cải thảo",
+       "cls": "N"
+      },
+      {
+       "ja": "ほうれん{草|そう}",
+       "vi": "rau chân vịt",
+       "cls": "N"
+      },
+      {
+       "ja": "レタス",
+       "vi": "xà lách",
+       "cls": "N"
+      },
+      {
+       "ja": "ねぎ",
+       "vi": "hành lá, hành boa rô",
+       "cls": "N"
+      },
+      {
+       "ja": "もやし",
+       "vi": "giá đỗ",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Quả và nấm",
+     "words": [
+      {
+       "ja": "トマト",
+       "vi": "cà chua",
+       "cls": "N"
+      },
+      {
+       "ja": "きゅうり",
+       "vi": "dưa chuột",
+       "cls": "N"
+      },
+      {
+       "ja": "なす",
+       "vi": "cà tím",
+       "cls": "N"
+      },
+      {
+       "ja": "かぼちゃ",
+       "vi": "bí đỏ",
+       "cls": "N"
+      },
+      {
+       "ja": "ピーマン",
+       "vi": "ớt chuông xanh",
+       "cls": "N"
+      },
+      {
+       "ja": "きのこ",
+       "vi": "nấm",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Gia vị",
+     "words": [
+      {
+       "ja": "にんにく",
+       "vi": "tỏi",
+       "cls": "N"
+      },
+      {
+       "ja": "{生姜|しょうが}",
+       "vi": "gừng",
+       "cls": "N"
+      },
+      {
+       "ja": "{唐辛子|とうがらし}",
+       "vi": "ớt cay",
+       "cls": "N"
+      },
+      {
+       "ja": "{塩|しお}",
+       "vi": "muối",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Khi đi chợ",
+     "words": [
+      {
+       "ja": "{新鮮|しんせん}",
+       "vi": "tươi",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{重|おも}い",
+       "vi": "nặng",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{選|えら}ぶ",
+       "vi": "chọn",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{切|き}る",
+       "vi": "cắt, thái",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{洗|あら}う",
+       "vi": "rửa",
+       "cls": "V I"
+      },
+      {
+       "ja": "{茹|ゆ}でる",
+       "vi": "luộc",
+       "cls": "V II",
+       "level": "N3"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_を{買|か}うのを{忘|わす}れた。",
+     "vi": "Quên mua _ mất rồi.",
+     "use": "Câu nói với người nhà. のを忘れた là quên làm việc gì.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{玉|たま}ねぎ",
+       "vi": "hành tây"
+      },
+      {
+       "ja": "トマト",
+       "vi": "cà chua"
+      },
+      {
+       "ja": "にんにく",
+       "vi": "tỏi"
+      },
+      {
+       "ja": "{塩|しお}",
+       "vi": "muối"
+      }
+     ]
+    },
+    {
+     "ja": "_はまだ{残|のこ}ってる？",
+     "vi": "_ còn không?",
+     "use": "Hỏi trong nhà còn đồ không. 残ってる là cách nói gọn của 残っている.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "キャベツ",
+       "vi": "Bắp cải"
+      },
+      {
+       "ja": "じゃがいも",
+       "vi": "Khoai tây"
+      },
+      {
+       "ja": "きのこ",
+       "vi": "Nấm"
+      },
+      {
+       "ja": "ねぎ",
+       "vi": "Hành"
+      }
+     ]
+    },
+    {
+     "ja": "{最近|さいきん}、_が{高|たか}いですね。",
+     "vi": "Dạo này _ đắt nhỉ.",
+     "use": "Chuyện phiếm ở siêu thị hay với hàng xóm.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{野菜|やさい}",
+       "vi": "rau"
+      },
+      {
+       "ja": "レタス",
+       "vi": "xà lách"
+      },
+      {
+       "ja": "{白菜|はくさい}",
+       "vi": "cải thảo"
+      },
+      {
+       "ja": "きゅうり",
+       "vi": "dưa chuột"
+      }
+     ]
+    },
+    {
+     "ja": "_は{苦手|にがて}なんです。",
+     "vi": "Tôi không ăn được _ lắm.",
+     "use": "Cách nói không thích lịch sự, nhẹ hơn 嫌い.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "ピーマン",
+       "vi": "ớt chuông"
+      },
+      {
+       "ja": "なす",
+       "vi": "cà tím"
+      },
+      {
+       "ja": "{生姜|しょうが}",
+       "vi": "gừng"
+      },
+      {
+       "ja": "ごぼう",
+       "vi": "ngưu bàng"
+      }
+     ]
+    },
+    {
+     "ja": "_を{小|ちい}さく{切|き}ってください。",
+     "vi": "Hãy thái nhỏ _.",
+     "use": "Nói khi nấu ăn cùng nhau. 小さい đổi thành 小さく trước động từ.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "にんじん",
+       "vi": "cà rốt"
+      },
+      {
+       "ja": "{大根|だいこん}",
+       "vi": "củ cải"
+      },
+      {
+       "ja": "かぼちゃ",
+       "vi": "bí đỏ"
+      },
+      {
+       "ja": "{玉|たま}ねぎ",
+       "vi": "hành tây"
+      }
+     ]
+    },
+    {
+     "ja": "{今夜|こんや}は_にしよう。",
+     "vi": "Tối nay ăn _ đi.",
+     "use": "にする là chọn, quyết định. にしよう là rủ cùng chọn.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{鍋|なべ}",
+       "vi": "lẩu"
+      },
+      {
+       "ja": "カレー",
+       "vi": "cà ri"
+      },
+      {
+       "ja": "サラダ",
+       "vi": "salad"
+      },
+      {
+       "ja": "{野菜炒|やさいいた}め",
+       "vi": "rau xào"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Người bạn ở cùng nhà",
+     "say": "{今夜|こんや}、{何|なに}を{食|た}べる？",
+     "vi": "Tối nay ăn gì?",
+     "ask": "Trời lạnh, bạn muốn rủ bạn mình ăn lẩu.",
+     "options": [
+      {
+       "text": "{寒|さむ}いから、{鍋|なべ}にしよう。",
+       "why": "Trời lạnh nên ăn lẩu đi."
+      },
+      {
+       "text": "{鍋|なべ}を{洗|あら}ってください。",
+       "why": "Câu này nhờ rửa cái nồi."
+      },
+      {
+       "text": "{鍋|なべ}は{苦手|にがて}なんです。",
+       "why": "Câu này nói bạn không thích lẩu."
+      }
+     ]
+    },
+    {
+     "who": "Cô hàng xóm",
+     "say": "{最近|さいきん}、{野菜|やさい}が{高|たか}いですね。",
+     "vi": "Dạo này rau đắt nhỉ.",
+     "ask": "Bạn đồng tình và kể xà lách cũng đắt.",
+     "options": [
+      {
+       "text": "そうですね。レタスも{高|たか}いです。",
+       "why": "Đúng vậy. Xà lách cũng đắt."
+      },
+      {
+       "text": "いいえ、レタスを{買|か}いました。",
+       "why": "Câu này nói \"không, tôi mua xà lách rồi\"."
+      },
+      {
+       "text": "レタスを{小|ちい}さく{切|き}ってください。",
+       "why": "Câu này nhờ thái nhỏ xà lách."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyosu",
+   "name": "Toyosu",
+   "ja": "{豊洲|とよす}",
+   "ward": "13108",
+   "icon": "fish",
+   "theme": "Cá, hải sản và nấu ăn",
+   "short": "Hải sản",
+   "tip": "Chợ cá lớn nhất Tokyo chuyển từ Tsukiji về Toyosu năm 2018.",
+   "groups": [
+    {
+     "name": "Cá",
+     "words": [
+      {
+       "ja": "マグロ",
+       "vi": "cá ngừ",
+       "cls": "N"
+      },
+      {
+       "ja": "{鮭|さけ}",
+       "vi": "cá hồi",
+       "cls": "N"
+      },
+      {
+       "ja": "サバ",
+       "vi": "cá thu",
+       "cls": "N"
+      },
+      {
+       "ja": "イワシ",
+       "vi": "cá mòi",
+       "cls": "N"
+      },
+      {
+       "ja": "{鯛|たい}",
+       "vi": "cá tráp",
+       "cls": "N"
+      },
+      {
+       "ja": "うなぎ",
+       "vi": "lươn",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Tôm, mực, sò",
+     "words": [
+      {
+       "ja": "エビ",
+       "vi": "tôm",
+       "cls": "N"
+      },
+      {
+       "ja": "カニ",
+       "vi": "cua",
+       "cls": "N"
+      },
+      {
+       "ja": "イカ",
+       "vi": "mực",
+       "cls": "N"
+      },
+      {
+       "ja": "タコ",
+       "vi": "bạch tuộc",
+       "cls": "N"
+      },
+      {
+       "ja": "{貝|かい}",
+       "vi": "sò, ốc",
+       "cls": "N"
+      },
+      {
+       "ja": "ホタテ",
+       "vi": "sò điệp",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Từ biển",
+     "words": [
+      {
+       "ja": "{海苔|のり}",
+       "vi": "rong biển lá",
+       "cls": "N"
+      },
+      {
+       "ja": "わかめ",
+       "vi": "rong biển wakame",
+       "cls": "N"
+      },
+      {
+       "ja": "イクラ",
+       "vi": "trứng cá hồi",
+       "cls": "N"
+      },
+      {
+       "ja": "{刺身|さしみ}",
+       "vi": "cá sống thái lát",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Nấu ăn",
+     "words": [
+      {
+       "ja": "{焼|や}く",
+       "vi": "nướng, rán",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "{煮|に}る",
+       "vi": "kho, ninh",
+       "cls": "V II",
+       "level": "N3"
+      },
+      {
+       "ja": "{揚|あ}げる",
+       "vi": "chiên ngập dầu",
+       "cls": "V II",
+       "level": "N3"
+      },
+      {
+       "ja": "{蒸|む}す",
+       "vi": "hấp",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{冷|ひ}やす",
+       "vi": "làm lạnh",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{味見|あじみ}する",
+       "vi": "nếm thử",
+       "cls": "V III"
+      }
+     ]
+    },
+    {
+     "name": "Mùi vị",
+     "words": [
+      {
+       "ja": "{生|なま}",
+       "vi": "sống, chưa nấu",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "しょっぱい",
+       "vi": "mặn",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{甘|あま}い",
+       "vi": "ngọt",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{酸|す}っぱい",
+       "vi": "chua",
+       "cls": "Aい",
+       "level": "N3"
+      },
+      {
+       "ja": "{柔|やわ}らかい",
+       "vi": "mềm",
+       "cls": "Aい"
+      },
+      {
+       "ja": "{骨|ほね}",
+       "vi": "xương",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_を{食|た}べたことがありますか。",
+     "vi": "Bạn đã ăn _ bao giờ chưa?",
+     "use": "Hỏi trải nghiệm: thể た + ことがありますか.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "うなぎ",
+       "vi": "lươn"
+      },
+      {
+       "ja": "{刺身|さしみ}",
+       "vi": "cá sống"
+      },
+      {
+       "ja": "イクラ",
+       "vi": "trứng cá hồi"
+      },
+      {
+       "ja": "ホタテ",
+       "vi": "sò điệp"
+      }
+     ]
+    },
+    {
+     "ja": "{私|わたし}は_アレルギーなんです。",
+     "vi": "Tôi bị dị ứng _.",
+     "use": "Nên thuộc nếu bạn dị ứng đồ ăn.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "エビ",
+       "vi": "tôm"
+      },
+      {
+       "ja": "カニ",
+       "vi": "cua"
+      },
+      {
+       "ja": "{貝|かい}",
+       "vi": "sò ốc"
+      },
+      {
+       "ja": "サバ",
+       "vi": "cá thu"
+      }
+     ]
+    },
+    {
+     "ja": "この{魚|さかな}は_とおいしいですよ。",
+     "vi": "Cá này _ thì ngon đấy.",
+     "use": "Động từ thể từ điển + と: hễ làm vậy thì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{焼|や}く",
+       "vi": "nướng"
+      },
+      {
+       "ja": "{煮|に}る",
+       "vi": "kho"
+      },
+      {
+       "ja": "{揚|あ}げる",
+       "vi": "chiên"
+      },
+      {
+       "ja": "{蒸|む}す",
+       "vi": "hấp"
+      }
+     ]
+    },
+    {
+     "ja": "ちょっと_かな。",
+     "vi": "Hơi _ thì phải.",
+     "use": "Nói một mình hoặc nhận xét nhẹ khi nếm thử.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "しょっぱい",
+       "vi": "mặn"
+      },
+      {
+       "ja": "{甘|あま}い",
+       "vi": "ngọt"
+      },
+      {
+       "ja": "{酸|す}っぱい",
+       "vi": "chua"
+      },
+      {
+       "ja": "{辛|から}い",
+       "vi": "cay"
+      }
+     ]
+    },
+    {
+     "ja": "_を{冷蔵庫|れいぞうこ}に{入|い}れておいて。",
+     "vi": "Cất _ vào tủ lạnh nhé.",
+     "use": "ておいて: làm sẵn việc gì giúp. Nói với người thân.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{魚|さかな}",
+       "vi": "cá"
+      },
+      {
+       "ja": "{残|のこ}り",
+       "vi": "đồ còn thừa"
+      },
+      {
+       "ja": "{牛乳|ぎゅうにゅう}",
+       "vi": "sữa"
+      },
+      {
+       "ja": "お{茶|ちゃ}",
+       "vi": "trà"
+      }
+     ]
+    },
+    {
+     "ja": "{昨日|きのう}、{自分|じぶん}で_を{作|つく}った。",
+     "vi": "Hôm qua mình tự nấu _.",
+     "use": "自分で là tự mình làm. Kể chuyện với bạn bè.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{焼|や}き{魚|ざかな}",
+       "vi": "cá nướng"
+      },
+      {
+       "ja": "エビフライ",
+       "vi": "tôm chiên xù"
+      },
+      {
+       "ja": "{味噌汁|みそしる}",
+       "vi": "canh miso"
+      },
+      {
+       "ja": "お{寿司|すし}",
+       "vi": "sushi"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Mẹ của bạn học",
+     "say": "{苦手|にがて}な{食|た}べ{物|もの}はありますか。",
+     "vi": "Cháu có món nào không ăn được không?",
+     "ask": "Bạn được mời ăn tối và bạn bị dị ứng tôm.",
+     "options": [
+      {
+       "text": "エビアレルギーなんです。",
+       "why": "Cháu bị dị ứng tôm ạ."
+      },
+      {
+       "text": "エビを{食|た}べたことがあります。",
+       "why": "Câu này nói cháu từng ăn tôm rồi."
+      },
+      {
+       "text": "エビを{冷蔵庫|れいぞうこ}に{入|い}れておいて。",
+       "why": "Câu này bảo cất tôm vào tủ lạnh."
+      }
+     ]
+    },
+    {
+     "who": "Bạn cùng nhà",
+     "say": "{味噌汁|みそしる}、どう？",
+     "vi": "Canh miso thế nào?",
+     "ask": "Bạn nếm thử và thấy hơi mặn.",
+     "options": [
+      {
+       "text": "ちょっとしょっぱいかな。",
+       "why": "Hơi mặn thì phải."
+      },
+      {
+       "text": "ちょっと{酸|す}っぱいかな。",
+       "why": "酸っぱい là chua."
+      },
+      {
+       "text": "とても{重|おも}いです。",
+       "why": "重い là nặng, không dùng cho vị mặn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "setagaya",
+   "name": "Setagaya",
+   "ja": "{世田谷|せたがや}",
+   "ward": "13112",
+   "icon": "sofa-01",
+   "theme": "Nhà cửa và việc nhà",
+   "short": "Nhà cửa",
+   "tip": "Setagaya là quận đông dân nhất Tokyo, chủ yếu là khu nhà ở.",
+   "groups": [
+    {
+     "name": "Trong nhà",
+     "words": [
+      {
+       "ja": "{玄関|げんかん}",
+       "vi": "lối vào nhà",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{台所|だいどころ}",
+       "vi": "bếp",
+       "cls": "N"
+      },
+      {
+       "ja": "お{風呂|ふろ}",
+       "vi": "bồn tắm, phòng tắm",
+       "cls": "N"
+      },
+      {
+       "ja": "{廊下|ろうか}",
+       "vi": "hành lang",
+       "cls": "N"
+      },
+      {
+       "ja": "{窓|まど}",
+       "vi": "cửa sổ",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{階段|かいだん}",
+       "vi": "cầu thang",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Đồ đạc",
+     "words": [
+      {
+       "ja": "{机|つくえ}",
+       "vi": "bàn học, bàn làm việc",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{椅子|いす}",
+       "vi": "ghế",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{本棚|ほんだな}",
+       "vi": "giá sách",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{布団|ふとん}",
+       "vi": "chăn đệm",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{冷蔵庫|れいぞうこ}",
+       "vi": "tủ lạnh",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{洗濯機|せんたくき}",
+       "vi": "máy giặt",
+       "cls": "N"
+      },
+      {
+       "ja": "{電子|でんし}レンジ",
+       "vi": "lò vi sóng",
+       "cls": "N"
+      },
+      {
+       "ja": "{電気|でんき}",
+       "vi": "đèn, điện",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Đồ dùng nhỏ",
+     "words": [
+      {
+       "ja": "{鏡|かがみ}",
+       "vi": "gương",
+       "cls": "N"
+      },
+      {
+       "ja": "タオル",
+       "vi": "khăn",
+       "cls": "N"
+      },
+      {
+       "ja": "ゴミ{箱|ばこ}",
+       "vi": "thùng rác",
+       "cls": "N"
+      },
+      {
+       "ja": "{鍵|かぎ}",
+       "vi": "chìa khóa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{洗剤|せんざい}",
+       "vi": "nước giặt, nước rửa",
+       "cls": "N",
+       "level": "N3"
+      }
+     ]
+    },
+    {
+     "name": "Việc nhà",
+     "words": [
+      {
+       "ja": "{掃除|そうじ}する",
+       "vi": "dọn dẹp",
+       "cls": "V III",
+       "level": "N5"
+      },
+      {
+       "ja": "{洗濯|せんたく}する",
+       "vi": "giặt giũ",
+       "cls": "V III",
+       "level": "N5"
+      },
+      {
+       "ja": "{片付|かたづ}ける",
+       "vi": "dọn gọn",
+       "cls": "V II",
+       "level": "N3"
+      },
+      {
+       "ja": "{捨|す}てる",
+       "vi": "vứt bỏ",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{干|ほ}す",
+       "vi": "phơi",
+       "cls": "V I"
+      },
+      {
+       "ja": "{開|あ}ける",
+       "vi": "mở",
+       "cls": "V II"
+      },
+      {
+       "ja": "{閉|し}める",
+       "vi": "đóng",
+       "cls": "V II"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_を{閉|し}めてくれる？",
+     "vi": "Đóng _ giúp mình nhé?",
+     "use": "てくれる？ là cách nhờ thân mật trong nhà.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{窓|まど}",
+       "vi": "cửa sổ"
+      },
+      {
+       "ja": "ドア",
+       "vi": "cửa"
+      },
+      {
+       "ja": "カーテン",
+       "vi": "rèm"
+      },
+      {
+       "ja": "{冷蔵庫|れいぞうこ}",
+       "vi": "tủ lạnh"
+      }
+     ]
+    },
+    {
+     "ja": "_が{壊|こわ}れちゃった。",
+     "vi": "_ hỏng mất rồi.",
+     "use": "ちゃった là てしまった nói gọn, tỏ ý tiếc.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{洗濯機|せんたくき}",
+       "vi": "Máy giặt"
+      },
+      {
+       "ja": "{電子|でんし}レンジ",
+       "vi": "Lò vi sóng"
+      },
+      {
+       "ja": "エアコン",
+       "vi": "Điều hòa"
+      },
+      {
+       "ja": "{椅子|いす}",
+       "vi": "Cái ghế"
+      }
+     ]
+    },
+    {
+     "ja": "{週末|しゅうまつ}に_つもりです。",
+     "vi": "Cuối tuần tôi định _.",
+     "use": "Động từ thể từ điển + つもり: dự định.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{掃除|そうじ}する",
+       "vi": "dọn nhà"
+      },
+      {
+       "ja": "{布団|ふとん}を{干|ほ}す",
+       "vi": "phơi chăn"
+      },
+      {
+       "ja": "{部屋|へや}を{片付|かたづ}ける",
+       "vi": "dọn phòng"
+      },
+      {
+       "ja": "ゆっくり{休|やす}む",
+       "vi": "nghỉ ngơi thong thả"
+      }
+     ]
+    },
+    {
+     "ja": "_はどこに{置|お}いた？",
+     "vi": "Để _ ở đâu rồi?",
+     "use": "Câu hỏi khi tìm đồ trong nhà.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{鍵|かぎ}",
+       "vi": "chìa khóa"
+      },
+      {
+       "ja": "スマホ",
+       "vi": "điện thoại"
+      },
+      {
+       "ja": "{眼鏡|めがね}",
+       "vi": "kính"
+      },
+      {
+       "ja": "リモコン",
+       "vi": "điều khiển"
+      }
+     ]
+    },
+    {
+     "ja": "{燃|も}えるゴミは_です。",
+     "vi": "Rác cháy được đổ vào _.",
+     "use": "Ở Nhật mỗi loại rác có ngày đổ riêng.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{月曜日|げつようび}",
+       "vi": "thứ hai"
+      },
+      {
+       "ja": "{火曜日|かようび}と{金曜日|きんようび}",
+       "vi": "thứ ba và thứ sáu"
+      },
+      {
+       "ja": "{明日|あした}の{朝|あさ}",
+       "vi": "sáng mai"
+      }
+     ]
+    },
+    {
+     "ja": "_ままだよ。",
+     "vi": "_ kìa.",
+     "use": "Thể た + まま: để nguyên như vậy, quên chưa làm nốt.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{電気|でんき}がついた",
+       "vi": "Đèn vẫn đang bật"
+      },
+      {
+       "ja": "{窓|まど}が{開|あ}いた",
+       "vi": "Cửa sổ vẫn mở"
+      },
+      {
+       "ja": "{鍵|かぎ}が{開|あ}いた",
+       "vi": "Cửa vẫn chưa khóa"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Hàng xóm",
+     "say": "{燃|も}えるゴミは{何曜日|なんようび}ですか。",
+     "vi": "Rác cháy được đổ vào thứ mấy nhỉ?",
+     "ask": "Khu bạn đổ rác vào thứ ba và thứ sáu.",
+     "options": [
+      {
+       "text": "{火曜日|かようび}と{金曜日|きんようび}です。",
+       "why": "Thứ ba và thứ sáu ạ."
+      },
+      {
+       "text": "ゴミ{箱|ばこ}は{台所|だいどころ}です。",
+       "why": "Câu này nói thùng rác ở trong bếp."
+      },
+      {
+       "text": "{昨日|きのう}{捨|す}てました。",
+       "why": "Câu này nói hôm qua đã vứt rồi."
+      }
+     ]
+    },
+    {
+     "who": "Người nhà",
+     "say": "{鍵|かぎ}はどこに{置|お}いた？",
+     "vi": "Để chìa khóa ở đâu rồi?",
+     "ask": "Bạn để chìa khóa trên bàn.",
+     "options": [
+      {
+       "text": "{机|つくえ}の{上|うえ}に{置|お}いたよ。",
+       "why": "Mình để trên bàn đấy."
+      },
+      {
+       "text": "{机|つくえ}が{壊|こわ}れちゃった。",
+       "why": "Câu này nói cái bàn hỏng rồi."
+      },
+      {
+       "text": "{机|つくえ}の{上|うえ}を{片付|かたづ}けてくれる？",
+       "why": "Câu này nhờ dọn mặt bàn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harajuku",
+   "name": "Harajuku",
+   "ja": "{原宿|はらじゅく}",
+   "ward": "13113",
+   "icon": "t-shirt",
+   "theme": "Quần áo và diện mạo",
+   "short": "Quần áo",
+   "tip": "Phố Takeshita ở Harajuku là nơi giới trẻ Tokyo tìm mốt mới.",
+   "groups": [
+    {
+     "name": "Áo quần",
+     "words": [
+      {
+       "ja": "シャツ",
+       "vi": "áo sơ mi",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "Tシャツ",
+       "vi": "áo phông",
+       "cls": "N"
+      },
+      {
+       "ja": "セーター",
+       "vi": "áo len",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "コート",
+       "vi": "áo khoác dài",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "ズボン",
+       "vi": "quần dài",
+       "cls": "N"
+      },
+      {
+       "ja": "スカート",
+       "vi": "chân váy",
+       "cls": "N"
+      },
+      {
+       "ja": "ワンピース",
+       "vi": "váy liền",
+       "cls": "N"
+      },
+      {
+       "ja": "{着物|きもの}",
+       "vi": "kimono",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Phụ kiện",
+     "words": [
+      {
+       "ja": "{帽子|ぼうし}",
+       "vi": "mũ",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{靴|くつ}",
+       "vi": "giày",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{靴下|くつした}",
+       "vi": "tất",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{眼鏡|めがね}",
+       "vi": "kính",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{手袋|てぶくろ}",
+       "vi": "găng tay",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{指輪|ゆびわ}",
+       "vi": "nhẫn",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Màu sắc",
+     "words": [
+      {
+       "ja": "{赤|あか}い",
+       "vi": "đỏ",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{白|しろ}い",
+       "vi": "trắng",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{黒|くろ}い",
+       "vi": "đen",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{黄色|きいろ}い",
+       "vi": "vàng",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{緑|みどり}",
+       "vi": "xanh lá",
+       "cls": "N"
+      },
+      {
+       "ja": "{水色|みずいろ}",
+       "vi": "xanh nhạt",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Mặc và mô tả",
+     "words": [
+      {
+       "ja": "{着|き}る",
+       "vi": "mặc (áo)",
+       "cls": "V II"
+      },
+      {
+       "ja": "{履|は}く",
+       "vi": "mặc (quần), đi (giày)",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "かぶる",
+       "vi": "đội (mũ)",
+       "cls": "V I"
+      },
+      {
+       "ja": "{脱|ぬ}ぐ",
+       "vi": "cởi",
+       "cls": "V I"
+      },
+      {
+       "ja": "{似合|にあ}う",
+       "vi": "hợp với",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{派手|はで}",
+       "vi": "sặc sỡ",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{地味|じみ}",
+       "vi": "giản dị, trầm",
+       "cls": "Aな"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "その_、{似合|にあ}ってるね。",
+     "vi": "_ đó hợp với bạn đấy.",
+     "use": "Lời khen quen thuộc giữa bạn bè.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{帽子|ぼうし}",
+       "vi": "Cái mũ"
+      },
+      {
+       "ja": "ワンピース",
+       "vi": "Cái váy"
+      },
+      {
+       "ja": "{眼鏡|めがね}",
+       "vi": "Cặp kính"
+      },
+      {
+       "ja": "セーター",
+       "vi": "Cái áo len"
+      }
+     ]
+    },
+    {
+     "ja": "{明日|あした}、_を{着|き}ていこうかな。",
+     "vi": "Mai mình mặc _ đi chắc.",
+     "use": "かな cuối câu: đang tự hỏi, chưa quyết.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{白|しろ}いシャツ",
+       "vi": "áo sơ mi trắng"
+      },
+      {
+       "ja": "コート",
+       "vi": "áo khoác"
+      },
+      {
+       "ja": "{着物|きもの}",
+       "vi": "kimono"
+      },
+      {
+       "ja": "Tシャツ",
+       "vi": "áo phông"
+      }
+     ]
+    },
+    {
+     "ja": "{私|わたし}には_すぎるかな。",
+     "vi": "Với mình thì _ quá nhỉ.",
+     "use": "Tính từ bỏ い hoặc な + すぎる: quá mức.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{派手|はで}",
+       "vi": "sặc sỡ"
+      },
+      {
+       "ja": "{大|おお}き",
+       "vi": "to"
+      },
+      {
+       "ja": "{地味|じみ}",
+       "vi": "trầm"
+      },
+      {
+       "ja": "{短|みじか}",
+       "vi": "ngắn"
+      }
+     ]
+    },
+    {
+     "ja": "{寒|さむ}いから、_ほうがいいよ。",
+     "vi": "Trời lạnh nên _ thì hơn.",
+     "use": "Khuyên nhủ: thể た + ほうがいい.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "コートを{着|き}た",
+       "vi": "mặc áo khoác"
+      },
+      {
+       "ja": "{手袋|てぶくろ}をした",
+       "vi": "đeo găng tay"
+      },
+      {
+       "ja": "{靴下|くつした}を{履|は}いた",
+       "vi": "đi tất"
+      },
+      {
+       "ja": "{帽子|ぼうし}をかぶった",
+       "vi": "đội mũ"
+      }
+     ]
+    },
+    {
+     "ja": "{黒|くろ}いのと_のと、どっちがいい？",
+     "vi": "Cái màu đen với cái màu _, cái nào đẹp hơn?",
+     "use": "Hỏi ý kiến giữa hai lựa chọn.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{白|しろ}い",
+       "vi": "trắng"
+      },
+      {
+       "ja": "{赤|あか}い",
+       "vi": "đỏ"
+      },
+      {
+       "ja": "{黄色|きいろ}い",
+       "vi": "vàng"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn thân",
+     "say": "この{帽子|ぼうし}、どう？",
+     "vi": "Cái mũ này thế nào?",
+     "ask": "Bạn thấy mũ hợp với bạn mình và muốn khen.",
+     "options": [
+      {
+       "text": "すごく{似合|にあ}ってるね。",
+       "why": "Hợp với cậu lắm."
+      },
+      {
+       "text": "{帽子|ぼうし}を{脱|ぬ}いでください。",
+       "why": "Câu này yêu cầu bỏ mũ ra."
+      },
+      {
+       "text": "ちょっと{派手|はで}すぎるかな。",
+       "why": "Câu này chê hơi sặc sỡ."
+      }
+     ]
+    },
+    {
+     "who": "Người nhà",
+     "say": "いってきます！",
+     "vi": "Con đi đây!",
+     "ask": "Trời lạnh, bạn nhắc người nhà mặc áo khoác.",
+     "options": [
+      {
+       "text": "{寒|さむ}いから、コートを{着|き}たほうがいいよ。",
+       "why": "Trời lạnh, nên mặc áo khoác vào."
+      },
+      {
+       "text": "{暑|あつ}いから、コートを{脱|ぬ}いだほうがいいよ。",
+       "why": "Câu này nói trời nóng nên cởi áo khoác."
+      },
+      {
+       "text": "コートはどこで{買|か}ったの？",
+       "why": "Câu này hỏi mua áo khoác ở đâu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ueno",
+   "name": "Ueno",
+   "ja": "{上野|うえの}",
+   "ward": "13106",
+   "icon": "rabbit",
+   "theme": "Động vật và thiên nhiên",
+   "short": "Động vật",
+   "tip": "Vườn thú Ueno mở cửa năm 1882, là vườn thú đầu tiên của Nhật.",
+   "groups": [
+    {
+     "name": "Trong nhà, ngoài đồng",
+     "words": [
+      {
+       "ja": "{犬|いぬ}",
+       "vi": "chó",
+       "cls": "N"
+      },
+      {
+       "ja": "{猫|ねこ}",
+       "vi": "mèo",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "うさぎ",
+       "vi": "thỏ",
+       "cls": "N"
+      },
+      {
+       "ja": "{馬|うま}",
+       "vi": "ngựa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{牛|うし}",
+       "vi": "bò",
+       "cls": "N"
+      },
+      {
+       "ja": "{豚|ぶた}",
+       "vi": "lợn",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{鶏|にわとり}",
+       "vi": "gà",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Thú hoang",
+     "words": [
+      {
+       "ja": "{象|ぞう}",
+       "vi": "voi",
+       "cls": "N"
+      },
+      {
+       "ja": "ライオン",
+       "vi": "sư tử",
+       "cls": "N"
+      },
+      {
+       "ja": "{虎|とら}",
+       "vi": "hổ",
+       "cls": "N"
+      },
+      {
+       "ja": "{猿|さる}",
+       "vi": "khỉ",
+       "cls": "N"
+      },
+      {
+       "ja": "{熊|くま}",
+       "vi": "gấu",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "キリン",
+       "vi": "hươu cao cổ",
+       "cls": "N"
+      },
+      {
+       "ja": "{狐|きつね}",
+       "vi": "cáo",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Chim và côn trùng",
+     "words": [
+      {
+       "ja": "{鳥|とり}",
+       "vi": "chim",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "カラス",
+       "vi": "quạ",
+       "cls": "N"
+      },
+      {
+       "ja": "ペンギン",
+       "vi": "chim cánh cụt",
+       "cls": "N"
+      },
+      {
+       "ja": "{虫|むし}",
+       "vi": "côn trùng",
+       "cls": "N"
+      },
+      {
+       "ja": "{蝶|ちょう}",
+       "vi": "bướm",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{蚊|か}",
+       "vi": "muỗi",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Cây và hoa",
+     "words": [
+      {
+       "ja": "{木|き}",
+       "vi": "cây",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{花|はな}",
+       "vi": "hoa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{桜|さくら}",
+       "vi": "hoa anh đào",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{葉|は}っぱ",
+       "vi": "lá cây",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{池|いけ}",
+       "vi": "ao, hồ nhỏ",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Nuôi và mô tả",
+     "words": [
+      {
+       "ja": "{飼|か}う",
+       "vi": "nuôi (thú)",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{鳴|な}く",
+       "vi": "kêu, hót",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{餌|えさ}",
+       "vi": "thức ăn cho thú",
+       "cls": "N"
+      },
+      {
+       "ja": "{可愛|かわい}い",
+       "vi": "dễ thương",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{怖|こわ}い",
+       "vi": "đáng sợ",
+       "cls": "Aい"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_を{飼|か}っています。",
+     "vi": "Tôi đang nuôi _.",
+     "use": "ています nói về việc đang duy trì.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{犬|いぬ}",
+       "vi": "chó"
+      },
+      {
+       "ja": "{猫|ねこ}",
+       "vi": "mèo"
+      },
+      {
+       "ja": "うさぎ",
+       "vi": "thỏ"
+      },
+      {
+       "ja": "{鳥|とり}",
+       "vi": "chim"
+      }
+     ]
+    },
+    {
+     "ja": "{犬|いぬ}より_のほうが{好|す}きです。",
+     "vi": "Tôi thích _ hơn chó.",
+     "use": "So sánh: A より B のほうが.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{猫|ねこ}",
+       "vi": "mèo"
+      },
+      {
+       "ja": "うさぎ",
+       "vi": "thỏ"
+      },
+      {
+       "ja": "{馬|うま}",
+       "vi": "ngựa"
+      },
+      {
+       "ja": "ペンギン",
+       "vi": "chim cánh cụt"
+      }
+     ]
+    },
+    {
+     "ja": "あ、_がいる！",
+     "vi": "A, có _ kìa!",
+     "use": "いる dùng cho người và con vật. Đồ vật, cây cối dùng ある.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "カラス",
+       "vi": "con quạ"
+      },
+      {
+       "ja": "{猿|さる}",
+       "vi": "con khỉ"
+      },
+      {
+       "ja": "{蝶|ちょう}",
+       "vi": "con bướm"
+      },
+      {
+       "ja": "{虫|むし}",
+       "vi": "con sâu"
+      }
+     ]
+    },
+    {
+     "ja": "{子供|こども}の{頃|ころ}、_が{怖|こわ}かった。",
+     "vi": "Hồi nhỏ mình sợ _.",
+     "use": "Kể chuyện ngày bé. 怖い đổi thành 怖かった.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{犬|いぬ}",
+       "vi": "chó"
+      },
+      {
+       "ja": "{熊|くま}",
+       "vi": "gấu"
+      },
+      {
+       "ja": "{虫|むし}",
+       "vi": "côn trùng"
+      },
+      {
+       "ja": "{鶏|にわとり}",
+       "vi": "gà"
+      }
+     ]
+    },
+    {
+     "ja": "_が{咲|さ}きましたね。",
+     "vi": "_ nở rồi nhỉ.",
+     "use": "Chuyện mùa màng là đề tài bắt chuyện quen thuộc.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{桜|さくら}",
+       "vi": "Hoa anh đào"
+      },
+      {
+       "ja": "{梅|うめ}",
+       "vi": "Hoa mơ"
+      },
+      {
+       "ja": "{庭|にわ}の{花|はな}",
+       "vi": "Hoa trong vườn"
+      },
+      {
+       "ja": "ひまわり",
+       "vi": "Hoa hướng dương"
+      }
+     ]
+    },
+    {
+     "ja": "{散歩|さんぽ}しながら、_。",
+     "vi": "Vừa đi dạo vừa _.",
+     "use": "Động từ bỏ ます + ながら: vừa làm việc này vừa làm việc kia.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{音楽|おんがく}を{聞|き}く",
+       "vi": "nghe nhạc"
+      },
+      {
+       "ja": "{写真|しゃしん}を{撮|と}る",
+       "vi": "chụp ảnh"
+      },
+      {
+       "ja": "{友達|ともだち}と{話|はな}す",
+       "vi": "nói chuyện với bạn"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Người dắt chó",
+     "say": "{動物|どうぶつ}は{好|す}きですか。",
+     "vi": "Bạn có thích động vật không?",
+     "ask": "Bạn có, và bạn đang nuôi một con mèo.",
+     "options": [
+      {
+       "text": "はい、{猫|ねこ}を{飼|か}っています。",
+       "why": "Có, tôi đang nuôi mèo."
+      },
+      {
+       "text": "はい、{猫|ねこ}が{怖|こわ}いです。",
+       "why": "Câu này nói bạn sợ mèo."
+      },
+      {
+       "text": "あ、{猫|ねこ}がいる！",
+       "why": "Câu này reo lên \"có con mèo kìa\"."
+      }
+     ]
+    },
+    {
+     "who": "Bạn học",
+     "say": "{犬|いぬ}と{猫|ねこ}と、どっちが{好|す}き？",
+     "vi": "Chó với mèo, cậu thích con nào hơn?",
+     "ask": "Bạn thích chó hơn.",
+     "options": [
+      {
+       "text": "{猫|ねこ}より{犬|いぬ}のほうが{好|す}き。",
+       "why": "Mình thích chó hơn mèo."
+      },
+      {
+       "text": "{犬|いぬ}より{猫|ねこ}のほうが{好|す}き。",
+       "why": "Ngược rồi: câu này là thích mèo hơn."
+      },
+      {
+       "text": "{犬|いぬ}も{猫|ねこ}もいない。",
+       "why": "Câu này nói không có chó cũng không có mèo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shinjuku",
+   "name": "Shinjuku",
+   "ja": "{新宿|しんじゅく}",
+   "ward": "13104",
+   "icon": "train-01",
+   "theme": "Đi lại hằng ngày",
+   "short": "Đi lại",
+   "tip": "Ga Shinjuku là ga đông khách nhất thế giới, có hơn 200 lối ra.",
+   "groups": [
+    {
+     "name": "Phương tiện",
+     "words": [
+      {
+       "ja": "{電車|でんしゃ}",
+       "vi": "tàu điện",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{地下鉄|ちかてつ}",
+       "vi": "tàu điện ngầm",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "バス",
+       "vi": "xe buýt",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{自転車|じてんしゃ}",
+       "vi": "xe đạp",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{車|くるま}",
+       "vi": "ô tô",
+       "cls": "N"
+      },
+      {
+       "ja": "{歩|ある}いて",
+       "vi": "đi bộ",
+       "cls": "Adv",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Trong ga",
+     "words": [
+      {
+       "ja": "{改札|かいさつ}",
+       "vi": "cửa soát vé",
+       "cls": "N"
+      },
+      {
+       "ja": "{北口|きたぐち}",
+       "vi": "cửa bắc",
+       "cls": "N"
+      },
+      {
+       "ja": "{南口|みなみぐち}",
+       "vi": "cửa nam",
+       "cls": "N"
+      },
+      {
+       "ja": "ホーム",
+       "vi": "sân ga",
+       "cls": "N"
+      },
+      {
+       "ja": "{急行|きゅうこう}",
+       "vi": "tàu nhanh",
+       "cls": "N"
+      },
+      {
+       "ja": "{終電|しゅうでん}",
+       "vi": "chuyến tàu cuối",
+       "cls": "N"
+      },
+      {
+       "ja": "{定期券|ていきけん}",
+       "vi": "vé tháng",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Trên đường",
+     "words": [
+      {
+       "ja": "{交差点|こうさてん}",
+       "vi": "ngã tư",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{信号|しんごう}",
+       "vi": "đèn giao thông",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{橋|はし}",
+       "vi": "cầu",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{角|かど}",
+       "vi": "góc đường",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{隣|となり}",
+       "vi": "bên cạnh",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{近道|ちかみち}",
+       "vi": "đường tắt",
+       "cls": "N",
+       "level": "N3"
+      }
+     ]
+    },
+    {
+     "name": "Di chuyển",
+     "words": [
+      {
+       "ja": "{乗|の}る",
+       "vi": "lên (tàu, xe)",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{降|お}りる",
+       "vi": "xuống (tàu, xe)",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{乗|の}り{換|か}える",
+       "vi": "đổi tàu",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{間|ま}に{合|あ}う",
+       "vi": "kịp giờ",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{遅|おく}れる",
+       "vi": "trễ, muộn",
+       "cls": "V II"
+      },
+      {
+       "ja": "{混|こ}む",
+       "vi": "đông, tắc",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "まっすぐ",
+       "vi": "thẳng",
+       "cls": "Adv",
+       "level": "N5"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{毎日|まいにち}_で{通|かよ}っています。",
+     "vi": "Hằng ngày tôi đi làm bằng _.",
+     "use": "通う là đi lại đều đặn tới trường hoặc chỗ làm.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{電車|でんしゃ}",
+       "vi": "tàu điện"
+      },
+      {
+       "ja": "{自転車|じてんしゃ}",
+       "vi": "xe đạp"
+      },
+      {
+       "ja": "バス",
+       "vi": "xe buýt"
+      },
+      {
+       "ja": "{地下鉄|ちかてつ}",
+       "vi": "tàu điện ngầm"
+      }
+     ]
+    },
+    {
+     "ja": "{電車|でんしゃ}が{遅|おく}れて、_。",
+     "vi": "Tàu bị trễ nên _.",
+     "use": "Thể て nêu lý do. Câu xin lỗi hay dùng ở chỗ làm.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{遅刻|ちこく}しました",
+       "vi": "tôi đến muộn"
+      },
+      {
+       "ja": "{間|ま}に{合|あ}いませんでした",
+       "vi": "tôi không kịp"
+      },
+      {
+       "ja": "{困|こま}りました",
+       "vi": "tôi gặp rắc rối"
+      }
+     ]
+    },
+    {
+     "ja": "_で{待|ま}ち{合|あ}わせしよう。",
+     "vi": "Hẹn gặp ở _ nhé.",
+     "use": "Hẹn bạn bè. Ga to nên cần nói rõ cửa nào.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{南口|みなみぐち}",
+       "vi": "cửa nam"
+      },
+      {
+       "ja": "{改札|かいさつ}の{前|まえ}",
+       "vi": "trước cửa soát vé"
+      },
+      {
+       "ja": "{駅|えき}の{隣|となり}のカフェ",
+       "vi": "quán cà phê cạnh ga"
+      },
+      {
+       "ja": "{交差点|こうさてん}",
+       "vi": "ngã tư"
+      }
+     ]
+    },
+    {
+     "ja": "{今|いま}、_ところです。",
+     "vi": "Bây giờ tôi _.",
+     "use": "ところ nói việc đang ở giai đoạn nào: sắp, đang hay vừa xong.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{家|いえ}を{出|で}る",
+       "vi": "sắp ra khỏi nhà"
+      },
+      {
+       "ja": "{駅|えき}に{向|む}かっている",
+       "vi": "đang trên đường ra ga"
+      },
+      {
+       "ja": "{電車|でんしゃ}を{降|お}りた",
+       "vi": "vừa xuống tàu"
+      }
+     ]
+    },
+    {
+     "ja": "{家|いえ}から{駅|えき}まで_かかります。",
+     "vi": "Từ nhà tới ga mất _.",
+     "use": "から…まで là từ… đến….",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{歩|ある}いて{十分|じゅっぷん}",
+       "vi": "mười phút đi bộ"
+      },
+      {
+       "ja": "バスで{五分|ごふん}",
+       "vi": "năm phút đi xe buýt"
+      },
+      {
+       "ja": "{自転車|じてんしゃ}で{八分|はっぷん}",
+       "vi": "tám phút đi xe đạp"
+      }
+     ]
+    },
+    {
+     "ja": "{道|みち}が_ね。",
+     "vi": "Đường _ nhỉ.",
+     "use": "Nhận xét khi đi cùng xe với người khác.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{混|こ}んでいる",
+       "vi": "đông"
+      },
+      {
+       "ja": "{空|す}いている",
+       "vi": "vắng"
+      },
+      {
+       "ja": "{工事中|こうじちゅう}だ",
+       "vi": "đang sửa"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn, qua điện thoại",
+     "say": "{今|いま}、どこ？",
+     "vi": "Đang ở đâu đấy?",
+     "ask": "Bạn vừa bước xuống tàu.",
+     "options": [
+      {
+       "text": "{今|いま}、{電車|でんしゃ}を{降|お}りたところ。",
+       "why": "Mình vừa xuống tàu."
+      },
+      {
+       "text": "{今|いま}、{電車|でんしゃ}に{乗|の}るところ。",
+       "why": "乗るところ là sắp lên tàu."
+      },
+      {
+       "text": "{毎日|まいにち}{電車|でんしゃ}で{通|かよ}っている。",
+       "why": "Câu này nói hằng ngày đi bằng tàu."
+      }
+     ]
+    },
+    {
+     "who": "Trưởng nhóm",
+     "say": "おはよう。{今日|きょう}は{遅|おそ}かったね。",
+     "vi": "Chào buổi sáng. Hôm nay đến muộn nhỉ.",
+     "ask": "Tàu bị trễ. Bạn xin lỗi và nói lý do.",
+     "options": [
+      {
+       "text": "すみません、{電車|でんしゃ}が{遅|おく}れて{遅刻|ちこく}しました。",
+       "why": "Xin lỗi, tàu trễ nên tôi đến muộn."
+      },
+      {
+       "text": "すみません、{道|みち}が{空|す}いていました。",
+       "why": "Câu này nói đường vắng, không phải lý do đi muộn."
+      },
+      {
+       "text": "{南口|みなみぐち}で{待|ま}ち{合|あ}わせしよう。",
+       "why": "Câu này rủ hẹn ở cửa nam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marunouchi",
+   "name": "Marunouchi",
+   "ja": "{丸|まる}の{内|うち}",
+   "ward": "13101",
+   "icon": "briefcase-01",
+   "theme": "Công việc và văn phòng",
+   "short": "Công việc",
+   "tip": "Marunouchi là khu văn phòng ngay trước ga Tokyo.",
+   "groups": [
+    {
+     "name": "Nghề nghiệp",
+     "words": [
+      {
+       "ja": "{会社員|かいしゃいん}",
+       "vi": "nhân viên công ty",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{医者|いしゃ}",
+       "vi": "bác sĩ",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{看護師|かんごし}",
+       "vi": "y tá",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{教師|きょうし}",
+       "vi": "giáo viên",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{店員|てんいん}",
+       "vi": "nhân viên cửa hàng",
+       "cls": "N"
+      },
+      {
+       "ja": "{警察官|けいさつかん}",
+       "vi": "cảnh sát",
+       "cls": "N"
+      },
+      {
+       "ja": "エンジニア",
+       "vi": "kỹ sư",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Ở văn phòng",
+     "words": [
+      {
+       "ja": "{会議|かいぎ}",
+       "vi": "cuộc họp",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{資料|しりょう}",
+       "vi": "tài liệu",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{名刺|めいし}",
+       "vi": "danh thiếp",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{締|し}め{切|き}り",
+       "vi": "hạn chót",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{給料|きゅうりょう}",
+       "vi": "lương",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{残業|ざんぎょう}",
+       "vi": "làm thêm giờ",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{出張|しゅっちょう}",
+       "vi": "đi công tác",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Con người",
+     "words": [
+      {
+       "ja": "{上司|じょうし}",
+       "vi": "cấp trên",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{同僚|どうりょう}",
+       "vi": "đồng nghiệp",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{先輩|せんぱい}",
+       "vi": "người vào trước, đàn anh chị",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "お{客様|きゃくさま}",
+       "vi": "khách hàng",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    },
+    {
+     "name": "Làm việc",
+     "words": [
+      {
+       "ja": "{働|はたら}く",
+       "vi": "làm việc",
+       "cls": "V I"
+      },
+      {
+       "ja": "{送|おく}る",
+       "vi": "gửi",
+       "cls": "V I"
+      },
+      {
+       "ja": "{確認|かくにん}する",
+       "vi": "kiểm tra, xác nhận",
+       "cls": "V III"
+      },
+      {
+       "ja": "{手伝|てつだ}う",
+       "vi": "giúp đỡ",
+       "cls": "V I"
+      },
+      {
+       "ja": "{頑張|がんば}る",
+       "vi": "cố gắng",
+       "cls": "V I"
+      },
+      {
+       "ja": "{忙|いそが}しい",
+       "vi": "bận",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{大変|たいへん}",
+       "vi": "vất vả",
+       "cls": "Aな",
+       "level": "N5"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_として{働|はたら}いています。",
+     "vi": "Tôi đang làm _.",
+     "use": "として là với tư cách. Dùng khi giới thiệu bản thân.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{看護師|かんごし}",
+       "vi": "y tá"
+      },
+      {
+       "ja": "エンジニア",
+       "vi": "kỹ sư"
+      },
+      {
+       "ja": "{教師|きょうし}",
+       "vi": "giáo viên"
+      },
+      {
+       "ja": "{店員|てんいん}",
+       "vi": "nhân viên cửa hàng"
+      }
+     ]
+    },
+    {
+     "ja": "_までに{終|お}わらせます。",
+     "vi": "Tôi sẽ làm xong trước _.",
+     "use": "までに là hạn chót. まで chỉ là kéo dài đến lúc đó.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{明日|あした}",
+       "vi": "ngày mai"
+      },
+      {
+       "ja": "{三時|さんじ}",
+       "vi": "ba giờ"
+      },
+      {
+       "ja": "{金曜日|きんようび}",
+       "vi": "thứ sáu"
+      },
+      {
+       "ja": "{締|し}め{切|き}り",
+       "vi": "hạn chót"
+      }
+     ]
+    },
+    {
+     "ja": "_を{確認|かくにん}していただけますか。",
+     "vi": "Anh/chị kiểm tra giúp _ được không ạ?",
+     "use": "Cách nhờ lịch sự với cấp trên.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{資料|しりょう}",
+       "vi": "tài liệu"
+      },
+      {
+       "ja": "メール",
+       "vi": "email"
+      },
+      {
+       "ja": "{予定|よてい}",
+       "vi": "lịch trình"
+      },
+      {
+       "ja": "この{書類|しょるい}",
+       "vi": "giấy tờ này"
+      }
+     ]
+    },
+    {
+     "ja": "{今日|きょう}は_で、{疲|つか}れた。",
+     "vi": "Hôm nay _ nên mệt quá.",
+     "use": "Than thở sau giờ làm với bạn bè, người nhà.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{残業|ざんぎょう}",
+       "vi": "phải làm thêm giờ"
+      },
+      {
+       "ja": "{会議|かいぎ}ばかり",
+       "vi": "toàn họp"
+      },
+      {
+       "ja": "{出張|しゅっちょう}",
+       "vi": "đi công tác"
+      }
+     ]
+    },
+    {
+     "ja": "_お{疲|つか}れ{様|さま}でした。",
+     "vi": "_ vất vả rồi ạ.",
+     "use": "Câu chào cuối ngày với đồng nghiệp, hoặc sau khi xong việc chung.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{今日|きょう}も",
+       "vi": "Hôm nay mọi người lại"
+      },
+      {
+       "ja": "{会議|かいぎ}、",
+       "vi": "Cuộc họp vừa rồi, mọi người"
+      },
+      {
+       "ja": "{出張|しゅっちょう}、",
+       "vi": "Chuyến công tác, anh/chị"
+      }
+     ]
+    },
+    {
+     "ja": "_ましょうか。",
+     "vi": "Để tôi _ nhé?",
+     "use": "Đề nghị giúp: động từ bỏ ます + ましょうか.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{手伝|てつだ}い",
+       "vi": "giúp"
+      },
+      {
+       "ja": "コピーし",
+       "vi": "photo"
+      },
+      {
+       "ja": "{窓|まど}を{開|あ}け",
+       "vi": "mở cửa sổ"
+      },
+      {
+       "ja": "{資料|しりょう}を{送|おく}り",
+       "vi": "gửi tài liệu"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Đồng nghiệp",
+     "say": "{今日|きょう}も{残業|ざんぎょう}です。{大変|たいへん}…。",
+     "vi": "Hôm nay lại làm thêm giờ. Vất vả quá…",
+     "ask": "Bạn muốn đề nghị giúp một tay.",
+     "options": [
+      {
+       "text": "{手伝|てつだ}いましょうか。",
+       "why": "Để tôi giúp nhé?"
+      },
+      {
+       "text": "{手伝|てつだ}ってください。",
+       "why": "Câu này nhờ người ta giúp bạn."
+      },
+      {
+       "text": "{手伝|てつだ}いました。",
+       "why": "Câu này nói bạn đã giúp rồi."
+      }
+     ]
+    },
+    {
+     "who": "Cấp trên",
+     "say": "この{資料|しりょう}、いつ{終|お}わりますか。",
+     "vi": "Tài liệu này bao giờ xong?",
+     "ask": "Bạn hứa sẽ xong trước ba giờ.",
+     "options": [
+      {
+       "text": "{三時|さんじ}までに{終|お}わらせます。",
+       "why": "Tôi sẽ làm xong trước ba giờ."
+      },
+      {
+       "text": "{三時|さんじ}から{始|はじ}めます。",
+       "why": "Câu này nói từ ba giờ mới bắt đầu."
+      },
+      {
+       "text": "{三時|さんじ}に{会議|かいぎ}があります。",
+       "why": "Câu này nói ba giờ có họp."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kichijoji",
+   "name": "Kichijoji",
+   "ja": "{吉祥寺|きちじょうじ}",
+   "ward": "13203",
+   "icon": "coffee-02",
+   "theme": "Một ngày bình thường",
+   "short": "Một ngày",
+   "tip": "Kichijoji có công viên Inokashira và nhiều quán cà phê, là nơi nhiều người Tokyo muốn sống.",
+   "groups": [
+    {
+     "name": "Buổi sáng",
+     "words": [
+      {
+       "ja": "{起|お}きる",
+       "vi": "thức dậy",
+       "cls": "V II",
+       "level": "N3"
+      },
+      {
+       "ja": "{顔|かお}を{洗|あら}う",
+       "vi": "rửa mặt",
+       "cls": "V I"
+      },
+      {
+       "ja": "{歯|は}を{磨|みが}く",
+       "vi": "đánh răng",
+       "cls": "V I"
+      },
+      {
+       "ja": "{着替|きが}える",
+       "vi": "thay đồ",
+       "cls": "V II"
+      },
+      {
+       "ja": "{朝|あさ}ご{飯|はん}",
+       "vi": "bữa sáng",
+       "cls": "N"
+      },
+      {
+       "ja": "{出|で}かける",
+       "vi": "ra ngoài",
+       "cls": "V II"
+      }
+     ]
+    },
+    {
+     "name": "Buổi tối",
+     "words": [
+      {
+       "ja": "{帰|かえ}る",
+       "vi": "về nhà",
+       "cls": "V I"
+      },
+      {
+       "ja": "シャワーを{浴|あ}びる",
+       "vi": "tắm vòi sen",
+       "cls": "V II"
+      },
+      {
+       "ja": "{晩|ばん}ご{飯|はん}",
+       "vi": "bữa tối",
+       "cls": "N"
+      },
+      {
+       "ja": "テレビ",
+       "vi": "tivi",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{寝|ね}る",
+       "vi": "đi ngủ",
+       "cls": "V II"
+      }
+     ]
+    },
+    {
+     "name": "Lúc rảnh",
+     "words": [
+      {
+       "ja": "{散歩|さんぽ}する",
+       "vi": "đi dạo",
+       "cls": "V III",
+       "level": "N5"
+      },
+      {
+       "ja": "{読書|どくしょ}",
+       "vi": "đọc sách",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "{音楽|おんがく}",
+       "vi": "âm nhạc",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{映画|えいが}",
+       "vi": "phim",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{昼寝|ひるね}",
+       "vi": "ngủ trưa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{運動|うんどう}する",
+       "vi": "tập thể dục",
+       "cls": "V III"
+      }
+     ]
+    },
+    {
+     "name": "Tần suất",
+     "words": [
+      {
+       "ja": "{毎日|まいにち}",
+       "vi": "hằng ngày",
+       "cls": "Adv",
+       "level": "N5"
+      },
+      {
+       "ja": "いつも",
+       "vi": "luôn luôn",
+       "cls": "Adv",
+       "level": "N5"
+      },
+      {
+       "ja": "よく",
+       "vi": "hay, thường",
+       "cls": "Adv",
+       "level": "N5"
+      },
+      {
+       "ja": "{時々|ときどき}",
+       "vi": "thỉnh thoảng",
+       "cls": "Adv",
+       "level": "N5"
+      },
+      {
+       "ja": "あまり",
+       "vi": "không… lắm",
+       "cls": "Adv",
+       "level": "N5"
+      },
+      {
+       "ja": "{全然|ぜんぜん}",
+       "vi": "hoàn toàn không",
+       "cls": "Adv",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Tâm trạng",
+     "words": [
+      {
+       "ja": "{眠|ねむ}い",
+       "vi": "buồn ngủ",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{楽|たの}しい",
+       "vi": "vui",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{暇|ひま}",
+       "vi": "rảnh",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{疲|つか}れる",
+       "vi": "mệt",
+       "cls": "V II",
+       "level": "N5"
+      },
+      {
+       "ja": "お{腹|なか}が{空|す}く",
+       "vi": "đói bụng",
+       "cls": "V I"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{寝|ね}る{前|まえ}に、_。",
+     "vi": "Trước khi ngủ, tôi _.",
+     "use": "Động từ thể từ điển + 前に.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{歯|は}を{磨|みが}きます",
+       "vi": "đánh răng"
+      },
+      {
+       "ja": "{本|ほん}を{読|よ}みます",
+       "vi": "đọc sách"
+      },
+      {
+       "ja": "{日記|にっき}を{書|か}きます",
+       "vi": "viết nhật ký"
+      },
+      {
+       "ja": "アラームをかけます",
+       "vi": "đặt báo thức"
+      }
+     ]
+    },
+    {
+     "ja": "{起|お}きたら、まず_。",
+     "vi": "Dậy xong, việc đầu tiên là tôi _.",
+     "use": "たら: sau khi. まず: trước hết.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{顔|かお}を{洗|あら}います",
+       "vi": "rửa mặt"
+      },
+      {
+       "ja": "{水|みず}を{飲|の}みます",
+       "vi": "uống nước"
+      },
+      {
+       "ja": "{窓|まど}を{開|あ}けます",
+       "vi": "mở cửa sổ"
+      },
+      {
+       "ja": "コーヒーを{入|い}れます",
+       "vi": "pha cà phê"
+      }
+     ]
+    },
+    {
+     "ja": "{暇|ひま}なとき、よく_。",
+     "vi": "Lúc rảnh tôi hay _.",
+     "use": "Trả lời khi được hỏi về sở thích.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{映画|えいが}を{見|み}ます",
+       "vi": "xem phim"
+      },
+      {
+       "ja": "{散歩|さんぽ}します",
+       "vi": "đi dạo"
+      },
+      {
+       "ja": "{昼寝|ひるね}します",
+       "vi": "ngủ trưa"
+      },
+      {
+       "ja": "{音楽|おんがく}を{聞|き}きます",
+       "vi": "nghe nhạc"
+      }
+     ]
+    },
+    {
+     "ja": "_なきゃ。",
+     "vi": "Phải _ thôi.",
+     "use": "なきゃ là なければならない nói gọn. Câu tự nhủ rất hay dùng.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{早|はや}く{寝|ね}",
+       "vi": "ngủ sớm"
+      },
+      {
+       "ja": "もう{行|い}か",
+       "vi": "đi"
+      },
+      {
+       "ja": "{勉強|べんきょう}し",
+       "vi": "học bài"
+      },
+      {
+       "ja": "{洗濯|せんたく}し",
+       "vi": "giặt đồ"
+      }
+     ]
+    },
+    {
+     "ja": "お{腹|なか}{空|す}いた。_{食|た}べない？",
+     "vi": "Đói quá. Ăn _ không?",
+     "use": "Rủ rê thân mật: thể ない lên giọng.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{何|なに}か",
+       "vi": "gì đó"
+      },
+      {
+       "ja": "ラーメン",
+       "vi": "ramen"
+      },
+      {
+       "ja": "アイス",
+       "vi": "kem"
+      },
+      {
+       "ja": "パン",
+       "vi": "bánh mì"
+      }
+     ]
+    },
+    {
+     "ja": "{今日|きょう}は{一日中|いちにちじゅう}_。",
+     "vi": "Hôm nay cả ngày tôi _.",
+     "use": "一日中 là suốt cả ngày. Hay dùng để kể chuyện hoặc viết nhật ký.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{家|いえ}にいました",
+       "vi": "ở nhà"
+      },
+      {
+       "ja": "{寝|ね}ていました",
+       "vi": "ngủ"
+      },
+      {
+       "ja": "{忙|いそが}しかったです",
+       "vi": "bận"
+      },
+      {
+       "ja": "{勉強|べんきょう}していました",
+       "vi": "học bài"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn mới quen",
+     "say": "{暇|ひま}なとき、{何|なに}をしますか。",
+     "vi": "Lúc rảnh bạn làm gì?",
+     "ask": "Bạn hay xem phim.",
+     "options": [
+      {
+       "text": "よく{映画|えいが}を{見|み}ます。",
+       "why": "Tôi hay xem phim."
+      },
+      {
+       "text": "{全然|ぜんぜん}{映画|えいが}を{見|み}ません。",
+       "why": "全然…ません là hoàn toàn không xem."
+      },
+      {
+       "text": "{映画|えいが}を{見|み}なきゃ。",
+       "why": "Câu này là \"phải xem phim thôi\"."
+      }
+     ]
+    },
+    {
+     "who": "Bạn cùng nhà",
+     "say": "お{腹|なか}{空|す}いた。",
+     "vi": "Đói quá.",
+     "ask": "Bạn cũng đói và rủ đi ăn ramen.",
+     "options": [
+      {
+       "text": "{私|わたし}も。ラーメン{食|た}べない？",
+       "why": "Mình cũng thế. Ăn ramen không?"
+      },
+      {
+       "text": "ラーメンは{食|た}べない。",
+       "why": "Câu này nói mình không ăn ramen."
+      },
+      {
+       "text": "もう{寝|ね}なきゃ。",
+       "why": "Câu này nói phải đi ngủ thôi."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "kyoto": [
+  {
+   "id": "higashiyama",
+   "name": "Higashiyama",
+   "ja": "{東山|ひがしやま}",
+   "ward": "26105",
+   "icon": "torii",
+   "theme": "Truyền thống và lễ hội",
+   "short": "Lễ hội",
+   "tip": "Higashiyama có chùa Kiyomizu và phố cổ Gion, nơi diễn ra lễ hội {祇園祭|ぎおんまつり} vào tháng 7.",
+   "groups": [
+    {
+     "name": "Đền chùa",
+     "words": [
+      {
+       "ja": "お{寺|てら}",
+       "vi": "chùa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{神社|じんじゃ}",
+       "vi": "đền Thần đạo",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{鳥居|とりい}",
+       "vi": "cổng torii",
+       "cls": "N"
+      },
+      {
+       "ja": "お{守|まも}り",
+       "vi": "bùa may mắn",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "おみくじ",
+       "vi": "quẻ bói",
+       "cls": "N"
+      },
+      {
+       "ja": "お{参|まい}りする",
+       "vi": "đi lễ",
+       "cls": "V III"
+      }
+     ]
+    },
+    {
+     "name": "Lễ hội",
+     "words": [
+      {
+       "ja": "お{祭|まつ}り",
+       "vi": "lễ hội",
+       "cls": "N"
+      },
+      {
+       "ja": "{花火|はなび}",
+       "vi": "pháo hoa",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{踊|おど}り",
+       "vi": "điệu múa",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "{屋台|やたい}",
+       "vi": "quầy hàng rong",
+       "cls": "N"
+      },
+      {
+       "ja": "{提灯|ちょうちん}",
+       "vi": "đèn lồng",
+       "cls": "N"
+      },
+      {
+       "ja": "{太鼓|たいこ}",
+       "vi": "trống",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Dịp trong năm",
+     "words": [
+      {
+       "ja": "お{正月|しょうがつ}",
+       "vi": "Tết, năm mới",
+       "cls": "N"
+      },
+      {
+       "ja": "{誕生日|たんじょうび}",
+       "vi": "sinh nhật",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{結婚式|けっこんしき}",
+       "vi": "đám cưới",
+       "cls": "N"
+      },
+      {
+       "ja": "{花見|はなみ}",
+       "vi": "ngắm hoa anh đào",
+       "cls": "N"
+      },
+      {
+       "ja": "{年賀状|ねんがじょう}",
+       "vi": "thiệp năm mới",
+       "cls": "N"
+      },
+      {
+       "ja": "お{年玉|としだま}",
+       "vi": "tiền mừng tuổi",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Làm gì, thế nào",
+     "words": [
+      {
+       "ja": "{祈|いの}る",
+       "vi": "cầu nguyện",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{祝|いわ}う",
+       "vi": "chúc mừng",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{踊|おど}る",
+       "vi": "nhảy, múa",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{集|あつ}まる",
+       "vi": "tụ tập",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{伝統的|でんとうてき}",
+       "vi": "mang tính truyền thống",
+       "cls": "Aな",
+       "level": "N4"
+      },
+      {
+       "ja": "{賑|にぎ}やか",
+       "vi": "nhộn nhịp",
+       "cls": "Aな",
+       "level": "N5"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{今年|ことし}の_は、{誰|だれ}と{過|す}ごす？",
+     "vi": "_ năm nay, cậu ở bên ai?",
+     "use": "過ごす là trải qua (thời gian).",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "お{正月|しょうがつ}",
+       "vi": "Tết"
+      },
+      {
+       "ja": "{誕生日|たんじょうび}",
+       "vi": "Sinh nhật"
+      },
+      {
+       "ja": "クリスマス",
+       "vi": "Giáng sinh"
+      }
+     ]
+    },
+    {
+     "ja": "_、おめでとう！",
+     "vi": "Chúc mừng _!",
+     "use": "Với người lớn tuổi thêm ございます.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "お{誕生日|たんじょうび}",
+       "vi": "sinh nhật"
+      },
+      {
+       "ja": "{合格|ごうかく}",
+       "vi": "bạn thi đỗ"
+      },
+      {
+       "ja": "ご{結婚|けっこん}",
+       "vi": "đám cưới"
+      }
+     ]
+    },
+    {
+     "ja": "_に{行|い}かない？",
+     "vi": "Đi _ không?",
+     "use": "Rủ rê thân mật bằng thể ない.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "お{祭|まつ}り",
+       "vi": "chơi lễ hội"
+      },
+      {
+       "ja": "{花火|はなび}{大会|たいかい}",
+       "vi": "xem pháo hoa"
+      },
+      {
+       "ja": "お{花見|はなみ}",
+       "vi": "ngắm hoa anh đào"
+      },
+      {
+       "ja": "{初詣|はつもうで}",
+       "vi": "lễ đầu năm"
+      }
+     ]
+    },
+    {
+     "ja": "{子供|こども}の{頃|ころ}、よく_ものだ。",
+     "vi": "Hồi nhỏ tôi hay _.",
+     "use": "Thể た + ものだ: nhớ lại chuyện hay làm ngày xưa.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "お{祭|まつ}りで{踊|おど}った",
+       "vi": "múa ở lễ hội"
+      },
+      {
+       "ja": "{屋台|やたい}で{食|た}べた",
+       "vi": "ăn ở quầy hàng rong"
+      },
+      {
+       "ja": "{家族|かぞく}で{集|あつ}まった",
+       "vi": "tụ họp cả nhà"
+      }
+     ]
+    },
+    {
+     "ja": "_ように{祈|いの}りました。",
+     "vi": "Tôi đã cầu cho _.",
+     "use": "ように + 祈る: cầu mong điều gì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{家族|かぞく}が{元気|げんき}でいる",
+       "vi": "gia đình khỏe mạnh"
+      },
+      {
+       "ja": "{試験|しけん}に{受|う}かる",
+       "vi": "thi đỗ"
+      },
+      {
+       "ja": "いい{仕事|しごと}が{見|み}つかる",
+       "vi": "tìm được việc tốt"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn cùng lớp",
+     "say": "{今週末|こんしゅうまつ}、お{祭|まつ}りに{行|い}かない？",
+     "vi": "Cuối tuần này đi chơi lễ hội không?",
+     "ask": "Bạn rất muốn đi.",
+     "options": [
+      {
+       "text": "いいね、{行|い}こう！",
+       "why": "Hay đấy, đi thôi!"
+      },
+      {
+       "text": "お{祭|まつ}りは{賑|にぎ}やかだった。",
+       "why": "Câu này kể lễ hội đã nhộn nhịp, chưa trả lời lời rủ."
+      },
+      {
+       "text": "{行|い}ったことがない。",
+       "why": "Câu này nói bạn chưa từng đi."
+      }
+     ]
+    },
+    {
+     "who": "Đồng nghiệp",
+     "say": "{来月|らいげつ}、{結婚|けっこん}するんです。",
+     "vi": "Tháng sau tôi cưới.",
+     "ask": "Bạn chúc mừng.",
+     "options": [
+      {
+       "text": "ご{結婚|けっこん}おめでとうございます。",
+       "why": "Chúc mừng đám cưới của bạn."
+      },
+      {
+       "text": "お{誕生日|たんじょうび}おめでとうございます。",
+       "why": "Câu này chúc mừng sinh nhật."
+      },
+      {
+       "text": "{誰|だれ}と{過|す}ごしますか。",
+       "why": "Câu này hỏi bạn ở bên ai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sakyo",
+   "name": "Sakyo",
+   "ja": "{左京|さきょう}",
+   "ward": "26103",
+   "icon": "book-open-01",
+   "theme": "Trường học và việc học",
+   "short": "Học tập",
+   "tip": "Đại học Kyoto nằm ở quận Sakyo, nên khu này có rất nhiều sinh viên.",
+   "groups": [
+    {
+     "name": "Trong lớp",
+     "words": [
+      {
+       "ja": "{教室|きょうしつ}",
+       "vi": "phòng học",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{黒板|こくばん}",
+       "vi": "bảng đen",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{宿題|しゅくだい}",
+       "vi": "bài tập về nhà",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{授業|じゅぎょう}",
+       "vi": "giờ học",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{教科書|きょうかしょ}",
+       "vi": "sách giáo khoa",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{辞書|じしょ}",
+       "vi": "từ điển",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Đồ dùng",
+     "words": [
+      {
+       "ja": "{鉛筆|えんぴつ}",
+       "vi": "bút chì",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{消|け}しゴム",
+       "vi": "cục tẩy",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "ノート",
+       "vi": "vở",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{紙|かみ}",
+       "vi": "giấy",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "はさみ",
+       "vi": "kéo",
+       "cls": "N"
+      },
+      {
+       "ja": "{筆箱|ふでばこ}",
+       "vi": "hộp bút",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    },
+    {
+     "name": "Môn học",
+     "words": [
+      {
+       "ja": "{数学|すうがく}",
+       "vi": "toán",
+       "cls": "N"
+      },
+      {
+       "ja": "{歴史|れきし}",
+       "vi": "lịch sử",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{英語|えいご}",
+       "vi": "tiếng Anh",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{科学|かがく}",
+       "vi": "khoa học",
+       "cls": "N"
+      },
+      {
+       "ja": "{美術|びじゅつ}",
+       "vi": "mỹ thuật",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{体育|たいいく}",
+       "vi": "thể dục",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    },
+    {
+     "name": "Học hành",
+     "words": [
+      {
+       "ja": "{覚|おぼ}える",
+       "vi": "ghi nhớ",
+       "cls": "V II"
+      },
+      {
+       "ja": "{忘|わす}れる",
+       "vi": "quên",
+       "cls": "V II"
+      },
+      {
+       "ja": "{復習|ふくしゅう}する",
+       "vi": "ôn bài",
+       "cls": "V III",
+       "level": "N5"
+      },
+      {
+       "ja": "{受|う}ける",
+       "vi": "dự (thi)",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{難|むずか}しい",
+       "vi": "khó",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{簡単|かんたん}",
+       "vi": "dễ",
+       "cls": "Aな",
+       "level": "N5"
+      },
+      {
+       "ja": "{得意|とくい}",
+       "vi": "giỏi, có sở trường",
+       "cls": "Aな"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_が{得意|とくい}です。",
+     "vi": "Tôi giỏi _.",
+     "use": "Trái nghĩa là 苦手. Nói về mình thì dùng 得意, không dùng 上手.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{数学|すうがく}",
+       "vi": "toán"
+      },
+      {
+       "ja": "{英語|えいご}",
+       "vi": "tiếng Anh"
+      },
+      {
+       "ja": "{絵|え}",
+       "vi": "vẽ"
+      }
+     ]
+    },
+    {
+     "ja": "_を{貸|か}してもらえる？",
+     "vi": "Cho mình mượn _ được không?",
+     "use": "Mượn đồ của bạn bè.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{消|け}しゴム",
+       "vi": "cục tẩy"
+      },
+      {
+       "ja": "ノート",
+       "vi": "vở"
+      },
+      {
+       "ja": "{辞書|じしょ}",
+       "vi": "từ điển"
+      },
+      {
+       "ja": "はさみ",
+       "vi": "kéo"
+      }
+     ]
+    },
+    {
+     "ja": "_、もう{一度|いちど}お{願|ねが}いします。",
+     "vi": "_, thầy cô nhắc lại giúp em ạ.",
+     "use": "Câu hữu ích trong lớp học.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "すみません",
+       "vi": "Em xin lỗi"
+      },
+      {
+       "ja": "{聞|き}こえなかったので",
+       "vi": "Vì em không nghe được"
+      },
+      {
+       "ja": "{難|むずか}しかったので",
+       "vi": "Vì khó quá"
+      }
+     ]
+    },
+    {
+     "ja": "なかなか_。",
+     "vi": "Mãi mà _.",
+     "use": "なかなか + phủ định: cố mà chưa được.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{覚|おぼ}えられない",
+       "vi": "không nhớ nổi"
+      },
+      {
+       "ja": "{上手|じょうず}にならない",
+       "vi": "không giỏi lên"
+      },
+      {
+       "ja": "{宿題|しゅくだい}が{終|お}わらない",
+       "vi": "bài tập không xong"
+      }
+     ]
+    },
+    {
+     "ja": "{試験|しけん}まであと_しかない。",
+     "vi": "Còn mỗi _ nữa là thi.",
+     "use": "しか + phủ định: chỉ có chừng đó.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{三日|みっか}",
+       "vi": "ba ngày"
+      },
+      {
+       "ja": "{一週間|いっしゅうかん}",
+       "vi": "một tuần"
+      },
+      {
+       "ja": "{一か月|いっかげつ}",
+       "vi": "một tháng"
+      }
+     ]
+    },
+    {
+     "ja": "{日本語|にほんご}を_{勉強|べんきょう}しています。",
+     "vi": "Tôi học tiếng Nhật _.",
+     "use": "Nói về thói quen học của mình.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{毎日|まいにち}",
+       "vi": "hằng ngày"
+      },
+      {
+       "ja": "{一人|ひとり}で",
+       "vi": "một mình"
+      },
+      {
+       "ja": "{二年間|にねんかん}",
+       "vi": "được hai năm rồi"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn cùng bàn",
+     "say": "あれ、{消|け}しゴムがない。",
+     "vi": "Ơ, không thấy cục tẩy đâu.",
+     "ask": "Bạn có tẩy và muốn cho mượn.",
+     "options": [
+      {
+       "text": "{私|わたし}のを{使|つか}っていいよ。",
+       "why": "Cậu dùng của mình đi."
+      },
+      {
+       "text": "{消|け}しゴムを{貸|か}してもらえる？",
+       "why": "Câu này hỏi mượn tẩy của người kia."
+      },
+      {
+       "text": "{消|け}しゴムはどこで{買|か}った？",
+       "why": "Câu này hỏi mua tẩy ở đâu."
+      }
+     ]
+    },
+    {
+     "who": "Cô giáo",
+     "say": "{漢字|かんじ}はどうですか。",
+     "vi": "Em thấy kanji thế nào?",
+     "ask": "Bạn học mãi mà không nhớ.",
+     "options": [
+      {
+       "text": "なかなか{覚|おぼ}えられません。",
+       "why": "Em mãi mà không nhớ được ạ."
+      },
+      {
+       "text": "{漢字|かんじ}が{得意|とくい}です。",
+       "why": "Câu này nói em giỏi kanji."
+      },
+      {
+       "text": "{漢字|かんじ}を{忘|わす}れてください。",
+       "why": "Câu này bảo cô hãy quên kanji đi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kamigyo",
+   "name": "Kamigyo",
+   "ja": "{上京|かみぎょう}",
+   "ward": "26102",
+   "icon": "user-group",
+   "theme": "Gia đình và họ hàng",
+   "short": "Gia đình",
+   "tip": "Hoàng cung Kyoto nằm ở quận này, nơi nhiều đời hoàng gia từng sống.",
+   "groups": [
+    {
+     "name": "Gia đình mình",
+     "words": [
+      {
+       "ja": "{父|ちち}",
+       "vi": "bố (của mình)",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{母|はは}",
+       "vi": "mẹ (của mình)",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{兄|あに}",
+       "vi": "anh trai",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{姉|あね}",
+       "vi": "chị gái",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{弟|おとうと}",
+       "vi": "em trai",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{妹|いもうと}",
+       "vi": "em gái",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Gia đình người khác",
+     "words": [
+      {
+       "ja": "お{父|とう}さん",
+       "vi": "bố (gọi, nói lịch sự)",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "お{母|かあ}さん",
+       "vi": "mẹ (gọi, nói lịch sự)",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "お{兄|にい}さん",
+       "vi": "anh trai (người khác)",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "お{姉|ねえ}さん",
+       "vi": "chị gái (người khác)",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "ご{両親|りょうしん}",
+       "vi": "bố mẹ (người khác)",
+       "cls": "N"
+      },
+      {
+       "ja": "お{子|こ}さん",
+       "vi": "con (người khác)",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    },
+    {
+     "name": "Họ hàng",
+     "words": [
+      {
+       "ja": "{祖父|そふ}",
+       "vi": "ông",
+       "cls": "N"
+      },
+      {
+       "ja": "{祖母|そぼ}",
+       "vi": "bà",
+       "cls": "N"
+      },
+      {
+       "ja": "おじさん",
+       "vi": "chú, bác trai, cậu",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "おばさん",
+       "vi": "cô, bác gái, dì",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "いとこ",
+       "vi": "anh chị em họ",
+       "cls": "N"
+      },
+      {
+       "ja": "{親戚|しんせき}",
+       "vi": "họ hàng",
+       "cls": "N"
+      },
+      {
+       "ja": "{孫|まご}",
+       "vi": "cháu (của ông bà)",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Cuộc sống gia đình",
+     "words": [
+      {
+       "ja": "{夫|おっと}",
+       "vi": "chồng (của mình)",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{妻|つま}",
+       "vi": "vợ (của mình)",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{育|そだ}てる",
+       "vi": "nuôi dạy",
+       "cls": "V II",
+       "level": "N3"
+      },
+      {
+       "ja": "{似|に}る",
+       "vi": "giống",
+       "cls": "V II",
+       "level": "N3"
+      },
+      {
+       "ja": "{一緒|いっしょ}に",
+       "vi": "cùng nhau",
+       "cls": "Adv"
+      },
+      {
+       "ja": "{仲|なか}がいい",
+       "vi": "thân thiết",
+       "cls": "Aい"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{私|わたし}は_と{二人暮|ふたりぐ}らしです。",
+     "vi": "Tôi sống cùng _, hai người.",
+     "use": "Sống một mình là 一人暮らし.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{母|はは}",
+       "vi": "mẹ"
+      },
+      {
+       "ja": "{姉|あね}",
+       "vi": "chị gái"
+      },
+      {
+       "ja": "{夫|おっと}",
+       "vi": "chồng"
+      },
+      {
+       "ja": "{友達|ともだち}",
+       "vi": "bạn"
+      }
+     ]
+    },
+    {
+     "ja": "_はお{元気|げんき}ですか。",
+     "vi": "_ có khỏe không ạ?",
+     "use": "Hỏi thăm gia đình người khác thì dùng cách gọi lịch sự.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "ご{両親|りょうしん}",
+       "vi": "Bố mẹ bạn"
+      },
+      {
+       "ja": "お{母|かあ}さん",
+       "vi": "Mẹ bạn"
+      },
+      {
+       "ja": "お{子|こ}さん",
+       "vi": "Cháu nhà mình"
+      }
+     ]
+    },
+    {
+     "ja": "_に{似|に}ているって、よく{言|い}われます。",
+     "vi": "Tôi hay được bảo là giống _.",
+     "use": "似ている là trông giống. よく言われる là hay được nói vậy.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{父|ちち}",
+       "vi": "bố"
+      },
+      {
+       "ja": "{母|はは}",
+       "vi": "mẹ"
+      },
+      {
+       "ja": "{祖母|そぼ}",
+       "vi": "bà"
+      }
+     ]
+    },
+    {
+     "ja": "_には{何|なん}でも{話|はな}せる。",
+     "vi": "Với _ thì chuyện gì mình cũng nói được.",
+     "use": "話せる là thể khả năng của 話す.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{妹|いもうと}",
+       "vi": "em gái"
+      },
+      {
+       "ja": "{母|はは}",
+       "vi": "mẹ"
+      },
+      {
+       "ja": "いとこ",
+       "vi": "anh chị em họ"
+      }
+     ]
+    },
+    {
+     "ja": "{母|はは}に_と{言|い}われた。",
+     "vi": "Mình bị mẹ bảo \"_\".",
+     "use": "Thể bị động, kể lại lời người khác.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{早|はや}く{寝|ね}なさい",
+       "vi": "ngủ sớm đi"
+      },
+      {
+       "ja": "{部屋|へや}を{片付|かたづ}けなさい",
+       "vi": "dọn phòng đi"
+      },
+      {
+       "ja": "たまには{帰|かえ}ってきて",
+       "vi": "thỉnh thoảng về nhà nhé"
+      }
+     ]
+    },
+    {
+     "ja": "{週末|しゅうまつ}は{家族|かぞく}で_。",
+     "vi": "Cuối tuần cả nhà tôi _.",
+     "use": "家族で là cả nhà cùng làm.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{食事|しょくじ}します",
+       "vi": "ăn cùng nhau"
+      },
+      {
+       "ja": "{出|で}かけます",
+       "vi": "ra ngoài chơi"
+      },
+      {
+       "ja": "{祖父|そふ}の{家|いえ}に{行|い}きます",
+       "vi": "sang nhà ông"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Đồng nghiệp",
+     "say": "ご{家族|かぞく}は{何人|なんにん}ですか。",
+     "vi": "Nhà bạn có mấy người?",
+     "ask": "Nhà bạn có bốn người.",
+     "options": [
+      {
+       "text": "{四人|よにん}{家族|かぞく}です。",
+       "why": "Nhà tôi bốn người."
+      },
+      {
+       "text": "{四|よっ}つです。",
+       "why": "つ dùng để đếm đồ vật, không đếm người."
+      },
+      {
+       "text": "{家族|かぞく}は{元気|げんき}です。",
+       "why": "Câu này nói gia đình khỏe."
+      }
+     ]
+    },
+    {
+     "who": "Bạn mới quen",
+     "say": "{兄弟|きょうだい}はいますか。",
+     "vi": "Bạn có anh chị em không?",
+     "ask": "Bạn có một chị gái.",
+     "options": [
+      {
+       "text": "はい、{姉|あね}が{一人|ひとり}います。",
+       "why": "Có, tôi có một chị gái."
+      },
+      {
+       "text": "はい、お{姉|ねえ}さんが{一人|ひとり}あります。",
+       "why": "Nói chị mình thì dùng 姉, và người thì dùng いる."
+      },
+      {
+       "text": "はい、{姉|あね}に{似|に}ています。",
+       "why": "Câu này nói bạn giống chị."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shimogyo",
+   "name": "Shimogyo",
+   "ja": "{下京|しもぎょう}",
+   "ward": "26106",
+   "icon": "clock-01",
+   "theme": "Thời gian và hẹn gặp",
+   "short": "Thời gian",
+   "tip": "Ga Kyoto nằm ở quận này. Người Nhật thường đến trước giờ hẹn năm phút.",
+   "groups": [
+    {
+     "name": "Hôm nay, hôm qua",
+     "words": [
+      {
+       "ja": "{昨日|きのう}",
+       "vi": "hôm qua",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{今日|きょう}",
+       "vi": "hôm nay",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{明日|あした}",
+       "vi": "ngày mai",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{明後日|あさって}",
+       "vi": "ngày kia",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{先週|せんしゅう}",
+       "vi": "tuần trước",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{来月|らいげつ}",
+       "vi": "tháng sau",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{去年|きょねん}",
+       "vi": "năm ngoái",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Trong ngày",
+     "words": [
+      {
+       "ja": "{朝|あさ}",
+       "vi": "buổi sáng",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{昼|ひる}",
+       "vi": "buổi trưa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{夕方|ゆうがた}",
+       "vi": "chiều tối",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{夜|よる}",
+       "vi": "buổi tối",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{午前|ごぜん}",
+       "vi": "trước 12 giờ trưa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{午後|ごご}",
+       "vi": "sau 12 giờ trưa",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Nhanh hay chậm",
+     "words": [
+      {
+       "ja": "さっき",
+       "vi": "vừa nãy",
+       "cls": "Adv"
+      },
+      {
+       "ja": "もうすぐ",
+       "vi": "sắp",
+       "cls": "Adv",
+       "level": "N5"
+      },
+      {
+       "ja": "ずっと",
+       "vi": "suốt",
+       "cls": "Adv",
+       "level": "N5"
+      },
+      {
+       "ja": "やっと",
+       "vi": "cuối cùng cũng",
+       "cls": "Adv",
+       "level": "N3"
+      },
+      {
+       "ja": "{急|きゅう}に",
+       "vi": "đột nhiên",
+       "cls": "Adv"
+      },
+      {
+       "ja": "{早|はや}い",
+       "vi": "sớm",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{遅|おそ}い",
+       "vi": "muộn",
+       "cls": "Aい",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Hẹn gặp",
+     "words": [
+      {
+       "ja": "{約束|やくそく}",
+       "vi": "lời hẹn",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{予定|よてい}",
+       "vi": "kế hoạch",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{都合|つごう}",
+       "vi": "sự thuận tiện (giờ giấc)",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{待|ま}つ",
+       "vi": "đợi",
+       "cls": "V I"
+      },
+      {
+       "ja": "{変|か}える",
+       "vi": "đổi",
+       "cls": "V II",
+       "level": "N5"
+      },
+      {
+       "ja": "{急|いそ}ぐ",
+       "vi": "vội",
+       "cls": "V I"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_、{空|あ}いてる？",
+     "vi": "_ cậu rảnh không?",
+     "use": "空いてる là còn trống lịch.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{土曜日|どようび}",
+       "vi": "Thứ bảy"
+      },
+      {
+       "ja": "{明日|あした}の{夜|よる}",
+       "vi": "Tối mai"
+      },
+      {
+       "ja": "{来週|らいしゅう}",
+       "vi": "Tuần sau"
+      }
+     ]
+    },
+    {
+     "ja": "ごめん、_{遅|おく}れる。",
+     "vi": "Xin lỗi, mình đến muộn _.",
+     "use": "Tin nhắn hay gửi nhất khi hẹn bạn.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{五分|ごふん}",
+       "vi": "năm phút"
+      },
+      {
+       "ja": "{少|すこ}し",
+       "vi": "một chút"
+      },
+      {
+       "ja": "{三十分|さんじゅっぷん}くらい",
+       "vi": "khoảng ba mươi phút"
+      }
+     ]
+    },
+    {
+     "ja": "_は{都合|つごう}が{悪|わる}いんです。",
+     "vi": "_ thì tôi không tiện ạ.",
+     "use": "Từ chối khéo, không cần nêu lý do.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{明日|あした}",
+       "vi": "Ngày mai"
+      },
+      {
+       "ja": "{午前中|ごぜんちゅう}",
+       "vi": "Buổi sáng"
+      },
+      {
+       "ja": "{金曜日|きんようび}",
+       "vi": "Thứ sáu"
+      }
+     ]
+    },
+    {
+     "ja": "{約束|やくそく}を_に{変|か}えてもいい？",
+     "vi": "Đổi hẹn sang _ được không?",
+     "use": "に変える là đổi thành.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{日曜日|にちようび}",
+       "vi": "chủ nhật"
+      },
+      {
+       "ja": "{三時|さんじ}",
+       "vi": "ba giờ"
+      },
+      {
+       "ja": "{来週|らいしゅう}",
+       "vi": "tuần sau"
+      }
+     ]
+    },
+    {
+     "ja": "もう_{時間|じかん}だ。",
+     "vi": "Đã đến giờ _ rồi.",
+     "use": "Động từ thể từ điển + 時間.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{寝|ね}る",
+       "vi": "đi ngủ"
+      },
+      {
+       "ja": "{帰|かえ}る",
+       "vi": "về"
+      },
+      {
+       "ja": "{出|で}かける",
+       "vi": "ra khỏi nhà"
+      }
+     ]
+    },
+    {
+     "ja": "やっと_。",
+     "vi": "Cuối cùng cũng _.",
+     "use": "Nói khi đợi lâu hoặc vất vả mới xong.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{終|お}わった",
+       "vi": "xong"
+      },
+      {
+       "ja": "{着|つ}いた",
+       "vi": "đến nơi"
+      },
+      {
+       "ja": "{会|あ}えたね",
+       "vi": "gặp được nhau nhỉ"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn thân, qua tin nhắn",
+     "say": "{土曜日|どようび}、{空|あ}いてる？",
+     "vi": "Thứ bảy cậu rảnh không?",
+     "ask": "Thứ bảy bạn bận, chủ nhật thì rảnh.",
+     "options": [
+      {
+       "text": "{土曜日|どようび}はちょっと…。{日曜日|にちようび}はどう？",
+       "why": "Thứ bảy thì hơi khó. Chủ nhật thì sao?"
+      },
+      {
+       "text": "うん、{土曜日|どようび}は{空|あ}いてるよ。",
+       "why": "Câu này nói thứ bảy rảnh."
+      },
+      {
+       "text": "{土曜日|どようび}は{何日|なんにち}？",
+       "why": "Câu này hỏi thứ bảy là ngày mấy."
+      }
+     ]
+    },
+    {
+     "who": "Bạn đang đợi ở ga",
+     "say": "{今|いま}どこ？",
+     "vi": "Cậu đang ở đâu?",
+     "ask": "Bạn đang tới nhưng sẽ trễ mười phút.",
+     "options": [
+      {
+       "text": "ごめん、{十分|じゅっぷん}{遅|おく}れる。",
+       "why": "Xin lỗi, mình đến muộn mười phút."
+      },
+      {
+       "text": "{十分|じゅっぷん}{待|ま}ったよ。",
+       "why": "Câu này nói mình đã đợi mười phút."
+      },
+      {
+       "text": "やっと{着|つ}いた。",
+       "why": "Câu này nói cuối cùng cũng đến nơi rồi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fushimi",
+   "name": "Fushimi",
+   "ja": "{伏見|ふしみ}",
+   "ward": "26109",
+   "icon": "tea",
+   "theme": "Đồ uống và quán cà phê",
+   "short": "Đồ uống",
+   "tip": "Fushimi có nước ngầm ngon nên từ lâu là vùng nấu rượu sake nổi tiếng.",
+   "groups": [
+    {
+     "name": "Đồ uống",
+     "words": [
+      {
+       "ja": "お{茶|ちゃ}",
+       "vi": "trà",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{抹茶|まっちゃ}",
+       "vi": "trà matcha",
+       "cls": "N"
+      },
+      {
+       "ja": "{紅茶|こうちゃ}",
+       "vi": "hồng trà",
+       "cls": "N"
+      },
+      {
+       "ja": "{牛乳|ぎゅうにゅう}",
+       "vi": "sữa bò",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{水|みず}",
+       "vi": "nước",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "ジュース",
+       "vi": "nước ép",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{炭酸|たんさん}",
+       "vi": "nước có ga",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Đồ có cồn",
+     "words": [
+      {
+       "ja": "お{酒|さけ}",
+       "vi": "rượu, đồ uống có cồn",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "ビール",
+       "vi": "bia",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{日本酒|にほんしゅ}",
+       "vi": "rượu sake",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{梅酒|うめしゅ}",
+       "vi": "rượu mơ",
+       "cls": "N"
+      },
+      {
+       "ja": "ワイン",
+       "vi": "rượu vang",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{乾杯|かんぱい}",
+       "vi": "cạn ly",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Ở quán",
+     "words": [
+      {
+       "ja": "{氷|こおり}",
+       "vi": "đá",
+       "cls": "N"
+      },
+      {
+       "ja": "{砂糖|さとう}",
+       "vi": "đường",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "ストロー",
+       "vi": "ống hút",
+       "cls": "N"
+      },
+      {
+       "ja": "コップ",
+       "vi": "cốc",
+       "cls": "N"
+      },
+      {
+       "ja": "{席|せき}",
+       "vi": "chỗ ngồi",
+       "cls": "N"
+      },
+      {
+       "ja": "お{代|か}わり",
+       "vi": "thêm một phần nữa",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Uống thế nào",
+     "words": [
+      {
+       "ja": "{飲|の}む",
+       "vi": "uống",
+       "cls": "V I"
+      },
+      {
+       "ja": "{頼|たの}む",
+       "vi": "gọi (món)",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{酔|よ}う",
+       "vi": "say",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{熱|あつ}い",
+       "vi": "nóng (đồ vật)",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{冷|つめ}たい",
+       "vi": "lạnh (đồ vật)",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{温|あたた}かい",
+       "vi": "ấm",
+       "cls": "Aい"
+      },
+      {
+       "ja": "{濃|こ}い",
+       "vi": "đậm, đặc",
+       "cls": "Aい",
+       "level": "N3"
+      },
+      {
+       "ja": "{薄|うす}い",
+       "vi": "nhạt, loãng",
+       "cls": "Aい",
+       "level": "N3"
+      },
+      {
+       "ja": "{苦|にが}い",
+       "vi": "đắng",
+       "cls": "Aい",
+       "level": "N5"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{何|なに}か_ものが{飲|の}みたい。",
+     "vi": "Muốn uống gì đó _.",
+     "use": "Tính từ + もの: thứ gì đó thế nào.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{冷|つめ}たい",
+       "vi": "lạnh"
+      },
+      {
+       "ja": "{温|あたた}かい",
+       "vi": "ấm"
+      },
+      {
+       "ja": "{甘|あま}い",
+       "vi": "ngọt"
+      }
+     ]
+    },
+    {
+     "ja": "_{抜|ぬ}きでお{願|ねが}いします。",
+     "vi": "Cho tôi loại không _ ạ.",
+     "use": "Dùng khi gọi đồ uống. Nhiều hơn thì nói 多め.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{氷|こおり}",
+       "vi": "đá"
+      },
+      {
+       "ja": "{砂糖|さとう}",
+       "vi": "đường"
+      },
+      {
+       "ja": "ミルク",
+       "vi": "sữa"
+      }
+     ]
+    },
+    {
+     "ja": "とりあえず、_で。",
+     "vi": "Trước mắt cho _ đã.",
+     "use": "とりあえず là tạm thời. Câu gọi món đầu tiên ở quán nhậu.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "ビール",
+       "vi": "bia"
+      },
+      {
+       "ja": "お{茶|ちゃ}",
+       "vi": "trà"
+      },
+      {
+       "ja": "お{水|みず}",
+       "vi": "nước lọc"
+      }
+     ]
+    },
+    {
+     "ja": "_を{飲|の}むと、{眠|ねむ}れなくなる。",
+     "vi": "Cứ uống _ là mình không ngủ được.",
+     "use": "Thể từ điển + と: hễ làm thì xảy ra.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "コーヒー",
+       "vi": "cà phê"
+      },
+      {
+       "ja": "{紅茶|こうちゃ}",
+       "vi": "hồng trà"
+      },
+      {
+       "ja": "{抹茶|まっちゃ}",
+       "vi": "matcha"
+      }
+     ]
+    },
+    {
+     "ja": "お{酒|さけ}は_。",
+     "vi": "Rượu thì tôi _.",
+     "use": "Trả lời khi được mời uống.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "あまり{飲|の}めません",
+       "vi": "không uống được nhiều"
+      },
+      {
+       "ja": "{全然|ぜんぜん}{飲|の}めません",
+       "vi": "không uống được chút nào"
+      },
+      {
+       "ja": "{大好|だいす}きです",
+       "vi": "rất thích"
+      }
+     ]
+    },
+    {
+     "ja": "_のお{代|か}わり、いかがですか。",
+     "vi": "Anh/chị dùng thêm _ không ạ?",
+     "use": "Mời khách. Với bạn bè nói お代わり、いる？",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "お{茶|ちゃ}",
+       "vi": "trà"
+      },
+      {
+       "ja": "コーヒー",
+       "vi": "cà phê"
+      },
+      {
+       "ja": "ビール",
+       "vi": "bia"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Nhân viên quán cà phê",
+     "say": "ご{注文|ちゅうもん}は？",
+     "vi": "Quý khách dùng gì ạ?",
+     "ask": "Bạn muốn trà đá nhưng không lấy đường.",
+     "options": [
+      {
+       "text": "アイスティーを、{砂糖|さとう}{抜|ぬ}きでお{願|ねが}いします。",
+       "why": "Cho tôi trà đá, không đường ạ."
+      },
+      {
+       "text": "アイスティーを、{氷|こおり}{抜|ぬ}きでお{願|ねが}いします。",
+       "why": "Câu này xin bỏ đá, không phải bỏ đường."
+      },
+      {
+       "text": "{砂糖|さとう}をください。",
+       "why": "Câu này xin thêm đường."
+      }
+     ]
+    },
+    {
+     "who": "Đồng nghiệp",
+     "say": "もう{一杯|いっぱい}、{飲|の}む？",
+     "vi": "Uống thêm một ly không?",
+     "ask": "Bạn hơi say rồi và muốn dừng.",
+     "options": [
+      {
+       "text": "もう{大丈夫|だいじょうぶ}です。{少|すこ}し{酔|よ}いました。",
+       "why": "Tôi đủ rồi ạ. Tôi hơi say."
+      },
+      {
+       "text": "お{代|か}わり、お{願|ねが}いします。",
+       "why": "Câu này xin thêm một ly nữa."
+      },
+      {
+       "text": "とりあえず、ビールで。",
+       "why": "Câu này gọi bia lúc mới vào quán."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ukyo",
+   "name": "Ukyo (Arashiyama)",
+   "ja": "{右京|うきょう}",
+   "ward": "26108",
+   "icon": "leaf-01",
+   "theme": "Bốn mùa và phong cảnh",
+   "short": "Bốn mùa",
+   "tip": "Arashiyama ở quận Ukyo nổi tiếng với rừng tre và lá đỏ mùa thu.",
+   "groups": [
+    {
+     "name": "Bốn mùa",
+     "words": [
+      {
+       "ja": "{春|はる}",
+       "vi": "mùa xuân",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{夏|なつ}",
+       "vi": "mùa hè",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{秋|あき}",
+       "vi": "mùa thu",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{冬|ふゆ}",
+       "vi": "mùa đông",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{季節|きせつ}",
+       "vi": "mùa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{梅雨|つゆ}",
+       "vi": "mùa mưa",
+       "cls": "N",
+       "level": "N3"
+      }
+     ]
+    },
+    {
+     "name": "Phong cảnh",
+     "words": [
+      {
+       "ja": "{山|やま}",
+       "vi": "núi",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{川|かわ}",
+       "vi": "sông",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{海|うみ}",
+       "vi": "biển",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{森|もり}",
+       "vi": "rừng",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{空|そら}",
+       "vi": "bầu trời",
+       "cls": "N"
+      },
+      {
+       "ja": "{星|ほし}",
+       "vi": "ngôi sao",
+       "cls": "N"
+      },
+      {
+       "ja": "{月|つき}",
+       "vi": "mặt trăng",
+       "cls": "N"
+      },
+      {
+       "ja": "{景色|けしき}",
+       "vi": "phong cảnh",
+       "cls": "N",
+       "level": "N3"
+      }
+     ]
+    },
+    {
+     "name": "Cây lá",
+     "words": [
+      {
+       "ja": "{紅葉|こうよう}",
+       "vi": "lá đổi màu mùa thu",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{竹|たけ}",
+       "vi": "tre",
+       "cls": "N"
+      },
+      {
+       "ja": "{葉|は}",
+       "vi": "lá",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{草|くさ}",
+       "vi": "cỏ",
+       "cls": "N"
+      },
+      {
+       "ja": "{枝|えだ}",
+       "vi": "cành cây",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Thay đổi",
+     "words": [
+      {
+       "ja": "{咲|さ}く",
+       "vi": "nở",
+       "cls": "V I"
+      },
+      {
+       "ja": "{散|ち}る",
+       "vi": "rụng (hoa, lá)",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{光|ひか}る",
+       "vi": "tỏa sáng",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{変|か}わる",
+       "vi": "thay đổi",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{美|うつく}しい",
+       "vi": "đẹp",
+       "cls": "Aい"
+      },
+      {
+       "ja": "{涼|すず}しい",
+       "vi": "mát mẻ",
+       "cls": "Aい",
+       "level": "N5"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_がきれいですね。",
+     "vi": "_ đẹp nhỉ.",
+     "use": "Bắt chuyện khi đi dạo cùng ai đó.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{紅葉|こうよう}",
+       "vi": "Lá đỏ"
+      },
+      {
+       "ja": "{月|つき}",
+       "vi": "Trăng"
+      },
+      {
+       "ja": "{景色|けしき}",
+       "vi": "Phong cảnh"
+      },
+      {
+       "ja": "{星|ほし}",
+       "vi": "Sao"
+      }
+     ]
+    },
+    {
+     "ja": "{季節|きせつ}の{中|なか}で、_が{一番|いちばん}{好|す}きです。",
+     "vi": "Trong các mùa, tôi thích _ nhất.",
+     "use": "So sánh nhất: の中で … 一番.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{春|はる}",
+       "vi": "mùa xuân"
+      },
+      {
+       "ja": "{秋|あき}",
+       "vi": "mùa thu"
+      },
+      {
+       "ja": "{冬|ふゆ}",
+       "vi": "mùa đông"
+      }
+     ]
+    },
+    {
+     "ja": "だんだん_なってきたね。",
+     "vi": "Dần dần _ rồi nhỉ.",
+     "use": "Tính từ đổi い thành く + なってきた: đang thay đổi dần.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{涼|すず}しく",
+       "vi": "mát"
+      },
+      {
+       "ja": "{暖|あたた}かく",
+       "vi": "ấm lên"
+      },
+      {
+       "ja": "{寒|さむ}く",
+       "vi": "lạnh"
+      }
+     ]
+    },
+    {
+     "ja": "{夏|なつ}になると、_。",
+     "vi": "Cứ đến hè là _.",
+     "use": "になると: hễ đến lúc đó thì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{海|うみ}に{行|い}きたくなる",
+       "vi": "muốn đi biển"
+      },
+      {
+       "ja": "{花火|はなび}が{見|み}たくなる",
+       "vi": "muốn xem pháo hoa"
+      },
+      {
+       "ja": "アイスばかり{食|た}べる",
+       "vi": "toàn ăn kem"
+      }
+     ]
+    },
+    {
+     "ja": "もう{桜|さくら}が_。",
+     "vi": "Hoa anh đào đã _.",
+     "use": "もう là đã. Tự động từ đi với が.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{咲|さ}いた",
+       "vi": "nở rồi"
+      },
+      {
+       "ja": "{散|ち}ってしまった",
+       "vi": "rụng mất rồi"
+      },
+      {
+       "ja": "{満開|まんかい}だ",
+       "vi": "nở rộ"
+      }
+     ]
+    },
+    {
+     "ja": "{天気|てんき}がいいから、_。",
+     "vi": "Trời đẹp nên _.",
+     "use": "Rủ rê, nêu lý do bằng から.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{散歩|さんぽ}しよう",
+       "vi": "đi dạo đi"
+      },
+      {
+       "ja": "{外|そと}で{食|た}べよう",
+       "vi": "ăn ngoài trời đi"
+      },
+      {
+       "ja": "{川|かわ}まで{歩|ある}こう",
+       "vi": "đi bộ ra sông đi"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn đi cùng",
+     "say": "{紅葉|こうよう}、すごいね。",
+     "vi": "Lá đỏ tuyệt thật.",
+     "ask": "Bạn đồng tình và khen phong cảnh.",
+     "options": [
+      {
+       "text": "うん、{景色|けしき}がきれいだね。",
+       "why": "Ừ, phong cảnh đẹp nhỉ."
+      },
+      {
+       "text": "うん、{葉|は}が{散|ち}ってしまった。",
+       "why": "Câu này tiếc vì lá đã rụng mất."
+      },
+      {
+       "text": "うん、{山|やま}に{行|い}きたくなる。",
+       "why": "Câu này nói muốn đi núi, chưa khen cảnh."
+      }
+     ]
+    },
+    {
+     "who": "Bạn học",
+     "say": "どの{季節|きせつ}が{一番|いちばん}{好|す}き？",
+     "vi": "Cậu thích mùa nào nhất?",
+     "ask": "Bạn thích mùa thu vì trời mát.",
+     "options": [
+      {
+       "text": "{涼|すず}しいから、{秋|あき}が{一番|いちばん}{好|す}き。",
+       "why": "Mình thích mùa thu nhất vì mát mẻ."
+      },
+      {
+       "text": "{寒|さむ}いから、{冬|ふゆ}が{一番|いちばん}{好|す}き。",
+       "why": "Câu này nói thích mùa đông vì lạnh."
+      },
+      {
+       "text": "だんだん{涼|すず}しくなってきたね。",
+       "why": "Câu này nhận xét trời đang mát dần."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "osaka": [
+  {
+   "id": "chuo",
+   "name": "Dotonbori",
+   "ja": "{道頓堀|どうとんぼり}",
+   "ward": "27128",
+   "icon": "takoyaki",
+   "theme": "Món ăn và quán xá",
+   "short": "Món ăn",
+   "tip": "Người ta gọi Osaka là \"căn bếp của cả nước\": {天下|てんか}の{台所|だいどころ}.",
+   "groups": [
+    {
+     "name": "Món Nhật",
+     "words": [
+      {
+       "ja": "たこ{焼|や}き",
+       "vi": "bánh bạch tuộc",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "お{好|この}み{焼|や}き",
+       "vi": "bánh xèo Nhật",
+       "cls": "N"
+      },
+      {
+       "ja": "ラーメン",
+       "vi": "mì ramen",
+       "cls": "N"
+      },
+      {
+       "ja": "うどん",
+       "vi": "mì udon",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "そば",
+       "vi": "mì kiều mạch",
+       "cls": "N"
+      },
+      {
+       "ja": "{寿司|すし}",
+       "vi": "sushi",
+       "cls": "N"
+      },
+      {
+       "ja": "{天|てん}ぷら",
+       "vi": "tempura",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{焼|や}き{鳥|とり}",
+       "vi": "gà nướng xiên",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Thịt và cơm",
+     "words": [
+      {
+       "ja": "{牛肉|ぎゅうにく}",
+       "vi": "thịt bò",
+       "cls": "N"
+      },
+      {
+       "ja": "{豚肉|ぶたにく}",
+       "vi": "thịt lợn",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{鶏肉|とりにく}",
+       "vi": "thịt gà",
+       "cls": "N"
+      },
+      {
+       "ja": "ご{飯|はん}",
+       "vi": "cơm",
+       "cls": "N"
+      },
+      {
+       "ja": "{卵|たまご}",
+       "vi": "trứng",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{味噌汁|みそしる}",
+       "vi": "canh miso",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Trên bàn ăn",
+     "words": [
+      {
+       "ja": "{箸|はし}",
+       "vi": "đũa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "お{皿|さら}",
+       "vi": "đĩa",
+       "cls": "N"
+      },
+      {
+       "ja": "{茶碗|ちゃわん}",
+       "vi": "bát cơm",
+       "cls": "N"
+      },
+      {
+       "ja": "{醤油|しょうゆ}",
+       "vi": "nước tương",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{注文|ちゅうもん}",
+       "vi": "gọi món",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "お{会計|かいけい}",
+       "vi": "tính tiền",
+       "cls": "N"
+      },
+      {
+       "ja": "{大盛|おおも}り",
+       "vi": "suất lớn",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Cảm giác",
+     "words": [
+      {
+       "ja": "{美味|おい}しい",
+       "vi": "ngon",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "まずい",
+       "vi": "dở",
+       "cls": "Aい"
+      },
+      {
+       "ja": "{辛|から}い",
+       "vi": "cay",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "お{腹|なか}がいっぱい",
+       "vi": "no bụng",
+       "cls": "N"
+      },
+      {
+       "ja": "{混|ま}ぜる",
+       "vi": "trộn",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{残|のこ}す",
+       "vi": "để thừa",
+       "cls": "V I",
+       "level": "N3"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_、{食|た}べたことある？",
+     "vi": "Cậu ăn _ bao giờ chưa?",
+     "use": "Cách nói thân mật của 食べたことがありますか.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "たこ{焼|や}き",
+       "vi": "bánh bạch tuộc"
+      },
+      {
+       "ja": "お{好|この}み{焼|や}き",
+       "vi": "bánh xèo Nhật"
+      },
+      {
+       "ja": "{納豆|なっとう}",
+       "vi": "natto"
+      }
+     ]
+    },
+    {
+     "ja": "{昼|ひる}ご{飯|はん}、_でいい？",
+     "vi": "Bữa trưa ăn _ được không?",
+     "use": "でいい là tạm vậy cũng được.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "うどん",
+       "vi": "udon"
+      },
+      {
+       "ja": "コンビニ",
+       "vi": "đồ cửa hàng tiện lợi"
+      },
+      {
+       "ja": "{昨日|きのう}の{残|のこ}り",
+       "vi": "đồ thừa hôm qua"
+      }
+     ]
+    },
+    {
+     "ja": "この{店|みせ}、_ておいしいよ。",
+     "vi": "Quán này _ mà ngon lắm.",
+     "use": "Tính từ đổi い thành くて để nối hai ý.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{安|やす}く",
+       "vi": "rẻ"
+      },
+      {
+       "ja": "{量|りょう}が{多|おお}く",
+       "vi": "nhiều đồ ăn"
+      }
+     ]
+    },
+    {
+     "ja": "お{腹|なか}がいっぱいで、もう_。",
+     "vi": "No quá rồi, _.",
+     "use": "で nêu lý do.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{食|た}べられない",
+       "vi": "không ăn được nữa"
+      },
+      {
+       "ja": "{動|うご}けない",
+       "vi": "không nhúc nhích nổi"
+      },
+      {
+       "ja": "デザートは{無理|むり}",
+       "vi": "không ăn nổi tráng miệng"
+      }
+     ]
+    },
+    {
+     "ja": "_、{取|と}ってくれる？",
+     "vi": "Lấy giúp mình _ nhé?",
+     "use": "Nhờ người cùng bàn đưa đồ.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{箸|はし}",
+       "vi": "đôi đũa"
+      },
+      {
+       "ja": "{醤油|しょうゆ}",
+       "vi": "nước tương"
+      },
+      {
+       "ja": "お{皿|さら}",
+       "vi": "cái đĩa"
+      }
+     ]
+    },
+    {
+     "ja": "{今日|きょう}は{私|わたし}が_。",
+     "vi": "Hôm nay để mình _.",
+     "use": "Câu nói khi muốn mời người khác.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "おごるよ",
+       "vi": "khao"
+      },
+      {
+       "ja": "{払|はら}うよ",
+       "vi": "trả tiền"
+      },
+      {
+       "ja": "{作|つく}るよ",
+       "vi": "nấu"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn người Osaka",
+     "say": "たこ{焼|や}き、{食|た}べたことある？",
+     "vi": "Cậu ăn takoyaki bao giờ chưa?",
+     "ask": "Bạn chưa ăn bao giờ và muốn thử.",
+     "options": [
+      {
+       "text": "ないよ。{食|た}べてみたい！",
+       "why": "Chưa. Mình muốn ăn thử!"
+      },
+      {
+       "text": "あるよ。{毎週|まいしゅう}{食|た}べる。",
+       "why": "Câu này nói tuần nào cũng ăn."
+      },
+      {
+       "text": "もうお{腹|なか}がいっぱい。",
+       "why": "Câu này nói đã no rồi."
+      }
+     ]
+    },
+    {
+     "who": "Bạn đi ăn cùng",
+     "say": "いくらだった？{半分|はんぶん}{払|はら}うよ。",
+     "vi": "Hết bao nhiêu? Mình trả một nửa.",
+     "ask": "Bạn muốn mời bữa này.",
+     "options": [
+      {
+       "text": "いいよ、{今日|きょう}は{私|わたし}がおごるよ。",
+       "why": "Thôi, hôm nay mình khao."
+      },
+      {
+       "text": "{別々|べつべつ}でお{願|ねが}いします。",
+       "why": "Câu này xin tính riêng, nói với nhân viên."
+      },
+      {
+       "text": "{高|たか}くてまずかった。",
+       "why": "Câu này chê vừa đắt vừa dở."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naniwa",
+   "name": "Nipponbashi",
+   "ja": "{日本橋|にっぽんばし}",
+   "ward": "27111",
+   "icon": "smart-phone-01",
+   "theme": "Điện thoại, máy tính và mạng",
+   "short": "Công nghệ",
+   "tip": "Khu Nipponbashi có phố điện tử Den Den Town, được ví như Akihabara của Osaka.",
+   "groups": [
+    {
+     "name": "Thiết bị",
+     "words": [
+      {
+       "ja": "{携帯|けいたい}",
+       "vi": "điện thoại di động",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "パソコン",
+       "vi": "máy tính",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "テレビ",
+       "vi": "tivi",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "カメラ",
+       "vi": "máy ảnh",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "イヤホン",
+       "vi": "tai nghe",
+       "cls": "N"
+      },
+      {
+       "ja": "{充電器|じゅうでんき}",
+       "vi": "cục sạc",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{電池|でんち}",
+       "vi": "pin",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Trên màn hình",
+     "words": [
+      {
+       "ja": "{画面|がめん}",
+       "vi": "màn hình",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{写真|しゃしん}",
+       "vi": "ảnh",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{動画|どうが}",
+       "vi": "video",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "アプリ",
+       "vi": "ứng dụng",
+       "cls": "N"
+      },
+      {
+       "ja": "{暗証番号|あんしょうばんごう}",
+       "vi": "mã số bí mật",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{検索|けんさく}",
+       "vi": "tìm kiếm",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Liên lạc",
+     "words": [
+      {
+       "ja": "{電話|でんわ}",
+       "vi": "cuộc gọi, điện thoại",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "メール",
+       "vi": "email",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{返事|へんじ}",
+       "vi": "trả lời",
+       "cls": "N"
+      },
+      {
+       "ja": "{番号|ばんごう}",
+       "vi": "số",
+       "cls": "N"
+      },
+      {
+       "ja": "{留守番電話|るすばんでんわ}",
+       "vi": "hộp thư thoại",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Thao tác",
+     "words": [
+      {
+       "ja": "{送|おく}る",
+       "vi": "gửi",
+       "cls": "V I"
+      },
+      {
+       "ja": "{届|とど}く",
+       "vi": "đến nơi (thư, tin)",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{押|お}す",
+       "vi": "ấn",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{調|しら}べる",
+       "vi": "tra cứu",
+       "cls": "V II"
+      },
+      {
+       "ja": "{消|け}す",
+       "vi": "xóa, tắt",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{充電|じゅうでん}する",
+       "vi": "sạc pin",
+       "cls": "V III"
+      },
+      {
+       "ja": "つながる",
+       "vi": "kết nối được",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{便利|べんり}",
+       "vi": "tiện lợi",
+       "cls": "Aな"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{携帯|けいたい}の_がない。",
+     "vi": "Điện thoại hết _ rồi.",
+     "use": "がない là không có, hết.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{電池|でんち}",
+       "vi": "pin"
+      },
+      {
+       "ja": "{容量|ようりょう}",
+       "vi": "dung lượng"
+      },
+      {
+       "ja": "{電波|でんぱ}",
+       "vi": "sóng"
+      }
+     ]
+    },
+    {
+     "ja": "あとで_ね。",
+     "vi": "Lát nữa mình _ nhé.",
+     "use": "あとで là lát nữa. Hẹn trong tin nhắn.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{電話|でんわ}する",
+       "vi": "gọi"
+      },
+      {
+       "ja": "{写真|しゃしん}を{送|おく}る",
+       "vi": "gửi ảnh"
+      },
+      {
+       "ja": "{返事|へんじ}する",
+       "vi": "trả lời"
+      }
+     ]
+    },
+    {
+     "ja": "_がつながらない。",
+     "vi": "_ không kết nối được.",
+     "use": "つながる là tự động từ, đi với が.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "Wi-Fi",
+       "vi": "Wi-Fi"
+      },
+      {
+       "ja": "{電話|でんわ}",
+       "vi": "Điện thoại"
+      },
+      {
+       "ja": "ネット",
+       "vi": "Mạng"
+      }
+     ]
+    },
+    {
+     "ja": "_の{使|つか}い{方|かた}を{教|おし}えて。",
+     "vi": "Chỉ mình cách dùng _ với.",
+     "use": "Bỏ ます + 方: cách làm.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "このアプリ",
+       "vi": "ứng dụng này"
+      },
+      {
+       "ja": "{新|あたら}しいカメラ",
+       "vi": "máy ảnh mới"
+      },
+      {
+       "ja": "パソコン",
+       "vi": "máy tính"
+      }
+     ]
+    },
+    {
+     "ja": "{携帯|けいたい}を_しまった。",
+     "vi": "Mình lỡ _ mất rồi.",
+     "use": "Thể て + しまう: lỡ, tiếc.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{落|お}として",
+       "vi": "làm rơi điện thoại"
+      },
+      {
+       "ja": "{家|いえ}に{忘|わす}れて",
+       "vi": "để quên điện thoại ở nhà"
+      },
+      {
+       "ja": "なくして",
+       "vi": "làm mất điện thoại"
+      }
+     ]
+    },
+    {
+     "ja": "わからない{言葉|ことば}は_。",
+     "vi": "Từ nào không hiểu thì mình _.",
+     "use": "Kể thói quen học tập.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "ネットで{調|しら}べる",
+       "vi": "tra trên mạng"
+      },
+      {
+       "ja": "メモする",
+       "vi": "ghi lại"
+      },
+      {
+       "ja": "{友達|ともだち}に{聞|き}く",
+       "vi": "hỏi bạn"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn cùng lớp",
+     "say": "{何回|なんかい}も{電話|でんわ}したよ。",
+     "vi": "Mình gọi cậu mấy lần đấy.",
+     "ask": "Điện thoại bạn hết pin.",
+     "options": [
+      {
+       "text": "ごめん、{電池|でんち}がなかった。",
+       "why": "Xin lỗi, điện thoại mình hết pin."
+      },
+      {
+       "text": "ごめん、{電話|でんわ}がつながった。",
+       "why": "Câu này nói điện thoại đã kết nối được."
+      },
+      {
+       "text": "あとで{写真|しゃしん}を{送|おく}るね。",
+       "why": "Câu này hẹn gửi ảnh."
+      }
+     ]
+    },
+    {
+     "who": "Nhân viên quán cà phê",
+     "say": "いかがなさいましたか。",
+     "vi": "Quý khách cần gì ạ?",
+     "ask": "Bạn không vào được Wi-Fi của quán.",
+     "options": [
+      {
+       "text": "Wi-Fiがつながらないんですが。",
+       "why": "Tôi không vào được Wi-Fi ạ."
+      },
+      {
+       "text": "Wi-Fiは{便利|べんり}ですね。",
+       "why": "Câu này khen Wi-Fi tiện."
+      },
+      {
+       "text": "{携帯|けいたい}を{落|お}としてしまいました。",
+       "why": "Câu này báo làm rơi điện thoại."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "konohana",
+   "name": "Konohana",
+   "ja": "{此花|このはな}",
+   "ward": "27104",
+   "icon": "game-controller-03",
+   "theme": "Giải trí và sở thích",
+   "short": "Giải trí",
+   "tip": "Công viên Universal Studios Japan nằm ở quận Konohana.",
+   "groups": [
+    {
+     "name": "Sở thích",
+     "words": [
+      {
+       "ja": "{趣味|しゅみ}",
+       "vi": "sở thích",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{漫画|まんが}",
+       "vi": "truyện tranh",
+       "cls": "N"
+      },
+      {
+       "ja": "アニメ",
+       "vi": "phim hoạt hình",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "ゲーム",
+       "vi": "trò chơi",
+       "cls": "N"
+      },
+      {
+       "ja": "{小説|しょうせつ}",
+       "vi": "tiểu thuyết",
+       "cls": "N"
+      },
+      {
+       "ja": "{料理|りょうり}",
+       "vi": "nấu ăn, món ăn",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{旅行|りょこう}",
+       "vi": "du lịch",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Biểu diễn",
+     "words": [
+      {
+       "ja": "{歌|うた}",
+       "vi": "bài hát",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{映画館|えいがかん}",
+       "vi": "rạp phim",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "カラオケ",
+       "vi": "karaoke",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{楽器|がっき}",
+       "vi": "nhạc cụ",
+       "cls": "N"
+      },
+      {
+       "ja": "{歌手|かしゅ}",
+       "vi": "ca sĩ",
+       "cls": "N"
+      },
+      {
+       "ja": "{俳優|はいゆう}",
+       "vi": "diễn viên",
+       "cls": "N"
+      },
+      {
+       "ja": "{舞台|ぶたい}",
+       "vi": "sân khấu",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Đi chơi",
+     "words": [
+      {
+       "ja": "{遊園地|ゆうえんち}",
+       "vi": "công viên giải trí",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "チケット",
+       "vi": "vé (sự kiện)",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{列|れつ}",
+       "vi": "hàng (xếp hàng)",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "{人気|にんき}",
+       "vi": "được ưa chuộng",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "お{土産|みやげ}",
+       "vi": "quà lưu niệm",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Chơi và cảm nhận",
+     "words": [
+      {
+       "ja": "{遊|あそ}ぶ",
+       "vi": "chơi",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "{歌|うた}う",
+       "vi": "hát",
+       "cls": "V I"
+      },
+      {
+       "ja": "{弾|ひ}く",
+       "vi": "chơi (đàn)",
+       "cls": "V I"
+      },
+      {
+       "ja": "{描|か}く",
+       "vi": "vẽ",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{並|なら}ぶ",
+       "vi": "xếp hàng",
+       "cls": "V I"
+      },
+      {
+       "ja": "{笑|わら}う",
+       "vi": "cười",
+       "cls": "V I"
+      },
+      {
+       "ja": "{面白|おもしろ}い",
+       "vi": "thú vị",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{退屈|たいくつ}",
+       "vi": "chán",
+       "cls": "Aな"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{趣味|しゅみ}は_ことです。",
+     "vi": "Sở thích của tôi là _.",
+     "use": "Động từ thể từ điển + こと để biến thành danh từ.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{絵|え}を{描|か}く",
+       "vi": "vẽ tranh"
+      },
+      {
+       "ja": "ギターを{弾|ひ}く",
+       "vi": "chơi ghi-ta"
+      },
+      {
+       "ja": "{漫画|まんが}を{読|よ}む",
+       "vi": "đọc truyện tranh"
+      },
+      {
+       "ja": "{歌|うた}を{歌|うた}う",
+       "vi": "hát"
+      }
+     ]
+    },
+    {
+     "ja": "{最近|さいきん}、_にはまっています。",
+     "vi": "Dạo này tôi mê _.",
+     "use": "にはまる là mê mẩn thứ gì.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "アニメ",
+       "vi": "phim hoạt hình"
+      },
+      {
+       "ja": "{料理|りょうり}",
+       "vi": "nấu ăn"
+      },
+      {
+       "ja": "このゲーム",
+       "vi": "trò chơi này"
+      }
+     ]
+    },
+    {
+     "ja": "この{映画|えいが}、_よ。",
+     "vi": "Phim này _ đấy.",
+     "use": "Nêu cảm nhận với bạn bè.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{面白|おもしろ}かった",
+       "vi": "hay"
+      },
+      {
+       "ja": "{怖|こわ}かった",
+       "vi": "đáng sợ"
+      },
+      {
+       "ja": "{退屈|たいくつ}だった",
+       "vi": "chán"
+      }
+     ]
+    },
+    {
+     "ja": "_なんて、{知|し}らなかった。",
+     "vi": "Mình không biết là _ đấy.",
+     "use": "なんて tỏ ý ngạc nhiên.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{歌|うた}が{上手|じょうず}だ",
+       "vi": "cậu hát hay"
+      },
+      {
+       "ja": "もう{終|お}わった",
+       "vi": "đã hết rồi"
+      },
+      {
+       "ja": "こんなに{人気|にんき}がある",
+       "vi": "nổi tiếng đến vậy"
+      }
+     ]
+    },
+    {
+     "ja": "{一緒|いっしょ}に_ませんか。",
+     "vi": "Cùng _ không ạ?",
+     "use": "Rủ lịch sự: bỏ ます + ませんか.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{映画|えいが}を{見|み}",
+       "vi": "xem phim"
+      },
+      {
+       "ja": "カラオケに{行|い}き",
+       "vi": "đi karaoke"
+      },
+      {
+       "ja": "{写真|しゃしん}を{撮|と}り",
+       "vi": "chụp ảnh"
+      }
+     ]
+    },
+    {
+     "ja": "_くらい{並|なら}んだ。",
+     "vi": "Mình xếp hàng khoảng _.",
+     "use": "くらい là khoảng chừng.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{一時間|いちじかん}",
+       "vi": "một tiếng"
+      },
+      {
+       "ja": "{三十分|さんじゅっぷん}",
+       "vi": "ba mươi phút"
+      },
+      {
+       "ja": "{二時間|にじかん}",
+       "vi": "hai tiếng"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn mới quen",
+     "say": "ご{趣味|しゅみ}は{何|なん}ですか。",
+     "vi": "Sở thích của bạn là gì?",
+     "ask": "Bạn thích vẽ.",
+     "options": [
+      {
+       "text": "{絵|え}を{描|か}くことです。",
+       "why": "Là vẽ tranh ạ."
+      },
+      {
+       "text": "{絵|え}を{描|か}きました。",
+       "why": "Câu này nói bạn đã vẽ tranh rồi."
+      },
+      {
+       "text": "{絵|え}が{退屈|たいくつ}です。",
+       "why": "Câu này nói tranh chán."
+      }
+     ]
+    },
+    {
+     "who": "Bạn thân",
+     "say": "あの{映画|えいが}、どうだった？",
+     "vi": "Phim đó thế nào?",
+     "ask": "Bạn thấy phim hay và cười suốt.",
+     "options": [
+      {
+       "text": "{面白|おもしろ}くて、ずっと{笑|わら}ってた。",
+       "why": "Hay lắm, mình cười suốt."
+      },
+      {
+       "text": "{怖|こわ}くて、{眠|ねむ}れなかった。",
+       "why": "Câu này nói sợ quá không ngủ được."
+      },
+      {
+       "text": "{一時間|いちじかん}くらい{並|なら}んだ。",
+       "why": "Câu này kể đã xếp hàng một tiếng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kita",
+   "name": "Umeda",
+   "ja": "{梅田|うめだ}",
+   "ward": "27127",
+   "icon": "money-bag-02",
+   "theme": "Mua sắm và tiền bạc",
+   "short": "Mua sắm",
+   "tip": "Umeda là khu mua sắm lớn nhất Osaka, dưới lòng đất có cả một mê cung cửa hàng.",
+   "groups": [
+    {
+     "name": "Tiền",
+     "words": [
+      {
+       "ja": "お{金|かね}",
+       "vi": "tiền",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{現金|げんきん}",
+       "vi": "tiền mặt",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{財布|さいふ}",
+       "vi": "ví",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "お{釣|つ}り",
+       "vi": "tiền thừa",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{小銭|こぜに}",
+       "vi": "tiền lẻ",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "{銀行|ぎんこう}",
+       "vi": "ngân hàng",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{税金|ぜいきん}",
+       "vi": "thuế",
+       "cls": "N",
+       "level": "N3"
+      }
+     ]
+    },
+    {
+     "name": "Ở cửa hàng",
+     "words": [
+      {
+       "ja": "{値段|ねだん}",
+       "vi": "giá tiền",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "レジ",
+       "vi": "quầy thu ngân",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "{袋|ふくろ}",
+       "vi": "túi",
+       "cls": "N"
+      },
+      {
+       "ja": "{割引|わりびき}",
+       "vi": "giảm giá",
+       "cls": "N"
+      },
+      {
+       "ja": "{売|う}り{切|き}れ",
+       "vi": "hết hàng",
+       "cls": "N"
+      },
+      {
+       "ja": "{領収書|りょうしゅうしょ}",
+       "vi": "biên lai",
+       "cls": "N"
+      },
+      {
+       "ja": "{品物|しなもの}",
+       "vi": "món hàng",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Mua bán",
+     "words": [
+      {
+       "ja": "{買|か}う",
+       "vi": "mua",
+       "cls": "V I"
+      },
+      {
+       "ja": "{売|う}る",
+       "vi": "bán",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{払|はら}う",
+       "vi": "trả tiền",
+       "cls": "V I"
+      },
+      {
+       "ja": "{比|くら}べる",
+       "vi": "so sánh",
+       "cls": "V II",
+       "level": "N3"
+      },
+      {
+       "ja": "{返|かえ}す",
+       "vi": "trả lại",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{貯|た}める",
+       "vi": "để dành",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{探|さが}す",
+       "vi": "tìm",
+       "cls": "V I"
+      }
+     ]
+    },
+    {
+     "name": "Đắt hay rẻ",
+     "words": [
+      {
+       "ja": "{安|やす}い",
+       "vi": "rẻ",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{高|たか}い",
+       "vi": "đắt, cao",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "お{得|とく}",
+       "vi": "hời, có lợi",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{無料|むりょう}",
+       "vi": "miễn phí",
+       "cls": "N"
+      },
+      {
+       "ja": "{丈夫|じょうぶ}",
+       "vi": "bền, chắc",
+       "cls": "Aな"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_を{探|さが}しているんですが。",
+     "vi": "Tôi đang tìm _ ạ.",
+     "use": "んですが để ngỏ, chờ nhân viên giúp.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{財布|さいふ}",
+       "vi": "ví"
+      },
+      {
+       "ja": "{母|はは}へのプレゼント",
+       "vi": "quà tặng mẹ"
+      },
+      {
+       "ja": "{黒|くろ}いかばん",
+       "vi": "túi màu đen"
+      }
+     ]
+    },
+    {
+     "ja": "{思|おも}ったより_ね。",
+     "vi": "_ hơn mình nghĩ nhỉ.",
+     "use": "思ったより là hơn so với tưởng tượng.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{安|やす}い",
+       "vi": "Rẻ"
+      },
+      {
+       "ja": "{高|たか}い",
+       "vi": "Đắt"
+      },
+      {
+       "ja": "{小|ちい}さい",
+       "vi": "Nhỏ"
+      }
+     ]
+    },
+    {
+     "ja": "{今月|こんげつ}は_から、お{金|かね}がない。",
+     "vi": "Tháng này _ nên hết tiền rồi.",
+     "use": "Than thở với bạn bè.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{旅行|りょこう}した",
+       "vi": "đi du lịch"
+      },
+      {
+       "ja": "{買|か}い{物|もの}しすぎた",
+       "vi": "mua sắm quá đà"
+      },
+      {
+       "ja": "{給料|きゅうりょう}が{少|すく}なかった",
+       "vi": "lương ít"
+      }
+     ]
+    },
+    {
+     "ja": "_ためにお{金|かね}を{貯|た}めています。",
+     "vi": "Tôi đang để dành tiền để _.",
+     "use": "Thể từ điển + ために: để làm gì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{日本|にほん}に{行|い}く",
+       "vi": "đi Nhật"
+      },
+      {
+       "ja": "{車|くるま}を{買|か}う",
+       "vi": "mua ô tô"
+      },
+      {
+       "ja": "{留学|りゅうがく}する",
+       "vi": "du học"
+      }
+     ]
+    },
+    {
+     "ja": "_で{払|はら}えますか。",
+     "vi": "Trả bằng _ được không ạ?",
+     "use": "払える là thể khả năng của 払う.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "カード",
+       "vi": "thẻ"
+      },
+      {
+       "ja": "{現金|げんきん}",
+       "vi": "tiền mặt"
+      },
+      {
+       "ja": "スマホ",
+       "vi": "điện thoại"
+      }
+     ]
+    },
+    {
+     "ja": "これは{買|か}わないで、_。",
+     "vi": "Không mua cái này, _.",
+     "use": "ないで là không làm việc này mà làm việc khác.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{貯金|ちょきん}しよう",
+       "vi": "để tiền dành dụm đi"
+      },
+      {
+       "ja": "もう{少|すこ}し{待|ま}とう",
+       "vi": "đợi thêm chút đi"
+      },
+      {
+       "ja": "{他|ほか}の{店|みせ}も{見|み}よう",
+       "vi": "xem thêm quán khác đi"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Nhân viên cửa hàng",
+     "say": "{何|なに}かお{探|さが}しですか。",
+     "vi": "Quý khách tìm gì ạ?",
+     "ask": "Bạn tìm quà cho mẹ.",
+     "options": [
+      {
+       "text": "{母|はは}へのプレゼントを{探|さが}しているんですが。",
+       "why": "Tôi đang tìm quà cho mẹ ạ."
+      },
+      {
+       "text": "{母|はは}に{買|か}ってもらいました。",
+       "why": "Câu này nói mẹ đã mua cho bạn."
+      },
+      {
+       "text": "{母|はは}を{探|さが}しているんですが。",
+       "why": "Câu này nói bạn đang tìm mẹ (bị lạc)."
+      }
+     ]
+    },
+    {
+     "who": "Bạn thân",
+     "say": "このかばん、{三千円|さんぜんえん}だって！",
+     "vi": "Cái túi này có ba nghìn yên thôi!",
+     "ask": "Bạn ngạc nhiên vì rẻ.",
+     "options": [
+      {
+       "text": "{思|おも}ったより{安|やす}いね。",
+       "why": "Rẻ hơn mình nghĩ nhỉ."
+      },
+      {
+       "text": "{思|おも}ったより{高|たか}いね。",
+       "why": "Câu này chê đắt hơn mình nghĩ."
+      },
+      {
+       "text": "お{釣|つ}りをください。",
+       "why": "Câu này xin tiền thừa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tennoji",
+   "name": "Tennoji",
+   "ja": "{天王寺|てんのうじ}",
+   "ward": "27109",
+   "icon": "smile",
+   "theme": "Tính cách và cảm xúc",
+   "short": "Cảm xúc",
+   "tip": "Người Osaka có tiếng là vui tính, thích nói đùa và dễ bắt chuyện.",
+   "groups": [
+    {
+     "name": "Tính cách",
+     "words": [
+      {
+       "ja": "{優|やさ}しい",
+       "vi": "hiền, tốt bụng",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{明|あか}るい",
+       "vi": "vui vẻ, sáng",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{真面目|まじめ}",
+       "vi": "nghiêm túc, chăm chỉ",
+       "cls": "Aな",
+       "level": "N4"
+      },
+      {
+       "ja": "{親切|しんせつ}",
+       "vi": "tử tế",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{静|しず}か",
+       "vi": "trầm lặng",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{厳|きび}しい",
+       "vi": "nghiêm khắc",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{頭|あたま}がいい",
+       "vi": "thông minh",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{恥|は}ずかしがり{屋|や}",
+       "vi": "người hay ngại",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Vui",
+     "words": [
+      {
+       "ja": "{嬉|うれ}しい",
+       "vi": "vui mừng",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{楽|たの}しい",
+       "vi": "vui (thích thú)",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{幸|しあわ}せ",
+       "vi": "hạnh phúc",
+       "cls": "Aな",
+       "level": "N4"
+      },
+      {
+       "ja": "{安心|あんしん}する",
+       "vi": "yên tâm",
+       "cls": "V III"
+      },
+      {
+       "ja": "{笑顔|えがお}",
+       "vi": "nụ cười",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Buồn, lo",
+     "words": [
+      {
+       "ja": "{悲|かな}しい",
+       "vi": "buồn",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{寂|さび}しい",
+       "vi": "cô đơn, nhớ",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{心配|しんぱい}",
+       "vi": "lo lắng",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{緊張|きんちょう}する",
+       "vi": "hồi hộp",
+       "cls": "V III"
+      },
+      {
+       "ja": "{恥|は}ずかしい",
+       "vi": "ngại, xấu hổ",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{悔|くや}しい",
+       "vi": "tức vì không được",
+       "cls": "Aい",
+       "level": "N3"
+      }
+     ]
+    },
+    {
+     "name": "Phản ứng",
+     "words": [
+      {
+       "ja": "{怒|おこ}る",
+       "vi": "giận",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "{泣|な}く",
+       "vi": "khóc",
+       "cls": "V I"
+      },
+      {
+       "ja": "{驚|おどろ}く",
+       "vi": "ngạc nhiên",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{困|こま}る",
+       "vi": "khó xử, gặp rắc rối",
+       "cls": "V I"
+      },
+      {
+       "ja": "{喧嘩|けんか}する",
+       "vi": "cãi nhau",
+       "cls": "V III"
+      },
+      {
+       "ja": "{謝|あやま}る",
+       "vi": "xin lỗi",
+       "cls": "V I",
+       "level": "N4"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{彼女|かのじょ}は_{人|ひと}です。",
+     "vi": "Cô ấy là người _.",
+     "use": "Tính từ な giữ な trước danh từ.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{優|やさ}しい",
+       "vi": "tốt bụng"
+      },
+      {
+       "ja": "{真面目|まじめ}な",
+       "vi": "chăm chỉ"
+      },
+      {
+       "ja": "{明|あか}るい",
+       "vi": "vui vẻ"
+      }
+     ]
+    },
+    {
+     "ja": "_て、{泣|な}きそうになった。",
+     "vi": "_ quá, suýt nữa mình khóc.",
+     "use": "そうになる là suýt nữa thì.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{嬉|うれ}しく",
+       "vi": "Vui"
+      },
+      {
+       "ja": "{悲|かな}しく",
+       "vi": "Buồn"
+      },
+      {
+       "ja": "{悔|くや}しく",
+       "vi": "Tức"
+      }
+     ]
+    },
+    {
+     "ja": "_から、{心配|しんぱい}しないで。",
+     "vi": "_ nên đừng lo.",
+     "use": "ないで là đừng làm gì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{大丈夫|だいじょうぶ}だ",
+       "vi": "Không sao đâu"
+      },
+      {
+       "ja": "すぐ{帰|かえ}る",
+       "vi": "Mình về ngay"
+      },
+      {
+       "ja": "{一人|ひとり}じゃない",
+       "vi": "Cậu không một mình đâu"
+      }
+     ]
+    },
+    {
+     "ja": "{昨日|きのう}、_と{喧嘩|けんか}しちゃった。",
+     "vi": "Hôm qua mình lỡ cãi nhau với _.",
+     "use": "Tâm sự với bạn thân.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{友達|ともだち}",
+       "vi": "bạn"
+      },
+      {
+       "ja": "{彼氏|かれし}",
+       "vi": "bạn trai"
+      },
+      {
+       "ja": "{妹|いもうと}",
+       "vi": "em gái"
+      }
+     ]
+    },
+    {
+     "ja": "{何|なに}か_ことあった？",
+     "vi": "Có chuyện gì _ à?",
+     "use": "Hỏi khi thấy vẻ mặt người khác khác thường.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "いい",
+       "vi": "vui"
+      },
+      {
+       "ja": "{嫌|いや}な",
+       "vi": "không vui"
+      },
+      {
+       "ja": "{困|こま}った",
+       "vi": "khó xử"
+      }
+     ]
+    },
+    {
+     "ja": "{人前|ひとまえ}で{話|はな}すのは、_。",
+     "vi": "Nói trước đám đông thì mình _.",
+     "use": "のは biến cả cụm thành chủ đề.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{緊張|きんちょう}する",
+       "vi": "hồi hộp"
+      },
+      {
+       "ja": "{恥|は}ずかしい",
+       "vi": "ngại"
+      },
+      {
+       "ja": "{慣|な}れてきた",
+       "vi": "quen dần rồi"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn thân",
+     "say": "{元気|げんき}ないね。{何|なに}かあった？",
+     "vi": "Trông cậu không vui. Có chuyện gì à?",
+     "ask": "Hôm qua bạn cãi nhau với em gái.",
+     "options": [
+      {
+       "text": "{昨日|きのう}、{妹|いもうと}と{喧嘩|けんか}しちゃった。",
+       "why": "Hôm qua mình lỡ cãi nhau với em gái."
+      },
+      {
+       "text": "{妹|いもうと}は{明|あか}るい{人|ひと}だよ。",
+       "why": "Câu này tả em gái là người vui vẻ."
+      },
+      {
+       "text": "{嬉|うれ}しくて{泣|な}きそう。",
+       "why": "Câu này nói vui đến sắp khóc."
+      }
+     ]
+    },
+    {
+     "who": "Bạn sắp phỏng vấn",
+     "say": "{明日|あした}、{面接|めんせつ}なんだ。{緊張|きんちょう}する…。",
+     "vi": "Mai mình phỏng vấn. Hồi hộp quá…",
+     "ask": "Bạn động viên.",
+     "options": [
+      {
+       "text": "{大丈夫|だいじょうぶ}だから、{心配|しんぱい}しないで。",
+       "why": "Không sao đâu, đừng lo."
+      },
+      {
+       "text": "{早|はや}く{謝|あやま}ってください。",
+       "why": "Câu này bảo hãy xin lỗi đi."
+      },
+      {
+       "text": "{何|なに}か{嫌|いや}なことあった？",
+       "why": "Câu này hỏi có chuyện không vui à."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "minato",
+   "name": "Minato",
+   "ja": "{港|みなと}",
+   "ward": "27107",
+   "icon": "ferris-wheel",
+   "theme": "Các nơi trong thành phố",
+   "short": "Địa điểm",
+   "tip": "Từ vòng đu quay Tempozan ở quận Minato nhìn được cả thành phố và cảng Osaka.",
+   "groups": [
+    {
+     "name": "Nơi công cộng",
+     "words": [
+      {
+       "ja": "{市役所|しやくしょ}",
+       "vi": "tòa thị chính",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{郵便局|ゆうびんきょく}",
+       "vi": "bưu điện",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{警察署|けいさつしょ}",
+       "vi": "đồn cảnh sát",
+       "cls": "N"
+      },
+      {
+       "ja": "{図書館|としょかん}",
+       "vi": "thư viện",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{美術館|びじゅつかん}",
+       "vi": "bảo tàng mỹ thuật",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{公園|こうえん}",
+       "vi": "công viên",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{水族館|すいぞくかん}",
+       "vi": "thủy cung",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Cửa hàng",
+     "words": [
+      {
+       "ja": "{本屋|ほんや}",
+       "vi": "hiệu sách",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "パン{屋|や}",
+       "vi": "tiệm bánh mì",
+       "cls": "N"
+      },
+      {
+       "ja": "{花屋|はなや}",
+       "vi": "tiệm hoa",
+       "cls": "N"
+      },
+      {
+       "ja": "{薬局|やっきょく}",
+       "vi": "hiệu thuốc",
+       "cls": "N"
+      },
+      {
+       "ja": "{美容院|びよういん}",
+       "vi": "tiệm làm tóc",
+       "cls": "N"
+      },
+      {
+       "ja": "デパート",
+       "vi": "trung tâm thương mại",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{商店街|しょうてんがい}",
+       "vi": "phố mua sắm",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Chỉ vị trí",
+     "words": [
+      {
+       "ja": "{前|まえ}",
+       "vi": "trước",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{後|うし}ろ",
+       "vi": "sau",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{向|む}かい",
+       "vi": "đối diện",
+       "cls": "N"
+      },
+      {
+       "ja": "{間|あいだ}",
+       "vi": "giữa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{近|ちか}く",
+       "vi": "gần",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{遠|とお}い",
+       "vi": "xa",
+       "cls": "Aい",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Làm việc ở đó",
+     "words": [
+      {
+       "ja": "{手紙|てがみ}",
+       "vi": "thư",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{荷物|にもつ}",
+       "vi": "hành lý, bưu kiện",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{借|か}りる",
+       "vi": "mượn, thuê",
+       "cls": "V II"
+      },
+      {
+       "ja": "{予約|よやく}する",
+       "vi": "đặt trước",
+       "cls": "V III"
+      },
+      {
+       "ja": "{引|ひ}っ{越|こ}す",
+       "vi": "chuyển nhà",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{開|あ}く",
+       "vi": "mở cửa",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{閉|し}まる",
+       "vi": "đóng cửa",
+       "cls": "V I"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{近|ちか}くに_はありますか。",
+     "vi": "Gần đây có _ không ạ?",
+     "use": "Hỏi người đi đường.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{薬局|やっきょく}",
+       "vi": "hiệu thuốc"
+      },
+      {
+       "ja": "{郵便局|ゆうびんきょく}",
+       "vi": "bưu điện"
+      },
+      {
+       "ja": "コンビニ",
+       "vi": "cửa hàng tiện lợi"
+      },
+      {
+       "ja": "{公園|こうえん}",
+       "vi": "công viên"
+      }
+     ]
+    },
+    {
+     "ja": "_は{何時|なんじ}に{閉|し}まりますか。",
+     "vi": "_ mấy giờ đóng cửa ạ?",
+     "use": "Giờ mở cửa thì hỏi 何時に開きますか.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{図書館|としょかん}",
+       "vi": "Thư viện"
+      },
+      {
+       "ja": "デパート",
+       "vi": "Trung tâm thương mại"
+      },
+      {
+       "ja": "{市役所|しやくしょ}",
+       "vi": "Tòa thị chính"
+      }
+     ]
+    },
+    {
+     "ja": "{本屋|ほんや}は_にあります。",
+     "vi": "Hiệu sách ở _.",
+     "use": "Địa điểm + に + あります.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{駅|えき}の{前|まえ}",
+       "vi": "trước nhà ga"
+      },
+      {
+       "ja": "{銀行|ぎんこう}の{向|む}かい",
+       "vi": "đối diện ngân hàng"
+      },
+      {
+       "ja": "{花屋|はなや}とパン{屋|や}の{間|あいだ}",
+       "vi": "giữa tiệm hoa và tiệm bánh"
+      }
+     ]
+    },
+    {
+     "ja": "{帰|かえ}りに_に{寄|よ}ってくる。",
+     "vi": "Trên đường về mình ghé _.",
+     "use": "に寄る là ghé vào.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "スーパー",
+       "vi": "siêu thị"
+      },
+      {
+       "ja": "{本屋|ほんや}",
+       "vi": "hiệu sách"
+      },
+      {
+       "ja": "{薬局|やっきょく}",
+       "vi": "hiệu thuốc"
+      }
+     ]
+    },
+    {
+     "ja": "{美容院|びよういん}で_。",
+     "vi": "Mình _ ở tiệm làm tóc.",
+     "use": "Nhờ thợ làm cho mình: thể て + もらう.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{髪|かみ}を{切|き}ってもらった",
+       "vi": "cắt tóc"
+      },
+      {
+       "ja": "{髪|かみ}を{染|そ}めてもらった",
+       "vi": "nhuộm tóc"
+      }
+     ]
+    },
+    {
+     "ja": "この{町|まち}に{引|ひ}っ{越|こ}して、_になります。",
+     "vi": "Tôi chuyển đến khu này được _ rồi.",
+     "use": "になる nói đã được bao lâu.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{半年|はんとし}",
+       "vi": "nửa năm"
+      },
+      {
+       "ja": "{一年|いちねん}",
+       "vi": "một năm"
+      },
+      {
+       "ja": "{三か月|さんかげつ}",
+       "vi": "ba tháng"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Người đi đường",
+     "say": "すみません、{近|ちか}くに{郵便局|ゆうびんきょく}はありますか。",
+     "vi": "Xin lỗi, gần đây có bưu điện không ạ?",
+     "ask": "Có một bưu điện trước nhà ga.",
+     "options": [
+      {
+       "text": "はい、{駅|えき}の{前|まえ}にありますよ。",
+       "why": "Có, ở trước nhà ga đấy ạ."
+      },
+      {
+       "text": "はい、{駅|えき}の{後|うし}ろにありますよ。",
+       "why": "後ろ là phía sau."
+      },
+      {
+       "text": "はい、{郵便局|ゆうびんきょく}に{寄|よ}ってきました。",
+       "why": "Câu này nói bạn vừa ghé bưu điện."
+      }
+     ]
+    },
+    {
+     "who": "Người nhà, qua điện thoại",
+     "say": "{何時|なんじ}に{帰|かえ}る？",
+     "vi": "Mấy giờ về?",
+     "ask": "Bạn sẽ ghé siêu thị nên bảy giờ mới về.",
+     "options": [
+      {
+       "text": "スーパーに{寄|よ}るから、{七時|しちじ}ごろ{帰|かえ}る。",
+       "why": "Mình ghé siêu thị nên khoảng bảy giờ về."
+      },
+      {
+       "text": "スーパーは{七時|しちじ}に{閉|し}まる。",
+       "why": "Câu này nói siêu thị đóng cửa lúc bảy giờ."
+      },
+      {
+       "text": "{七時|しちじ}に{起|お}きる。",
+       "why": "Câu này nói bảy giờ dậy."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sapporo": [
+  {
+   "id": "chuo",
+   "name": "Odori",
+   "ja": "{大通|おおどおり}",
+   "ward": "01101",
+   "icon": "snowflake",
+   "theme": "Thời tiết và tuyết",
+   "short": "Thời tiết",
+   "tip": "Lễ hội tuyết Sapporo tổ chức ở công viên Odori vào tháng 2 hằng năm.",
+   "groups": [
+    {
+     "name": "Thời tiết",
+     "words": [
+      {
+       "ja": "{晴|は}れ",
+       "vi": "trời nắng",
+       "cls": "N"
+      },
+      {
+       "ja": "{曇|くも}り",
+       "vi": "trời nhiều mây",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{雨|あめ}",
+       "vi": "mưa",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{雪|ゆき}",
+       "vi": "tuyết",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{風|かぜ}",
+       "vi": "gió",
+       "cls": "N"
+      },
+      {
+       "ja": "{雷|かみなり}",
+       "vi": "sấm sét",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{台風|たいふう}",
+       "vi": "bão",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{霧|きり}",
+       "vi": "sương mù",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Mùa đông",
+     "words": [
+      {
+       "ja": "{雪|ゆき}だるま",
+       "vi": "người tuyết",
+       "cls": "N"
+      },
+      {
+       "ja": "{氷|こおり}",
+       "vi": "băng, đá",
+       "cls": "N"
+      },
+      {
+       "ja": "{吹雪|ふぶき}",
+       "vi": "bão tuyết",
+       "cls": "N"
+      },
+      {
+       "ja": "ストーブ",
+       "vi": "lò sưởi",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "こたつ",
+       "vi": "bàn sưởi",
+       "cls": "N"
+      },
+      {
+       "ja": "マフラー",
+       "vi": "khăn quàng",
+       "cls": "N"
+      },
+      {
+       "ja": "{長靴|ながぐつ}",
+       "vi": "ủng",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Dự báo",
+     "words": [
+      {
+       "ja": "{天気予報|てんきよほう}",
+       "vi": "dự báo thời tiết",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{気温|きおん}",
+       "vi": "nhiệt độ (không khí)",
+       "cls": "N"
+      },
+      {
+       "ja": "{傘|かさ}",
+       "vi": "ô",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{地震|じしん}",
+       "vi": "động đất",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    },
+    {
+     "name": "Nóng lạnh, thay đổi",
+     "words": [
+      {
+       "ja": "{寒|さむ}い",
+       "vi": "lạnh (thời tiết)",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{暑|あつ}い",
+       "vi": "nóng (thời tiết)",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{暖|あたた}かい",
+       "vi": "ấm áp",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{降|ふ}る",
+       "vi": "rơi (mưa, tuyết)",
+       "cls": "V I"
+      },
+      {
+       "ja": "{止|や}む",
+       "vi": "tạnh",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{積|つ}もる",
+       "vi": "đọng lại, phủ dày",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{滑|すべ}る",
+       "vi": "trượt, trơn",
+       "cls": "V I",
+       "level": "N4"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{天気予報|てんきよほう}によると、{明日|あした}は_そうです。",
+     "vi": "Theo dự báo thì mai _.",
+     "use": "によると … そうです: nghe nói, theo nguồn nào đó.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{雪|ゆき}が{降|ふ}る",
+       "vi": "có tuyết"
+      },
+      {
+       "ja": "{晴|は}れる",
+       "vi": "trời nắng"
+      },
+      {
+       "ja": "{風|かぜ}が{強|つよ}い",
+       "vi": "gió to"
+      }
+     ]
+    },
+    {
+     "ja": "{外|そと}は_よ。",
+     "vi": "Ngoài trời _ đấy.",
+     "use": "Báo cho người trong nhà biết.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "すごく{寒|さむ}い",
+       "vi": "lạnh lắm"
+      },
+      {
+       "ja": "{雪|ゆき}が{降|ふ}ってる",
+       "vi": "đang có tuyết"
+      },
+      {
+       "ja": "{雨|あめ}が{止|や}んだ",
+       "vi": "tạnh mưa rồi"
+      }
+     ]
+    },
+    {
+     "ja": "_から、{気|き}をつけてね。",
+     "vi": "_ nên cẩn thận nhé.",
+     "use": "気をつけて là cẩn thận, giữ gìn.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{道|みち}が{滑|すべ}る",
+       "vi": "Đường trơn"
+      },
+      {
+       "ja": "{霧|きり}が{濃|こ}い",
+       "vi": "Sương mù dày"
+      },
+      {
+       "ja": "{風|かぜ}が{強|つよ}い",
+       "vi": "Gió to"
+      }
+     ]
+    },
+    {
+     "ja": "{傘|かさ}、_。",
+     "vi": "Ô thì _.",
+     "use": "Lược を trong lời nói thân mật.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{持|も}っていったほうがいいよ",
+       "vi": "cậu nên mang theo đấy"
+      },
+      {
+       "ja": "{電車|でんしゃ}に{忘|わす}れちゃった",
+       "vi": "mình để quên trên tàu rồi"
+      },
+      {
+       "ja": "{貸|か}そうか",
+       "vi": "để mình cho mượn nhé"
+      }
+     ]
+    },
+    {
+     "ja": "こんなに_のは{初|はじ}めてです。",
+     "vi": "Lần đầu tôi thấy _ thế này.",
+     "use": "のは初めて là lần đầu trải qua.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{寒|さむ}い",
+       "vi": "lạnh"
+      },
+      {
+       "ja": "{雪|ゆき}が{多|おお}い",
+       "vi": "nhiều tuyết"
+      },
+      {
+       "ja": "{暑|あつ}い",
+       "vi": "nóng"
+      }
+     ]
+    },
+    {
+     "ja": "{寒|さむ}い{日|ひ}は_に{限|かぎ}る。",
+     "vi": "Ngày lạnh thì _ là nhất.",
+     "use": "に限る: không gì bằng.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{鍋|なべ}",
+       "vi": "lẩu"
+      },
+      {
+       "ja": "こたつ",
+       "vi": "ngồi bàn sưởi"
+      },
+      {
+       "ja": "{温泉|おんせん}",
+       "vi": "suối nước nóng"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Người nhà",
+     "say": "{行|い}ってきます。",
+     "vi": "Con đi đây.",
+     "ask": "Ngoài trời đường đóng băng, bạn nhắc cẩn thận.",
+     "options": [
+      {
+       "text": "{道|みち}が{滑|すべ}るから、{気|き}をつけてね。",
+       "why": "Đường trơn nên cẩn thận nhé."
+      },
+      {
+       "text": "{道|みち}が{滑|すべ}ったよ。",
+       "why": "Nói vậy là \"con đường đã trượt\", nghe rất lạ."
+      },
+      {
+       "text": "{傘|かさ}を{電車|でんしゃ}に{忘|わす}れた。",
+       "why": "Câu này kể đã quên ô trên tàu."
+      }
+     ]
+    },
+    {
+     "who": "Bác hàng xóm",
+     "say": "{今日|きょう}は{寒|さむ}いですね。",
+     "vi": "Hôm nay lạnh nhỉ.",
+     "ask": "Bạn đồng tình và nói mai nghe bảo có tuyết.",
+     "options": [
+      {
+       "text": "そうですね。{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
+       "why": "Vâng. Nghe nói mai có tuyết ạ."
+      },
+      {
+       "text": "そうですね。{昨日|きのう}{雪|ゆき}が{止|や}みました。",
+       "why": "Câu này nói hôm qua tuyết đã ngừng."
+      },
+      {
+       "text": "いいえ、{暖|あたた}かいです。",
+       "why": "Câu này bảo không, trời ấm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kita",
+   "name": "Kita",
+   "ja": "{北|きた}",
+   "ward": "01102",
+   "icon": "stethoscope",
+   "theme": "Cơ thể và sức khỏe",
+   "short": "Sức khỏe",
+   "tip": "Quận Kita có Đại học Hokkaido và bệnh viện của trường.",
+   "groups": [
+    {
+     "name": "Đầu và mặt",
+     "words": [
+      {
+       "ja": "{頭|あたま}",
+       "vi": "đầu",
+       "cls": "N"
+      },
+      {
+       "ja": "{顔|かお}",
+       "vi": "mặt",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{目|め}",
+       "vi": "mắt",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{耳|みみ}",
+       "vi": "tai",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{鼻|はな}",
+       "vi": "mũi",
+       "cls": "N"
+      },
+      {
+       "ja": "{口|くち}",
+       "vi": "miệng",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{歯|は}",
+       "vi": "răng",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{髪|かみ}",
+       "vi": "tóc",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Thân mình",
+     "words": [
+      {
+       "ja": "{首|くび}",
+       "vi": "cổ",
+       "cls": "N"
+      },
+      {
+       "ja": "{肩|かた}",
+       "vi": "vai",
+       "cls": "N"
+      },
+      {
+       "ja": "{手|て}",
+       "vi": "tay",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{足|あし}",
+       "vi": "chân",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{背中|せなか}",
+       "vi": "lưng",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "お{腹|なか}",
+       "vi": "bụng",
+       "cls": "N"
+      },
+      {
+       "ja": "{喉|のど}",
+       "vi": "họng",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Khi ốm",
+     "words": [
+      {
+       "ja": "{風邪|かぜ}",
+       "vi": "cảm",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{熱|ねつ}",
+       "vi": "sốt",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{咳|せき}",
+       "vi": "ho",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{怪我|けが}",
+       "vi": "vết thương",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "{薬|くすり}",
+       "vi": "thuốc",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{病院|びょういん}",
+       "vi": "bệnh viện",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{花粉症|かふんしょう}",
+       "vi": "dị ứng phấn hoa",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Sức khỏe",
+     "words": [
+      {
+       "ja": "{痛|いた}い",
+       "vi": "đau",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{元気|げんき}",
+       "vi": "khỏe",
+       "cls": "Aな"
+      },
+      {
+       "ja": "{治|なお}る",
+       "vi": "khỏi bệnh",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{休|やす}む",
+       "vi": "nghỉ",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "{太|ふと}る",
+       "vi": "béo lên",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{痩|や}せる",
+       "vi": "gầy đi",
+       "cls": "V II",
+       "level": "N4"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{朝|あさ}から_が{痛|いた}い。",
+     "vi": "Từ sáng đến giờ mình đau _.",
+     "use": "Than với người nhà hoặc bạn.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{頭|あたま}",
+       "vi": "đầu"
+      },
+      {
+       "ja": "お{腹|なか}",
+       "vi": "bụng"
+      },
+      {
+       "ja": "{肩|かた}",
+       "vi": "vai"
+      },
+      {
+       "ja": "{喉|のど}",
+       "vi": "họng"
+      }
+     ]
+    },
+    {
+     "ja": "{風邪|かぜ}を{引|ひ}いて、_。",
+     "vi": "Mình bị cảm nên _.",
+     "use": "風邪を引く là bị cảm.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{声|こえ}が{出|で}ない",
+       "vi": "mất tiếng"
+      },
+      {
+       "ja": "{学校|がっこう}を{休|やす}んだ",
+       "vi": "nghỉ học"
+      },
+      {
+       "ja": "{咳|せき}が{止|と}まらない",
+       "vi": "ho mãi không dứt"
+      }
+     ]
+    },
+    {
+     "ja": "{体|からだ}のために、_ようにしています。",
+     "vi": "Vì sức khỏe, tôi cố gắng _.",
+     "use": "ようにする là cố giữ thói quen.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{早|はや}く{寝|ね}る",
+       "vi": "ngủ sớm"
+      },
+      {
+       "ja": "{野菜|やさい}を{食|た}べる",
+       "vi": "ăn rau"
+      },
+      {
+       "ja": "{毎日|まいにち}{歩|ある}く",
+       "vi": "đi bộ hằng ngày"
+      }
+     ]
+    },
+    {
+     "ja": "{無理|むり}しないで、_。",
+     "vi": "Đừng cố quá, _.",
+     "use": "Lời quan tâm khi người khác mệt.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{早|はや}く{休|やす}んで",
+       "vi": "nghỉ sớm đi"
+      },
+      {
+       "ja": "{病院|びょういん}に{行|い}って",
+       "vi": "đi bệnh viện đi"
+      },
+      {
+       "ja": "{薬|くすり}を{飲|の}んで",
+       "vi": "uống thuốc đi"
+      }
+     ]
+    },
+    {
+     "ja": "_ら、{会|あ}おうね。",
+     "vi": "Khi nào _ thì gặp nhau nhé.",
+     "use": "Thể たら: sau khi, khi nào.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{風邪|かぜ}が{治|なお}った",
+       "vi": "khỏi cảm"
+      },
+      {
+       "ja": "{熱|ねつ}が{下|さ}がった",
+       "vi": "hạ sốt"
+      },
+      {
+       "ja": "{元気|げんき}になった",
+       "vi": "khỏe lại"
+      }
+     ]
+    },
+    {
+     "ja": "{最近|さいきん}ちょっと_。",
+     "vi": "Dạo này mình hơi _.",
+     "use": "Chuyện phiếm về cơ thể.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{太|ふと}ったかも",
+       "vi": "béo lên thì phải"
+      },
+      {
+       "ja": "{疲|つか}れ{気味|ぎみ}だ",
+       "vi": "mệt mỏi"
+      },
+      {
+       "ja": "{寝不足|ねぶそく}だ",
+       "vi": "thiếu ngủ"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Bạn cùng lớp",
+     "say": "{顔色|かおいろ}が{悪|わる}いよ。{大丈夫|だいじょうぶ}？",
+     "vi": "Sắc mặt cậu kém lắm. Có sao không?",
+     "ask": "Bạn đau đầu từ sáng.",
+     "options": [
+      {
+       "text": "{朝|あさ}から{頭|あたま}が{痛|いた}いんだ。",
+       "why": "Mình đau đầu từ sáng."
+      },
+      {
+       "text": "{朝|あさ}ご{飯|はん}を{食|た}べたよ。",
+       "why": "Câu này nói đã ăn sáng rồi."
+      },
+      {
+       "text": "もう{風邪|かぜ}が{治|なお}ったよ。",
+       "why": "Câu này nói đã khỏi cảm."
+      }
+     ]
+    },
+    {
+     "who": "Đồng nghiệp",
+     "say": "{風邪|かぜ}を{引|ひ}いちゃって…。",
+     "vi": "Tôi bị cảm mất rồi…",
+     "ask": "Bạn khuyên đừng cố và nghỉ sớm.",
+     "options": [
+      {
+       "text": "{無理|むり}しないで、{早|はや}く{休|やす}んでください。",
+       "why": "Đừng cố quá, nghỉ sớm đi ạ."
+      },
+      {
+       "text": "{頑張|がんば}って、{残業|ざんぎょう}してください。",
+       "why": "Câu này bảo cố làm thêm giờ đi."
+      },
+      {
+       "text": "{最近|さいきん}、{太|ふと}ったかも。",
+       "why": "Câu này nói dạo này mình béo lên."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyohira",
+   "name": "Toyohira",
+   "ja": "{豊平|とよひら}",
+   "ward": "01105",
+   "icon": "football",
+   "theme": "Thể thao và vận động",
+   "short": "Thể thao",
+   "tip": "Sân vận động mái vòm Sapporo Dome nằm ở quận Toyohira.",
+   "groups": [
+    {
+     "name": "Môn thể thao",
+     "words": [
+      {
+       "ja": "{野球|やきゅう}",
+       "vi": "bóng chày",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "サッカー",
+       "vi": "bóng đá",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{水泳|すいえい}",
+       "vi": "bơi lội",
+       "cls": "N"
+      },
+      {
+       "ja": "バレーボール",
+       "vi": "bóng chuyền",
+       "cls": "N"
+      },
+      {
+       "ja": "{卓球|たっきゅう}",
+       "vi": "bóng bàn",
+       "cls": "N"
+      },
+      {
+       "ja": "スキー",
+       "vi": "trượt tuyết",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{柔道|じゅうどう}",
+       "vi": "judo",
+       "cls": "N"
+      },
+      {
+       "ja": "{相撲|すもう}",
+       "vi": "sumo",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    },
+    {
+     "name": "Thi đấu",
+     "words": [
+      {
+       "ja": "{試合|しあい}",
+       "vi": "trận đấu",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{選手|せんしゅ}",
+       "vi": "vận động viên",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "チーム",
+       "vi": "đội",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{点|てん}",
+       "vi": "điểm",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{優勝|ゆうしょう}",
+       "vi": "vô địch",
+       "cls": "N"
+      },
+      {
+       "ja": "{応援|おうえん}する",
+       "vi": "cổ vũ",
+       "cls": "V III"
+      }
+     ]
+    },
+    {
+     "name": "Vận động",
+     "words": [
+      {
+       "ja": "{走|はし}る",
+       "vi": "chạy",
+       "cls": "V I"
+      },
+      {
+       "ja": "{泳|およ}ぐ",
+       "vi": "bơi",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "{投|な}げる",
+       "vi": "ném",
+       "cls": "V II"
+      },
+      {
+       "ja": "{打|う}つ",
+       "vi": "đánh (bóng)",
+       "cls": "V I"
+      },
+      {
+       "ja": "{蹴|け}る",
+       "vi": "đá",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{跳|と}ぶ",
+       "vi": "nhảy",
+       "cls": "V I"
+      },
+      {
+       "ja": "{登|のぼ}る",
+       "vi": "leo",
+       "cls": "V I",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Thắng thua",
+     "words": [
+      {
+       "ja": "{勝|か}つ",
+       "vi": "thắng",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "{負|ま}ける",
+       "vi": "thua",
+       "cls": "V II",
+       "level": "N5"
+      },
+      {
+       "ja": "{練習|れんしゅう}する",
+       "vi": "luyện tập",
+       "cls": "V III",
+       "level": "N5"
+      },
+      {
+       "ja": "{強|つよ}い",
+       "vi": "mạnh",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{弱|よわ}い",
+       "vi": "yếu",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{速|はや}い",
+       "vi": "nhanh",
+       "cls": "Aい",
+       "level": "N5"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "{週|しゅう}に_、{運動|うんどう}しています。",
+     "vi": "Tôi tập thể dục _ một tuần.",
+     "use": "週に là mỗi tuần.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{一回|いっかい}",
+       "vi": "một lần"
+      },
+      {
+       "ja": "{二回|にかい}",
+       "vi": "hai lần"
+      },
+      {
+       "ja": "{三回|さんかい}くらい",
+       "vi": "khoảng ba lần"
+      }
+     ]
+    },
+    {
+     "ja": "_{選手|せんしゅ}になりたかった。",
+     "vi": "Mình từng muốn làm vận động viên _.",
+     "use": "なりたい đổi sang quá khứ.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "サッカー",
+       "vi": "bóng đá"
+      },
+      {
+       "ja": "{水泳|すいえい}",
+       "vi": "bơi"
+      },
+      {
+       "ja": "{野球|やきゅう}",
+       "vi": "bóng chày"
+      }
+     ]
+    },
+    {
+     "ja": "_ば、{上手|じょうず}になるよ。",
+     "vi": "_ thì sẽ giỏi lên đấy.",
+     "use": "Thể ば: nếu làm vậy thì. Lời động viên.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{練習|れんしゅう}すれ",
+       "vi": "Nếu luyện tập"
+      },
+      {
+       "ja": "{毎日|まいにち}{続|つづ}けれ",
+       "vi": "Nếu ngày nào cũng tập"
+      },
+      {
+       "ja": "{諦|あきら}めなけれ",
+       "vi": "Nếu không bỏ cuộc"
+      }
+     ]
+    },
+    {
+     "ja": "{昨日|きのう}の{試合|しあい}、_ね。",
+     "vi": "Trận hôm qua _ nhỉ.",
+     "use": "Chuyện để nói với đồng nghiệp.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{惜|お}しかった",
+       "vi": "tiếc thật"
+      },
+      {
+       "ja": "すごかった",
+       "vi": "đỉnh thật"
+      },
+      {
+       "ja": "{負|ま}けちゃった",
+       "vi": "thua mất rồi"
+      }
+     ]
+    },
+    {
+     "ja": "{久|ひさ}しぶりに_ら、{疲|つか}れた。",
+     "vi": "Lâu lắm mới _ nên mệt quá.",
+     "use": "久しぶりに là sau một thời gian dài.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{走|はし}った",
+       "vi": "chạy"
+      },
+      {
+       "ja": "{泳|およ}いだ",
+       "vi": "bơi"
+      },
+      {
+       "ja": "{山|やま}に{登|のぼ}った",
+       "vi": "leo núi"
+      }
+     ]
+    },
+    {
+     "ja": "{歩|ある}くより、_ほうが{速|はや}いよ。",
+     "vi": "_ nhanh hơn đi bộ đấy.",
+     "use": "So sánh hai cách: より … ほうが.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{走|はし}った",
+       "vi": "Chạy"
+      },
+      {
+       "ja": "{自転車|じてんしゃ}で{行|い}った",
+       "vi": "Đi xe đạp"
+      },
+      {
+       "ja": "{電車|でんしゃ}に{乗|の}った",
+       "vi": "Đi tàu"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Đồng nghiệp",
+     "say": "{何|なに}か{運動|うんどう}していますか。",
+     "vi": "Bạn có tập môn gì không?",
+     "ask": "Bạn đi bơi tuần hai lần.",
+     "options": [
+      {
+       "text": "{週|しゅう}に{二回|にかい}、{泳|およ}いでいます。",
+       "why": "Tôi bơi tuần hai lần."
+      },
+      {
+       "text": "{二時間|にじかん}{寝|ね}ました。",
+       "why": "Câu này nói bạn ngủ hai tiếng."
+      },
+      {
+       "text": "{水泳|すいえい}{選手|せんしゅ}になりたかったです。",
+       "why": "Câu này nói từng muốn làm vận động viên bơi."
+      }
+     ]
+    },
+    {
+     "who": "Bạn thân",
+     "say": "{試合|しあい}、{負|ま}けちゃった…。",
+     "vi": "Mình thua trận rồi…",
+     "ask": "Bạn an ủi.",
+     "options": [
+      {
+       "text": "{惜|お}しかったね。{次|つぎ}は{勝|か}てるよ。",
+       "why": "Tiếc nhỉ. Lần sau sẽ thắng thôi."
+      },
+      {
+       "text": "おめでとう！{優勝|ゆうしょう}だね。",
+       "why": "Câu này chúc mừng vô địch."
+      },
+      {
+       "text": "{弱|よわ}いからだよ。",
+       "why": "Câu này nói \"tại cậu yếu\", nghe rất phũ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "minami",
+   "name": "Jozankei",
+   "ja": "{定山渓|じょうざんけい}",
+   "ward": "01106",
+   "icon": "tent",
+   "theme": "Núi, cắm trại và nghỉ ngơi",
+   "short": "Dã ngoại",
+   "tip": "Làng suối nước nóng Jozankei nằm giữa núi ở quận Minami.",
+   "groups": [
+    {
+     "name": "Đi núi",
+     "words": [
+      {
+       "ja": "{山登|やまのぼ}り",
+       "vi": "leo núi",
+       "cls": "N"
+      },
+      {
+       "ja": "{地図|ちず}",
+       "vi": "bản đồ",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{道|みち}",
+       "vi": "đường",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{坂|さか}",
+       "vi": "dốc",
+       "cls": "N",
+       "level": "N3"
+      },
+      {
+       "ja": "{頂上|ちょうじょう}",
+       "vi": "đỉnh núi",
+       "cls": "N"
+      },
+      {
+       "ja": "{滝|たき}",
+       "vi": "thác nước",
+       "cls": "N"
+      },
+      {
+       "ja": "{湖|みずうみ}",
+       "vi": "hồ",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{谷|たに}",
+       "vi": "thung lũng",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Cắm trại",
+     "words": [
+      {
+       "ja": "テント",
+       "vi": "lều",
+       "cls": "N"
+      },
+      {
+       "ja": "{寝袋|ねぶくろ}",
+       "vi": "túi ngủ",
+       "cls": "N"
+      },
+      {
+       "ja": "{火|ひ}",
+       "vi": "lửa",
+       "cls": "N"
+      },
+      {
+       "ja": "{薪|まき}",
+       "vi": "củi",
+       "cls": "N"
+      },
+      {
+       "ja": "{懐中電灯|かいちゅうでんとう}",
+       "vi": "đèn pin",
+       "cls": "N"
+      },
+      {
+       "ja": "{水筒|すいとう}",
+       "vi": "bình nước",
+       "cls": "N"
+      },
+      {
+       "ja": "お{弁当|べんとう}",
+       "vi": "cơm hộp",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Nghỉ ngơi",
+     "words": [
+      {
+       "ja": "{温泉|おんせん}",
+       "vi": "suối nước nóng",
+       "cls": "N"
+      },
+      {
+       "ja": "{旅館|りょかん}",
+       "vi": "quán trọ kiểu Nhật",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{露天風呂|ろてんぶろ}",
+       "vi": "bể tắm ngoài trời",
+       "cls": "N"
+      },
+      {
+       "ja": "{浴衣|ゆかた}",
+       "vi": "áo yukata",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{休|やす}み",
+       "vi": "ngày nghỉ",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Làm gì, thế nào",
+     "words": [
+      {
+       "ja": "{泊|と}まる",
+       "vi": "ở lại qua đêm",
+       "cls": "V I",
+       "level": "N5"
+      },
+      {
+       "ja": "{運|はこ}ぶ",
+       "vi": "mang, vác",
+       "cls": "V I"
+      },
+      {
+       "ja": "{迷|まよ}う",
+       "vi": "lạc đường",
+       "cls": "V I",
+       "level": "N3"
+      },
+      {
+       "ja": "{準備|じゅんび}する",
+       "vi": "chuẩn bị",
+       "cls": "V III"
+      },
+      {
+       "ja": "{危|あぶ}ない",
+       "vi": "nguy hiểm",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{深|ふか}い",
+       "vi": "sâu",
+       "cls": "Aい"
+      },
+      {
+       "ja": "{静|しず}か",
+       "vi": "yên tĩnh",
+       "cls": "Aな"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "_のを{忘|わす}れないでね。",
+     "vi": "Đừng quên _ nhé.",
+     "use": "のを忘れないで là nhắc đừng quên việc gì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{水筒|すいとう}を{持|も}ってくる",
+       "vi": "mang bình nước"
+      },
+      {
+       "ja": "{地図|ちず}を{見|み}る",
+       "vi": "xem bản đồ"
+      },
+      {
+       "ja": "{火|ひ}を{消|け}す",
+       "vi": "dập lửa"
+      }
+     ]
+    },
+    {
+     "ja": "{今度|こんど}の{休|やす}みは、_と{思|おも}っています。",
+     "vi": "Kỳ nghỉ tới tôi định _.",
+     "use": "Thể ý chí + と思っている: đang có ý định.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{温泉|おんせん}に{行|い}こう",
+       "vi": "đi suối nước nóng"
+      },
+      {
+       "ja": "{山|やま}に{登|のぼ}ろう",
+       "vi": "leo núi"
+      },
+      {
+       "ja": "{家|いえ}でゆっくりしよう",
+       "vi": "ở nhà nghỉ ngơi"
+      }
+     ]
+    },
+    {
+     "ja": "{道|みち}に{迷|まよ}ったら、_。",
+     "vi": "Nếu lạc đường thì _.",
+     "use": "たら nêu giả định.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{電話|でんわ}して",
+       "vi": "gọi mình nhé"
+      },
+      {
+       "ja": "{誰|だれ}かに{聞|き}こう",
+       "vi": "hỏi ai đó đi"
+      },
+      {
+       "ja": "{地図|ちず}を{見|み}よう",
+       "vi": "xem bản đồ đi"
+      }
+     ]
+    },
+    {
+     "ja": "_ば、{間|ま}に{合|あ}うよ。",
+     "vi": "_ thì kịp đấy.",
+     "use": "Thể ば: nếu làm vậy thì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{今|いま}{出|で}れ",
+       "vi": "Nếu đi ngay"
+      },
+      {
+       "ja": "{急|いそ}げ",
+       "vi": "Nếu nhanh lên"
+      },
+      {
+       "ja": "{走|はし}れ",
+       "vi": "Nếu chạy"
+      }
+     ]
+    },
+    {
+     "ja": "{危|あぶ}ないから、_な。",
+     "vi": "Nguy hiểm đấy, đừng _.",
+     "use": "Thể từ điển + な: cấm, mạnh. Chỉ dùng với người thân.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{触|さわ}る",
+       "vi": "sờ vào"
+      },
+      {
+       "ja": "{入|はい}る",
+       "vi": "vào"
+      },
+      {
+       "ja": "{走|はし}る",
+       "vi": "chạy"
+      }
+     ]
+    },
+    {
+     "ja": "{温泉|おんせん}に{入|はい}ると、_。",
+     "vi": "Ngâm suối nước nóng là _.",
+     "use": "と: hễ thì.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{気持|きも}ちがいい",
+       "vi": "thấy dễ chịu"
+      },
+      {
+       "ja": "{疲|つか}れが{取|と}れる",
+       "vi": "hết mệt"
+      },
+      {
+       "ja": "よく{眠|ねむ}れる",
+       "vi": "ngủ ngon"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Đồng nghiệp",
+     "say": "{今度|こんど}の{休|やす}みは{何|なに}をしますか。",
+     "vi": "Kỳ nghỉ tới bạn làm gì?",
+     "ask": "Bạn định đi suối nước nóng.",
+     "options": [
+      {
+       "text": "{温泉|おんせん}に{行|い}こうと{思|おも}っています。",
+       "why": "Tôi định đi suối nước nóng."
+      },
+      {
+       "text": "{温泉|おんせん}に{行|い}ってきました。",
+       "why": "Câu này nói bạn vừa đi về."
+      },
+      {
+       "text": "{温泉|おんせん}に{入|はい}ってください。",
+       "why": "Câu này mời người khác vào tắm."
+      }
+     ]
+    },
+    {
+     "who": "Bạn đi cùng",
+     "say": "{道|みち}、わかる？",
+     "vi": "Cậu biết đường không?",
+     "ask": "Hình như hai người bị lạc, bạn muốn xem bản đồ.",
+     "options": [
+      {
+       "text": "{迷|まよ}ったかも。{地図|ちず}を{見|み}よう。",
+       "why": "Hình như lạc rồi. Xem bản đồ đi."
+      },
+      {
+       "text": "{大丈夫|だいじょうぶ}。{頂上|ちょうじょう}に{着|つ}いた。",
+       "why": "Câu này nói đã tới đỉnh."
+      },
+      {
+       "text": "{危|あぶ}ないから、{走|はし}るな。",
+       "why": "Câu này nhắc đừng chạy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nishi",
+   "name": "Nishi",
+   "ja": "{西|にし}",
+   "ward": "01107",
+   "icon": "cookie",
+   "theme": "Bánh ngọt và trái cây",
+   "short": "Bánh ngọt",
+   "tip": "Công viên bánh quy Shiroi Koibito nằm ở quận Nishi. Hokkaido nổi tiếng về sữa và bơ.",
+   "groups": [
+    {
+     "name": "Trái cây",
+     "words": [
+      {
+       "ja": "りんご",
+       "vi": "táo",
+       "cls": "N"
+      },
+      {
+       "ja": "みかん",
+       "vi": "quýt",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{苺|いちご}",
+       "vi": "dâu tây",
+       "cls": "N"
+      },
+      {
+       "ja": "{葡萄|ぶどう}",
+       "vi": "nho",
+       "cls": "N"
+      },
+      {
+       "ja": "{桃|もも}",
+       "vi": "đào",
+       "cls": "N"
+      },
+      {
+       "ja": "{梨|なし}",
+       "vi": "lê",
+       "cls": "N"
+      },
+      {
+       "ja": "メロン",
+       "vi": "dưa lưới",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "バナナ",
+       "vi": "chuối",
+       "cls": "N"
+      },
+      {
+       "ja": "スイカ",
+       "vi": "dưa hấu",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Bánh kẹo",
+     "words": [
+      {
+       "ja": "お{菓子|かし}",
+       "vi": "bánh kẹo",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "ケーキ",
+       "vi": "bánh kem",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "クッキー",
+       "vi": "bánh quy",
+       "cls": "N"
+      },
+      {
+       "ja": "チョコレート",
+       "vi": "sô-cô-la",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{飴|あめ}",
+       "vi": "kẹo",
+       "cls": "N"
+      },
+      {
+       "ja": "{大福|だいふく}",
+       "vi": "bánh nếp nhân đậu",
+       "cls": "N"
+      },
+      {
+       "ja": "{煎餅|せんべい}",
+       "vi": "bánh gạo",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Nguyên liệu",
+     "words": [
+      {
+       "ja": "バター",
+       "vi": "bơ",
+       "cls": "N"
+      },
+      {
+       "ja": "チーズ",
+       "vi": "phô mai",
+       "cls": "N"
+      },
+      {
+       "ja": "{小麦粉|こむぎこ}",
+       "vi": "bột mì",
+       "cls": "N"
+      },
+      {
+       "ja": "{蜂蜜|はちみつ}",
+       "vi": "mật ong",
+       "cls": "N"
+      },
+      {
+       "ja": "{砂糖|さとう}",
+       "vi": "đường",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Làm bánh, mô tả",
+     "words": [
+      {
+       "ja": "{焼|や}ける",
+       "vi": "chín (nướng)",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{分|わ}ける",
+       "vi": "chia",
+       "cls": "V II",
+       "level": "N4"
+      },
+      {
+       "ja": "{配|くば}る",
+       "vi": "phát, chia cho mọi người",
+       "cls": "V I",
+       "level": "N4"
+      },
+      {
+       "ja": "{甘|あま}い",
+       "vi": "ngọt",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{柔|やわ}らかい",
+       "vi": "mềm",
+       "cls": "Aい"
+      },
+      {
+       "ja": "{硬|かた}い",
+       "vi": "cứng",
+       "cls": "Aい",
+       "level": "N3"
+      },
+      {
+       "ja": "{半分|はんぶん}",
+       "vi": "một nửa",
+       "cls": "N"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "よかったら、_どうぞ。",
+     "vi": "Mời bạn _ nhé.",
+     "use": "よかったら là lời mời nhẹ nhàng.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "お{菓子|かし}",
+       "vi": "ăn bánh kẹo"
+      },
+      {
+       "ja": "これ",
+       "vi": "dùng cái này"
+      },
+      {
+       "ja": "もう{一|ひと}つ",
+       "vi": "lấy thêm một cái"
+      }
+     ]
+    },
+    {
+     "ja": "{甘|あま}いものを_。",
+     "vi": "Đồ ngọt thì mình _.",
+     "use": "甘いもの là đồ ngọt nói chung.",
+     "pos": "v",
+     "fill": [
+      {
+       "ja": "{食|た}べすぎた",
+       "vi": "ăn nhiều quá rồi"
+      },
+      {
+       "ja": "{我慢|がまん}している",
+       "vi": "đang nhịn"
+      },
+      {
+       "ja": "やめられない",
+       "vi": "không bỏ được"
+      }
+     ]
+    },
+    {
+     "ja": "_の{味|あじ}がする。",
+     "vi": "Có vị _.",
+     "use": "味がする là có vị. Mùi thì 匂いがする.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{苺|いちご}",
+       "vi": "dâu"
+      },
+      {
+       "ja": "{蜂蜜|はちみつ}",
+       "vi": "mật ong"
+      },
+      {
+       "ja": "バター",
+       "vi": "bơ"
+      }
+     ]
+    },
+    {
+     "ja": "ケーキ、_{分|わ}けよう。",
+     "vi": "Bánh kem chia _ đi.",
+     "use": "Rủ cùng làm: thể ý chí.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{半分|はんぶん}に",
+       "vi": "đôi"
+      },
+      {
+       "ja": "みんなで",
+       "vi": "cho mọi người"
+      },
+      {
+       "ja": "{三|みっ}つに",
+       "vi": "làm ba"
+      }
+     ]
+    },
+    {
+     "ja": "これ、_が{焼|や}いたの？",
+     "vi": "Cái này _ nướng à?",
+     "use": "の cuối câu để hỏi thân mật.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "お{母|かあ}さん",
+       "vi": "mẹ cậu"
+      },
+      {
+       "ja": "お{父|とう}さん",
+       "vi": "bố cậu"
+      },
+      {
+       "ja": "{妹|いもうと}さん",
+       "vi": "em gái cậu"
+      }
+     ]
+    },
+    {
+     "ja": "_って、{今|いま}が{一番|いちばん}おいしいよね。",
+     "vi": "_ thì giờ là ngon nhất nhỉ.",
+     "use": "って nêu chủ đề, thân mật.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{桃|もも}",
+       "vi": "Đào"
+      },
+      {
+       "ja": "スイカ",
+       "vi": "Dưa hấu"
+      },
+      {
+       "ja": "みかん",
+       "vi": "Quýt"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Đồng nghiệp",
+     "say": "{旅行|りょこう}のお{土産|みやげ}です。よかったらどうぞ。",
+     "vi": "Quà đi du lịch đây. Bạn dùng thử nhé.",
+     "ask": "Bạn nhận và cảm ơn.",
+     "options": [
+      {
+       "text": "ありがとうございます。いただきます。",
+       "why": "Cảm ơn bạn. Tôi xin phép nhận."
+      },
+      {
+       "text": "{旅行|りょこう}に{行|い}きたいです。",
+       "why": "Câu này nói muốn đi du lịch."
+      },
+      {
+       "text": "いいえ、{硬|かた}いです。",
+       "why": "Câu này chê cứng."
+      }
+     ]
+    },
+    {
+     "who": "Bạn thân",
+     "say": "ケーキが{一|ひと}つしかない。",
+     "vi": "Chỉ còn một cái bánh.",
+     "ask": "Bạn rủ chia đôi.",
+     "options": [
+      {
+       "text": "{半分|はんぶん}に{分|わ}けよう。",
+       "why": "Chia đôi đi."
+      },
+      {
+       "text": "{全部|ぜんぶ}{食|た}べてしまった。",
+       "why": "Câu này nói lỡ ăn hết rồi."
+      },
+      {
+       "text": "{苺|いちご}の{味|あじ}がする。",
+       "why": "Câu này nói có vị dâu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "higashi",
+   "name": "Higashi",
+   "ja": "{東|ひがし}",
+   "ward": "01103",
+   "icon": "shapes",
+   "theme": "Hình dạng, vị trí và số lượng",
+   "short": "Hình dạng",
+   "tip": "Công viên Moerenuma ở quận Higashi do nhà điêu khắc Isamu Noguchi thiết kế, có đồi và kim tự tháp kính.",
+   "groups": [
+    {
+     "name": "Hình dạng",
+     "words": [
+      {
+       "ja": "{丸|まる}",
+       "vi": "hình tròn",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{三角|さんかく}",
+       "vi": "hình tam giác",
+       "cls": "N"
+      },
+      {
+       "ja": "{四角|しかく}",
+       "vi": "hình vuông",
+       "cls": "N"
+      },
+      {
+       "ja": "{線|せん}",
+       "vi": "đường kẻ",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{点|てん}",
+       "vi": "chấm",
+       "cls": "N",
+       "level": "N4"
+      },
+      {
+       "ja": "{形|かたち}",
+       "vi": "hình dạng",
+       "cls": "N",
+       "level": "N4"
+      }
+     ]
+    },
+    {
+     "name": "Kích thước",
+     "words": [
+      {
+       "ja": "{長|なが}い",
+       "vi": "dài",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{短|みじか}い",
+       "vi": "ngắn",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{太|ふと}い",
+       "vi": "to, dày (vật tròn dài)",
+       "cls": "Aい"
+      },
+      {
+       "ja": "{細|ほそ}い",
+       "vi": "mảnh",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{広|ひろ}い",
+       "vi": "rộng",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{狭|せま}い",
+       "vi": "hẹp, chật",
+       "cls": "Aい",
+       "level": "N5"
+      },
+      {
+       "ja": "{厚|あつ}い",
+       "vi": "dày",
+       "cls": "Aい",
+       "level": "N4"
+      },
+      {
+       "ja": "{軽|かる}い",
+       "vi": "nhẹ",
+       "cls": "Aい",
+       "level": "N5"
+      }
+     ]
+    },
+    {
+     "name": "Vị trí",
+     "words": [
+      {
+       "ja": "{上|うえ}",
+       "vi": "trên",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{下|した}",
+       "vi": "dưới",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{中|なか}",
+       "vi": "trong",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{外|そと}",
+       "vi": "ngoài",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{横|よこ}",
+       "vi": "bên cạnh, ngang",
+       "cls": "N"
+      },
+      {
+       "ja": "{真|ま}ん{中|なか}",
+       "vi": "chính giữa",
+       "cls": "N"
+      }
+     ]
+    },
+    {
+     "name": "Đếm",
+     "words": [
+      {
+       "ja": "{一|ひと}つ",
+       "vi": "một cái",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{二人|ふたり}",
+       "vi": "hai người",
+       "cls": "N",
+       "level": "N5"
+      },
+      {
+       "ja": "{三本|さんぼん}",
+       "vi": "ba (vật dài)",
+       "cls": "N"
+      },
+      {
+       "ja": "{四枚|よんまい}",
+       "vi": "bốn (vật mỏng)",
+       "cls": "N"
+      },
+      {
+       "ja": "{五匹|ごひき}",
+       "vi": "năm (con nhỏ)",
+       "cls": "N"
+      },
+      {
+       "ja": "{六冊|ろくさつ}",
+       "vi": "sáu (quyển)",
+       "cls": "N"
+      },
+      {
+       "ja": "{全部|ぜんぶ}",
+       "vi": "tất cả",
+       "cls": "N",
+       "level": "N5"
+      }
+     ]
+    }
+   ],
+   "patterns": [
+    {
+     "ja": "テーブルの_に{置|お}いてください。",
+     "vi": "Hãy đặt ở _ bàn.",
+     "use": "Danh từ + の + vị trí.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{上|うえ}",
+       "vi": "trên"
+      },
+      {
+       "ja": "{下|した}",
+       "vi": "dưới"
+      },
+      {
+       "ja": "{横|よこ}",
+       "vi": "cạnh"
+      },
+      {
+       "ja": "{真|ま}ん{中|なか}",
+       "vi": "chính giữa"
+      }
+     ]
+    },
+    {
+     "ja": "もう{少|すこ}し_ほうがいい。",
+     "vi": "_ hơn chút nữa thì tốt hơn.",
+     "use": "So với thứ đang có.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{大|おお}きい",
+       "vi": "To"
+      },
+      {
+       "ja": "{長|なが}い",
+       "vi": "Dài"
+      },
+      {
+       "ja": "{軽|かる}い",
+       "vi": "Nhẹ"
+      },
+      {
+       "ja": "{広|ひろ}い",
+       "vi": "Rộng"
+      }
+     ]
+    },
+    {
+     "ja": "{卵|たまご}を_{買|か}ってきて。",
+     "vi": "Mua _ trứng về nhé.",
+     "use": "Số lượng đặt ngay trước động từ, không cần trợ từ.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{六個|ろっこ}",
+       "vi": "sáu quả"
+      },
+      {
+       "ja": "{一|ひと}パック",
+       "vi": "một vỉ"
+      },
+      {
+       "ja": "{少|すこ}し",
+       "vi": "một ít"
+      }
+     ]
+    },
+    {
+     "ja": "この{部屋|へや}は_けど、{住|す}みやすい。",
+     "vi": "Căn phòng này _ nhưng dễ sống.",
+     "use": "Bỏ ます + やすい: dễ làm gì.",
+     "pos": "a",
+     "fill": [
+      {
+       "ja": "{狭|せま}い",
+       "vi": "chật"
+      },
+      {
+       "ja": "{古|ふる}い",
+       "vi": "cũ"
+      },
+      {
+       "ja": "{駅|えき}から{遠|とお}い",
+       "vi": "xa ga"
+      }
+     ]
+    },
+    {
+     "ja": "{引|ひ}き{出|だ}しの{中|なか}に_が{入|はい}っています。",
+     "vi": "Trong ngăn kéo có _.",
+     "use": "入っている là đang nằm bên trong.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "はさみ",
+       "vi": "kéo"
+      },
+      {
+       "ja": "{鍵|かぎ}",
+       "vi": "chìa khóa"
+      },
+      {
+       "ja": "{写真|しゃしん}",
+       "vi": "ảnh"
+      }
+     ]
+    },
+    {
+     "ja": "{全部|ぜんぶ}で_です。",
+     "vi": "Tất cả là _.",
+     "use": "全部で là tính gộp lại.",
+     "pos": "n",
+     "fill": [
+      {
+       "ja": "{五|いつ}つ",
+       "vi": "năm cái"
+      },
+      {
+       "ja": "{四人|よにん}",
+       "vi": "bốn người"
+      },
+      {
+       "ja": "{千円|せんえん}",
+       "vi": "một nghìn yên"
+      }
+     ]
+    }
+   ],
+   "talk": [
+    {
+     "who": "Người giúp chuyển nhà",
+     "say": "このランプ、どこに{置|お}く？",
+     "vi": "Cái đèn này đặt đâu?",
+     "ask": "Bạn muốn đặt cạnh giường.",
+     "options": [
+      {
+       "text": "ベッドの{横|よこ}に{置|お}いて。",
+       "why": "Đặt cạnh giường nhé."
+      },
+      {
+       "text": "ベッドの{下|した}に{置|お}いて。",
+       "why": "下 là phía dưới."
+      },
+      {
+       "text": "ベッドが{二|ふた}つある。",
+       "why": "Câu này nói có hai cái giường."
+      }
+     ]
+    },
+    {
+     "who": "Người nhà",
+     "say": "{牛乳|ぎゅうにゅう}、{何本|なんぼん}{買|か}う？",
+     "vi": "Mua mấy hộp sữa?",
+     "ask": "Bạn cần hai hộp.",
+     "options": [
+      {
+       "text": "{二本|にほん}{買|か}ってきて。",
+       "why": "Mua hai hộp nhé."
+      },
+      {
+       "text": "{二枚|にまい}{買|か}ってきて。",
+       "why": "枚 đếm vật mỏng, sữa hộp thì đếm bằng 本."
+      },
+      {
+       "text": "{二人|ふたり}で{買|か}って。",
+       "why": "Câu này bảo hai người cùng mua."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

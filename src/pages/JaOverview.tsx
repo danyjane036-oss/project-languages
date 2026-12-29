@@ -106,6 +106,7 @@ export default function JaOverview() {
         {[
           { to: '/vocab?deck=due', t: 'Ôn thẻ đến hạn', s: `${due?.length ?? 0} thẻ · flashcard`, c: LANG_COLOR.mix },
           { to: '/vocab', t: 'Flashcard từ vựng', s: 'Lật thẻ · gõ cách đọc · nghe chọn', c: LANG_COLOR.ja },
+          { to: '/ja/map', t: 'Bản đồ Nhật Bản', s: 'Từ vựng theo chủ đề · mẫu câu hằng ngày', c: LANG_COLOR.zh },
           { to: '/ja/writing', t: 'Luyện viết', s: 'Đặt câu · dịch · xếp câu ★ · chia động từ', c: LANG_COLOR.en },
           { to: '/ja/listening', t: 'Luyện nghe', s: 'Podcast YouTube · lặp đoạn A–B', c: LANG_COLOR.zh },
           { to: '/ja/keigo', t: 'Kính ngữ', s: 'Tôn kính · khiêm nhường · tình huống', c: LANG_COLOR.ja },

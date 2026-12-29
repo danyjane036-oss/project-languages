@@ -1,0 +1,149 @@
+@ chuo :: Dotonbori :: {道頓堀|どうとんぼり} :: 27128 :: takoyaki :: Món ăn và quán xá :: Món ăn
+tip Người ta gọi Osaka là "căn bếp của cả nước": {天下|てんか}の{台所|だいどころ}.
+# Món Nhật
+たこ{焼|や}き=bánh bạch tuộc=N; お{好|この}み{焼|や}き=bánh xèo Nhật=N; ラーメン=mì ramen=N; うどん=mì udon=N; そば=mì kiều mạch=N; {寿司|すし}=sushi=N; {天|てん}ぷら=tempura=N; {焼|や}き{鳥|とり}=gà nướng xiên=N
+# Thịt và cơm
+{牛肉|ぎゅうにく}=thịt bò=N; {豚肉|ぶたにく}=thịt lợn=N; {鶏肉|とりにく}=thịt gà=N; ご{飯|はん}=cơm=N; {卵|たまご}=trứng=N; {味噌汁|みそしる}=canh miso=N
+# Trên bàn ăn
+{箸|はし}=đũa=N; お{皿|さら}=đĩa=N; {茶碗|ちゃわん}=bát cơm=N; {醤油|しょうゆ}=nước tương=N; {注文|ちゅうもん}=gọi món=N; お{会計|かいけい}=tính tiền=N; {大盛|おおも}り=suất lớn=N
+# Cảm giác
+{美味|おい}しい=ngon=Aい; まずい=dở=Aい; {辛|から}い=cay=Aい; お{腹|なか}がいっぱい=no bụng=N; {混|ま}ぜる=trộn=V II; {残|のこ}す=để thừa=V I
+P _、{食|た}べたことある？ :: Cậu ăn _ bao giờ chưa? :: Cách nói thân mật của 食べたことがありますか. :: n :: たこ{焼|や}き=bánh bạch tuộc / お{好|この}み{焼|や}き=bánh xèo Nhật / {納豆|なっとう}=natto
+P {昼|ひる}ご{飯|はん}、_でいい？ :: Bữa trưa ăn _ được không? :: でいい là tạm vậy cũng được. :: n :: うどん=udon / コンビニ=đồ cửa hàng tiện lợi / {昨日|きのう}の{残|のこ}り=đồ thừa hôm qua
+P この{店|みせ}、_ておいしいよ。 :: Quán này _ mà ngon lắm. :: Tính từ đổi い thành くて để nối hai ý. :: a :: {安|やす}く=rẻ / {量|りょう}が{多|おお}く=nhiều đồ ăn
+P お{腹|なか}がいっぱいで、もう_。 :: No quá rồi, _. :: で nêu lý do. :: v :: {食|た}べられない=không ăn được nữa / {動|うご}けない=không nhúc nhích nổi / デザートは{無理|むり}=không ăn nổi tráng miệng
+P _、{取|と}ってくれる？ :: Lấy giúp mình _ nhé? :: Nhờ người cùng bàn đưa đồ. :: n :: {箸|はし}=đôi đũa / {醤油|しょうゆ}=nước tương / お{皿|さら}=cái đĩa
+P {今日|きょう}は{私|わたし}が_。 :: Hôm nay để mình _. :: Câu nói khi muốn mời người khác. :: v :: おごるよ=khao / {払|はら}うよ=trả tiền / {作|つく}るよ=nấu
+T Bạn người Osaka :: たこ{焼|や}き、{食|た}べたことある？ :: Cậu ăn takoyaki bao giờ chưa? :: Bạn chưa ăn bao giờ và muốn thử.
++ ないよ。{食|た}べてみたい！ :: Chưa. Mình muốn ăn thử!
+- あるよ。{毎週|まいしゅう}{食|た}べる。 :: Câu này nói tuần nào cũng ăn.
+- もうお{腹|なか}がいっぱい。 :: Câu này nói đã no rồi.
+T Bạn đi ăn cùng :: いくらだった？{半分|はんぶん}{払|はら}うよ。 :: Hết bao nhiêu? Mình trả một nửa. :: Bạn muốn mời bữa này.
++ いいよ、{今日|きょう}は{私|わたし}がおごるよ。 :: Thôi, hôm nay mình khao.
+- {別々|べつべつ}でお{願|ねが}いします。 :: Câu này xin tính riêng, nói với nhân viên.
+- {高|たか}くてまずかった。 :: Câu này chê vừa đắt vừa dở.
+
+@ naniwa :: Nipponbashi :: {日本橋|にっぽんばし} :: 27111 :: smart-phone-01 :: Điện thoại, máy tính và mạng :: Công nghệ
+tip Khu Nipponbashi có phố điện tử Den Den Town, được ví như Akihabara của Osaka.
+# Thiết bị
+{携帯|けいたい}=điện thoại di động=N; パソコン=máy tính=N; テレビ=tivi=N; カメラ=máy ảnh=N; イヤホン=tai nghe=N; {充電器|じゅうでんき}=cục sạc=N; {電池|でんち}=pin=N
+# Trên màn hình
+{画面|がめん}=màn hình=N; {写真|しゃしん}=ảnh=N; {動画|どうが}=video=N; アプリ=ứng dụng=N; {暗証番号|あんしょうばんごう}=mã số bí mật=N; {検索|けんさく}=tìm kiếm=N
+# Liên lạc
+{電話|でんわ}=cuộc gọi, điện thoại=N; メール=email=N; {返事|へんじ}=trả lời=N; {番号|ばんごう}=số=N; {留守番電話|るすばんでんわ}=hộp thư thoại=N
+# Thao tác
+{送|おく}る=gửi=V I; {届|とど}く=đến nơi (thư, tin)=V I; {押|お}す=ấn=V I; {調|しら}べる=tra cứu=V II; {消|け}す=xóa, tắt=V I; {充電|じゅうでん}する=sạc pin=V III; つながる=kết nối được=V I; {便利|べんり}=tiện lợi=Aな
+P {携帯|けいたい}の_がない。 :: Điện thoại hết _ rồi. :: がない là không có, hết. :: n :: {電池|でんち}=pin / {容量|ようりょう}=dung lượng / {電波|でんぱ}=sóng
+P あとで_ね。 :: Lát nữa mình _ nhé. :: あとで là lát nữa. Hẹn trong tin nhắn. :: v :: {電話|でんわ}する=gọi / {写真|しゃしん}を{送|おく}る=gửi ảnh / {返事|へんじ}する=trả lời
+P _がつながらない。 :: _ không kết nối được. :: つながる là tự động từ, đi với が. :: n :: Wi-Fi=Wi-Fi / {電話|でんわ}=Điện thoại / ネット=Mạng
+P _の{使|つか}い{方|かた}を{教|おし}えて。 :: Chỉ mình cách dùng _ với. :: Bỏ ます + 方: cách làm. :: n :: このアプリ=ứng dụng này / {新|あたら}しいカメラ=máy ảnh mới / パソコン=máy tính
+P {携帯|けいたい}を_しまった。 :: Mình lỡ _ mất rồi. :: Thể て + しまう: lỡ, tiếc. :: v :: {落|お}として=làm rơi điện thoại / {家|いえ}に{忘|わす}れて=để quên điện thoại ở nhà / なくして=làm mất điện thoại
+P わからない{言葉|ことば}は_。 :: Từ nào không hiểu thì mình _. :: Kể thói quen học tập. :: v :: ネットで{調|しら}べる=tra trên mạng / メモする=ghi lại / {友達|ともだち}に{聞|き}く=hỏi bạn
+T Bạn cùng lớp :: {何回|なんかい}も{電話|でんわ}したよ。 :: Mình gọi cậu mấy lần đấy. :: Điện thoại bạn hết pin.
++ ごめん、{電池|でんち}がなかった。 :: Xin lỗi, điện thoại mình hết pin.
+- ごめん、{電話|でんわ}がつながった。 :: Câu này nói điện thoại đã kết nối được.
+- あとで{写真|しゃしん}を{送|おく}るね。 :: Câu này hẹn gửi ảnh.
+T Nhân viên quán cà phê :: いかがなさいましたか。 :: Quý khách cần gì ạ? :: Bạn không vào được Wi-Fi của quán.
++ Wi-Fiがつながらないんですが。 :: Tôi không vào được Wi-Fi ạ.
+- Wi-Fiは{便利|べんり}ですね。 :: Câu này khen Wi-Fi tiện.
+- {携帯|けいたい}を{落|お}としてしまいました。 :: Câu này báo làm rơi điện thoại.
+
+@ konohana :: Konohana :: {此花|このはな} :: 27104 :: game-controller-03 :: Giải trí và sở thích :: Giải trí
+tip Công viên Universal Studios Japan nằm ở quận Konohana.
+# Sở thích
+{趣味|しゅみ}=sở thích=N; {漫画|まんが}=truyện tranh=N; アニメ=phim hoạt hình=N; ゲーム=trò chơi=N; {小説|しょうせつ}=tiểu thuyết=N; {料理|りょうり}=nấu ăn, món ăn=N; {旅行|りょこう}=du lịch=N
+# Biểu diễn
+{歌|うた}=bài hát=N; {映画館|えいがかん}=rạp phim=N; カラオケ=karaoke=N; {楽器|がっき}=nhạc cụ=N; {歌手|かしゅ}=ca sĩ=N; {俳優|はいゆう}=diễn viên=N; {舞台|ぶたい}=sân khấu=N
+# Đi chơi
+{遊園地|ゆうえんち}=công viên giải trí=N; チケット=vé (sự kiện)=N; {列|れつ}=hàng (xếp hàng)=N; {人気|にんき}=được ưa chuộng=N; お{土産|みやげ}=quà lưu niệm=N
+# Chơi và cảm nhận
+{遊|あそ}ぶ=chơi=V I; {歌|うた}う=hát=V I; {弾|ひ}く=chơi (đàn)=V I; {描|か}く=vẽ=V I; {並|なら}ぶ=xếp hàng=V I; {笑|わら}う=cười=V I; {面白|おもしろ}い=thú vị=Aい; {退屈|たいくつ}=chán=Aな
+P {趣味|しゅみ}は_ことです。 :: Sở thích của tôi là _. :: Động từ thể từ điển + こと để biến thành danh từ. :: v :: {絵|え}を{描|か}く=vẽ tranh / ギターを{弾|ひ}く=chơi ghi-ta / {漫画|まんが}を{読|よ}む=đọc truyện tranh / {歌|うた}を{歌|うた}う=hát
+P {最近|さいきん}、_にはまっています。 :: Dạo này tôi mê _. :: にはまる là mê mẩn thứ gì. :: n :: アニメ=phim hoạt hình / {料理|りょうり}=nấu ăn / このゲーム=trò chơi này
+P この{映画|えいが}、_よ。 :: Phim này _ đấy. :: Nêu cảm nhận với bạn bè. :: a :: {面白|おもしろ}かった=hay / {怖|こわ}かった=đáng sợ / {退屈|たいくつ}だった=chán
+P _なんて、{知|し}らなかった。 :: Mình không biết là _ đấy. :: なんて tỏ ý ngạc nhiên. :: v :: {歌|うた}が{上手|じょうず}だ=cậu hát hay / もう{終|お}わった=đã hết rồi / こんなに{人気|にんき}がある=nổi tiếng đến vậy
+P {一緒|いっしょ}に_ませんか。 :: Cùng _ không ạ? :: Rủ lịch sự: bỏ ます + ませんか. :: v :: {映画|えいが}を{見|み}=xem phim / カラオケに{行|い}き=đi karaoke / {写真|しゃしん}を{撮|と}り=chụp ảnh
+P _くらい{並|なら}んだ。 :: Mình xếp hàng khoảng _. :: くらい là khoảng chừng. :: n :: {一時間|いちじかん}=một tiếng / {三十分|さんじゅっぷん}=ba mươi phút / {二時間|にじかん}=hai tiếng
+T Bạn mới quen :: ご{趣味|しゅみ}は{何|なん}ですか。 :: Sở thích của bạn là gì? :: Bạn thích vẽ.
++ {絵|え}を{描|か}くことです。 :: Là vẽ tranh ạ.
+- {絵|え}を{描|か}きました。 :: Câu này nói bạn đã vẽ tranh rồi.
+- {絵|え}が{退屈|たいくつ}です。 :: Câu này nói tranh chán.
+T Bạn thân :: あの{映画|えいが}、どうだった？ :: Phim đó thế nào? :: Bạn thấy phim hay và cười suốt.
++ {面白|おもしろ}くて、ずっと{笑|わら}ってた。 :: Hay lắm, mình cười suốt.
+- {怖|こわ}くて、{眠|ねむ}れなかった。 :: Câu này nói sợ quá không ngủ được.
+- {一時間|いちじかん}くらい{並|なら}んだ。 :: Câu này kể đã xếp hàng một tiếng.
+
+@ kita :: Umeda :: {梅田|うめだ} :: 27127 :: money-bag-02 :: Mua sắm và tiền bạc :: Mua sắm
+tip Umeda là khu mua sắm lớn nhất Osaka, dưới lòng đất có cả một mê cung cửa hàng.
+# Tiền
+お{金|かね}=tiền=N; {現金|げんきん}=tiền mặt=N; {財布|さいふ}=ví=N; お{釣|つ}り=tiền thừa=N; {小銭|こぜに}=tiền lẻ=N; {銀行|ぎんこう}=ngân hàng=N; {税金|ぜいきん}=thuế=N
+# Ở cửa hàng
+{値段|ねだん}=giá tiền=N; レジ=quầy thu ngân=N; {袋|ふくろ}=túi=N; {割引|わりびき}=giảm giá=N; {売|う}り{切|き}れ=hết hàng=N; {領収書|りょうしゅうしょ}=biên lai=N; {品物|しなもの}=món hàng=N
+# Mua bán
+{買|か}う=mua=V I; {売|う}る=bán=V I; {払|はら}う=trả tiền=V I; {比|くら}べる=so sánh=V II; {返|かえ}す=trả lại=V I; {貯|た}める=để dành=V II; {探|さが}す=tìm=V I
+# Đắt hay rẻ
+{安|やす}い=rẻ=Aい; {高|たか}い=đắt, cao=Aい; お{得|とく}=hời, có lợi=Aな; {無料|むりょう}=miễn phí=N; {丈夫|じょうぶ}=bền, chắc=Aな
+P _を{探|さが}しているんですが。 :: Tôi đang tìm _ ạ. :: んですが để ngỏ, chờ nhân viên giúp. :: n :: {財布|さいふ}=ví / {母|はは}へのプレゼント=quà tặng mẹ / {黒|くろ}いかばん=túi màu đen
+P {思|おも}ったより_ね。 :: _ hơn mình nghĩ nhỉ. :: 思ったより là hơn so với tưởng tượng. :: a :: {安|やす}い=Rẻ / {高|たか}い=Đắt / {小|ちい}さい=Nhỏ
+P {今月|こんげつ}は_から、お{金|かね}がない。 :: Tháng này _ nên hết tiền rồi. :: Than thở với bạn bè. :: v :: {旅行|りょこう}した=đi du lịch / {買|か}い{物|もの}しすぎた=mua sắm quá đà / {給料|きゅうりょう}が{少|すく}なかった=lương ít
+P _ためにお{金|かね}を{貯|た}めています。 :: Tôi đang để dành tiền để _. :: Thể từ điển + ために: để làm gì. :: v :: {日本|にほん}に{行|い}く=đi Nhật / {車|くるま}を{買|か}う=mua ô tô / {留学|りゅうがく}する=du học
+P _で{払|はら}えますか。 :: Trả bằng _ được không ạ? :: 払える là thể khả năng của 払う. :: n :: カード=thẻ / {現金|げんきん}=tiền mặt / スマホ=điện thoại
+P これは{買|か}わないで、_。 :: Không mua cái này, _. :: ないで là không làm việc này mà làm việc khác. :: v :: {貯金|ちょきん}しよう=để tiền dành dụm đi / もう{少|すこ}し{待|ま}とう=đợi thêm chút đi / {他|ほか}の{店|みせ}も{見|み}よう=xem thêm quán khác đi
+T Nhân viên cửa hàng :: {何|なに}かお{探|さが}しですか。 :: Quý khách tìm gì ạ? :: Bạn tìm quà cho mẹ.
++ {母|はは}へのプレゼントを{探|さが}しているんですが。 :: Tôi đang tìm quà cho mẹ ạ.
+- {母|はは}に{買|か}ってもらいました。 :: Câu này nói mẹ đã mua cho bạn.
+- {母|はは}を{探|さが}しているんですが。 :: Câu này nói bạn đang tìm mẹ (bị lạc).
+T Bạn thân :: このかばん、{三千円|さんぜんえん}だって！ :: Cái túi này có ba nghìn yên thôi! :: Bạn ngạc nhiên vì rẻ.
++ {思|おも}ったより{安|やす}いね。 :: Rẻ hơn mình nghĩ nhỉ.
+- {思|おも}ったより{高|たか}いね。 :: Câu này chê đắt hơn mình nghĩ.
+- お{釣|つ}りをください。 :: Câu này xin tiền thừa.
+
+@ tennoji :: Tennoji :: {天王寺|てんのうじ} :: 27109 :: smile :: Tính cách và cảm xúc :: Cảm xúc
+tip Người Osaka có tiếng là vui tính, thích nói đùa và dễ bắt chuyện.
+# Tính cách
+{優|やさ}しい=hiền, tốt bụng=Aい; {明|あか}るい=vui vẻ, sáng=Aい; {真面目|まじめ}=nghiêm túc, chăm chỉ=Aな; {親切|しんせつ}=tử tế=Aな; {静|しず}か=trầm lặng=Aな; {厳|きび}しい=nghiêm khắc=Aい; {頭|あたま}がいい=thông minh=Aい; {恥|は}ずかしがり{屋|や}=người hay ngại=N
+# Vui
+{嬉|うれ}しい=vui mừng=Aい; {楽|たの}しい=vui (thích thú)=Aい; {幸|しあわ}せ=hạnh phúc=Aな; {安心|あんしん}する=yên tâm=V III; {笑顔|えがお}=nụ cười=N
+# Buồn, lo
+{悲|かな}しい=buồn=Aい; {寂|さび}しい=cô đơn, nhớ=Aい; {心配|しんぱい}=lo lắng=Aな; {緊張|きんちょう}する=hồi hộp=V III; {恥|は}ずかしい=ngại, xấu hổ=Aい; {悔|くや}しい=tức vì không được=Aい
+# Phản ứng
+{怒|おこ}る=giận=V I; {泣|な}く=khóc=V I; {驚|おどろ}く=ngạc nhiên=V I; {困|こま}る=khó xử, gặp rắc rối=V I; {喧嘩|けんか}する=cãi nhau=V III; {謝|あやま}る=xin lỗi=V I
+P {彼女|かのじょ}は_{人|ひと}です。 :: Cô ấy là người _. :: Tính từ な giữ な trước danh từ. :: a :: {優|やさ}しい=tốt bụng / {真面目|まじめ}な=chăm chỉ / {明|あか}るい=vui vẻ
+P _て、{泣|な}きそうになった。 :: _ quá, suýt nữa mình khóc. :: そうになる là suýt nữa thì. :: a :: {嬉|うれ}しく=Vui / {悲|かな}しく=Buồn / {悔|くや}しく=Tức
+P _から、{心配|しんぱい}しないで。 :: _ nên đừng lo. :: ないで là đừng làm gì. :: v :: {大丈夫|だいじょうぶ}だ=Không sao đâu / すぐ{帰|かえ}る=Mình về ngay / {一人|ひとり}じゃない=Cậu không một mình đâu
+P {昨日|きのう}、_と{喧嘩|けんか}しちゃった。 :: Hôm qua mình lỡ cãi nhau với _. :: Tâm sự với bạn thân. :: n :: {友達|ともだち}=bạn / {彼氏|かれし}=bạn trai / {妹|いもうと}=em gái
+P {何|なに}か_ことあった？ :: Có chuyện gì _ à? :: Hỏi khi thấy vẻ mặt người khác khác thường. :: a :: いい=vui / {嫌|いや}な=không vui / {困|こま}った=khó xử
+P {人前|ひとまえ}で{話|はな}すのは、_。 :: Nói trước đám đông thì mình _. :: のは biến cả cụm thành chủ đề. :: v :: {緊張|きんちょう}する=hồi hộp / {恥|は}ずかしい=ngại / {慣|な}れてきた=quen dần rồi
+T Bạn thân :: {元気|げんき}ないね。{何|なに}かあった？ :: Trông cậu không vui. Có chuyện gì à? :: Hôm qua bạn cãi nhau với em gái.
++ {昨日|きのう}、{妹|いもうと}と{喧嘩|けんか}しちゃった。 :: Hôm qua mình lỡ cãi nhau với em gái.
+- {妹|いもうと}は{明|あか}るい{人|ひと}だよ。 :: Câu này tả em gái là người vui vẻ.
+- {嬉|うれ}しくて{泣|な}きそう。 :: Câu này nói vui đến sắp khóc.
+T Bạn sắp phỏng vấn :: {明日|あした}、{面接|めんせつ}なんだ。{緊張|きんちょう}する…。 :: Mai mình phỏng vấn. Hồi hộp quá… :: Bạn động viên.
++ {大丈夫|だいじょうぶ}だから、{心配|しんぱい}しないで。 :: Không sao đâu, đừng lo.
+- {早|はや}く{謝|あやま}ってください。 :: Câu này bảo hãy xin lỗi đi.
+- {何|なに}か{嫌|いや}なことあった？ :: Câu này hỏi có chuyện không vui à.
+
+@ minato :: Minato :: {港|みなと} :: 27107 :: ferris-wheel :: Các nơi trong thành phố :: Địa điểm
+tip Từ vòng đu quay Tempozan ở quận Minato nhìn được cả thành phố và cảng Osaka.
+# Nơi công cộng
+{市役所|しやくしょ}=tòa thị chính=N; {郵便局|ゆうびんきょく}=bưu điện=N; {警察署|けいさつしょ}=đồn cảnh sát=N; {図書館|としょかん}=thư viện=N; {美術館|びじゅつかん}=bảo tàng mỹ thuật=N; {公園|こうえん}=công viên=N; {水族館|すいぞくかん}=thủy cung=N
+# Cửa hàng
+{本屋|ほんや}=hiệu sách=N; パン{屋|や}=tiệm bánh mì=N; {花屋|はなや}=tiệm hoa=N; {薬局|やっきょく}=hiệu thuốc=N; {美容院|びよういん}=tiệm làm tóc=N; デパート=trung tâm thương mại=N; {商店街|しょうてんがい}=phố mua sắm=N
+# Chỉ vị trí
+{前|まえ}=trước=N; {後|うし}ろ=sau=N; {向|む}かい=đối diện=N; {間|あいだ}=giữa=N; {近|ちか}く=gần=N; {遠|とお}い=xa=Aい
+# Làm việc ở đó
+{手紙|てがみ}=thư=N; {荷物|にもつ}=hành lý, bưu kiện=N; {借|か}りる=mượn, thuê=V II; {予約|よやく}する=đặt trước=V III; {引|ひ}っ{越|こ}す=chuyển nhà=V I; {開|あ}く=mở cửa=V I; {閉|し}まる=đóng cửa=V I
+P {近|ちか}くに_はありますか。 :: Gần đây có _ không ạ? :: Hỏi người đi đường. :: n :: {薬局|やっきょく}=hiệu thuốc / {郵便局|ゆうびんきょく}=bưu điện / コンビニ=cửa hàng tiện lợi / {公園|こうえん}=công viên
+P _は{何時|なんじ}に{閉|し}まりますか。 :: _ mấy giờ đóng cửa ạ? :: Giờ mở cửa thì hỏi 何時に開きますか. :: n :: {図書館|としょかん}=Thư viện / デパート=Trung tâm thương mại / {市役所|しやくしょ}=Tòa thị chính
+P {本屋|ほんや}は_にあります。 :: Hiệu sách ở _. :: Địa điểm + に + あります. :: n :: {駅|えき}の{前|まえ}=trước nhà ga / {銀行|ぎんこう}の{向|む}かい=đối diện ngân hàng / {花屋|はなや}とパン{屋|や}の{間|あいだ}=giữa tiệm hoa và tiệm bánh
+P {帰|かえ}りに_に{寄|よ}ってくる。 :: Trên đường về mình ghé _. :: に寄る là ghé vào. :: n :: スーパー=siêu thị / {本屋|ほんや}=hiệu sách / {薬局|やっきょく}=hiệu thuốc
+P {美容院|びよういん}で_。 :: Mình _ ở tiệm làm tóc. :: Nhờ thợ làm cho mình: thể て + もらう. :: v :: {髪|かみ}を{切|き}ってもらった=cắt tóc / {髪|かみ}を{染|そ}めてもらった=nhuộm tóc
+P この{町|まち}に{引|ひ}っ{越|こ}して、_になります。 :: Tôi chuyển đến khu này được _ rồi. :: になる nói đã được bao lâu. :: n :: {半年|はんとし}=nửa năm / {一年|いちねん}=một năm / {三か月|さんかげつ}=ba tháng
+T Người đi đường :: すみません、{近|ちか}くに{郵便局|ゆうびんきょく}はありますか。 :: Xin lỗi, gần đây có bưu điện không ạ? :: Có một bưu điện trước nhà ga.
++ はい、{駅|えき}の{前|まえ}にありますよ。 :: Có, ở trước nhà ga đấy ạ.
+- はい、{駅|えき}の{後|うし}ろにありますよ。 :: 後ろ là phía sau.
+- はい、{郵便局|ゆうびんきょく}に{寄|よ}ってきました。 :: Câu này nói bạn vừa ghé bưu điện.
+T Người nhà, qua điện thoại :: {何時|なんじ}に{帰|かえ}る？ :: Mấy giờ về? :: Bạn sẽ ghé siêu thị nên bảy giờ mới về.
++ スーパーに{寄|よ}るから、{七時|しちじ}ごろ{帰|かえ}る。 :: Mình ghé siêu thị nên khoảng bảy giờ về.
+- スーパーは{七時|しちじ}に{閉|し}まる。 :: Câu này nói siêu thị đóng cửa lúc bảy giờ.
+- {七時|しちじ}に{起|お}きる。 :: Câu này nói bảy giờ dậy.

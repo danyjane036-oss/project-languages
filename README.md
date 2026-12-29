@@ -46,8 +46,21 @@ python3 scripts/build_ja_pos.py               # cần fugashi + unidic-lite; ghi
 python3 scripts/build_ja_topics.py            # kính ngữ, tự/tha động từ, ngữ pháp tương đồng: scripts/ja/topics/*.json → src/data/ja/
 ```
 
+## Bản đồ học từ (`/ja/map`)
+
+Nội dung mỗi thành phố là một file `scripts/ja/map/<thành phố>.txt` (khu, chủ đề, từ vựng, mẫu câu, nhập vai; cú pháp ghi ở đầu script):
+
+```bash
+node scripts/build_ja_map.mjs                  # → src/data/ja/map.json
+node scripts/build_ja_map_shapes.mjs /tmp/geo  # chỉ khi thêm thành phố; cách tải gói hình ở đầu script → map-shapes.json
+```
+
+Thêm thành phố: soạn file `.txt`, thêm tên vào hai script, đặt vị trí nút trong `CITY_VIEW` (`src/lib/map.ts`). Thành phố có trong `STOPS` mà chưa có nội dung thì chưa vào được.
+
 ## Nguồn dữ liệu
 
+- Hình bản đồ Nhật Bản và Tokyo: [jpn-atlas](https://github.com/biskwikman/jpn-atlas) (BSD-3), dữ liệu 地球地図日本, 国土地理院. Quận của Kyoto, Osaka, Sapporo: 国土数値情報（行政区域）, 国土交通省 (CC BY 4.0), qua `@makechart/japanmapadv`, đã đơn giản hóa.
+- Icon trên bản đồ: [Hugeicons](https://hugeicons.com) (MIT).
 - Âm On/Kun, số nét, nghĩa tiếng Anh: [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) của EDRDG (CC BY-SA 4.0), qua [kanji-data](https://github.com/davidluzgouveia/kanji-data) (MIT).
 - Âm Hán Việt: [hanviet-pinyin-words](https://www.npmjs.com/package/hanviet-pinyin-words) (MIT), có chỉnh sửa thủ công trong `scripts/hanviet-overrides.json`.
 - Danh sách từ HSK 2.0 cấp 1–3 (làm khung bài) và HSK 3.0 cấp 1–3 (đề cương 2025, phần thêm có nhãn "3.0"): [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), nghĩa tiếng Anh từ CC-CEDICT.
