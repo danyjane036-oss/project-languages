@@ -1,0 +1,148 @@
+@ higashiyama :: Higashiyama :: {東山|ひがしやま} :: 26105 :: torii :: Truyền thống và lễ hội :: Lễ hội
+tip Higashiyama có chùa Kiyomizu và phố cổ Gion, nơi diễn ra lễ hội {祇園祭|ぎおんまつり} vào tháng 7.
+# Đền chùa
+お{寺|てら}=chùa=N; {神社|じんじゃ}=đền Thần đạo=N; {鳥居|とりい}=cổng torii=N; お{守|まも}り=bùa may mắn=N; おみくじ=quẻ bói=N; お{参|まい}りする=đi lễ=V III
+# Lễ hội
+お{祭|まつ}り=lễ hội=N; {花火|はなび}=pháo hoa=N; {踊|おど}り=điệu múa=N; {屋台|やたい}=quầy hàng rong=N; {提灯|ちょうちん}=đèn lồng=N; {太鼓|たいこ}=trống=N
+# Dịp trong năm
+お{正月|しょうがつ}=Tết, năm mới=N; {誕生日|たんじょうび}=sinh nhật=N; {結婚式|けっこんしき}=đám cưới=N; {花見|はなみ}=ngắm hoa anh đào=N; {年賀状|ねんがじょう}=thiệp năm mới=N; お{年玉|としだま}=tiền mừng tuổi=N
+# Làm gì, thế nào
+{祈|いの}る=cầu nguyện=V I; {祝|いわ}う=chúc mừng=V I; {踊|おど}る=nhảy, múa=V I; {集|あつ}まる=tụ tập=V I; {伝統的|でんとうてき}=mang tính truyền thống=Aな; {賑|にぎ}やか=nhộn nhịp=Aな
+P {今年|ことし}の_は、{誰|だれ}と{過|す}ごす？ :: _ năm nay, cậu ở bên ai? :: 過ごす là trải qua (thời gian). :: n :: お{正月|しょうがつ}=Tết / {誕生日|たんじょうび}=Sinh nhật / クリスマス=Giáng sinh
+P _、おめでとう！ :: Chúc mừng _! :: Với người lớn tuổi thêm ございます. :: n :: お{誕生日|たんじょうび}=sinh nhật / {合格|ごうかく}=bạn thi đỗ / ご{結婚|けっこん}=đám cưới
+P _に{行|い}かない？ :: Đi _ không? :: Rủ rê thân mật bằng thể ない. :: n :: お{祭|まつ}り=chơi lễ hội / {花火|はなび}{大会|たいかい}=xem pháo hoa / お{花見|はなみ}=ngắm hoa anh đào / {初詣|はつもうで}=lễ đầu năm
+P {子供|こども}の{頃|ころ}、よく_ものだ。 :: Hồi nhỏ tôi hay _. :: Thể た + ものだ: nhớ lại chuyện hay làm ngày xưa. :: v :: お{祭|まつ}りで{踊|おど}った=múa ở lễ hội / {屋台|やたい}で{食|た}べた=ăn ở quầy hàng rong / {家族|かぞく}で{集|あつ}まった=tụ họp cả nhà
+P _ように{祈|いの}りました。 :: Tôi đã cầu cho _. :: ように + 祈る: cầu mong điều gì. :: v :: {家族|かぞく}が{元気|げんき}でいる=gia đình khỏe mạnh / {試験|しけん}に{受|う}かる=thi đỗ / いい{仕事|しごと}が{見|み}つかる=tìm được việc tốt
+T Bạn cùng lớp :: {今週末|こんしゅうまつ}、お{祭|まつ}りに{行|い}かない？ :: Cuối tuần này đi chơi lễ hội không? :: Bạn rất muốn đi.
++ いいね、{行|い}こう！ :: Hay đấy, đi thôi!
+- お{祭|まつ}りは{賑|にぎ}やかだった。 :: Câu này kể lễ hội đã nhộn nhịp, chưa trả lời lời rủ.
+- {行|い}ったことがない。 :: Câu này nói bạn chưa từng đi.
+T Đồng nghiệp :: {来月|らいげつ}、{結婚|けっこん}するんです。 :: Tháng sau tôi cưới. :: Bạn chúc mừng.
++ ご{結婚|けっこん}おめでとうございます。 :: Chúc mừng đám cưới của bạn.
+- お{誕生日|たんじょうび}おめでとうございます。 :: Câu này chúc mừng sinh nhật.
+- {誰|だれ}と{過|す}ごしますか。 :: Câu này hỏi bạn ở bên ai.
+
+@ sakyo :: Sakyo :: {左京|さきょう} :: 26103 :: book-open-01 :: Trường học và việc học :: Học tập
+tip Đại học Kyoto nằm ở quận Sakyo, nên khu này có rất nhiều sinh viên.
+# Trong lớp
+{教室|きょうしつ}=phòng học=N; {黒板|こくばん}=bảng đen=N; {宿題|しゅくだい}=bài tập về nhà=N; {授業|じゅぎょう}=giờ học=N; {教科書|きょうかしょ}=sách giáo khoa=N; {辞書|じしょ}=từ điển=N
+# Đồ dùng
+{鉛筆|えんぴつ}=bút chì=N; {消|け}しゴム=cục tẩy=N; ノート=vở=N; {紙|かみ}=giấy=N; はさみ=kéo=N; {筆箱|ふでばこ}=hộp bút=N
+# Môn học
+{数学|すうがく}=toán=N; {歴史|れきし}=lịch sử=N; {英語|えいご}=tiếng Anh=N; {科学|かがく}=khoa học=N; {美術|びじゅつ}=mỹ thuật=N; {体育|たいいく}=thể dục=N
+# Học hành
+{覚|おぼ}える=ghi nhớ=V II; {忘|わす}れる=quên=V II; {復習|ふくしゅう}する=ôn bài=V III; {受|う}ける=dự (thi)=V II; {難|むずか}しい=khó=Aい; {簡単|かんたん}=dễ=Aな; {得意|とくい}=giỏi, có sở trường=Aな
+P _が{得意|とくい}です。 :: Tôi giỏi _. :: Trái nghĩa là 苦手. Nói về mình thì dùng 得意, không dùng 上手. :: n :: {数学|すうがく}=toán / {英語|えいご}=tiếng Anh / {絵|え}=vẽ
+P _を{貸|か}してもらえる？ :: Cho mình mượn _ được không? :: Mượn đồ của bạn bè. :: n :: {消|け}しゴム=cục tẩy / ノート=vở / {辞書|じしょ}=từ điển / はさみ=kéo
+P _、もう{一度|いちど}お{願|ねが}いします。 :: _, thầy cô nhắc lại giúp em ạ. :: Câu hữu ích trong lớp học. :: v :: すみません=Em xin lỗi / {聞|き}こえなかったので=Vì em không nghe được / {難|むずか}しかったので=Vì khó quá
+P なかなか_。 :: Mãi mà _. :: なかなか + phủ định: cố mà chưa được. :: v :: {覚|おぼ}えられない=không nhớ nổi / {上手|じょうず}にならない=không giỏi lên / {宿題|しゅくだい}が{終|お}わらない=bài tập không xong
+P {試験|しけん}まであと_しかない。 :: Còn mỗi _ nữa là thi. :: しか + phủ định: chỉ có chừng đó. :: n :: {三日|みっか}=ba ngày / {一週間|いっしゅうかん}=một tuần / {一か月|いっかげつ}=một tháng
+P {日本語|にほんご}を_{勉強|べんきょう}しています。 :: Tôi học tiếng Nhật _. :: Nói về thói quen học của mình. :: n :: {毎日|まいにち}=hằng ngày / {一人|ひとり}で=một mình / {二年間|にねんかん}=được hai năm rồi
+T Bạn cùng bàn :: あれ、{消|け}しゴムがない。 :: Ơ, không thấy cục tẩy đâu. :: Bạn có tẩy và muốn cho mượn.
++ {私|わたし}のを{使|つか}っていいよ。 :: Cậu dùng của mình đi.
+- {消|け}しゴムを{貸|か}してもらえる？ :: Câu này hỏi mượn tẩy của người kia.
+- {消|け}しゴムはどこで{買|か}った？ :: Câu này hỏi mua tẩy ở đâu.
+T Cô giáo :: {漢字|かんじ}はどうですか。 :: Em thấy kanji thế nào? :: Bạn học mãi mà không nhớ.
++ なかなか{覚|おぼ}えられません。 :: Em mãi mà không nhớ được ạ.
+- {漢字|かんじ}が{得意|とくい}です。 :: Câu này nói em giỏi kanji.
+- {漢字|かんじ}を{忘|わす}れてください。 :: Câu này bảo cô hãy quên kanji đi.
+
+@ kamigyo :: Kamigyo :: {上京|かみぎょう} :: 26102 :: user-group :: Gia đình và họ hàng :: Gia đình
+tip Hoàng cung Kyoto nằm ở quận này, nơi nhiều đời hoàng gia từng sống.
+# Gia đình mình
+{父|ちち}=bố (của mình)=N; {母|はは}=mẹ (của mình)=N; {兄|あに}=anh trai=N; {姉|あね}=chị gái=N; {弟|おとうと}=em trai=N; {妹|いもうと}=em gái=N
+# Gia đình người khác
+お{父|とう}さん=bố (gọi, nói lịch sự)=N; お{母|かあ}さん=mẹ (gọi, nói lịch sự)=N; お{兄|にい}さん=anh trai (người khác)=N; お{姉|ねえ}さん=chị gái (người khác)=N; ご{両親|りょうしん}=bố mẹ (người khác)=N; お{子|こ}さん=con (người khác)=N
+# Họ hàng
+{祖父|そふ}=ông=N; {祖母|そぼ}=bà=N; おじさん=chú, bác trai, cậu=N; おばさん=cô, bác gái, dì=N; いとこ=anh chị em họ=N; {親戚|しんせき}=họ hàng=N; {孫|まご}=cháu (của ông bà)=N
+# Cuộc sống gia đình
+{夫|おっと}=chồng (của mình)=N; {妻|つま}=vợ (của mình)=N; {育|そだ}てる=nuôi dạy=V II; {似|に}る=giống=V II; {一緒|いっしょ}に=cùng nhau=Adv; {仲|なか}がいい=thân thiết=Aい
+P {私|わたし}は_と{二人暮|ふたりぐ}らしです。 :: Tôi sống cùng _, hai người. :: Sống một mình là 一人暮らし. :: n :: {母|はは}=mẹ / {姉|あね}=chị gái / {夫|おっと}=chồng / {友達|ともだち}=bạn
+P _はお{元気|げんき}ですか。 :: _ có khỏe không ạ? :: Hỏi thăm gia đình người khác thì dùng cách gọi lịch sự. :: n :: ご{両親|りょうしん}=Bố mẹ bạn / お{母|かあ}さん=Mẹ bạn / お{子|こ}さん=Cháu nhà mình
+P _に{似|に}ているって、よく{言|い}われます。 :: Tôi hay được bảo là giống _. :: 似ている là trông giống. よく言われる là hay được nói vậy. :: n :: {父|ちち}=bố / {母|はは}=mẹ / {祖母|そぼ}=bà
+P _には{何|なん}でも{話|はな}せる。 :: Với _ thì chuyện gì mình cũng nói được. :: 話せる là thể khả năng của 話す. :: n :: {妹|いもうと}=em gái / {母|はは}=mẹ / いとこ=anh chị em họ
+P {母|はは}に_と{言|い}われた。 :: Mình bị mẹ bảo "_". :: Thể bị động, kể lại lời người khác. :: v :: {早|はや}く{寝|ね}なさい=ngủ sớm đi / {部屋|へや}を{片付|かたづ}けなさい=dọn phòng đi / たまには{帰|かえ}ってきて=thỉnh thoảng về nhà nhé
+P {週末|しゅうまつ}は{家族|かぞく}で_。 :: Cuối tuần cả nhà tôi _. :: 家族で là cả nhà cùng làm. :: v :: {食事|しょくじ}します=ăn cùng nhau / {出|で}かけます=ra ngoài chơi / {祖父|そふ}の{家|いえ}に{行|い}きます=sang nhà ông
+T Đồng nghiệp :: ご{家族|かぞく}は{何人|なんにん}ですか。 :: Nhà bạn có mấy người? :: Nhà bạn có bốn người.
++ {四人|よにん}{家族|かぞく}です。 :: Nhà tôi bốn người.
+- {四|よっ}つです。 :: つ dùng để đếm đồ vật, không đếm người.
+- {家族|かぞく}は{元気|げんき}です。 :: Câu này nói gia đình khỏe.
+T Bạn mới quen :: {兄弟|きょうだい}はいますか。 :: Bạn có anh chị em không? :: Bạn có một chị gái.
++ はい、{姉|あね}が{一人|ひとり}います。 :: Có, tôi có một chị gái.
+- はい、お{姉|ねえ}さんが{一人|ひとり}あります。 :: Nói chị mình thì dùng 姉, và người thì dùng いる.
+- はい、{姉|あね}に{似|に}ています。 :: Câu này nói bạn giống chị.
+
+@ shimogyo :: Shimogyo :: {下京|しもぎょう} :: 26106 :: clock-01 :: Thời gian và hẹn gặp :: Thời gian
+tip Ga Kyoto nằm ở quận này. Người Nhật thường đến trước giờ hẹn năm phút.
+# Hôm nay, hôm qua
+{昨日|きのう}=hôm qua=N; {今日|きょう}=hôm nay=N; {明日|あした}=ngày mai=N; {明後日|あさって}=ngày kia=N; {先週|せんしゅう}=tuần trước=N; {来月|らいげつ}=tháng sau=N; {去年|きょねん}=năm ngoái=N
+# Trong ngày
+{朝|あさ}=buổi sáng=N; {昼|ひる}=buổi trưa=N; {夕方|ゆうがた}=chiều tối=N; {夜|よる}=buổi tối=N; {午前|ごぜん}=trước 12 giờ trưa=N; {午後|ごご}=sau 12 giờ trưa=N
+# Nhanh hay chậm
+さっき=vừa nãy=Adv; もうすぐ=sắp=Adv; ずっと=suốt=Adv; やっと=cuối cùng cũng=Adv; {急|きゅう}に=đột nhiên=Adv; {早|はや}い=sớm=Aい; {遅|おそ}い=muộn=Aい
+# Hẹn gặp
+{約束|やくそく}=lời hẹn=N; {予定|よてい}=kế hoạch=N; {都合|つごう}=sự thuận tiện (giờ giấc)=N; {待|ま}つ=đợi=V I; {変|か}える=đổi=V II; {急|いそ}ぐ=vội=V I
+P _、{空|あ}いてる？ :: _ cậu rảnh không? :: 空いてる là còn trống lịch. :: n :: {土曜日|どようび}=Thứ bảy / {明日|あした}の{夜|よる}=Tối mai / {来週|らいしゅう}=Tuần sau
+P ごめん、_{遅|おく}れる。 :: Xin lỗi, mình đến muộn _. :: Tin nhắn hay gửi nhất khi hẹn bạn. :: n :: {五分|ごふん}=năm phút / {少|すこ}し=một chút / {三十分|さんじゅっぷん}くらい=khoảng ba mươi phút
+P _は{都合|つごう}が{悪|わる}いんです。 :: _ thì tôi không tiện ạ. :: Từ chối khéo, không cần nêu lý do. :: n :: {明日|あした}=Ngày mai / {午前中|ごぜんちゅう}=Buổi sáng / {金曜日|きんようび}=Thứ sáu
+P {約束|やくそく}を_に{変|か}えてもいい？ :: Đổi hẹn sang _ được không? :: に変える là đổi thành. :: n :: {日曜日|にちようび}=chủ nhật / {三時|さんじ}=ba giờ / {来週|らいしゅう}=tuần sau
+P もう_{時間|じかん}だ。 :: Đã đến giờ _ rồi. :: Động từ thể từ điển + 時間. :: v :: {寝|ね}る=đi ngủ / {帰|かえ}る=về / {出|で}かける=ra khỏi nhà
+P やっと_。 :: Cuối cùng cũng _. :: Nói khi đợi lâu hoặc vất vả mới xong. :: v :: {終|お}わった=xong / {着|つ}いた=đến nơi / {会|あ}えたね=gặp được nhau nhỉ
+T Bạn thân, qua tin nhắn :: {土曜日|どようび}、{空|あ}いてる？ :: Thứ bảy cậu rảnh không? :: Thứ bảy bạn bận, chủ nhật thì rảnh.
++ {土曜日|どようび}はちょっと…。{日曜日|にちようび}はどう？ :: Thứ bảy thì hơi khó. Chủ nhật thì sao?
+- うん、{土曜日|どようび}は{空|あ}いてるよ。 :: Câu này nói thứ bảy rảnh.
+- {土曜日|どようび}は{何日|なんにち}？ :: Câu này hỏi thứ bảy là ngày mấy.
+T Bạn đang đợi ở ga :: {今|いま}どこ？ :: Cậu đang ở đâu? :: Bạn đang tới nhưng sẽ trễ mười phút.
++ ごめん、{十分|じゅっぷん}{遅|おく}れる。 :: Xin lỗi, mình đến muộn mười phút.
+- {十分|じゅっぷん}{待|ま}ったよ。 :: Câu này nói mình đã đợi mười phút.
+- やっと{着|つ}いた。 :: Câu này nói cuối cùng cũng đến nơi rồi.
+
+@ fushimi :: Fushimi :: {伏見|ふしみ} :: 26109 :: tea :: Đồ uống và quán cà phê :: Đồ uống
+tip Fushimi có nước ngầm ngon nên từ lâu là vùng nấu rượu sake nổi tiếng.
+# Đồ uống
+お{茶|ちゃ}=trà=N; {抹茶|まっちゃ}=trà matcha=N; {紅茶|こうちゃ}=hồng trà=N; {牛乳|ぎゅうにゅう}=sữa bò=N; {水|みず}=nước=N; ジュース=nước ép=N; {炭酸|たんさん}=nước có ga=N
+# Đồ có cồn
+お{酒|さけ}=rượu, đồ uống có cồn=N; ビール=bia=N; {日本酒|にほんしゅ}=rượu sake=N; {梅酒|うめしゅ}=rượu mơ=N; ワイン=rượu vang=N; {乾杯|かんぱい}=cạn ly=N
+# Ở quán
+{氷|こおり}=đá=N; {砂糖|さとう}=đường=N; ストロー=ống hút=N; コップ=cốc=N; {席|せき}=chỗ ngồi=N; お{代|か}わり=thêm một phần nữa=N
+# Uống thế nào
+{飲|の}む=uống=V I; {頼|たの}む=gọi (món)=V I; {酔|よ}う=say=V I; {熱|あつ}い=nóng (đồ vật)=Aい; {冷|つめ}たい=lạnh (đồ vật)=Aい; {温|あたた}かい=ấm=Aい; {濃|こ}い=đậm, đặc=Aい; {薄|うす}い=nhạt, loãng=Aい; {苦|にが}い=đắng=Aい
+P {何|なに}か_ものが{飲|の}みたい。 :: Muốn uống gì đó _. :: Tính từ + もの: thứ gì đó thế nào. :: a :: {冷|つめ}たい=lạnh / {温|あたた}かい=ấm / {甘|あま}い=ngọt
+P _{抜|ぬ}きでお{願|ねが}いします。 :: Cho tôi loại không _ ạ. :: Dùng khi gọi đồ uống. Nhiều hơn thì nói 多め. :: n :: {氷|こおり}=đá / {砂糖|さとう}=đường / ミルク=sữa
+P とりあえず、_で。 :: Trước mắt cho _ đã. :: とりあえず là tạm thời. Câu gọi món đầu tiên ở quán nhậu. :: n :: ビール=bia / お{茶|ちゃ}=trà / お{水|みず}=nước lọc
+P _を{飲|の}むと、{眠|ねむ}れなくなる。 :: Cứ uống _ là mình không ngủ được. :: Thể từ điển + と: hễ làm thì xảy ra. :: n :: コーヒー=cà phê / {紅茶|こうちゃ}=hồng trà / {抹茶|まっちゃ}=matcha
+P お{酒|さけ}は_。 :: Rượu thì tôi _. :: Trả lời khi được mời uống. :: v :: あまり{飲|の}めません=không uống được nhiều / {全然|ぜんぜん}{飲|の}めません=không uống được chút nào / {大好|だいす}きです=rất thích
+P _のお{代|か}わり、いかがですか。 :: Anh/chị dùng thêm _ không ạ? :: Mời khách. Với bạn bè nói お代わり、いる？ :: n :: お{茶|ちゃ}=trà / コーヒー=cà phê / ビール=bia
+T Nhân viên quán cà phê :: ご{注文|ちゅうもん}は？ :: Quý khách dùng gì ạ? :: Bạn muốn trà đá nhưng không lấy đường.
++ アイスティーを、{砂糖|さとう}{抜|ぬ}きでお{願|ねが}いします。 :: Cho tôi trà đá, không đường ạ.
+- アイスティーを、{氷|こおり}{抜|ぬ}きでお{願|ねが}いします。 :: Câu này xin bỏ đá, không phải bỏ đường.
+- {砂糖|さとう}をください。 :: Câu này xin thêm đường.
+T Đồng nghiệp :: もう{一杯|いっぱい}、{飲|の}む？ :: Uống thêm một ly không? :: Bạn hơi say rồi và muốn dừng.
++ もう{大丈夫|だいじょうぶ}です。{少|すこ}し{酔|よ}いました。 :: Tôi đủ rồi ạ. Tôi hơi say.
+- お{代|か}わり、お{願|ねが}いします。 :: Câu này xin thêm một ly nữa.
+- とりあえず、ビールで。 :: Câu này gọi bia lúc mới vào quán.
+
+@ ukyo :: Ukyo (Arashiyama) :: {右京|うきょう} :: 26108 :: leaf-01 :: Bốn mùa và phong cảnh :: Bốn mùa
+tip Arashiyama ở quận Ukyo nổi tiếng với rừng tre và lá đỏ mùa thu.
+# Bốn mùa
+{春|はる}=mùa xuân=N; {夏|なつ}=mùa hè=N; {秋|あき}=mùa thu=N; {冬|ふゆ}=mùa đông=N; {季節|きせつ}=mùa=N; {梅雨|つゆ}=mùa mưa=N
+# Phong cảnh
+{山|やま}=núi=N; {川|かわ}=sông=N; {海|うみ}=biển=N; {森|もり}=rừng=N; {空|そら}=bầu trời=N; {星|ほし}=ngôi sao=N; {月|つき}=mặt trăng=N; {景色|けしき}=phong cảnh=N
+# Cây lá
+{紅葉|こうよう}=lá đổi màu mùa thu=N; {竹|たけ}=tre=N; {葉|は}=lá=N; {草|くさ}=cỏ=N; {枝|えだ}=cành cây=N
+# Thay đổi
+{咲|さ}く=nở=V I; {散|ち}る=rụng (hoa, lá)=V I; {光|ひか}る=tỏa sáng=V I; {変|か}わる=thay đổi=V I; {美|うつく}しい=đẹp=Aい; {涼|すず}しい=mát mẻ=Aい
+P _がきれいですね。 :: _ đẹp nhỉ. :: Bắt chuyện khi đi dạo cùng ai đó. :: n :: {紅葉|こうよう}=Lá đỏ / {月|つき}=Trăng / {景色|けしき}=Phong cảnh / {星|ほし}=Sao
+P {季節|きせつ}の{中|なか}で、_が{一番|いちばん}{好|す}きです。 :: Trong các mùa, tôi thích _ nhất. :: So sánh nhất: の中で … 一番. :: n :: {春|はる}=mùa xuân / {秋|あき}=mùa thu / {冬|ふゆ}=mùa đông
+P だんだん_なってきたね。 :: Dần dần _ rồi nhỉ. :: Tính từ đổi い thành く + なってきた: đang thay đổi dần. :: a :: {涼|すず}しく=mát / {暖|あたた}かく=ấm lên / {寒|さむ}く=lạnh
+P {夏|なつ}になると、_。 :: Cứ đến hè là _. :: になると: hễ đến lúc đó thì. :: v :: {海|うみ}に{行|い}きたくなる=muốn đi biển / {花火|はなび}が{見|み}たくなる=muốn xem pháo hoa / アイスばかり{食|た}べる=toàn ăn kem
+P もう{桜|さくら}が_。 :: Hoa anh đào đã _. :: もう là đã. Tự động từ đi với が. :: v :: {咲|さ}いた=nở rồi / {散|ち}ってしまった=rụng mất rồi / {満開|まんかい}だ=nở rộ
+P {天気|てんき}がいいから、_。 :: Trời đẹp nên _. :: Rủ rê, nêu lý do bằng から. :: v :: {散歩|さんぽ}しよう=đi dạo đi / {外|そと}で{食|た}べよう=ăn ngoài trời đi / {川|かわ}まで{歩|ある}こう=đi bộ ra sông đi
+T Bạn đi cùng :: {紅葉|こうよう}、すごいね。 :: Lá đỏ tuyệt thật. :: Bạn đồng tình và khen phong cảnh.
++ うん、{景色|けしき}がきれいだね。 :: Ừ, phong cảnh đẹp nhỉ.
+- うん、{葉|は}が{散|ち}ってしまった。 :: Câu này tiếc vì lá đã rụng mất.
+- うん、{山|やま}に{行|い}きたくなる。 :: Câu này nói muốn đi núi, chưa khen cảnh.
+T Bạn học :: どの{季節|きせつ}が{一番|いちばん}{好|す}き？ :: Cậu thích mùa nào nhất? :: Bạn thích mùa thu vì trời mát.
++ {涼|すず}しいから、{秋|あき}が{一番|いちばん}{好|す}き。 :: Mình thích mùa thu nhất vì mát mẻ.
+- {寒|さむ}いから、{冬|ふゆ}が{一番|いちばん}{好|す}き。 :: Câu này nói thích mùa đông vì lạnh.
+- だんだん{涼|すず}しくなってきたね。 :: Câu này nhận xét trời đang mát dần.

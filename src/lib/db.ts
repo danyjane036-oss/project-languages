@@ -61,6 +61,7 @@ export interface LessonFlag {
   id: string // "ja:N4:21"
   grammarDone?: boolean
   writingDone?: boolean
+  mapDone?: boolean // khu trên bản đồ học từ (id "map:ja:<thành phố>:<khu>") đã nhập vai xong
 }
 
 /** Sửa từ vựng của riêng bạn (ghi đè dữ liệu gốc từ file). */

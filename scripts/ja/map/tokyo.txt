@@ -1,0 +1,207 @@
+@ nerima :: Nerima :: {練馬|ねりま} :: 13120 :: carrot :: Rau củ và đi chợ :: Rau củ
+tip Nerima nổi tiếng với củ cải trắng {練馬大根|ねりまだいこん} và vẫn còn nhiều ruộng rau trong thành phố.
+# Củ
+{大根|だいこん}=củ cải trắng=N; にんじん=cà rốt=N; じゃがいも=khoai tây=N; さつまいも=khoai lang=N; {玉|たま}ねぎ=hành tây=N; ごぼう=ngưu bàng=N
+# Rau lá
+キャベツ=bắp cải=N; {白菜|はくさい}=cải thảo=N; ほうれん{草|そう}=rau chân vịt=N; レタス=xà lách=N; ねぎ=hành lá, hành boa rô=N; もやし=giá đỗ=N
+# Quả và nấm
+トマト=cà chua=N; きゅうり=dưa chuột=N; なす=cà tím=N; かぼちゃ=bí đỏ=N; ピーマン=ớt chuông xanh=N; きのこ=nấm=N
+# Gia vị
+にんにく=tỏi=N; {生姜|しょうが}=gừng=N; {唐辛子|とうがらし}=ớt cay=N; {塩|しお}=muối=N
+# Khi đi chợ
+{新鮮|しんせん}=tươi=Aな; {重|おも}い=nặng=Aい; {選|えら}ぶ=chọn=V I; {切|き}る=cắt, thái=V I; {洗|あら}う=rửa=V I; {茹|ゆ}でる=luộc=V II
+P _を{買|か}うのを{忘|わす}れた。 :: Quên mua _ mất rồi. :: Câu nói với người nhà. のを忘れた là quên làm việc gì. :: n :: {玉|たま}ねぎ=hành tây / トマト=cà chua / にんにく=tỏi / {塩|しお}=muối
+P _はまだ{残|のこ}ってる？ :: _ còn không? :: Hỏi trong nhà còn đồ không. 残ってる là cách nói gọn của 残っている. :: n :: キャベツ=Bắp cải / じゃがいも=Khoai tây / きのこ=Nấm / ねぎ=Hành
+P {最近|さいきん}、_が{高|たか}いですね。 :: Dạo này _ đắt nhỉ. :: Chuyện phiếm ở siêu thị hay với hàng xóm. :: n :: {野菜|やさい}=rau / レタス=xà lách / {白菜|はくさい}=cải thảo / きゅうり=dưa chuột
+P _は{苦手|にがて}なんです。 :: Tôi không ăn được _ lắm. :: Cách nói không thích lịch sự, nhẹ hơn 嫌い. :: n :: ピーマン=ớt chuông / なす=cà tím / {生姜|しょうが}=gừng / ごぼう=ngưu bàng
+P _を{小|ちい}さく{切|き}ってください。 :: Hãy thái nhỏ _. :: Nói khi nấu ăn cùng nhau. 小さい đổi thành 小さく trước động từ. :: n :: にんじん=cà rốt / {大根|だいこん}=củ cải / かぼちゃ=bí đỏ / {玉|たま}ねぎ=hành tây
+P {今夜|こんや}は_にしよう。 :: Tối nay ăn _ đi. :: にする là chọn, quyết định. にしよう là rủ cùng chọn. :: n :: {鍋|なべ}=lẩu / カレー=cà ri / サラダ=salad / {野菜炒|やさいいた}め=rau xào
+T Người bạn ở cùng nhà :: {今夜|こんや}、{何|なに}を{食|た}べる？ :: Tối nay ăn gì? :: Trời lạnh, bạn muốn rủ bạn mình ăn lẩu.
++ {寒|さむ}いから、{鍋|なべ}にしよう。 :: Trời lạnh nên ăn lẩu đi.
+- {鍋|なべ}を{洗|あら}ってください。 :: Câu này nhờ rửa cái nồi.
+- {鍋|なべ}は{苦手|にがて}なんです。 :: Câu này nói bạn không thích lẩu.
+T Cô hàng xóm :: {最近|さいきん}、{野菜|やさい}が{高|たか}いですね。 :: Dạo này rau đắt nhỉ. :: Bạn đồng tình và kể xà lách cũng đắt.
++ そうですね。レタスも{高|たか}いです。 :: Đúng vậy. Xà lách cũng đắt.
+- いいえ、レタスを{買|か}いました。 :: Câu này nói "không, tôi mua xà lách rồi".
+- レタスを{小|ちい}さく{切|き}ってください。 :: Câu này nhờ thái nhỏ xà lách.
+
+@ toyosu :: Toyosu :: {豊洲|とよす} :: 13108 :: fish :: Cá, hải sản và nấu ăn :: Hải sản
+tip Chợ cá lớn nhất Tokyo chuyển từ Tsukiji về Toyosu năm 2018.
+# Cá
+マグロ=cá ngừ=N; {鮭|さけ}=cá hồi=N; サバ=cá thu=N; イワシ=cá mòi=N; {鯛|たい}=cá tráp=N; うなぎ=lươn=N
+# Tôm, mực, sò
+エビ=tôm=N; カニ=cua=N; イカ=mực=N; タコ=bạch tuộc=N; {貝|かい}=sò, ốc=N; ホタテ=sò điệp=N
+# Từ biển
+{海苔|のり}=rong biển lá=N; わかめ=rong biển wakame=N; イクラ=trứng cá hồi=N; {刺身|さしみ}=cá sống thái lát=N
+# Nấu ăn
+{焼|や}く=nướng, rán=V I; {煮|に}る=kho, ninh=V II; {揚|あ}げる=chiên ngập dầu=V II; {蒸|む}す=hấp=V I; {冷|ひ}やす=làm lạnh=V I; {味見|あじみ}する=nếm thử=V III
+# Mùi vị
+{生|なま}=sống, chưa nấu=N; しょっぱい=mặn=Aい; {甘|あま}い=ngọt=Aい; {酸|す}っぱい=chua=Aい; {柔|やわ}らかい=mềm=Aい; {骨|ほね}=xương=N
+P _を{食|た}べたことがありますか。 :: Bạn đã ăn _ bao giờ chưa? :: Hỏi trải nghiệm: thể た + ことがありますか. :: n :: うなぎ=lươn / {刺身|さしみ}=cá sống / イクラ=trứng cá hồi / ホタテ=sò điệp
+P {私|わたし}は_アレルギーなんです。 :: Tôi bị dị ứng _. :: Nên thuộc nếu bạn dị ứng đồ ăn. :: n :: エビ=tôm / カニ=cua / {貝|かい}=sò ốc / サバ=cá thu
+P この{魚|さかな}は_とおいしいですよ。 :: Cá này _ thì ngon đấy. :: Động từ thể từ điển + と: hễ làm vậy thì. :: v :: {焼|や}く=nướng / {煮|に}る=kho / {揚|あ}げる=chiên / {蒸|む}す=hấp
+P ちょっと_かな。 :: Hơi _ thì phải. :: Nói một mình hoặc nhận xét nhẹ khi nếm thử. :: a :: しょっぱい=mặn / {甘|あま}い=ngọt / {酸|す}っぱい=chua / {辛|から}い=cay
+P _を{冷蔵庫|れいぞうこ}に{入|い}れておいて。 :: Cất _ vào tủ lạnh nhé. :: ておいて: làm sẵn việc gì giúp. Nói với người thân. :: n :: {魚|さかな}=cá / {残|のこ}り=đồ còn thừa / {牛乳|ぎゅうにゅう}=sữa / お{茶|ちゃ}=trà
+P {昨日|きのう}、{自分|じぶん}で_を{作|つく}った。 :: Hôm qua mình tự nấu _. :: 自分で là tự mình làm. Kể chuyện với bạn bè. :: n :: {焼|や}き{魚|ざかな}=cá nướng / エビフライ=tôm chiên xù / {味噌汁|みそしる}=canh miso / お{寿司|すし}=sushi
+T Mẹ của bạn học :: {苦手|にがて}な{食|た}べ{物|もの}はありますか。 :: Cháu có món nào không ăn được không? :: Bạn được mời ăn tối và bạn bị dị ứng tôm.
++ エビアレルギーなんです。 :: Cháu bị dị ứng tôm ạ.
+- エビを{食|た}べたことがあります。 :: Câu này nói cháu từng ăn tôm rồi.
+- エビを{冷蔵庫|れいぞうこ}に{入|い}れておいて。 :: Câu này bảo cất tôm vào tủ lạnh.
+T Bạn cùng nhà :: {味噌汁|みそしる}、どう？ :: Canh miso thế nào? :: Bạn nếm thử và thấy hơi mặn.
++ ちょっとしょっぱいかな。 :: Hơi mặn thì phải.
+- ちょっと{酸|す}っぱいかな。 :: 酸っぱい là chua.
+- とても{重|おも}いです。 :: 重い là nặng, không dùng cho vị mặn.
+
+@ setagaya :: Setagaya :: {世田谷|せたがや} :: 13112 :: sofa-01 :: Nhà cửa và việc nhà :: Nhà cửa
+tip Setagaya là quận đông dân nhất Tokyo, chủ yếu là khu nhà ở.
+# Trong nhà
+{玄関|げんかん}=lối vào nhà=N; {台所|だいどころ}=bếp=N; お{風呂|ふろ}=bồn tắm, phòng tắm=N; {廊下|ろうか}=hành lang=N; {窓|まど}=cửa sổ=N; {階段|かいだん}=cầu thang=N
+# Đồ đạc
+{机|つくえ}=bàn học, bàn làm việc=N; {椅子|いす}=ghế=N; {本棚|ほんだな}=giá sách=N; {布団|ふとん}=chăn đệm=N; {冷蔵庫|れいぞうこ}=tủ lạnh=N; {洗濯機|せんたくき}=máy giặt=N; {電子|でんし}レンジ=lò vi sóng=N; {電気|でんき}=đèn, điện=N
+# Đồ dùng nhỏ
+{鏡|かがみ}=gương=N; タオル=khăn=N; ゴミ{箱|ばこ}=thùng rác=N; {鍵|かぎ}=chìa khóa=N; {洗剤|せんざい}=nước giặt, nước rửa=N
+# Việc nhà
+{掃除|そうじ}する=dọn dẹp=V III; {洗濯|せんたく}する=giặt giũ=V III; {片付|かたづ}ける=dọn gọn=V II; {捨|す}てる=vứt bỏ=V II; {干|ほ}す=phơi=V I; {開|あ}ける=mở=V II; {閉|し}める=đóng=V II
+P _を{閉|し}めてくれる？ :: Đóng _ giúp mình nhé? :: てくれる？ là cách nhờ thân mật trong nhà. :: n :: {窓|まど}=cửa sổ / ドア=cửa / カーテン=rèm / {冷蔵庫|れいぞうこ}=tủ lạnh
+P _が{壊|こわ}れちゃった。 :: _ hỏng mất rồi. :: ちゃった là てしまった nói gọn, tỏ ý tiếc. :: n :: {洗濯機|せんたくき}=Máy giặt / {電子|でんし}レンジ=Lò vi sóng / エアコン=Điều hòa / {椅子|いす}=Cái ghế
+P {週末|しゅうまつ}に_つもりです。 :: Cuối tuần tôi định _. :: Động từ thể từ điển + つもり: dự định. :: v :: {掃除|そうじ}する=dọn nhà / {布団|ふとん}を{干|ほ}す=phơi chăn / {部屋|へや}を{片付|かたづ}ける=dọn phòng / ゆっくり{休|やす}む=nghỉ ngơi thong thả
+P _はどこに{置|お}いた？ :: Để _ ở đâu rồi? :: Câu hỏi khi tìm đồ trong nhà. :: n :: {鍵|かぎ}=chìa khóa / スマホ=điện thoại / {眼鏡|めがね}=kính / リモコン=điều khiển
+P {燃|も}えるゴミは_です。 :: Rác cháy được đổ vào _. :: Ở Nhật mỗi loại rác có ngày đổ riêng. :: n :: {月曜日|げつようび}=thứ hai / {火曜日|かようび}と{金曜日|きんようび}=thứ ba và thứ sáu / {明日|あした}の{朝|あさ}=sáng mai
+P _ままだよ。 :: _ kìa. :: Thể た + まま: để nguyên như vậy, quên chưa làm nốt. :: v :: {電気|でんき}がついた=Đèn vẫn đang bật / {窓|まど}が{開|あ}いた=Cửa sổ vẫn mở / {鍵|かぎ}が{開|あ}いた=Cửa vẫn chưa khóa
+T Hàng xóm :: {燃|も}えるゴミは{何曜日|なんようび}ですか。 :: Rác cháy được đổ vào thứ mấy nhỉ? :: Khu bạn đổ rác vào thứ ba và thứ sáu.
++ {火曜日|かようび}と{金曜日|きんようび}です。 :: Thứ ba và thứ sáu ạ.
+- ゴミ{箱|ばこ}は{台所|だいどころ}です。 :: Câu này nói thùng rác ở trong bếp.
+- {昨日|きのう}{捨|す}てました。 :: Câu này nói hôm qua đã vứt rồi.
+T Người nhà :: {鍵|かぎ}はどこに{置|お}いた？ :: Để chìa khóa ở đâu rồi? :: Bạn để chìa khóa trên bàn.
++ {机|つくえ}の{上|うえ}に{置|お}いたよ。 :: Mình để trên bàn đấy.
+- {机|つくえ}が{壊|こわ}れちゃった。 :: Câu này nói cái bàn hỏng rồi.
+- {机|つくえ}の{上|うえ}を{片付|かたづ}けてくれる？ :: Câu này nhờ dọn mặt bàn.
+
+@ harajuku :: Harajuku :: {原宿|はらじゅく} :: 13113 :: t-shirt :: Quần áo và diện mạo :: Quần áo
+tip Phố Takeshita ở Harajuku là nơi giới trẻ Tokyo tìm mốt mới.
+# Áo quần
+シャツ=áo sơ mi=N; Tシャツ=áo phông=N; セーター=áo len=N; コート=áo khoác dài=N; ズボン=quần dài=N; スカート=chân váy=N; ワンピース=váy liền=N; {着物|きもの}=kimono=N
+# Phụ kiện
+{帽子|ぼうし}=mũ=N; {靴|くつ}=giày=N; {靴下|くつした}=tất=N; {眼鏡|めがね}=kính=N; {手袋|てぶくろ}=găng tay=N; {指輪|ゆびわ}=nhẫn=N
+# Màu sắc
+{赤|あか}い=đỏ=Aい; {白|しろ}い=trắng=Aい; {黒|くろ}い=đen=Aい; {黄色|きいろ}い=vàng=Aい; {緑|みどり}=xanh lá=N; {水色|みずいろ}=xanh nhạt=N
+# Mặc và mô tả
+{着|き}る=mặc (áo)=V II; {履|は}く=mặc (quần), đi (giày)=V I; かぶる=đội (mũ)=V I; {脱|ぬ}ぐ=cởi=V I; {似合|にあ}う=hợp với=V I; {派手|はで}=sặc sỡ=Aな; {地味|じみ}=giản dị, trầm=Aな
+P その_、{似合|にあ}ってるね。 :: _ đó hợp với bạn đấy. :: Lời khen quen thuộc giữa bạn bè. :: n :: {帽子|ぼうし}=Cái mũ / ワンピース=Cái váy / {眼鏡|めがね}=Cặp kính / セーター=Cái áo len
+P {明日|あした}、_を{着|き}ていこうかな。 :: Mai mình mặc _ đi chắc. :: かな cuối câu: đang tự hỏi, chưa quyết. :: n :: {白|しろ}いシャツ=áo sơ mi trắng / コート=áo khoác / {着物|きもの}=kimono / Tシャツ=áo phông
+P {私|わたし}には_すぎるかな。 :: Với mình thì _ quá nhỉ. :: Tính từ bỏ い hoặc な + すぎる: quá mức. :: a :: {派手|はで}=sặc sỡ / {大|おお}き=to / {地味|じみ}=trầm / {短|みじか}=ngắn
+P {寒|さむ}いから、_ほうがいいよ。 :: Trời lạnh nên _ thì hơn. :: Khuyên nhủ: thể た + ほうがいい. :: v :: コートを{着|き}た=mặc áo khoác / {手袋|てぶくろ}をした=đeo găng tay / {靴下|くつした}を{履|は}いた=đi tất / {帽子|ぼうし}をかぶった=đội mũ
+P {黒|くろ}いのと_のと、どっちがいい？ :: Cái màu đen với cái màu _, cái nào đẹp hơn? :: Hỏi ý kiến giữa hai lựa chọn. :: a :: {白|しろ}い=trắng / {赤|あか}い=đỏ / {黄色|きいろ}い=vàng
+T Bạn thân :: この{帽子|ぼうし}、どう？ :: Cái mũ này thế nào? :: Bạn thấy mũ hợp với bạn mình và muốn khen.
++ すごく{似合|にあ}ってるね。 :: Hợp với cậu lắm.
+- {帽子|ぼうし}を{脱|ぬ}いでください。 :: Câu này yêu cầu bỏ mũ ra.
+- ちょっと{派手|はで}すぎるかな。 :: Câu này chê hơi sặc sỡ.
+T Người nhà :: いってきます！ :: Con đi đây! :: Trời lạnh, bạn nhắc người nhà mặc áo khoác.
++ {寒|さむ}いから、コートを{着|き}たほうがいいよ。 :: Trời lạnh, nên mặc áo khoác vào.
+- {暑|あつ}いから、コートを{脱|ぬ}いだほうがいいよ。 :: Câu này nói trời nóng nên cởi áo khoác.
+- コートはどこで{買|か}ったの？ :: Câu này hỏi mua áo khoác ở đâu.
+
+@ ueno :: Ueno :: {上野|うえの} :: 13106 :: rabbit :: Động vật và thiên nhiên :: Động vật
+tip Vườn thú Ueno mở cửa năm 1882, là vườn thú đầu tiên của Nhật.
+# Trong nhà, ngoài đồng
+{犬|いぬ}=chó=N; {猫|ねこ}=mèo=N; うさぎ=thỏ=N; {馬|うま}=ngựa=N; {牛|うし}=bò=N; {豚|ぶた}=lợn=N; {鶏|にわとり}=gà=N
+# Thú hoang
+{象|ぞう}=voi=N; ライオン=sư tử=N; {虎|とら}=hổ=N; {猿|さる}=khỉ=N; {熊|くま}=gấu=N; キリン=hươu cao cổ=N; {狐|きつね}=cáo=N
+# Chim và côn trùng
+{鳥|とり}=chim=N; カラス=quạ=N; ペンギン=chim cánh cụt=N; {虫|むし}=côn trùng=N; {蝶|ちょう}=bướm=N; {蚊|か}=muỗi=N
+# Cây và hoa
+{木|き}=cây=N; {花|はな}=hoa=N; {桜|さくら}=hoa anh đào=N; {葉|は}っぱ=lá cây=N; {池|いけ}=ao, hồ nhỏ=N
+# Nuôi và mô tả
+{飼|か}う=nuôi (thú)=V I; {鳴|な}く=kêu, hót=V I; {餌|えさ}=thức ăn cho thú=N; {可愛|かわい}い=dễ thương=Aい; {怖|こわ}い=đáng sợ=Aい
+P _を{飼|か}っています。 :: Tôi đang nuôi _. :: ています nói về việc đang duy trì. :: n :: {犬|いぬ}=chó / {猫|ねこ}=mèo / うさぎ=thỏ / {鳥|とり}=chim
+P {犬|いぬ}より_のほうが{好|す}きです。 :: Tôi thích _ hơn chó. :: So sánh: A より B のほうが. :: n :: {猫|ねこ}=mèo / うさぎ=thỏ / {馬|うま}=ngựa / ペンギン=chim cánh cụt
+P あ、_がいる！ :: A, có _ kìa! :: いる dùng cho người và con vật. Đồ vật, cây cối dùng ある. :: n :: カラス=con quạ / {猿|さる}=con khỉ / {蝶|ちょう}=con bướm / {虫|むし}=con sâu
+P {子供|こども}の{頃|ころ}、_が{怖|こわ}かった。 :: Hồi nhỏ mình sợ _. :: Kể chuyện ngày bé. 怖い đổi thành 怖かった. :: n :: {犬|いぬ}=chó / {熊|くま}=gấu / {虫|むし}=côn trùng / {鶏|にわとり}=gà
+P _が{咲|さ}きましたね。 :: _ nở rồi nhỉ. :: Chuyện mùa màng là đề tài bắt chuyện quen thuộc. :: n :: {桜|さくら}=Hoa anh đào / {梅|うめ}=Hoa mơ / {庭|にわ}の{花|はな}=Hoa trong vườn / ひまわり=Hoa hướng dương
+P {散歩|さんぽ}しながら、_。 :: Vừa đi dạo vừa _. :: Động từ bỏ ます + ながら: vừa làm việc này vừa làm việc kia. :: v :: {音楽|おんがく}を{聞|き}く=nghe nhạc / {写真|しゃしん}を{撮|と}る=chụp ảnh / {友達|ともだち}と{話|はな}す=nói chuyện với bạn
+T Người dắt chó :: {動物|どうぶつ}は{好|す}きですか。 :: Bạn có thích động vật không? :: Bạn có, và bạn đang nuôi một con mèo.
++ はい、{猫|ねこ}を{飼|か}っています。 :: Có, tôi đang nuôi mèo.
+- はい、{猫|ねこ}が{怖|こわ}いです。 :: Câu này nói bạn sợ mèo.
+- あ、{猫|ねこ}がいる！ :: Câu này reo lên "có con mèo kìa".
+T Bạn học :: {犬|いぬ}と{猫|ねこ}と、どっちが{好|す}き？ :: Chó với mèo, cậu thích con nào hơn? :: Bạn thích chó hơn.
++ {猫|ねこ}より{犬|いぬ}のほうが{好|す}き。 :: Mình thích chó hơn mèo.
+- {犬|いぬ}より{猫|ねこ}のほうが{好|す}き。 :: Ngược rồi: câu này là thích mèo hơn.
+- {犬|いぬ}も{猫|ねこ}もいない。 :: Câu này nói không có chó cũng không có mèo.
+
+@ shinjuku :: Shinjuku :: {新宿|しんじゅく} :: 13104 :: train-01 :: Đi lại hằng ngày :: Đi lại
+tip Ga Shinjuku là ga đông khách nhất thế giới, có hơn 200 lối ra.
+# Phương tiện
+{電車|でんしゃ}=tàu điện=N; {地下鉄|ちかてつ}=tàu điện ngầm=N; バス=xe buýt=N; {自転車|じてんしゃ}=xe đạp=N; {車|くるま}=ô tô=N; {歩|ある}いて=đi bộ=Adv
+# Trong ga
+{改札|かいさつ}=cửa soát vé=N; {北口|きたぐち}=cửa bắc=N; {南口|みなみぐち}=cửa nam=N; ホーム=sân ga=N; {急行|きゅうこう}=tàu nhanh=N; {終電|しゅうでん}=chuyến tàu cuối=N; {定期券|ていきけん}=vé tháng=N
+# Trên đường
+{交差点|こうさてん}=ngã tư=N; {信号|しんごう}=đèn giao thông=N; {橋|はし}=cầu=N; {角|かど}=góc đường=N; {隣|となり}=bên cạnh=N; {近道|ちかみち}=đường tắt=N
+# Di chuyển
+{乗|の}る=lên (tàu, xe)=V I; {降|お}りる=xuống (tàu, xe)=V II; {乗|の}り{換|か}える=đổi tàu=V II; {間|ま}に{合|あ}う=kịp giờ=V I; {遅|おく}れる=trễ, muộn=V II; {混|こ}む=đông, tắc=V I; まっすぐ=thẳng=Adv
+P {毎日|まいにち}_で{通|かよ}っています。 :: Hằng ngày tôi đi làm bằng _. :: 通う là đi lại đều đặn tới trường hoặc chỗ làm. :: n :: {電車|でんしゃ}=tàu điện / {自転車|じてんしゃ}=xe đạp / バス=xe buýt / {地下鉄|ちかてつ}=tàu điện ngầm
+P {電車|でんしゃ}が{遅|おく}れて、_。 :: Tàu bị trễ nên _. :: Thể て nêu lý do. Câu xin lỗi hay dùng ở chỗ làm. :: v :: {遅刻|ちこく}しました=tôi đến muộn / {間|ま}に{合|あ}いませんでした=tôi không kịp / {困|こま}りました=tôi gặp rắc rối
+P _で{待|ま}ち{合|あ}わせしよう。 :: Hẹn gặp ở _ nhé. :: Hẹn bạn bè. Ga to nên cần nói rõ cửa nào. :: n :: {南口|みなみぐち}=cửa nam / {改札|かいさつ}の{前|まえ}=trước cửa soát vé / {駅|えき}の{隣|となり}のカフェ=quán cà phê cạnh ga / {交差点|こうさてん}=ngã tư
+P {今|いま}、_ところです。 :: Bây giờ tôi _. :: ところ nói việc đang ở giai đoạn nào: sắp, đang hay vừa xong. :: v :: {家|いえ}を{出|で}る=sắp ra khỏi nhà / {駅|えき}に{向|む}かっている=đang trên đường ra ga / {電車|でんしゃ}を{降|お}りた=vừa xuống tàu
+P {家|いえ}から{駅|えき}まで_かかります。 :: Từ nhà tới ga mất _. :: から…まで là từ… đến…. :: n :: {歩|ある}いて{十分|じゅっぷん}=mười phút đi bộ / バスで{五分|ごふん}=năm phút đi xe buýt / {自転車|じてんしゃ}で{八分|はっぷん}=tám phút đi xe đạp
+P {道|みち}が_ね。 :: Đường _ nhỉ. :: Nhận xét khi đi cùng xe với người khác. :: v :: {混|こ}んでいる=đông / {空|す}いている=vắng / {工事中|こうじちゅう}だ=đang sửa
+T Bạn, qua điện thoại :: {今|いま}、どこ？ :: Đang ở đâu đấy? :: Bạn vừa bước xuống tàu.
++ {今|いま}、{電車|でんしゃ}を{降|お}りたところ。 :: Mình vừa xuống tàu.
+- {今|いま}、{電車|でんしゃ}に{乗|の}るところ。 :: 乗るところ là sắp lên tàu.
+- {毎日|まいにち}{電車|でんしゃ}で{通|かよ}っている。 :: Câu này nói hằng ngày đi bằng tàu.
+T Trưởng nhóm :: おはよう。{今日|きょう}は{遅|おそ}かったね。 :: Chào buổi sáng. Hôm nay đến muộn nhỉ. :: Tàu bị trễ. Bạn xin lỗi và nói lý do.
++ すみません、{電車|でんしゃ}が{遅|おく}れて{遅刻|ちこく}しました。 :: Xin lỗi, tàu trễ nên tôi đến muộn.
+- すみません、{道|みち}が{空|す}いていました。 :: Câu này nói đường vắng, không phải lý do đi muộn.
+- {南口|みなみぐち}で{待|ま}ち{合|あ}わせしよう。 :: Câu này rủ hẹn ở cửa nam.
+
+@ marunouchi :: Marunouchi :: {丸|まる}の{内|うち} :: 13101 :: briefcase-01 :: Công việc và văn phòng :: Công việc
+tip Marunouchi là khu văn phòng ngay trước ga Tokyo.
+# Nghề nghiệp
+{会社員|かいしゃいん}=nhân viên công ty=N; {医者|いしゃ}=bác sĩ=N; {看護師|かんごし}=y tá=N; {教師|きょうし}=giáo viên=N; {店員|てんいん}=nhân viên cửa hàng=N; {警察官|けいさつかん}=cảnh sát=N; エンジニア=kỹ sư=N
+# Ở văn phòng
+{会議|かいぎ}=cuộc họp=N; {資料|しりょう}=tài liệu=N; {名刺|めいし}=danh thiếp=N; {締|し}め{切|き}り=hạn chót=N; {給料|きゅうりょう}=lương=N; {残業|ざんぎょう}=làm thêm giờ=N; {出張|しゅっちょう}=đi công tác=N
+# Con người
+{上司|じょうし}=cấp trên=N; {同僚|どうりょう}=đồng nghiệp=N; {先輩|せんぱい}=người vào trước, đàn anh chị=N; お{客様|きゃくさま}=khách hàng=N
+# Làm việc
+{働|はたら}く=làm việc=V I; {送|おく}る=gửi=V I; {確認|かくにん}する=kiểm tra, xác nhận=V III; {手伝|てつだ}う=giúp đỡ=V I; {頑張|がんば}る=cố gắng=V I; {忙|いそが}しい=bận=Aい; {大変|たいへん}=vất vả=Aな
+P _として{働|はたら}いています。 :: Tôi đang làm _. :: として là với tư cách. Dùng khi giới thiệu bản thân. :: n :: {看護師|かんごし}=y tá / エンジニア=kỹ sư / {教師|きょうし}=giáo viên / {店員|てんいん}=nhân viên cửa hàng
+P _までに{終|お}わらせます。 :: Tôi sẽ làm xong trước _. :: までに là hạn chót. まで chỉ là kéo dài đến lúc đó. :: n :: {明日|あした}=ngày mai / {三時|さんじ}=ba giờ / {金曜日|きんようび}=thứ sáu / {締|し}め{切|き}り=hạn chót
+P _を{確認|かくにん}していただけますか。 :: Anh/chị kiểm tra giúp _ được không ạ? :: Cách nhờ lịch sự với cấp trên. :: n :: {資料|しりょう}=tài liệu / メール=email / {予定|よてい}=lịch trình / この{書類|しょるい}=giấy tờ này
+P {今日|きょう}は_で、{疲|つか}れた。 :: Hôm nay _ nên mệt quá. :: Than thở sau giờ làm với bạn bè, người nhà. :: n :: {残業|ざんぎょう}=phải làm thêm giờ / {会議|かいぎ}ばかり=toàn họp / {出張|しゅっちょう}=đi công tác
+P _お{疲|つか}れ{様|さま}でした。 :: _ vất vả rồi ạ. :: Câu chào cuối ngày với đồng nghiệp, hoặc sau khi xong việc chung. :: n :: {今日|きょう}も=Hôm nay mọi người lại / {会議|かいぎ}、=Cuộc họp vừa rồi, mọi người / {出張|しゅっちょう}、=Chuyến công tác, anh/chị
+P _ましょうか。 :: Để tôi _ nhé? :: Đề nghị giúp: động từ bỏ ます + ましょうか. :: v :: {手伝|てつだ}い=giúp / コピーし=photo / {窓|まど}を{開|あ}け=mở cửa sổ / {資料|しりょう}を{送|おく}り=gửi tài liệu
+T Đồng nghiệp :: {今日|きょう}も{残業|ざんぎょう}です。{大変|たいへん}…。 :: Hôm nay lại làm thêm giờ. Vất vả quá… :: Bạn muốn đề nghị giúp một tay.
++ {手伝|てつだ}いましょうか。 :: Để tôi giúp nhé?
+- {手伝|てつだ}ってください。 :: Câu này nhờ người ta giúp bạn.
+- {手伝|てつだ}いました。 :: Câu này nói bạn đã giúp rồi.
+T Cấp trên :: この{資料|しりょう}、いつ{終|お}わりますか。 :: Tài liệu này bao giờ xong? :: Bạn hứa sẽ xong trước ba giờ.
++ {三時|さんじ}までに{終|お}わらせます。 :: Tôi sẽ làm xong trước ba giờ.
+- {三時|さんじ}から{始|はじ}めます。 :: Câu này nói từ ba giờ mới bắt đầu.
+- {三時|さんじ}に{会議|かいぎ}があります。 :: Câu này nói ba giờ có họp.
+
+@ kichijoji :: Kichijoji :: {吉祥寺|きちじょうじ} :: 13203 :: coffee-02 :: Một ngày bình thường :: Một ngày
+tip Kichijoji có công viên Inokashira và nhiều quán cà phê, là nơi nhiều người Tokyo muốn sống.
+# Buổi sáng
+{起|お}きる=thức dậy=V II; {顔|かお}を{洗|あら}う=rửa mặt=V I; {歯|は}を{磨|みが}く=đánh răng=V I; {着替|きが}える=thay đồ=V II; {朝|あさ}ご{飯|はん}=bữa sáng=N; {出|で}かける=ra ngoài=V II
+# Buổi tối
+{帰|かえ}る=về nhà=V I; シャワーを{浴|あ}びる=tắm vòi sen=V II; {晩|ばん}ご{飯|はん}=bữa tối=N; テレビ=tivi=N; {寝|ね}る=đi ngủ=V II
+# Lúc rảnh
+{散歩|さんぽ}する=đi dạo=V III; {読書|どくしょ}=đọc sách=N; {音楽|おんがく}=âm nhạc=N; {映画|えいが}=phim=N; {昼寝|ひるね}=ngủ trưa=N; {運動|うんどう}する=tập thể dục=V III
+# Tần suất
+{毎日|まいにち}=hằng ngày=Adv; いつも=luôn luôn=Adv; よく=hay, thường=Adv; {時々|ときどき}=thỉnh thoảng=Adv; あまり=không… lắm=Adv; {全然|ぜんぜん}=hoàn toàn không=Adv
+# Tâm trạng
+{眠|ねむ}い=buồn ngủ=Aい; {楽|たの}しい=vui=Aい; {暇|ひま}=rảnh=Aな; {疲|つか}れる=mệt=V II; お{腹|なか}が{空|す}く=đói bụng=V I
+P {寝|ね}る{前|まえ}に、_。 :: Trước khi ngủ, tôi _. :: Động từ thể từ điển + 前に. :: v :: {歯|は}を{磨|みが}きます=đánh răng / {本|ほん}を{読|よ}みます=đọc sách / {日記|にっき}を{書|か}きます=viết nhật ký / アラームをかけます=đặt báo thức
+P {起|お}きたら、まず_。 :: Dậy xong, việc đầu tiên là tôi _. :: たら: sau khi. まず: trước hết. :: v :: {顔|かお}を{洗|あら}います=rửa mặt / {水|みず}を{飲|の}みます=uống nước / {窓|まど}を{開|あ}けます=mở cửa sổ / コーヒーを{入|い}れます=pha cà phê
+P {暇|ひま}なとき、よく_。 :: Lúc rảnh tôi hay _. :: Trả lời khi được hỏi về sở thích. :: v :: {映画|えいが}を{見|み}ます=xem phim / {散歩|さんぽ}します=đi dạo / {昼寝|ひるね}します=ngủ trưa / {音楽|おんがく}を{聞|き}きます=nghe nhạc
+P _なきゃ。 :: Phải _ thôi. :: なきゃ là なければならない nói gọn. Câu tự nhủ rất hay dùng. :: v :: {早|はや}く{寝|ね}=ngủ sớm / もう{行|い}か=đi / {勉強|べんきょう}し=học bài / {洗濯|せんたく}し=giặt đồ
+P お{腹|なか}{空|す}いた。_{食|た}べない？ :: Đói quá. Ăn _ không? :: Rủ rê thân mật: thể ない lên giọng. :: n :: {何|なに}か=gì đó / ラーメン=ramen / アイス=kem / パン=bánh mì
+P {今日|きょう}は{一日中|いちにちじゅう}_。 :: Hôm nay cả ngày tôi _. :: 一日中 là suốt cả ngày. Hay dùng để kể chuyện hoặc viết nhật ký. :: v :: {家|いえ}にいました=ở nhà / {寝|ね}ていました=ngủ / {忙|いそが}しかったです=bận / {勉強|べんきょう}していました=học bài
+T Bạn mới quen :: {暇|ひま}なとき、{何|なに}をしますか。 :: Lúc rảnh bạn làm gì? :: Bạn hay xem phim.
++ よく{映画|えいが}を{見|み}ます。 :: Tôi hay xem phim.
+- {全然|ぜんぜん}{映画|えいが}を{見|み}ません。 :: 全然…ません là hoàn toàn không xem.
+- {映画|えいが}を{見|み}なきゃ。 :: Câu này là "phải xem phim thôi".
+T Bạn cùng nhà :: お{腹|なか}{空|す}いた。 :: Đói quá. :: Bạn cũng đói và rủ đi ăn ramen.
++ {私|わたし}も。ラーメン{食|た}べない？ :: Mình cũng thế. Ăn ramen không?
+- ラーメンは{食|た}べない。 :: Câu này nói mình không ăn ramen.
+- もう{寝|ね}なきゃ。 :: Câu này nói phải đi ngủ thôi.
+

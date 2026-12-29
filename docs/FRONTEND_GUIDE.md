@@ -117,7 +117,7 @@ Dùng lại các thành phần này, đừng viết lại:
 - `ToneColorToggle` (`zh.tsx`): nút tắt/mở màu chữ theo thanh điệu cho mọi trang tiếng Trung. `PinyinOptions` gồm cả nút Pinyin và nút này.
 - `LANG_COLOR`: màu theo ngôn ngữ.
 
-Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằng SVG, **giữ nguyên hình dáng**), `Heatmap.tsx` (lịch hoạt động), `JaGrammar.tsx` (ngữ pháp + bài đọc + luyện tập), `zh.tsx` (pinyin, chữ Hán, `ZhSentence`), `PhotoSection.tsx` (ảnh bài viết tay).
+Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằng SVG, **giữ nguyên hình dáng**), `Heatmap.tsx` (lịch hoạt động), `JaGrammar.tsx` (ngữ pháp + bài đọc + luyện tập), `zh.tsx` (pinyin, chữ Hán, `ZhSentence`), `PhotoSection.tsx` (ảnh bài viết tay), `map.tsx` (bản đồ học từ `/ja/map`: `MapPin` nút trên bản đồ, `MapIcon`, `Furi`/`Mixed` chữ có furigana theo nút tắt/mở, `MapCredit` dòng ghi nguồn hình, không được bỏ).
 
 ## 8. Mẫu tương tác
 

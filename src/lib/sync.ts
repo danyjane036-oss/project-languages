@@ -225,8 +225,8 @@ async function apply(uid: string, rows: RemoteRow[], initial: boolean) {
           // cờ "đã xong" của hai máy được gộp lại
           const local = await t.get(r.rid)
           if (local) {
-            const merged = { ...r.data!, grammarDone: !!(local.grammarDone || r.data!.grammarDone), writingDone: !!(local.writingDone || r.data!.writingDone) }
-            if (merged.grammarDone !== !!r.data!.grammarDone || merged.writingDone !== !!r.data!.writingDone) keepLocal.push(r)
+            const merged = { ...r.data!, grammarDone: !!(local.grammarDone || r.data!.grammarDone), writingDone: !!(local.writingDone || r.data!.writingDone), mapDone: !!(local.mapDone || r.data!.mapDone) }
+            if (merged.grammarDone !== !!r.data!.grammarDone || merged.writingDone !== !!r.data!.writingDone || merged.mapDone !== !!r.data!.mapDone) keepLocal.push(r)
             await t.put(merged)
             continue
           }

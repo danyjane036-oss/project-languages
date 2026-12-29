@@ -1,0 +1,149 @@
+@ chuo :: Odori :: {大通|おおどおり} :: 01101 :: snowflake :: Thời tiết và tuyết :: Thời tiết
+tip Lễ hội tuyết Sapporo tổ chức ở công viên Odori vào tháng 2 hằng năm.
+# Thời tiết
+{晴|は}れ=trời nắng=N; {曇|くも}り=trời nhiều mây=N; {雨|あめ}=mưa=N; {雪|ゆき}=tuyết=N; {風|かぜ}=gió=N; {雷|かみなり}=sấm sét=N; {台風|たいふう}=bão=N; {霧|きり}=sương mù=N
+# Mùa đông
+{雪|ゆき}だるま=người tuyết=N; {氷|こおり}=băng, đá=N; {吹雪|ふぶき}=bão tuyết=N; ストーブ=lò sưởi=N; こたつ=bàn sưởi=N; マフラー=khăn quàng=N; {長靴|ながぐつ}=ủng=N
+# Dự báo
+{天気予報|てんきよほう}=dự báo thời tiết=N; {気温|きおん}=nhiệt độ (không khí)=N; {傘|かさ}=ô=N; {地震|じしん}=động đất=N
+# Nóng lạnh, thay đổi
+{寒|さむ}い=lạnh (thời tiết)=Aい; {暑|あつ}い=nóng (thời tiết)=Aい; {暖|あたた}かい=ấm áp=Aい; {降|ふ}る=rơi (mưa, tuyết)=V I; {止|や}む=tạnh=V I; {積|つ}もる=đọng lại, phủ dày=V I; {滑|すべ}る=trượt, trơn=V I
+P {天気予報|てんきよほう}によると、{明日|あした}は_そうです。 :: Theo dự báo thì mai _. :: によると … そうです: nghe nói, theo nguồn nào đó. :: v :: {雪|ゆき}が{降|ふ}る=có tuyết / {晴|は}れる=trời nắng / {風|かぜ}が{強|つよ}い=gió to
+P {外|そと}は_よ。 :: Ngoài trời _ đấy. :: Báo cho người trong nhà biết. :: a :: すごく{寒|さむ}い=lạnh lắm / {雪|ゆき}が{降|ふ}ってる=đang có tuyết / {雨|あめ}が{止|や}んだ=tạnh mưa rồi
+P _から、{気|き}をつけてね。 :: _ nên cẩn thận nhé. :: 気をつけて là cẩn thận, giữ gìn. :: v :: {道|みち}が{滑|すべ}る=Đường trơn / {霧|きり}が{濃|こ}い=Sương mù dày / {風|かぜ}が{強|つよ}い=Gió to
+P {傘|かさ}、_。 :: Ô thì _. :: Lược を trong lời nói thân mật. :: v :: {持|も}っていったほうがいいよ=cậu nên mang theo đấy / {電車|でんしゃ}に{忘|わす}れちゃった=mình để quên trên tàu rồi / {貸|か}そうか=để mình cho mượn nhé
+P こんなに_のは{初|はじ}めてです。 :: Lần đầu tôi thấy _ thế này. :: のは初めて là lần đầu trải qua. :: a :: {寒|さむ}い=lạnh / {雪|ゆき}が{多|おお}い=nhiều tuyết / {暑|あつ}い=nóng
+P {寒|さむ}い{日|ひ}は_に{限|かぎ}る。 :: Ngày lạnh thì _ là nhất. :: に限る: không gì bằng. :: n :: {鍋|なべ}=lẩu / こたつ=ngồi bàn sưởi / {温泉|おんせん}=suối nước nóng
+T Người nhà :: {行|い}ってきます。 :: Con đi đây. :: Ngoài trời đường đóng băng, bạn nhắc cẩn thận.
++ {道|みち}が{滑|すべ}るから、{気|き}をつけてね。 :: Đường trơn nên cẩn thận nhé.
+- {道|みち}が{滑|すべ}ったよ。 :: Nói vậy là "con đường đã trượt", nghe rất lạ.
+- {傘|かさ}を{電車|でんしゃ}に{忘|わす}れた。 :: Câu này kể đã quên ô trên tàu.
+T Bác hàng xóm :: {今日|きょう}は{寒|さむ}いですね。 :: Hôm nay lạnh nhỉ. :: Bạn đồng tình và nói mai nghe bảo có tuyết.
++ そうですね。{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。 :: Vâng. Nghe nói mai có tuyết ạ.
+- そうですね。{昨日|きのう}{雪|ゆき}が{止|や}みました。 :: Câu này nói hôm qua tuyết đã ngừng.
+- いいえ、{暖|あたた}かいです。 :: Câu này bảo không, trời ấm.
+
+@ kita :: Kita :: {北|きた} :: 01102 :: stethoscope :: Cơ thể và sức khỏe :: Sức khỏe
+tip Quận Kita có Đại học Hokkaido và bệnh viện của trường.
+# Đầu và mặt
+{頭|あたま}=đầu=N; {顔|かお}=mặt=N; {目|め}=mắt=N; {耳|みみ}=tai=N; {鼻|はな}=mũi=N; {口|くち}=miệng=N; {歯|は}=răng=N; {髪|かみ}=tóc=N
+# Thân mình
+{首|くび}=cổ=N; {肩|かた}=vai=N; {手|て}=tay=N; {足|あし}=chân=N; {背中|せなか}=lưng=N; お{腹|なか}=bụng=N; {喉|のど}=họng=N
+# Khi ốm
+{風邪|かぜ}=cảm=N; {熱|ねつ}=sốt=N; {咳|せき}=ho=N; {怪我|けが}=vết thương=N; {薬|くすり}=thuốc=N; {病院|びょういん}=bệnh viện=N; {花粉症|かふんしょう}=dị ứng phấn hoa=N
+# Sức khỏe
+{痛|いた}い=đau=Aい; {元気|げんき}=khỏe=Aな; {治|なお}る=khỏi bệnh=V I; {休|やす}む=nghỉ=V I; {太|ふと}る=béo lên=V I; {痩|や}せる=gầy đi=V II
+P {朝|あさ}から_が{痛|いた}い。 :: Từ sáng đến giờ mình đau _. :: Than với người nhà hoặc bạn. :: n :: {頭|あたま}=đầu / お{腹|なか}=bụng / {肩|かた}=vai / {喉|のど}=họng
+P {風邪|かぜ}を{引|ひ}いて、_。 :: Mình bị cảm nên _. :: 風邪を引く là bị cảm. :: v :: {声|こえ}が{出|で}ない=mất tiếng / {学校|がっこう}を{休|やす}んだ=nghỉ học / {咳|せき}が{止|と}まらない=ho mãi không dứt
+P {体|からだ}のために、_ようにしています。 :: Vì sức khỏe, tôi cố gắng _. :: ようにする là cố giữ thói quen. :: v :: {早|はや}く{寝|ね}る=ngủ sớm / {野菜|やさい}を{食|た}べる=ăn rau / {毎日|まいにち}{歩|ある}く=đi bộ hằng ngày
+P {無理|むり}しないで、_。 :: Đừng cố quá, _. :: Lời quan tâm khi người khác mệt. :: v :: {早|はや}く{休|やす}んで=nghỉ sớm đi / {病院|びょういん}に{行|い}って=đi bệnh viện đi / {薬|くすり}を{飲|の}んで=uống thuốc đi
+P _ら、{会|あ}おうね。 :: Khi nào _ thì gặp nhau nhé. :: Thể たら: sau khi, khi nào. :: v :: {風邪|かぜ}が{治|なお}った=khỏi cảm / {熱|ねつ}が{下|さ}がった=hạ sốt / {元気|げんき}になった=khỏe lại
+P {最近|さいきん}ちょっと_。 :: Dạo này mình hơi _. :: Chuyện phiếm về cơ thể. :: v :: {太|ふと}ったかも=béo lên thì phải / {疲|つか}れ{気味|ぎみ}だ=mệt mỏi / {寝不足|ねぶそく}だ=thiếu ngủ
+T Bạn cùng lớp :: {顔色|かおいろ}が{悪|わる}いよ。{大丈夫|だいじょうぶ}？ :: Sắc mặt cậu kém lắm. Có sao không? :: Bạn đau đầu từ sáng.
++ {朝|あさ}から{頭|あたま}が{痛|いた}いんだ。 :: Mình đau đầu từ sáng.
+- {朝|あさ}ご{飯|はん}を{食|た}べたよ。 :: Câu này nói đã ăn sáng rồi.
+- もう{風邪|かぜ}が{治|なお}ったよ。 :: Câu này nói đã khỏi cảm.
+T Đồng nghiệp :: {風邪|かぜ}を{引|ひ}いちゃって…。 :: Tôi bị cảm mất rồi… :: Bạn khuyên đừng cố và nghỉ sớm.
++ {無理|むり}しないで、{早|はや}く{休|やす}んでください。 :: Đừng cố quá, nghỉ sớm đi ạ.
+- {頑張|がんば}って、{残業|ざんぎょう}してください。 :: Câu này bảo cố làm thêm giờ đi.
+- {最近|さいきん}、{太|ふと}ったかも。 :: Câu này nói dạo này mình béo lên.
+
+@ toyohira :: Toyohira :: {豊平|とよひら} :: 01105 :: football :: Thể thao và vận động :: Thể thao
+tip Sân vận động mái vòm Sapporo Dome nằm ở quận Toyohira.
+# Môn thể thao
+{野球|やきゅう}=bóng chày=N; サッカー=bóng đá=N; {水泳|すいえい}=bơi lội=N; バレーボール=bóng chuyền=N; {卓球|たっきゅう}=bóng bàn=N; スキー=trượt tuyết=N; {柔道|じゅうどう}=judo=N; {相撲|すもう}=sumo=N
+# Thi đấu
+{試合|しあい}=trận đấu=N; {選手|せんしゅ}=vận động viên=N; チーム=đội=N; {点|てん}=điểm=N; {優勝|ゆうしょう}=vô địch=N; {応援|おうえん}する=cổ vũ=V III
+# Vận động
+{走|はし}る=chạy=V I; {泳|およ}ぐ=bơi=V I; {投|な}げる=ném=V II; {打|う}つ=đánh (bóng)=V I; {蹴|け}る=đá=V I; {跳|と}ぶ=nhảy=V I; {登|のぼ}る=leo=V I
+# Thắng thua
+{勝|か}つ=thắng=V I; {負|ま}ける=thua=V II; {練習|れんしゅう}する=luyện tập=V III; {強|つよ}い=mạnh=Aい; {弱|よわ}い=yếu=Aい; {速|はや}い=nhanh=Aい
+P {週|しゅう}に_、{運動|うんどう}しています。 :: Tôi tập thể dục _ một tuần. :: 週に là mỗi tuần. :: n :: {一回|いっかい}=một lần / {二回|にかい}=hai lần / {三回|さんかい}くらい=khoảng ba lần
+P _{選手|せんしゅ}になりたかった。 :: Mình từng muốn làm vận động viên _. :: なりたい đổi sang quá khứ. :: n :: サッカー=bóng đá / {水泳|すいえい}=bơi / {野球|やきゅう}=bóng chày
+P _ば、{上手|じょうず}になるよ。 :: _ thì sẽ giỏi lên đấy. :: Thể ば: nếu làm vậy thì. Lời động viên. :: v :: {練習|れんしゅう}すれ=Nếu luyện tập / {毎日|まいにち}{続|つづ}けれ=Nếu ngày nào cũng tập / {諦|あきら}めなけれ=Nếu không bỏ cuộc
+P {昨日|きのう}の{試合|しあい}、_ね。 :: Trận hôm qua _ nhỉ. :: Chuyện để nói với đồng nghiệp. :: v :: {惜|お}しかった=tiếc thật / すごかった=đỉnh thật / {負|ま}けちゃった=thua mất rồi
+P {久|ひさ}しぶりに_ら、{疲|つか}れた。 :: Lâu lắm mới _ nên mệt quá. :: 久しぶりに là sau một thời gian dài. :: v :: {走|はし}った=chạy / {泳|およ}いだ=bơi / {山|やま}に{登|のぼ}った=leo núi
+P {歩|ある}くより、_ほうが{速|はや}いよ。 :: _ nhanh hơn đi bộ đấy. :: So sánh hai cách: より … ほうが. :: v :: {走|はし}った=Chạy / {自転車|じてんしゃ}で{行|い}った=Đi xe đạp / {電車|でんしゃ}に{乗|の}った=Đi tàu
+T Đồng nghiệp :: {何|なに}か{運動|うんどう}していますか。 :: Bạn có tập môn gì không? :: Bạn đi bơi tuần hai lần.
++ {週|しゅう}に{二回|にかい}、{泳|およ}いでいます。 :: Tôi bơi tuần hai lần.
+- {二時間|にじかん}{寝|ね}ました。 :: Câu này nói bạn ngủ hai tiếng.
+- {水泳|すいえい}{選手|せんしゅ}になりたかったです。 :: Câu này nói từng muốn làm vận động viên bơi.
+T Bạn thân :: {試合|しあい}、{負|ま}けちゃった…。 :: Mình thua trận rồi… :: Bạn an ủi.
++ {惜|お}しかったね。{次|つぎ}は{勝|か}てるよ。 :: Tiếc nhỉ. Lần sau sẽ thắng thôi.
+- おめでとう！{優勝|ゆうしょう}だね。 :: Câu này chúc mừng vô địch.
+- {弱|よわ}いからだよ。 :: Câu này nói "tại cậu yếu", nghe rất phũ.
+
+@ minami :: Jozankei :: {定山渓|じょうざんけい} :: 01106 :: tent :: Núi, cắm trại và nghỉ ngơi :: Dã ngoại
+tip Làng suối nước nóng Jozankei nằm giữa núi ở quận Minami.
+# Đi núi
+{山登|やまのぼ}り=leo núi=N; {地図|ちず}=bản đồ=N; {道|みち}=đường=N; {坂|さか}=dốc=N; {頂上|ちょうじょう}=đỉnh núi=N; {滝|たき}=thác nước=N; {湖|みずうみ}=hồ=N; {谷|たに}=thung lũng=N
+# Cắm trại
+テント=lều=N; {寝袋|ねぶくろ}=túi ngủ=N; {火|ひ}=lửa=N; {薪|まき}=củi=N; {懐中電灯|かいちゅうでんとう}=đèn pin=N; {水筒|すいとう}=bình nước=N; お{弁当|べんとう}=cơm hộp=N
+# Nghỉ ngơi
+{温泉|おんせん}=suối nước nóng=N; {旅館|りょかん}=quán trọ kiểu Nhật=N; {露天風呂|ろてんぶろ}=bể tắm ngoài trời=N; {浴衣|ゆかた}=áo yukata=N; {休|やす}み=ngày nghỉ=N
+# Làm gì, thế nào
+{泊|と}まる=ở lại qua đêm=V I; {運|はこ}ぶ=mang, vác=V I; {迷|まよ}う=lạc đường=V I; {準備|じゅんび}する=chuẩn bị=V III; {危|あぶ}ない=nguy hiểm=Aい; {深|ふか}い=sâu=Aい; {静|しず}か=yên tĩnh=Aな
+P _のを{忘|わす}れないでね。 :: Đừng quên _ nhé. :: のを忘れないで là nhắc đừng quên việc gì. :: v :: {水筒|すいとう}を{持|も}ってくる=mang bình nước / {地図|ちず}を{見|み}る=xem bản đồ / {火|ひ}を{消|け}す=dập lửa
+P {今度|こんど}の{休|やす}みは、_と{思|おも}っています。 :: Kỳ nghỉ tới tôi định _. :: Thể ý chí + と思っている: đang có ý định. :: v :: {温泉|おんせん}に{行|い}こう=đi suối nước nóng / {山|やま}に{登|のぼ}ろう=leo núi / {家|いえ}でゆっくりしよう=ở nhà nghỉ ngơi
+P {道|みち}に{迷|まよ}ったら、_。 :: Nếu lạc đường thì _. :: たら nêu giả định. :: v :: {電話|でんわ}して=gọi mình nhé / {誰|だれ}かに{聞|き}こう=hỏi ai đó đi / {地図|ちず}を{見|み}よう=xem bản đồ đi
+P _ば、{間|ま}に{合|あ}うよ。 :: _ thì kịp đấy. :: Thể ば: nếu làm vậy thì. :: v :: {今|いま}{出|で}れ=Nếu đi ngay / {急|いそ}げ=Nếu nhanh lên / {走|はし}れ=Nếu chạy
+P {危|あぶ}ないから、_な。 :: Nguy hiểm đấy, đừng _. :: Thể từ điển + な: cấm, mạnh. Chỉ dùng với người thân. :: v :: {触|さわ}る=sờ vào / {入|はい}る=vào / {走|はし}る=chạy
+P {温泉|おんせん}に{入|はい}ると、_。 :: Ngâm suối nước nóng là _. :: と: hễ thì. :: v :: {気持|きも}ちがいい=thấy dễ chịu / {疲|つか}れが{取|と}れる=hết mệt / よく{眠|ねむ}れる=ngủ ngon
+T Đồng nghiệp :: {今度|こんど}の{休|やす}みは{何|なに}をしますか。 :: Kỳ nghỉ tới bạn làm gì? :: Bạn định đi suối nước nóng.
++ {温泉|おんせん}に{行|い}こうと{思|おも}っています。 :: Tôi định đi suối nước nóng.
+- {温泉|おんせん}に{行|い}ってきました。 :: Câu này nói bạn vừa đi về.
+- {温泉|おんせん}に{入|はい}ってください。 :: Câu này mời người khác vào tắm.
+T Bạn đi cùng :: {道|みち}、わかる？ :: Cậu biết đường không? :: Hình như hai người bị lạc, bạn muốn xem bản đồ.
++ {迷|まよ}ったかも。{地図|ちず}を{見|み}よう。 :: Hình như lạc rồi. Xem bản đồ đi.
+- {大丈夫|だいじょうぶ}。{頂上|ちょうじょう}に{着|つ}いた。 :: Câu này nói đã tới đỉnh.
+- {危|あぶ}ないから、{走|はし}るな。 :: Câu này nhắc đừng chạy.
+
+@ nishi :: Nishi :: {西|にし} :: 01107 :: cookie :: Bánh ngọt và trái cây :: Bánh ngọt
+tip Công viên bánh quy Shiroi Koibito nằm ở quận Nishi. Hokkaido nổi tiếng về sữa và bơ.
+# Trái cây
+りんご=táo=N; みかん=quýt=N; {苺|いちご}=dâu tây=N; {葡萄|ぶどう}=nho=N; {桃|もも}=đào=N; {梨|なし}=lê=N; メロン=dưa lưới=N; バナナ=chuối=N; スイカ=dưa hấu=N
+# Bánh kẹo
+お{菓子|かし}=bánh kẹo=N; ケーキ=bánh kem=N; クッキー=bánh quy=N; チョコレート=sô-cô-la=N; {飴|あめ}=kẹo=N; {大福|だいふく}=bánh nếp nhân đậu=N; {煎餅|せんべい}=bánh gạo=N
+# Nguyên liệu
+バター=bơ=N; チーズ=phô mai=N; {小麦粉|こむぎこ}=bột mì=N; {蜂蜜|はちみつ}=mật ong=N; {砂糖|さとう}=đường=N
+# Làm bánh, mô tả
+{焼|や}ける=chín (nướng)=V II; {分|わ}ける=chia=V II; {配|くば}る=phát, chia cho mọi người=V I; {甘|あま}い=ngọt=Aい; {柔|やわ}らかい=mềm=Aい; {硬|かた}い=cứng=Aい; {半分|はんぶん}=một nửa=N
+P よかったら、_どうぞ。 :: Mời bạn _ nhé. :: よかったら là lời mời nhẹ nhàng. :: n :: お{菓子|かし}=ăn bánh kẹo / これ=dùng cái này / もう{一|ひと}つ=lấy thêm một cái
+P {甘|あま}いものを_。 :: Đồ ngọt thì mình _. :: 甘いもの là đồ ngọt nói chung. :: v :: {食|た}べすぎた=ăn nhiều quá rồi / {我慢|がまん}している=đang nhịn / やめられない=không bỏ được
+P _の{味|あじ}がする。 :: Có vị _. :: 味がする là có vị. Mùi thì 匂いがする. :: n :: {苺|いちご}=dâu / {蜂蜜|はちみつ}=mật ong / バター=bơ
+P ケーキ、_{分|わ}けよう。 :: Bánh kem chia _ đi. :: Rủ cùng làm: thể ý chí. :: n :: {半分|はんぶん}に=đôi / みんなで=cho mọi người / {三|みっ}つに=làm ba
+P これ、_が{焼|や}いたの？ :: Cái này _ nướng à? :: の cuối câu để hỏi thân mật. :: n :: お{母|かあ}さん=mẹ cậu / お{父|とう}さん=bố cậu / {妹|いもうと}さん=em gái cậu
+P _って、{今|いま}が{一番|いちばん}おいしいよね。 :: _ thì giờ là ngon nhất nhỉ. :: って nêu chủ đề, thân mật. :: n :: {桃|もも}=Đào / スイカ=Dưa hấu / みかん=Quýt
+T Đồng nghiệp :: {旅行|りょこう}のお{土産|みやげ}です。よかったらどうぞ。 :: Quà đi du lịch đây. Bạn dùng thử nhé. :: Bạn nhận và cảm ơn.
++ ありがとうございます。いただきます。 :: Cảm ơn bạn. Tôi xin phép nhận.
+- {旅行|りょこう}に{行|い}きたいです。 :: Câu này nói muốn đi du lịch.
+- いいえ、{硬|かた}いです。 :: Câu này chê cứng.
+T Bạn thân :: ケーキが{一|ひと}つしかない。 :: Chỉ còn một cái bánh. :: Bạn rủ chia đôi.
++ {半分|はんぶん}に{分|わ}けよう。 :: Chia đôi đi.
+- {全部|ぜんぶ}{食|た}べてしまった。 :: Câu này nói lỡ ăn hết rồi.
+- {苺|いちご}の{味|あじ}がする。 :: Câu này nói có vị dâu.
+
+@ higashi :: Higashi :: {東|ひがし} :: 01103 :: shapes :: Hình dạng, vị trí và số lượng :: Hình dạng
+tip Công viên Moerenuma ở quận Higashi do nhà điêu khắc Isamu Noguchi thiết kế, có đồi và kim tự tháp kính.
+# Hình dạng
+{丸|まる}=hình tròn=N; {三角|さんかく}=hình tam giác=N; {四角|しかく}=hình vuông=N; {線|せん}=đường kẻ=N; {点|てん}=chấm=N; {形|かたち}=hình dạng=N
+# Kích thước
+{長|なが}い=dài=Aい; {短|みじか}い=ngắn=Aい; {太|ふと}い=to, dày (vật tròn dài)=Aい; {細|ほそ}い=mảnh=Aい; {広|ひろ}い=rộng=Aい; {狭|せま}い=hẹp, chật=Aい; {厚|あつ}い=dày=Aい; {軽|かる}い=nhẹ=Aい
+# Vị trí
+{上|うえ}=trên=N; {下|した}=dưới=N; {中|なか}=trong=N; {外|そと}=ngoài=N; {横|よこ}=bên cạnh, ngang=N; {真|ま}ん{中|なか}=chính giữa=N
+# Đếm
+{一|ひと}つ=một cái=N; {二人|ふたり}=hai người=N; {三本|さんぼん}=ba (vật dài)=N; {四枚|よんまい}=bốn (vật mỏng)=N; {五匹|ごひき}=năm (con nhỏ)=N; {六冊|ろくさつ}=sáu (quyển)=N; {全部|ぜんぶ}=tất cả=N
+P テーブルの_に{置|お}いてください。 :: Hãy đặt ở _ bàn. :: Danh từ + の + vị trí. :: n :: {上|うえ}=trên / {下|した}=dưới / {横|よこ}=cạnh / {真|ま}ん{中|なか}=chính giữa
+P もう{少|すこ}し_ほうがいい。 :: _ hơn chút nữa thì tốt hơn. :: So với thứ đang có. :: a :: {大|おお}きい=To / {長|なが}い=Dài / {軽|かる}い=Nhẹ / {広|ひろ}い=Rộng
+P {卵|たまご}を_{買|か}ってきて。 :: Mua _ trứng về nhé. :: Số lượng đặt ngay trước động từ, không cần trợ từ. :: n :: {六個|ろっこ}=sáu quả / {一|ひと}パック=một vỉ / {少|すこ}し=một ít
+P この{部屋|へや}は_けど、{住|す}みやすい。 :: Căn phòng này _ nhưng dễ sống. :: Bỏ ます + やすい: dễ làm gì. :: a :: {狭|せま}い=chật / {古|ふる}い=cũ / {駅|えき}から{遠|とお}い=xa ga
+P {引|ひ}き{出|だ}しの{中|なか}に_が{入|はい}っています。 :: Trong ngăn kéo có _. :: 入っている là đang nằm bên trong. :: n :: はさみ=kéo / {鍵|かぎ}=chìa khóa / {写真|しゃしん}=ảnh
+P {全部|ぜんぶ}で_です。 :: Tất cả là _. :: 全部で là tính gộp lại. :: n :: {五|いつ}つ=năm cái / {四人|よにん}=bốn người / {千円|せんえん}=một nghìn yên
+T Người giúp chuyển nhà :: このランプ、どこに{置|お}く？ :: Cái đèn này đặt đâu? :: Bạn muốn đặt cạnh giường.
++ ベッドの{横|よこ}に{置|お}いて。 :: Đặt cạnh giường nhé.
+- ベッドの{下|した}に{置|お}いて。 :: 下 là phía dưới.
+- ベッドが{二|ふた}つある。 :: Câu này nói có hai cái giường.
+T Người nhà :: {牛乳|ぎゅうにゅう}、{何本|なんぼん}{買|か}う？ :: Mua mấy hộp sữa? :: Bạn cần hai hộp.
++ {二本|にほん}{買|か}ってきて。 :: Mua hai hộp nhé.
+- {二枚|にまい}{買|か}ってきて。 :: 枚 đếm vật mỏng, sữa hộp thì đếm bằng 本.
+- {二人|ふたり}で{買|か}って。 :: Câu này bảo hai người cùng mua.
