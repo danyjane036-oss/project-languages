@@ -5,6 +5,8 @@ import { SyncCard } from '../components/SyncCard'
 import { db, setSetting, todayKey } from '../lib/db'
 
 const TABLES = ['cards', 'activity', 'writing', 'videos', 'lessons', 'edits', 'settings', 'purchases'] as const
+/** Bảng có tệp đính kèm: ảnh bài viết tay và ghi âm tiếng Anh. */
+const BLOB_TABLES = ['photos', 'recordings'] as const
 
 function blobToDataUrl(b: Blob): Promise<string> {
   return new Promise((res, rej) => {
@@ -20,7 +22,7 @@ export default function SettingsPage() {
   const [msg, setMsg] = useState('')
   const counts = useLiveQuery(async () => {
     const out: Record<string, number> = {}
-    for (const t of [...TABLES, 'photos'] as const) out[t] = await db.table(t).count()
+    for (const t of [...TABLES, ...BLOB_TABLES] as const) out[t] = await db.table(t).count()
     return out
   }, [])
   const lastBackup = useLiveQuery(async () => (await db.settings.get('backup.last'))?.value as string | undefined, [])
@@ -29,8 +31,10 @@ export default function SettingsPage() {
     setMsg('Đang tạo file sao lưu…')
     const data: Record<string, unknown[]> = {}
     for (const t of TABLES) data[t] = await db.table(t).toArray()
-    const photos = await db.photos.toArray()
-    data.photos = await Promise.all(photos.map(async (p) => ({ ...p, blob: await blobToDataUrl(p.blob) })))
+    for (const t of BLOB_TABLES) {
+      const rows: { blob: Blob }[] = await db.table(t).toArray()
+      data[t] = await Promise.all(rows.map(async (p) => ({ ...p, blob: await blobToDataUrl(p.blob) })))
+    }
     const json = JSON.stringify({ app: 'eika', version: 1, exportedAt: new Date().toISOString(), data })
     const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }))
     const a = document.createElement('a')
@@ -47,17 +51,21 @@ export default function SettingsPage() {
       const j = JSON.parse(await file.text())
       if (j.app !== 'eika') throw new Error('File không phải bản sao lưu của 英花.')
       if (!confirm('Khôi phục sẽ THAY THẾ toàn bộ dữ liệu hiện có trên máy này. Tiếp tục?')) return
-      // chuyển ảnh về Blob trước (không được gọi fetch bên trong transaction)
-      const photos = await Promise.all(
-        (j.data.photos ?? []).map(async (p: { blob: string }) => ({ ...p, blob: await (await fetch(p.blob)).blob() })),
-      )
+      // chuyển ảnh, ghi âm về Blob trước (không được gọi fetch bên trong transaction)
+      const files: Record<string, unknown[]> = {}
+      for (const t of BLOB_TABLES)
+        files[t] = await Promise.all(
+          (j.data[t] ?? []).map(async (p: { blob: string }) => ({ ...p, blob: await (await fetch(p.blob)).blob() })),
+        )
       await db.transaction('rw', db.tables, async () => {
         for (const t of TABLES) {
           await db.table(t).clear()
           await db.table(t).bulkAdd(j.data[t] ?? [])
         }
-        await db.photos.clear()
-        await db.photos.bulkAdd(photos)
+        for (const t of BLOB_TABLES) {
+          await db.table(t).clear()
+          await db.table(t).bulkAdd(files[t])
+        }
       })
       setMsg('Đã khôi phục dữ liệu.')
     } catch (e) {
@@ -71,7 +79,7 @@ export default function SettingsPage() {
       <Card className="flex flex-col gap-5 px-8 py-7">
         <h1 className="m-0 text-3xl font-extrabold">Sao lưu &amp; khôi phục</h1>
         <p className="m-0 max-w-[680px] leading-relaxed text-muted">
-          Toàn bộ tiến độ (thẻ ôn, điểm, nhật ký, ảnh bài viết tay, video) được lưu trong trình duyệt của máy này và, khi đã đăng nhập đồng bộ,
+          Toàn bộ tiến độ (thẻ ôn, điểm, nhật ký, ảnh bài viết tay, ghi âm, video) được lưu trong trình duyệt của máy này và, khi đã đăng nhập đồng bộ,
           cả trên mạng. Vẫn nên tải file sao lưu định kỳ (ví dụ mỗi tuần) và cất vào Google Drive để phòng khi cần.
         </p>
         <div className="flex flex-wrap gap-3 text-sm">
@@ -81,6 +89,7 @@ export default function SettingsPage() {
               'lượt học': counts.activity,
               'bài viết': counts.writing,
               'ảnh kanji': counts.photos,
+              'ghi âm': counts.recordings,
               video: counts.videos,
             }).map(([k, n]) => (
               <span key={k} className="rounded-full bg-sand px-4 py-2 font-bold">

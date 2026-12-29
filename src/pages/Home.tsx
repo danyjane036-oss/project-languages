@@ -7,6 +7,8 @@ import { PINYIN_LESSONS } from '../lib/pinyin-lessons'
 import { lessonName, lessonView, zhLesson } from '../lib/zh'
 import { zhProgress } from './zh/ZhOverview'
 import { lessonProgress, useCurrentLesson, useLessonFlags } from '../lib/progress'
+import { DAYS, WEEKS } from '../data/en/weeks'
+import { currentWeek, daysDone } from '../lib/en'
 import { todayKey } from '../lib/db'
 
 const WEEKDAYS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
@@ -31,6 +33,9 @@ export default function Home() {
       : zhP
         ? ((zhP.chars + zhP.words + zhP.grammar + zhP.writing) / 4) * 100
         : 0
+
+  const enWeek = WEEKS[currentWeek(flags) - 1]
+  const enDone = daysDone(flags, enWeek.n).length
 
   const dueJa = due?.filter((c) => c.lang === 'ja').length ?? 0
   const prog = lesson && cards ? lessonProgress(lesson, cards, flags?.get(`ja:${lesson.key}`)) : undefined
@@ -83,7 +88,7 @@ export default function Home() {
             <div className="mt-1 flex flex-wrap items-center gap-3">
               <PillLink to={lesson ? `/ja/lesson/${lesson.level}/${lesson.number}` : '/ja'}>Tiếp tục học</PillLink>
               <Link to="/vocab?deck=due" className="rounded-full border-2 border-ink px-5 py-3 text-sm font-bold no-underline">
-                Ôn thẻ ({due?.length ?? 0})
+                Ôn thẻ ({dueJa})
               </Link>
             </div>
           </div>
@@ -159,10 +164,18 @@ export default function Home() {
           </Link>
           <Link to="/en" className="flex items-start gap-4 rounded-[22px] border-[1.5px] border-line bg-white p-5 no-underline">
             <Blob color={LANG_COLOR.en} />
-            <div className="flex flex-col gap-1.5">
-              <span className="text-xs font-extrabold text-muted">English · Speaking &amp; Writing</span>
-              <span className="text-lg font-extrabold">Sẽ làm ở bước sau</span>
-              <span className="text-xs text-muted">Trang tiếng Anh dùng giao diện tiếng Anh</span>
+            <div className="flex min-w-0 flex-1 flex-col gap-1.5">
+              <span className="text-xs font-extrabold text-muted">English · Week {enWeek.n}</span>
+              <span className="text-lg font-extrabold">{enWeek.topic}</span>
+              <span className="text-xs text-muted">
+                {enDone}/{DAYS.length} ngày hoàn thành
+              </span>
+              <div className="mt-1.5 flex items-center gap-2.5">
+                <div className="flex-1">
+                  <Bar pct={(enDone / DAYS.length) * 100} color={LANG_COLOR.en} />
+                </div>
+                <span className="text-xs font-extrabold">{Math.round((enDone / DAYS.length) * 100)}%</span>
+              </div>
             </div>
           </Link>
           <Link
@@ -208,7 +221,7 @@ export default function Home() {
           {(
             [
               ['日本語', 'ja', 'từ vựng + kanji'],
-              ['English', 'en', 'sắp có'],
+              ['English', 'en', 'cụm từ đời sống'],
               ['中文', 'zh', 'từ vựng + chữ Hán'],
             ] as const
           ).map(([name, l, sub]) => (
@@ -231,7 +244,7 @@ export default function Home() {
           </div>
           <Bar pct={((stats?.today ?? 0) / DAILY_GOAL) * 100} color={LANG_COLOR.ja} />
           <span className="text-xs leading-relaxed text-muted">
-            Cách tính điểm: +1 mỗi thẻ ôn, +5 mỗi ảnh bài viết tay, +3 mỗi câu luyện viết, +10 mỗi video nghe xong.
+            Cách tính điểm: +1 mỗi thẻ ôn, +5 mỗi ảnh bài viết tay, +3 mỗi câu luyện viết, +10 mỗi video nghe xong, +10 mỗi ngày học tiếng Anh xong.
           </span>
         </Card>
         <Link to="/account" className="card flex flex-col gap-3 !bg-mint px-7 py-6 no-underline transition-transform hover:-translate-y-0.5">

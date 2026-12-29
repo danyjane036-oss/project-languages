@@ -15,6 +15,10 @@ import MapAreaPage from './pages/ja/MapAreaPage'
 import ListeningPage from './pages/ListeningPage'
 import SettingsPage from './pages/SettingsPage'
 import AccountPage from './pages/AccountPage'
+import EnOverview from './pages/en/EnOverview'
+import EnWeek from './pages/en/EnWeek'
+import EnVocabulary from './pages/en/EnVocabulary'
+import EnGrammar from './pages/en/EnGrammar'
 import Placeholder from './pages/Placeholder'
 import ZhOverview from './pages/zh/ZhOverview'
 import ZhPinyin, { ZhPractice } from './pages/zh/ZhPinyin'
@@ -42,7 +46,10 @@ const router = createBrowserRouter([
       { path: 'vocab', element: <VocabPage /> },
       { path: 'settings', element: <SettingsPage /> },
       { path: 'account', element: <AccountPage /> },
-      { path: 'en', element: <Placeholder lang="en" /> },
+      { path: 'en', element: <EnOverview /> },
+      { path: 'en/week/:n', element: <EnWeek /> },
+      { path: 'en/vocabulary', element: <EnVocabulary /> },
+      { path: 'en/grammar', element: <EnGrammar /> },
       { path: 'zh', element: <ZhOverview /> },
       { path: 'zh/pinyin', element: <ZhPinyin /> },
       { path: 'zh/pinyin/:n', element: <ZhPinyin /> },

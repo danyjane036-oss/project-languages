@@ -61,6 +61,7 @@ export interface LessonFlag {
   id: string // "ja:N4:21"
   grammarDone?: boolean
   writingDone?: boolean
+  dayDone?: boolean // một ngày học tiếng Anh đã xong (id "en:w1:d0", d0 = thứ hai)
   mapDone?: boolean // khu trên bản đồ học từ (id "map:ja:<thành phố>:<khu>") đã nhập vai xong
 }
 
@@ -80,6 +81,15 @@ export interface Purchase {
   at: number
 }
 
+/** Bản ghi âm bài nói tiếng Anh. key: "w1:before", "w1:take2"… (mỗi key giữ một bản mới nhất). */
+export interface Recording {
+  id?: number
+  key: string
+  blob: Blob
+  seconds: number
+  createdAt: number
+}
+
 export interface Setting {
   key: string
   value: unknown
@@ -95,6 +105,7 @@ export const db = new Dexie('eika') as Dexie & {
   edits: EntityTable<WordEdit, 'id'>
   settings: EntityTable<Setting, 'key'>
   purchases: EntityTable<Purchase, 'id'>
+  recordings: EntityTable<Recording, 'id'>
 }
 
 db.version(1).stores({
@@ -108,6 +119,7 @@ db.version(1).stores({
   settings: 'key',
 })
 db.version(2).stores({ purchases: 'id, at' })
+db.version(3).stores({ recordings: '++id, key, createdAt' })
 
 export function todayKey(d = new Date()): string {
   const y = d.getFullYear()

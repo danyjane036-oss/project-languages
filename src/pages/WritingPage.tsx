@@ -482,7 +482,7 @@ function Mistakes() {
   const attempts = useLiveQuery(() => db.writing.orderBy('at').reverse().toArray(), [])
   // chỉ giữ lần làm gần nhất của mỗi bài; hiện các bài mà lần gần nhất chưa đúng
   const latest = new Map<string, WritingAttempt>()
-  for (const a of attempts ?? []) if (!a.exerciseId.startsWith('diary:') && !latest.has(a.exerciseId)) latest.set(a.exerciseId, a)
+  for (const a of attempts ?? []) if (!a.exerciseId.startsWith('diary:') && !a.exerciseId.startsWith('en:') && !latest.has(a.exerciseId)) latest.set(a.exerciseId, a)
   const wrong = [...latest.values()].filter((a) => a.grade !== 'ok')
   const history = (id: string) => (attempts ?? []).filter((a) => a.exerciseId === id && a.grade !== 'ok')
 

@@ -3,8 +3,8 @@
  *
  * - Mỗi hàng của mỗi bảng Dexie = một hàng trong bảng public.sync_rows (user_id, tbl, rid, data, deleted, updated_at).
  * - Bảng có khóa tự đặt (cards, lessons, edits, settings, purchases): rid = khóa.
- * - Bảng khóa tự tăng (activity, writing, videos, photos): id mỗi máy một khác, nên mỗi hàng có thêm trường `sid`
- *   (uuid, không cần index) làm rid. Ảnh lưu ở Storage bucket "photos/<user>/<sid>".
+ * - Bảng khóa tự tăng (activity, writing, videos, photos, recordings): id mỗi máy một khác, nên mỗi hàng có thêm trường `sid`
+ *   (uuid, không cần index) làm rid. Ảnh và ghi âm lưu ở Storage bucket "photos/<user>/<sid>".
  * - Mọi thay đổi trên máy được ghi vào "hộp thư đi" (database riêng "eika-sync") nhờ hook của Dexie,
  *   rồi đẩy lên; sau đó kéo về các hàng mới hơn mốc lần trước. Thay đổi chưa đẩy được ưu tiên hơn bản trên mạng.
  * - Lần đầu đăng nhập trên một máy: lấy toàn bộ dữ liệu trên mạng, gộp với dữ liệu sẵn có
@@ -16,8 +16,13 @@ import { db } from './db'
 import { supabase } from './supabase'
 
 const KEYED = ['cards', 'lessons', 'edits', 'settings', 'purchases'] as const
-const AUTO = ['activity', 'writing', 'videos', 'photos'] as const
+const AUTO = ['activity', 'writing', 'videos', 'photos', 'recordings'] as const
 const ALL: readonly string[] = [...KEYED, ...AUTO]
+/** Bảng có trường `blob`: phần tệp để ở Storage, không để trong sync_rows. */
+const hasBlob = (t: string) => t === 'photos' || t === 'recordings'
+/** Tăng khi thêm bảng đồng bộ mới: máy từng chạy bản cũ đã bỏ qua các hàng của bảng đó nên phải kéo lại. */
+const SCHEMA = 2
+const NEW_TABLES = ['recordings']
 const isAuto = (t: string) => (AUTO as readonly string[]).includes(t)
 
 interface OutboxItem {
@@ -142,12 +147,12 @@ async function push(uid: string) {
       const local = await findLocal(it.tbl, it.rid)
       if (!local) {
         rows.push({ tbl: it.tbl, rid: it.rid, data: null, deleted: true })
-        if (it.tbl === 'photos') await supabase.storage.from('photos').remove([`${uid}/${it.rid}`])
+        if (hasBlob(it.tbl)) await supabase.storage.from('photos').remove([`${uid}/${it.rid}`])
         continue
       }
       const data: Row = { ...local }
       if (isAuto(it.tbl)) delete data.id
-      if (it.tbl === 'photos') {
+      if (hasBlob(it.tbl)) {
         const blob = data.blob as Blob
         delete data.blob
         const up = await supabase.storage
@@ -178,12 +183,13 @@ interface RemoteRow {
   updated_at: string
 }
 
-async function fetchSince(since: string | null): Promise<RemoteRow[]> {
+async function fetchSince(since: string | null, tables?: string[]): Promise<RemoteRow[]> {
   const out: RemoteRow[] = []
   const PAGE = 1000
   for (let from = 0; ; from += PAGE) {
     let q = supabase.from('sync_rows').select('tbl,rid,data,deleted,updated_at').order('updated_at').order('tbl').order('rid')
     if (since) q = q.gt('updated_at', since)
+    if (tables) q = q.in('tbl', tables)
     const { data, error } = await q.range(from, from + PAGE - 1)
     if (error) throw error
     out.push(...(data as RemoteRow[]))
@@ -195,10 +201,10 @@ async function fetchSince(since: string | null): Promise<RemoteRow[]> {
 async function apply(uid: string, rows: RemoteRow[], initial: boolean) {
   const skip = new Set((await sdb.outbox.toArray()).map((o) => o.key))
   rows = rows.filter((r) => ALL.includes(r.tbl) && !skip.has(`${r.tbl}|${r.rid}`))
-  // tải ảnh trước (không được gọi mạng bên trong transaction)
+  // tải ảnh, ghi âm trước (không được gọi mạng bên trong transaction)
   const blobs = new Map<string, Blob>()
   for (const r of rows) {
-    if (r.tbl !== 'photos' || r.deleted) continue
+    if (!hasBlob(r.tbl) || r.deleted) continue
     const { data, error } = await supabase.storage.from('photos').download(`${uid}/${r.rid}`)
     if (error) throw error
     blobs.set(r.rid, data)
@@ -225,8 +231,9 @@ async function apply(uid: string, rows: RemoteRow[], initial: boolean) {
           // cờ "đã xong" của hai máy được gộp lại
           const local = await t.get(r.rid)
           if (local) {
-            const merged = { ...r.data!, grammarDone: !!(local.grammarDone || r.data!.grammarDone), writingDone: !!(local.writingDone || r.data!.writingDone), mapDone: !!(local.mapDone || r.data!.mapDone) }
-            if (merged.grammarDone !== !!r.data!.grammarDone || merged.writingDone !== !!r.data!.writingDone || merged.mapDone !== !!r.data!.mapDone) keepLocal.push(r)
+            const merged: Row = { ...r.data! }
+            for (const f of ['grammarDone', 'writingDone', 'mapDone', 'dayDone']) merged[f] = !!(local[f] || r.data![f])
+            if (['grammarDone', 'writingDone', 'mapDone', 'dayDone'].some((f) => merged[f] !== !!r.data![f])) keepLocal.push(r)
             await t.put(merged)
             continue
           }
@@ -241,7 +248,7 @@ async function apply(uid: string, rows: RemoteRow[], initial: boolean) {
         continue
       }
       const obj: Row = { ...r.data!, sid: r.rid }
-      if (r.tbl === 'photos') obj.blob = blobs.get(r.rid)
+      if (hasBlob(r.tbl)) obj.blob = blobs.get(r.rid)
       if (localId != null) await t.put({ ...obj, id: localId })
       else m.set(r.rid, (await t.add(obj)) as number)
     }
@@ -304,12 +311,17 @@ async function syncOnce() {
       const cursor = await initialSync(uid)
       await setMeta('cursor', cursor)
       await setMeta('user', uid)
+      await setMeta('schema', SCHEMA)
     } else {
       await push(uid)
       const cursor = (await getMeta<string>('cursor')) ?? null
       // lùi 2 phút để không bỏ sót hàng ghi gần cùng lúc từ máy khác (áp lại không sao)
       const since = cursor ? new Date(new Date(cursor).getTime() - 120_000).toISOString() : null
       const rows = await fetchSince(since)
+      if (((await getMeta<number>('schema')) ?? 1) < SCHEMA) {
+        await apply(uid, await fetchSince(null, NEW_TABLES), false)
+        await setMeta('schema', SCHEMA)
+      }
       await apply(uid, rows, false)
       const max = rows.reduce<string | null>((m, r) => (!m || r.updated_at > m ? r.updated_at : m), cursor)
       await setMeta('cursor', max)

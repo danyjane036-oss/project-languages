@@ -39,11 +39,11 @@ export function Bar({ pct, color = '#111' }: { pct: number; color?: string }) {
   )
 }
 
-export function SpeakButton({ text, lang = 'ja-JP' }: { text: string; lang?: 'ja-JP' | 'en-US' | 'zh-CN' }) {
+export function SpeakButton({ text, lang = 'ja-JP', label = 'Nghe phát âm' }: { text: string; lang?: 'ja-JP' | 'en-US' | 'zh-CN'; label?: string }) {
   return (
     <button
       type="button"
-      aria-label="Nghe phát âm"
+      aria-label={label}
       onClick={(e) => {
         e.stopPropagation()
         speak(plainText(text), lang)

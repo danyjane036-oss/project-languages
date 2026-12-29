@@ -2,12 +2,6 @@ import { Blob } from '../components/Mascot'
 import { Card, LANG_COLOR, PillLink } from '../components/ui'
 
 const TEXT = {
-  en: {
-    color: LANG_COLOR.en,
-    title: 'English room is coming next',
-    body: 'This section will focus on speaking and writing practice (your TOEIC L&R is already 850). It will be built after the Japanese section.',
-    back: 'Back to home',
-  },
   zh: {
     color: LANG_COLOR.zh,
     title: 'Tiếng Trung · HSK 3.0',

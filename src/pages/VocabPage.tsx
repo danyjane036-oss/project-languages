@@ -96,6 +96,9 @@ function DeckPicker({ lang }: { lang: 'ja' | 'zh' }) {
               <Link to="/vocab?lang=zh" className={`rounded-full px-4 py-1.5 text-sm font-bold no-underline ${zh ? 'bg-ink text-white' : ''}`}>
                 中文
               </Link>
+              <Link to="/en/vocabulary" className="rounded-full px-4 py-1.5 text-sm font-bold no-underline">
+                English
+              </Link>
             </div>
             {zh && <Show3Toggle />}
           </div>
