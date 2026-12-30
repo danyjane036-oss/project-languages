@@ -61,6 +61,8 @@ export interface LessonFlag {
   id: string // "ja:N4:21"
   grammarDone?: boolean
   writingDone?: boolean
+  readingDone?: boolean // đọc hiểu đoạn (HSK 4)
+  listeningDone?: boolean // nghe đoạn (HSK 4)
   dayDone?: boolean // một ngày học tiếng Anh đã xong (id "en:w1:d0", d0 = thứ hai)
   mapDone?: boolean // khu trên bản đồ học từ (id "map:ja:<thành phố>:<khu>") đã nhập vai xong
 }

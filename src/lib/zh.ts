@@ -15,7 +15,7 @@ export interface ZhWord {
   pos: string[]
   classifiers: string[]
   hanviet: string
-  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30, HSK 3 = 31–50
+  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30, HSK 3 = 31–50, HSK 4 = 51–86
   level: number
   audio: boolean
   order: number
@@ -82,12 +82,67 @@ export interface ZhReading {
   questions: { q: string; options: string[]; answer: number; why?: string }[]
 }
 
+export interface ZhSkillSentence {
+  zh: string
+  vi: string
+  py: PySentence
+  hl: number[]
+}
+
+export interface ZhQuestion {
+  q: string
+  vi: string
+  py: PySentence
+  options: string[]
+  answer: number
+  why: string
+}
+
+export interface ZhPassage {
+  title: string
+  vi_title: string
+  title_py: PySentence
+  sentences: ZhSkillSentence[]
+  questions: ZhQuestion[]
+}
+
+export interface ZhCloze {
+  text: string // ô trống viết là （1）（2）…
+  vi: string
+  bank: string[]
+  answers: string[]
+}
+
+export interface ZhListening {
+  name: string
+  lines: (ZhSkillSentence & { sp: string })[]
+  questions: ZhQuestion[]
+}
+
+export interface ZhEssay {
+  title: string
+  vi: string
+  title_py: PySentence
+  words: string[]
+  outline: string[]
+  sample: ZhSkillSentence[]
+}
+
+/** Luyện đoạn của HSK 4. */
+export interface ZhSkills {
+  reading: ZhPassage
+  cloze: ZhCloze
+  listening: ZhListening[]
+  essay: ZhEssay
+}
+
 export interface ZhLesson {
   n: number
   level: number
-  local: number // số bài trong cấp (HSK 1, 2: 1–15; HSK 3: 1–20)
+  local: number // số bài trong cấp (HSK 1, 2: 1–15; HSK 3: 1–20; HSK 4: 1–36)
   text?: ZhText | null
   reading?: ZhReading
+  skills?: ZhSkills
   zh: string
   title: string
   topic: string

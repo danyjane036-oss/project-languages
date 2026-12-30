@@ -1,0 +1,328 @@
+{
+ "4": [
+  {
+   "simplified": "袋子",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "袋子",
+     "transcriptions": {
+      "numeric": "dai4 zi5"
+     },
+     "meanings": [
+      "bag; sack"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "窗",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "窗",
+     "transcriptions": {
+      "numeric": "chuang1"
+     },
+     "meanings": [
+      "window"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "动车",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "動車",
+     "transcriptions": {
+      "numeric": "dong4 che1"
+     },
+     "meanings": [
+      "high-speed (D-class) train"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "换乘",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "換乘",
+     "transcriptions": {
+      "numeric": "huan4 cheng2"
+     },
+     "meanings": [
+      "to transfer (between vehicles)"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "聚餐",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "聚餐",
+     "transcriptions": {
+      "numeric": "ju4 can1"
+     },
+     "meanings": [
+      "to dine together"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "入住",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "入住",
+     "transcriptions": {
+      "numeric": "ru4 zhu4"
+     },
+     "meanings": [
+      "to check in; to move in"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "扫码",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "掃碼",
+     "transcriptions": {
+      "numeric": "sao3 ma3"
+     },
+     "meanings": [
+      "to scan a QR code"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "身",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "身",
+     "transcriptions": {
+      "numeric": "shen1"
+     },
+     "meanings": [
+      "body"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "使馆",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "使館",
+     "transcriptions": {
+      "numeric": "shi3 guan3"
+     },
+     "meanings": [
+      "embassy; consulate"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "售票员",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "售票員",
+     "transcriptions": {
+      "numeric": "shou4 piao4 yuan2"
+     },
+     "meanings": [
+      "ticket seller"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "头痛",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "頭痛",
+     "transcriptions": {
+      "numeric": "tou2 tong4"
+     },
+     "meanings": [
+      "headache"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "网购",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "網購",
+     "transcriptions": {
+      "numeric": "wang3 gou4"
+     },
+     "meanings": [
+      "to shop online"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "线上",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "線上",
+     "transcriptions": {
+      "numeric": "xian4 shang4"
+     },
+     "meanings": [
+      "online"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "线下",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "線下",
+     "transcriptions": {
+      "numeric": "xian4 xia4"
+     },
+     "meanings": [
+      "offline"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "味",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "味",
+     "transcriptions": {
+      "numeric": "wei4"
+     },
+     "meanings": [
+      "taste; smell"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "纸巾",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "紙巾",
+     "transcriptions": {
+      "numeric": "zhi3 jin1"
+     },
+     "meanings": [
+      "paper towel; tissue"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "转发",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "轉發",
+     "transcriptions": {
+      "numeric": "zhuan3 fa1"
+     },
+     "meanings": [
+      "to forward; to share"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "自习",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "自習",
+     "transcriptions": {
+      "numeric": "zi4 xi2"
+     },
+     "meanings": [
+      "to study by oneself"
+     ],
+     "classifiers": []
+    }
+   ]
+  }
+ ]
+}

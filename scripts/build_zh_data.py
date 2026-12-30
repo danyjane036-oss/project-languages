@@ -48,6 +48,10 @@ PINYIN_FIX = [
     (re.compile(r"[书典]还了"), 1, "hái", "huán"),  # 把书还了
     (re.compile(r"妻子"), 1, "zǐ", "zi"),
     (re.compile(r"行李"), 0, "háng", "xíng"),
+    (re.compile(r"不得不"), 1, "de", "dé"),
+    (re.compile(r"(?<![^，。？！我你他她就])得(?=[打加管赶])"), 0, "de", "děi"),  # 得打针
+    (re.compile(r"大夫"), 0, "dà", "dài"),
+    (re.compile(r"大夫"), 1, "fū", "fu"),
 ]
 # loại từ cho vài từ mà danh sách HSK bỏ trống (ký hiệu như trường pos của nguồn)
 POS_EXTRA = {"聊天儿": ["v"], "银行卡": ["n"], "高铁": ["n"], "外卖": ["n"]}
@@ -158,7 +162,10 @@ LEVELS = [
     (1, "hsk1-vi.tsv", "lessons.json", "texts1.json", 0, "zh1-"),
     (2, "hsk2-vi.tsv", "lessons2.json", "texts2.json", 15, "zh2-"),
     (3, "hsk3-vi.tsv", "lessons3.json", "texts3.json", 30, "zh3-"),
+    (4, "hsk4-vi.tsv", "lessons4.json", "texts4.json", 50, "zh4-"),
 ]
+# từ có trong đại cương HSK 3.0 (bản 12/2025) mà complete-hsk-vocabulary còn thiếu, theo cấp
+EXTRA = json.loads((HERE / "zh" / "hsk-extra.json").read_text(encoding="utf-8"))
 HAN_ONLY = re.compile(r"^[一-鿿]+$")
 
 
@@ -199,6 +206,8 @@ def main():
         for kind in ("old", "newest"):
             for x in json.load(open(excl / kind / f"{lv}.json", encoding="utf-8")):
                 hsk.setdefault(x["simplified"], x)
+        for x in EXTRA.get(str(lv), []):
+            hsk.setdefault(x["simplified"], x)
     hv = load_hanviet(Path(a.hanviet))
     overrides = json.loads((HERE / "zh" / "hanviet-overrides.json").read_text(encoding="utf-8"))
     jp_all = {k for k, v in json.load(open(a.kanjidb, encoding="utf-8")).items() if v.get("grade") or v.get("jlpt_new")}
@@ -216,6 +225,7 @@ def main():
     for lv, tsv, lfile, tfile, off, prefix in LEVELS:
         old = {x["simplified"] for x in json.load(open(excl / "old" / f"{lv}.json", encoding="utf-8"))}
         new = {x["simplified"] for x in json.load(open(excl / "newest" / f"{lv}.json", encoding="utf-8"))}
+        new |= {x["simplified"] for x in EXTRA.get(str(lv), [])}
         rows = [
             l.rstrip("\n").split("\t")
             for l in (HERE / "zh" / tsv).read_text(encoding="utf-8").splitlines()

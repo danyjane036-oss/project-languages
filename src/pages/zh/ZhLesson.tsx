@@ -4,6 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Bar, Card, PillLink } from '../../components/ui'
 import { HanziColored, Pinyin, PinyinOptions, PlayButton, Show3Toggle, ToneColorToggle, VerTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
 import { db, logActivity, setSetting, type WritingAttempt } from '../../lib/db'
+import { ClozeCard, EssayCard, ListeningCard, PassageCard } from '../../components/ZhSkills'
 import { useCardMap, useSetting } from '../../lib/hooks'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
 import { review } from '../../lib/srs'
@@ -11,7 +12,13 @@ import { hanzi, lessonName, lessonView, wordsOfLesson, zhLesson, zhLessons, zhWo
 import { ZH_STAGES, zhProgress } from './ZhOverview'
 import { POS_TEXT } from '../../lib/ja'
 
-type Tab = (typeof ZH_STAGES)[number]['key']
+type Tab = (typeof ZH_STAGES)[number]['key'] | 'reading' | 'listening'
+
+/** Hai chặng luyện đoạn, chỉ có ở bài HSK 4. */
+const SKILL_STAGES = [
+  { key: 'reading', name: 'Đọc hiểu', color: '#B7E1D1' },
+  { key: 'listening', name: 'Nghe', color: '#A9D3FF' },
+] as const
 
 export default function ZhLesson() {
   const { n = '1' } = useParams()
@@ -35,6 +42,9 @@ export default function ZhLesson() {
   const p = cards ? zhProgress(lesson, cards, flag) : undefined
   const prev = zhLessons.find((l) => l.n === lesson.n - 1)
   const next = zhLessons.find((l) => l.n === lesson.n + 1)
+  const skills = lesson.skills
+  const stages: { key: Tab; name: string; color: string }[] = skills ? [...ZH_STAGES.slice(0, 3), ...SKILL_STAGES, ZH_STAGES[3]] : [...ZH_STAGES]
+  const pct = (k: Tab) => (k === 'reading' ? (flag?.readingDone ? 1 : 0) : k === 'listening' ? (flag?.listeningDone ? 1 : 0) : (p?.[k] ?? 0))
 
   return (
     <>
@@ -75,8 +85,8 @@ export default function ZhLesson() {
             </button>
           )}
         </div>
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-4" role="tablist">
-          {ZH_STAGES.map((s, i) => (
+        <div className={`grid grid-cols-2 gap-3 ${skills ? 'md:grid-cols-3 xl:grid-cols-6' : 'md:grid-cols-4'}`} role="tablist" aria-label="Các chặng của bài">
+          {stages.map((s, i) => (
             <button
               key={s.key}
               role="tab"
@@ -87,8 +97,8 @@ export default function ZhLesson() {
               <span className="text-sm font-extrabold">
                 {i + 1} · {s.name}
               </span>
-              <Bar pct={(p?.[s.key] ?? 0) * 100} color={s.color} />
-              <span className="text-2xs font-bold text-muted">{Math.round((p?.[s.key] ?? 0) * 100)}%</span>
+              <Bar pct={pct(s.key) * 100} color={s.color} />
+              <span className="text-2xs font-bold text-muted">{Math.round(pct(s.key) * 100)}%</span>
             </button>
           ))}
         </div>
@@ -108,6 +118,36 @@ export default function ZhLesson() {
           }}
         />
       )}
+      {tab === 'reading' && skills && (
+        <>
+          <PassageCard key={`r${lesson.n}`} passage={skills.reading} />
+          <ClozeCard key={`c${lesson.n}`} cloze={skills.cloze} />
+          <Done
+            done={!!flag?.readingDone}
+            label={flag?.readingDone ? 'Đã xong đọc hiểu' : 'Đánh dấu đã xong đọc hiểu (+10)'}
+            onToggle={async (v) => {
+              await setLessonFlag(`zh:${lesson.n}`, { readingDone: v })
+              if (v) await logActivity('zh', 'lesson', 1, 10)
+            }}
+          />
+        </>
+      )}
+      {tab === 'listening' && skills && (
+        <>
+          {skills.listening.map((x, i) => (
+            <ListeningCard key={`${lesson.n}-${i}`} item={x} index={i} />
+          ))}
+          <Done
+            done={!!flag?.listeningDone}
+            label={flag?.listeningDone ? 'Đã xong phần nghe' : 'Đánh dấu đã xong phần nghe (+10)'}
+            onToggle={async (v) => {
+              await setLessonFlag(`zh:${lesson.n}`, { listeningDone: v })
+              if (v) await logActivity('zh', 'lesson', 1, 10)
+            }}
+          />
+        </>
+      )}
+      {tab === 'writing' && skills && <EssayCard key={`e${lesson.n}`} essay={skills.essay} id={`hsk4-${lesson.n}-essay`} />}
       {tab === 'writing' && (
         <WritingTab
           lesson={lesson}
