@@ -3,11 +3,12 @@ import { Link, useSearchParams } from 'react-router'
 import { toHiragana } from 'wanakana'
 import { ArrowDot, BackLink, Bar, Card, LANG_COLOR, Ruby, SpeakButton } from '../components/ui'
 import { Blob } from '../components/Mascot'
+import { Finds } from '../components/Finds'
 import { db, type Card as SrsCard } from '../lib/db'
 import { allDecks, deckName, loadDeck, zhDecks, type Item } from '../lib/decks'
 import { FuriToggle, useFuri } from '../components/topics'
 import { HanziColored, Pinyin, Show3Toggle, ToneColorToggle, VerTag, useZhPrefs } from '../components/zh'
-import { TONE_COLOR, checkPinyin, mark, playSyllable, playWord, toneOf } from '../lib/zh'
+import { TONE_COLOR, checkPinyin, mark, playSyllable, playWord, speakZh, toneOf } from '../lib/zh'
 import { useCardMap, useEdits, useSetting } from '../lib/hooks'
 import { newCard, previewLabel, review, type Grade } from '../lib/srs'
 import { speak } from '../lib/speech'
@@ -123,6 +124,7 @@ function DeckPicker({ lang }: { lang: 'ja' | 'zh' }) {
           </div>
         </div>
       </div>
+      <Finds key={lang} lang={lang} />
       <Card className="flex flex-col gap-4 px-4 py-5 sm:px-8 sm:py-6">
         <div
           className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 [scrollbar-width:none]"
@@ -271,7 +273,11 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
 
   const item = queue?.[pos]
   const card = item ? cards?.get(item.cardId) : undefined
-  const effMode = mode
+  // Từ và câu tự ghi: chỉ gõ được khi có hiragana, không có thanh điệu từng chữ, và cần vài thẻ khác để nghe chọn
+  const effMode: Mode =
+    item?.own && (mode === 'tone' || (mode === 'type' && (zh || item.own === 'sentence' || !item.readings.length)) || (mode === 'listen' && (all?.length ?? 0) < 2))
+      ? 'flip'
+      : mode
 
   const options = useMemo(() => {
     if (!item || !all || effMode !== 'listen') return []
@@ -291,7 +297,10 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
 
   const playItem = useCallback(() => {
     if (!item) return
-    if (item.lang === 'zh') {
+    if (item.own) {
+      if (item.lang === 'zh') speakZh(item.front)
+      else speak(item.own === 'word' && item.reading ? item.reading : item.front)
+    } else if (item.lang === 'zh') {
       if (item.kind === 'kanji') playSyllable(item.num ?? '')
       else playWord({ hanzi: item.front, num: item.num ?? '', audio: item.audio })
     } else speak(item.kind === 'kanji' ? item.reading : item.reading || item.front)
@@ -438,7 +447,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
     )
   }
 
-  const front = dir === 'vi-ja' && mode === 'flip'
+  const front = dir === 'vi-ja' && effMode === 'flip'
   return (
     <>
       {header}
@@ -459,22 +468,22 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
           ★
         </button>
         <span className="text-xs font-extrabold text-muted">
-          {item.kind === 'kanji' ? (zh ? 'CHỮ HÁN' : 'KANJI') : 'TỪ VỰNG'} · {!card || card.reps === 0 ? 'thẻ mới' : `đã ôn ${card.reps} lần`}
+          {item.kind === 'kanji' ? (zh ? 'CHỮ HÁN' : 'KANJI') : item.own === 'sentence' ? 'CÂU' : 'TỪ VỰNG'} · {!card || card.reps === 0 ? 'thẻ mới' : `đã ôn ${card.reps} lần`}
         </span>
 
         {/* MẶT TRƯỚC */}
-        {mode === 'listen' && !revealed ? (
+        {effMode === 'listen' && !revealed ? (
           <button onClick={playItem} className="flex h-32 w-32 items-center justify-center rounded-full bg-sky text-5xl" aria-label="Nghe lại">
             🔊
           </button>
         ) : front && !revealed ? (
           <span className="text-3xl font-extrabold">{item.meaning}</span>
         ) : (
-          <span className={`${zh ? 'font-zh' : 'font-jp'} font-bold leading-tight ${item.front.length > 6 ? 'text-5xl' : 'text-7xl'}`}>
+          <span className={`${zh ? 'font-zh' : 'font-jp'} font-bold leading-tight ${item.own === 'sentence' ? 'text-3xl sm:text-5xl' : item.front.length > 6 ? 'text-5xl' : 'text-7xl'}`}>
             {zh && revealed && item.num ? <HanziColored hanzi={item.front} num={item.num} color={toneColor} /> : item.front}
           </span>
         )}
-        {mode === 'type' && !revealed && (
+        {effMode === 'type' && !revealed && (
           <span className="text-muted">
             {zh
               ? `${item.meaning} — gõ pinyin kèm số thanh (vd: ni3hao3, thanh nhẹ bỏ số)`
@@ -483,7 +492,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                 : item.meaning}
           </span>
         )}
-        {mode === 'tone' && (
+        {effMode === 'tone' && (
           <div className="flex flex-col items-center gap-3">
             <span className="text-muted">{item.meaning} — chọn thanh cho từng âm tiết</span>
             <div className="flex flex-wrap justify-center gap-4">
@@ -527,7 +536,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
         )}
 
         {/* TƯƠNG TÁC */}
-        {mode === 'type' && (
+        {effMode === 'type' && (
           <form
             onSubmit={(e) => {
               e.preventDefault()
@@ -549,7 +558,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
             {!revealed && <button className="rounded-full bg-ink px-5 font-bold text-white">Kiểm tra</button>}
           </form>
         )}
-        {mode === 'listen' && (
+        {effMode === 'listen' && (
           <div className="grid w-full max-w-[640px] grid-cols-2 gap-3">
             {options.map((o, i) => {
               const isAns = o.cardId === item.cardId
@@ -565,13 +574,13 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                   className={`flex items-center gap-3 rounded-[20px] border-2 bg-white px-4 py-4 text-left ${state}`}
                 >
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sand text-sm font-extrabold">{i + 1}</span>
-                  <span className={`${zh ? 'font-zh' : 'font-jp'} text-2xl font-bold`}>{o.front}</span>
+                  <span className={`${zh ? 'font-zh' : 'font-jp'} text-2xl font-bold min-w-0 [overflow-wrap:anywhere]`}>{o.front}</span>
                 </button>
               )
             })}
           </div>
         )}
-        {mode === 'flip' && !revealed && (
+        {effMode === 'flip' && !revealed && (
           <button onClick={() => setRevealed(true)} className="rounded-full bg-ink px-8 py-3 font-bold text-white">
             Lật thẻ <span className="ml-1 text-xs opacity-70">(Space)</span>
           </button>
@@ -590,11 +599,15 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                 <button onClick={playItem} aria-label="Nghe" className="flex h-9 w-9 items-center justify-center rounded-full bg-sand">
                   🔊
                 </button>
-                <Pinyin num={item.num ?? ''} color={toneColor} className="text-3xl font-extrabold" />
+                {item.num ? (
+                  <Pinyin num={item.num} color={toneColor} className="text-3xl font-extrabold" />
+                ) : (
+                  <span className="text-2xl font-extrabold">{item.reading}</span>
+                )}
               </div>
             ) : (
               <div className="flex items-center gap-2">
-                <SpeakButton text={item.reading || item.front} />
+                <SpeakButton text={item.own === 'sentence' ? item.front : item.reading || item.front} />
                 <span className="font-jp text-2xl">{item.kind === 'kanji' ? item.sub : item.reading !== item.front ? item.reading : ''}</span>
               </div>
             )}
@@ -617,7 +630,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                 </div>
               </div>
             )}
-            {mode !== 'flip' && (
+            {effMode !== 'flip' && (
               <span className={`text-sm font-extrabold ${correct ? 'text-[#2E7D5F]' : 'text-[#C0384E]'}`}>
                 {correct ? '✓ Đúng rồi! Enter để chấm “Nhớ”' : '✕ Chưa đúng. Enter để chấm “Quên”'}
               </span>
@@ -628,7 +641,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                   key={g.g}
                   onClick={() => grade(g.g)}
                   className={`flex min-w-[96px] flex-col items-center rounded-2xl px-4 py-2 font-extrabold ${
-                    mode !== 'flip' && ((correct && g.g === 'good') || (!correct && g.g === 'again')) ? 'ring-2 ring-ink' : ''
+                    effMode !== 'flip' && ((correct && g.g === 'good') || (!correct && g.g === 'again')) ? 'ring-2 ring-ink' : ''
                   }`}
                   style={{ background: g.bg }}
                 >

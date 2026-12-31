@@ -2,7 +2,7 @@
  * Đồng bộ dữ liệu học (IndexedDB "eika") với Supabase để dùng chung giữa laptop, tablet, điện thoại.
  *
  * - Mỗi hàng của mỗi bảng Dexie = một hàng trong bảng public.sync_rows (user_id, tbl, rid, data, deleted, updated_at).
- * - Bảng có khóa tự đặt (cards, lessons, edits, settings, purchases): rid = khóa.
+ * - Bảng có khóa tự đặt (cards, lessons, edits, settings, purchases, clips, finds): rid = khóa.
  * - Bảng khóa tự tăng (activity, writing, videos, photos, recordings): id mỗi máy một khác, nên mỗi hàng có thêm trường `sid`
  *   (uuid, không cần index) làm rid. Ảnh và ghi âm lưu ở Storage bucket "photos/<user>/<sid>".
  * - Mọi thay đổi trên máy được ghi vào "hộp thư đi" (database riêng "eika-sync") nhờ hook của Dexie,
@@ -15,14 +15,14 @@ import type { Session } from '@supabase/supabase-js'
 import { db } from './db'
 import { supabase } from './supabase'
 
-const KEYED = ['cards', 'lessons', 'edits', 'settings', 'purchases'] as const
+const KEYED = ['cards', 'lessons', 'edits', 'settings', 'purchases', 'clips', 'finds'] as const
 const AUTO = ['activity', 'writing', 'videos', 'photos', 'recordings'] as const
 const ALL: readonly string[] = [...KEYED, ...AUTO]
 /** Bảng có trường `blob`: phần tệp để ở Storage, không để trong sync_rows. */
 const hasBlob = (t: string) => t === 'photos' || t === 'recordings'
 /** Tăng khi thêm bảng đồng bộ mới: máy từng chạy bản cũ đã bỏ qua các hàng của bảng đó nên phải kéo lại. */
-const SCHEMA = 2
-const NEW_TABLES = ['recordings']
+const NEW_TABLES: Record<number, string[]> = { 2: ['recordings'], 3: ['clips', 'finds'] }
+const SCHEMA = 3
 const isAuto = (t: string) => (AUTO as readonly string[]).includes(t)
 
 interface OutboxItem {
@@ -318,8 +318,10 @@ async function syncOnce() {
       // lùi 2 phút để không bỏ sót hàng ghi gần cùng lúc từ máy khác (áp lại không sao)
       const since = cursor ? new Date(new Date(cursor).getTime() - 120_000).toISOString() : null
       const rows = await fetchSince(since)
-      if (((await getMeta<number>('schema')) ?? 1) < SCHEMA) {
-        await apply(uid, await fetchSince(null, NEW_TABLES), false)
+      const schema = (await getMeta<number>('schema')) ?? 1
+      if (schema < SCHEMA) {
+        const missed = Object.entries(NEW_TABLES).flatMap(([v, tables]) => (Number(v) > schema ? tables : []))
+        await apply(uid, await fetchSince(null, missed), false)
         await setMeta('schema', SCHEMA)
       }
       await apply(uid, rows, false)
