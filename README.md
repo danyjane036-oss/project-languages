@@ -24,7 +24,7 @@ python3 scripts/build_ja_data.py --vocab tuvung.xlsx --kanji-n5 kanji_n5.xlsx --
 
 Id từ vựng dựa trên nội dung (cấp-bài-từ) nên tiến độ không mất khi nhập lại.
 
-## Cập nhật dữ liệu tiếng Trung (HSK 1, HSK 2, HSK 3)
+## Cập nhật dữ liệu tiếng Trung (HSK 1–4)
 
 ```bash
 pip install pypinyin
@@ -32,7 +32,11 @@ python3 scripts/build_zh_data.py --hsk-repo <complete-hsk-vocabulary> --hanviet 
   --strokes <hanzi-writer-data> --audio <audio-cmn>/24k-abr --out src/data/zh --public public/zh
 ```
 
-Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, `scripts/zh/hsk2-vi.tsv`, `scripts/zh/hsk3-vi.tsv`; ngữ pháp + bài luyện trong `scripts/zh/lessons.json` (HSK 1), `scripts/zh/lessons2.json` (HSK 2, bài số 16–30), `scripts/zh/lessons3.json` (HSK 3, bài số 31–50); bài khoá trong `scripts/zh/texts1.json`, `texts2.json`, `texts3.json`. Script tự tô màu từ mới của bài trong bài khoá và báo từ chưa học (thêm `--check`).
+HSK 1–3 chia bài theo giáo trình HSK mới (新HSK教程, chuẩn 3.0): 15, 15 và 18 bài (số toàn cục 1–48); chỉ lấy thứ tự bài, từ mới và tên điểm ngữ pháp, còn ví dụ, bài khoá, bài tập là tự soạn. Trên web, bài khoá, câu ví dụ, bài luyện và đoạn đọc của HSK 1–3 đang để trống (`BLANK_LEVELS` trong `build_zh_data.py`). Từ không có trong danh sách từ mới của sách có cột bản = T (nhãn "thêm"). Từ đổi cấp giữ id cũ trong `scripts/zh/word-ids.json` để không mất thẻ ôn.
+
+Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, `scripts/zh/hsk2-vi.tsv`, `scripts/zh/hsk3-vi.tsv`; ngữ pháp + bài luyện trong `scripts/zh/lessons.json` (HSK 1), `scripts/zh/lessons2.json` (HSK 2, bài số 16–30), `scripts/zh/lessons3.json` (HSK 3, bài số 31–48); bài khoá trong `scripts/zh/texts1.json`, `texts2.json`, `texts3.json`. Script tự tô màu từ mới của bài trong bài khoá và báo từ chưa học (thêm `--check`).
+
+HSK 4 (bài số 49–58) theo thứ tự bài, từ và điểm ngữ pháp phần 1 của giáo trình HSK 4 mới (3.0): `hsk4-vi.tsv`, `lessons4.json`, `texts4.json`; từ HSK 4 chưa vào bài nào để ở `hsk4-con-lai.tsv`. Phần Đọc hiểu, Nghe và Viết đoạn nằm trong `skills4.json`, thêm vào `lessons.json` bằng `python3 scripts/build_zh_skills.py` (chạy sau `build_zh_data.py` và `build_zh_reading.py`).
 
 ## Cập nhật ngữ pháp tiếng Nhật (N5, N4)
 
@@ -63,7 +67,7 @@ Thêm thành phố: soạn file `.txt`, thêm tên vào hai script, đặt vị 
 - Icon trên bản đồ: [Hugeicons](https://hugeicons.com) (MIT).
 - Âm On/Kun, số nét, nghĩa tiếng Anh: [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) của EDRDG (CC BY-SA 4.0), qua [kanji-data](https://github.com/davidluzgouveia/kanji-data) (MIT).
 - Âm Hán Việt: [hanviet-pinyin-words](https://www.npmjs.com/package/hanviet-pinyin-words) (MIT), có chỉnh sửa thủ công trong `scripts/hanviet-overrides.json`.
-- Danh sách từ HSK 2.0 cấp 1–3 (làm khung bài) và HSK 3.0 cấp 1–3 (đề cương 2025, phần thêm có nhãn "3.0"): [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), nghĩa tiếng Anh từ CC-CEDICT.
+- Danh sách từ HSK 2.0 và 3.0 (loại từ, nghĩa tiếng Anh): [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), nghĩa tiếng Anh từ CC-CEDICT.
 - Ghi âm người thật (âm tiết + từ): [audio-cmn](https://github.com/hugolpz/audio-cmn) — giọng Chen Wang và Yue Tan, CC BY-SA.
 - Thứ tự nét: [hanzi-writer](https://github.com/chanind/hanzi-writer) (MIT) và hanzi-writer-data (Arphic Public License, dựa trên Make Me a Hanzi).
 - Phiên âm câu ví dụ: [pypinyin](https://github.com/mozillazg/python-pinyin) (MIT).

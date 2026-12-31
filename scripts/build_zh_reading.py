@@ -14,6 +14,8 @@ from pathlib import Path
 
 from pypinyin import Style, pinyin
 
+from build_zh_data import BLANK_LEVELS
+
 HERE = Path(__file__).parent
 ROOT = HERE.parent
 HAN = re.compile(r"[一-鿿]")
@@ -44,7 +46,7 @@ def main():
     for L in lessons:
         R = readings.get(str(L["n"]))
         L.pop("reading", None)
-        if not R:
+        if not R or L["level"] in BLANK_LEVELS:
             continue
         n = L["n"]
         sents = []
@@ -66,7 +68,7 @@ def main():
                     tok, w = zh[i], first[zh[i]]
                 if not w or w["lesson"] > n:
                     problems.append((n, tok))
-                mark = (3 if w["v3"] else 2) if w and w["lesson"] == n else 0
+                mark = (3 if w["extra"] else 2) if w and w["lesson"] == n else 0
                 hl += [mark] * len(tok)
                 i += len(tok)
             sents.append({"zh": zh, "vi": vi, "py": sentence(zh), "hl": hl})
@@ -78,7 +80,7 @@ def main():
             "questions": R["questions"],
         }
     path.write_text(json.dumps(lessons, ensure_ascii=False, indent=0), encoding="utf-8")
-    print("Đọc hiểu:", ", ".join(k for k in readings), "· từ chưa học:", problems or "không có")
+    print("Đọc hiểu:", ", ".join(str(L["n"]) for L in lessons if "reading" in L) or "để trống", "· từ chưa học:", problems or "không có")
 
 
 if __name__ == "__main__":

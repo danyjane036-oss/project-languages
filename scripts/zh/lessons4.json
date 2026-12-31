@@ -1,0 +1,1161 @@
+[
+ {
+  "n": 49,
+  "zh": "我们来中国学习了",
+  "title": "Chúng tôi đến Trung Quốc học rồi",
+  "topic": "Du học, trường đại học",
+  "grammar": [
+   {
+    "pattern": "任何 + N + 都 / 也 …",
+    "explain": "Bất kỳ, bất cứ. Sau 任何 thường không dùng 的, vế sau hay có 都 hoặc 也.",
+    "examples": [
+     [
+      "任何人都可以参加这个活动。",
+      "Bất kỳ ai cũng có thể tham gia hoạt động này."
+     ],
+     [
+      "他没有告诉任何人。",
+      "Anh ấy không nói với bất kỳ ai."
+     ]
+    ]
+   },
+   {
+    "pattern": "要是 …，就 …",
+    "explain": "Nếu … thì …. Chủ ngữ của vế sau đứng trước 就.",
+    "examples": [
+     [
+      "要是明天不下雨，我们就去爬山。",
+      "Nếu mai không mưa thì chúng ta đi leo núi."
+     ],
+     [
+      "你要是累了，就早点儿休息。",
+      "Nếu bạn mệt rồi thì nghỉ sớm đi."
+     ]
+    ]
+   },
+   {
+    "pattern": "随着 …，…",
+    "explain": "Cùng với, theo đà …: sau 随着 là một sự thay đổi, sự thay đổi đó dẫn tới việc ở vế sau.",
+    "examples": [
+     [
+      "随着年级的提高，学习压力也越来越大。",
+      "Càng lên lớp cao, áp lực học tập càng lớn."
+     ],
+     [
+      "随着经济的发展，来这儿工作的人越来越多。",
+      "Cùng với sự phát triển kinh tế, người đến đây làm việc ngày càng nhiều."
+     ]
+    ]
+   },
+   {
+    "pattern": "一方面 …，另一方面 …",
+    "explain": "Một mặt …, mặt khác …: nêu hai mặt cùng tồn tại của một việc.",
+    "examples": [
+     [
+      "我学中文，一方面是因为喜欢，另一方面是为了工作。",
+      "Tôi học tiếng Trung, một mặt vì thích, mặt khác là vì công việc."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "你",
+     "就",
+     "来找我",
+     "要是",
+     "有",
+     "问题"
+    ],
+    "answer": "要是有问题你就来找我",
+    "vi": "Nếu có vấn đề gì thì bạn cứ đến tìm tôi."
+   },
+   {
+    "type": "vz",
+    "prompt": "Bất kỳ ai cũng có thể xin học bổng.",
+    "answers": [
+     "任何人都可以申请奖学金。",
+     "任何人都能申请奖学金。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Nếu bạn có thời gian thì đến nhà tôi chơi nhé.",
+    "answers": [
+     "你要是有时间，就来我家玩吧。",
+     "要是你有时间，就来我家玩吧。",
+     "要是有时间，你就来我家玩吧。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Một mặt tôi muốn học tiếng Trung, mặt khác tôi muốn tìm hiểu văn hoá Trung Quốc.",
+    "answers": [
+     "一方面我想学中文，另一方面我想了解中国文化。",
+     "我一方面想学中文，另一方面想了解中国文化。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "随着中文水平的提高，他的朋友越来越多。",
+    "answers": [
+     "Cùng với trình độ tiếng Trung được nâng cao, bạn bè của anh ấy ngày càng nhiều."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "我将来想成为一名教师。",
+    "answers": [
+     "Sau này tôi muốn trở thành một giáo viên."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 50,
+  "zh": "租到了合适的房子",
+  "title": "Thuê được căn nhà phù hợp rồi",
+  "topic": "Thuê nhà, nơi ở",
+  "grammar": [
+   {
+    "pattern": "… 就是了",
+    "explain": "Cứ … là được: đặt cuối câu khi nói, ý bảo cứ làm vậy, không có gì phải lo.",
+    "examples": [
+     [
+      "你有事就给我打电话就是了。",
+      "Có việc thì bạn cứ gọi cho tôi là được."
+     ],
+     [
+      "别着急，我们等他就是了。",
+      "Đừng sốt ruột, chúng ta cứ đợi anh ấy là được."
+     ]
+    ]
+   },
+   {
+    "pattern": "…，不过 …",
+    "explain": "Nhưng, có điều: chuyển ý nhẹ hơn 但是, đứng đầu vế sau.",
+    "examples": [
+     [
+      "这个房间不大，不过很亮。",
+      "Phòng này không to, nhưng rất sáng."
+     ],
+     [
+      "我会做饭，不过做得不太好。",
+      "Tôi biết nấu ăn, có điều nấu không ngon lắm."
+     ]
+    ]
+   },
+   {
+    "pattern": "并",
+    "explain": "1) Và, đồng thời: nối hai động từ. 2) 并 + 不 / 没: nhấn mạnh rằng sự thật không phải như vậy.",
+    "examples": [
+     [
+      "他找到了工作，并租了房子。",
+      "Anh ấy tìm được việc và đã thuê nhà."
+     ],
+     [
+      "这儿的房租并不贵。",
+      "Tiền thuê nhà ở đây không hề đắt."
+     ]
+    ]
+   },
+   {
+    "pattern": "由于 …，(所以 / 因此) …",
+    "explain": "Do, bởi vì: nêu nguyên nhân ở đầu câu, trang trọng hơn 因为. Sau 由于 có thể là danh từ hoặc cả một vế câu.",
+    "examples": [
+     [
+      "由于房租太高，所以她搬家了。",
+      "Do tiền thuê nhà quá cao nên cô ấy chuyển nhà."
+     ],
+     [
+      "由于天气不好，飞机晚点了。",
+      "Do thời tiết xấu, máy bay bị trễ."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "不过",
+     "周围",
+     "很安静",
+     "这个房子",
+     "不大"
+    ],
+    "answer": "这个房子不大不过周围很安静",
+    "vi": "Căn nhà này không to, nhưng xung quanh rất yên tĩnh."
+   },
+   {
+    "type": "vz",
+    "prompt": "Tiền thuê nhà ở đây không hề đắt.",
+    "answers": [
+     "这儿的房租并不贵。",
+     "这里的房租并不贵。",
+     "这儿的房租并不高。",
+     "这里的房租并不高。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Do trời mưa, chúng tôi không đi công viên.",
+    "answers": [
+     "由于下雨，我们没去公园。",
+     "由于下雨，所以我们没去公园。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Bạn thích thì cứ mua là được.",
+    "answers": [
+     "你喜欢就买就是了。",
+     "你喜欢，买就是了。",
+     "喜欢就买就是了。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "房东告诉我怎么用洗衣机，并给了我他的电话。",
+    "answers": [
+     "Chủ nhà chỉ tôi cách dùng máy giặt và cho tôi số điện thoại của ông ấy."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "毕业以后，我想先租一个小房子。",
+    "answers": [
+     "Sau khi tốt nghiệp, tôi muốn thuê một căn nhà nhỏ trước."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 51,
+  "zh": "手机扫一下",
+  "title": "Quét điện thoại một cái",
+  "topic": "Thanh toán, mua hàng qua mạng",
+  "grammar": [
+   {
+    "pattern": "X 是 X，就是 / 不过 …",
+    "explain": "X thì X thật, nhưng …: thừa nhận một điều rồi nêu điểm chưa được.",
+    "examples": [
+     [
+      "这个手机好是好，就是太贵了。",
+      "Điện thoại này tốt thì tốt thật, chỉ là đắt quá."
+     ],
+     [
+      "网购方便是方便，不过不能试衣服。",
+      "Mua trên mạng tiện thì tiện, nhưng không thử quần áo được."
+     ]
+    ]
+   },
+   {
+    "pattern": "不仅 / 不光 …，还 / 而且 …",
+    "explain": "Không những … mà còn …: hai vế chung một chủ ngữ thì chủ ngữ đứng trước 不仅. 不光 dùng nhiều khi nói.",
+    "examples": [
+     [
+      "他不仅会说中文，还会写汉字。",
+      "Anh ấy không chỉ biết nói tiếng Trung mà còn biết viết chữ Hán."
+     ],
+     [
+      "这家店不光东西便宜，而且服务很好。",
+      "Cửa hàng này không chỉ đồ rẻ mà phục vụ còn tốt."
+     ]
+    ]
+   },
+   {
+    "pattern": "甚至",
+    "explain": "Thậm chí: đưa ra một trường hợp nổi bật, quá mức bình thường.",
+    "examples": [
+     [
+      "他太忙了，甚至没有时间吃饭。",
+      "Anh ấy bận quá, thậm chí không có thời gian ăn cơm."
+     ],
+     [
+      "现在很多老人甚至也会用手机购物。",
+      "Bây giờ thậm chí nhiều người già cũng biết mua sắm bằng điện thoại."
+     ]
+    ]
+   },
+   {
+    "pattern": "…，于是 …",
+    "explain": "Thế là …: việc sau tiếp nối và do việc trước mà có.",
+    "examples": [
+     [
+      "他忘了密码，于是给银行打了电话。",
+      "Anh ấy quên mật khẩu, thế là gọi điện cho ngân hàng."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "方便",
+     "就是",
+     "不能",
+     "试衣服",
+     "网购",
+     "方便",
+     "是"
+    ],
+    "answer": "网购方便是方便就是不能试衣服",
+    "vi": "Mua trên mạng tiện thì tiện, chỉ là không thử quần áo được."
+   },
+   {
+    "type": "vz",
+    "prompt": "Cô ấy không chỉ biết hát mà còn biết nhảy.",
+    "answers": [
+     "她不仅会唱歌，还会跳舞。",
+     "她不仅会唱歌，而且会跳舞。",
+     "她不光会唱歌，还会跳舞。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Tôi không mang tiền mặt, thế là tôi quét mã thanh toán.",
+    "answers": [
+     "我没带现金，于是扫码支付了。",
+     "我没带现金，于是我扫码支付了。",
+     "我没带现金，于是就扫码支付了。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Căn nhà này đẹp thì đẹp thật, chỉ là đắt quá.",
+    "answers": [
+     "这个房子漂亮是漂亮，就是太贵了。",
+     "这个房子漂亮是漂亮，不过太贵了。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "他每天都很忙，甚至周末也要工作。",
+    "answers": [
+     "Ngày nào anh ấy cũng bận, thậm chí cuối tuần cũng phải làm việc."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "别把你的密码告诉别人。",
+    "answers": [
+     "Đừng nói mật khẩu của bạn cho người khác."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 52,
+  "zh": "很高兴能帮到你",
+  "title": "Rất vui vì giúp được bạn",
+  "topic": "Giúp đỡ nhau, đi lại",
+  "grammar": [
+   {
+    "pattern": "V + 得了 / 不了 (liǎo)",
+    "explain": "Làm được / không làm được, làm hết / không hết: chỉ khả năng hoàn thành. Với động từ li hợp thì chen vào giữa: 上不了网.",
+    "examples": [
+     [
+      "这么多菜，我们吃不了。",
+      "Nhiều món thế này, chúng ta ăn không hết."
+     ],
+     [
+      "明天的活动你参加得了吗？",
+      "Hoạt động ngày mai bạn tham gia được không?"
+     ]
+    ]
+   },
+   {
+    "pattern": "…，再说 …",
+    "explain": "Hơn nữa, vả lại: nêu xong một lý do thì thêm một lý do nữa.",
+    "examples": [
+     [
+      "太晚了，别走了，再说外面还在下雨。",
+      "Muộn quá rồi, đừng về nữa, vả lại ngoài trời còn đang mưa."
+     ]
+    ]
+   },
+   {
+    "pattern": "既 …，又 / 也 …",
+    "explain": "Vừa … vừa …: một chủ ngữ có hai đặc điểm hoặc hai việc cùng lúc.",
+    "examples": [
+     [
+      "坐地铁既快又便宜。",
+      "Đi tàu điện ngầm vừa nhanh vừa rẻ."
+     ],
+     [
+      "他既会做饭，也会照顾孩子。",
+      "Anh ấy vừa biết nấu ăn vừa biết chăm con."
+     ]
+    ]
+   },
+   {
+    "pattern": "来得及 / 来不及 (+ V)",
+    "explain": "Kịp / không kịp (làm gì).",
+    "examples": [
+     [
+      "别着急，现在去还来得及。",
+      "Đừng sốt ruột, bây giờ đi vẫn còn kịp."
+     ],
+     [
+      "我来不及吃早餐了。",
+      "Tôi không kịp ăn sáng rồi."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "能锻炼身体",
+     "又",
+     "能省钱",
+     "骑车上班",
+     "既"
+    ],
+    "answer": "骑车上班既能锻炼身体又能省钱",
+    "vi": "Đạp xe đi làm vừa rèn luyện sức khoẻ vừa tiết kiệm tiền."
+   },
+   {
+    "type": "vz",
+    "prompt": "Đừng lo, vẫn còn kịp.",
+    "answers": [
+     "别担心，还来得及。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Nhiều đồ thế này, một mình tôi không cầm hết được.",
+    "answers": [
+     "这么多东西，我一个人拿不了。",
+     "东西这么多，我一个人拿不了。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Đồ ăn quán này vừa ngon vừa rẻ.",
+    "answers": [
+     "这家饭馆的菜既好吃又便宜。",
+     "这家饭馆的菜既好吃，又便宜。",
+     "这家店的菜既好吃又便宜。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "今天太累了，不去了，再说我也没带钱。",
+    "answers": [
+     "Hôm nay mệt quá, không đi nữa, vả lại tôi cũng không mang tiền."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "手机没有信号，我联系不了他。",
+    "answers": [
+     "Điện thoại không có sóng, tôi không liên lạc được với anh ấy."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 53,
+  "zh": "“不怕辣”和“怕不辣”",
+  "title": "“Không sợ cay” và “sợ không cay”",
+  "topic": "Ăn uống, văn hoá bàn ăn",
+  "grammar": [
+   {
+    "pattern": "至少",
+    "explain": "Ít nhất: đứng trước số lượng, thời gian hoặc mức độ.",
+    "examples": [
+     [
+      "这家店我至少来过五次。",
+      "Quán này tôi đến ít nhất năm lần rồi."
+     ],
+     [
+      "你每天至少要睡七个小时。",
+      "Mỗi ngày bạn phải ngủ ít nhất bảy tiếng."
+     ]
+    ]
+   },
+   {
+    "pattern": "够",
+    "explain": "1) 够 + tính từ + 的: khá là, thật là. 2) Đủ: 够 + V, hoặc đứng cuối câu.",
+    "examples": [
+     [
+      "这个菜够辣的！",
+      "Món này cay thật đấy!"
+     ],
+     [
+      "五个菜够吃了。",
+      "Năm món là đủ ăn rồi."
+     ]
+    ]
+   },
+   {
+    "pattern": "各 + V + 各的",
+    "explain": "Ai … phần người nấy: mỗi người tự làm việc của mình.",
+    "examples": [
+     [
+      "他们两个人结账的时候各付各的。",
+      "Lúc tính tiền, hai người họ ai trả phần người nấy."
+     ],
+     [
+      "吃完饭，大家各忙各的去了。",
+      "Ăn xong, mọi người ai lo việc nấy."
+     ]
+    ]
+   },
+   {
+    "pattern": "等 …，再 / 就 …",
+    "explain": "Đợi đến khi … thì …: 等 dẫn ra thời điểm hoặc điều kiện.",
+    "examples": [
+     [
+      "等汤凉一点儿再喝。",
+      "Đợi canh nguội bớt rồi hãy uống."
+     ],
+     [
+      "等我下班，我们就去吃中餐。",
+      "Đợi tôi tan làm, chúng ta sẽ đi ăn món Trung."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "我们",
+     "再",
+     "吃饭",
+     "等",
+     "客人",
+     "来了"
+    ],
+    "answer": "等客人来了我们再吃饭",
+    "vi": "Đợi khách đến rồi chúng ta mới ăn cơm."
+   },
+   {
+    "type": "vz",
+    "prompt": "Quán này tôi đã đến ít nhất ba lần rồi.",
+    "answers": [
+     "这家饭馆我至少来过三次。",
+     "这家店我至少来过三次。",
+     "我至少来过这家饭馆三次。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Món này cay thật đấy!",
+    "answers": [
+     "这个菜够辣的！",
+     "这道菜够辣的！"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Chúng ta ai trả phần người nấy nhé.",
+    "answers": [
+     "我们各付各的吧。",
+     "咱们各付各的吧。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "按照中国人的习惯，先请客人坐下。",
+    "answers": [
+     "Theo thói quen của người Trung Quốc, trước tiên mời khách ngồi."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "汤有点儿咸，再加点儿水吧。",
+    "answers": [
+     "Canh hơi mặn, cho thêm chút nước đi."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 54,
+  "zh": "我陪你去看病",
+  "title": "Để tôi đi khám bệnh cùng bạn",
+  "topic": "Khám bệnh, sức khoẻ",
+  "grammar": [
+   {
+    "pattern": "V / tính từ + 得 (很) 厉害",
+    "explain": "… dữ dội, … kinh khủng: 厉害 làm bổ ngữ chỉ mức độ rất cao.",
+    "examples": [
+     [
+      "他咳得很厉害，一晚上没睡。",
+      "Anh ấy ho rất dữ, cả đêm không ngủ."
+     ],
+     [
+      "我的头疼得厉害。",
+      "Đầu tôi đau kinh khủng."
+     ]
+    ]
+   },
+   {
+    "pattern": "(没)有什么(好) … 的",
+    "explain": "Có gì mà …, chẳng có gì phải …: ý nói không cần thiết.",
+    "examples": [
+     [
+      "打针没有什么好怕的。",
+      "Tiêm thì có gì mà phải sợ."
+     ],
+     [
+      "这个电影没什么好看的。",
+      "Phim này chẳng có gì hay."
+     ]
+    ]
+   },
+   {
+    "pattern": "偶尔",
+    "explain": "Thỉnh thoảng, đôi khi: số lần rất ít, trái với 经常.",
+    "examples": [
+     [
+      "我很少喝酒，偶尔喝一点儿啤酒。",
+      "Tôi ít uống rượu, thỉnh thoảng uống chút bia."
+     ]
+    ]
+   },
+   {
+    "pattern": "…，好 …",
+    "explain": "Để (tiện) …: vế sau nêu mục đích của việc ở vế trước, 好 đứng trước động từ.",
+    "examples": [
+     [
+      "你把地址发给我，我好去接你。",
+      "Bạn gửi địa chỉ cho tôi để tôi đến đón."
+     ],
+     [
+      "早点儿睡，明天好早起。",
+      "Ngủ sớm đi để mai còn dậy sớm."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "我",
+     "好",
+     "去",
+     "接你",
+     "把",
+     "地址",
+     "告诉我"
+    ],
+    "answer": "把地址告诉我我好去接你",
+    "vi": "Cho tôi biết địa chỉ để tôi đến đón bạn."
+   },
+   {
+    "type": "vz",
+    "prompt": "Đầu tôi đau kinh khủng.",
+    "answers": [
+     "我头疼得厉害。",
+     "我头疼得很厉害。",
+     "我的头疼得厉害。",
+     "我的头疼得很厉害。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Tiêm thì có gì mà phải sợ.",
+    "answers": [
+     "打针没有什么好怕的。",
+     "打针没什么好怕的。",
+     "打针有什么好怕的。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Tôi thường ăn ở nhà, thỉnh thoảng ra quán ăn.",
+    "answers": [
+     "我经常在家吃饭，偶尔去饭馆吃。",
+     "我一般在家吃饭，偶尔去饭馆吃。",
+     "我经常在家吃，偶尔去饭馆。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "你应该按时吃药，好好休息。",
+    "answers": [
+     "Bạn nên uống thuốc đúng giờ, nghỉ ngơi cho tốt."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "别难受了，我陪你去医院。",
+    "answers": [
+     "Đừng khó chịu nữa, tôi đi bệnh viện cùng bạn."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 55,
+  "zh": "在工作中学习",
+  "title": "Học trong công việc",
+  "topic": "Công việc, đi công tác",
+  "grammar": [
+   {
+    "pattern": "在 … 方面",
+    "explain": "Về mặt …, trong lĩnh vực …: giới hạn phạm vi đang nói tới.",
+    "examples": [
+     [
+      "在工作方面，他很有经验。",
+      "Về mặt công việc, anh ấy rất có kinh nghiệm."
+     ],
+     [
+      "在学习方面，你有什么困难吗？",
+      "Về việc học, bạn có khó khăn gì không?"
+     ]
+    ]
+   },
+   {
+    "pattern": "既然 …，就 …",
+    "explain": "Đã … thì …: vế đầu là sự thật đã biết, vế sau là kết luận.",
+    "examples": [
+     [
+      "既然你有想法，就告诉经理吧。",
+      "Đã có ý tưởng thì bạn nói với giám đốc đi."
+     ]
+    ]
+   },
+   {
+    "pattern": "拿 … 来说",
+    "explain": "Lấy … mà nói: đưa ra một ví dụ cụ thể.",
+    "examples": [
+     [
+      "学中文不容易，拿汉字来说，我每天都要写很多次。",
+      "Học tiếng Trung không dễ, lấy chữ Hán mà nói, ngày nào tôi cũng phải viết rất nhiều lần."
+     ]
+    ]
+   },
+   {
+    "pattern": "A 使 B + V / tính từ",
+    "explain": "Khiến, làm cho: A làm B thay đổi hoặc có cảm giác gì. Dùng nhiều trong văn viết, khẩu ngữ hay dùng 让.",
+    "examples": [
+     [
+      "这次出差使他学到了很多。",
+      "Chuyến công tác này giúp anh ấy học được rất nhiều."
+     ],
+     [
+      "多运动能使人更健康。",
+      "Vận động nhiều giúp con người khoẻ mạnh hơn."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "我们",
+     "就",
+     "这么做",
+     "吧",
+     "既然",
+     "大家",
+     "都同意"
+    ],
+    "answer": "既然大家都同意我们就这么做吧",
+    "vi": "Mọi người đã đồng ý cả thì chúng ta cứ làm vậy đi."
+   },
+   {
+    "type": "vz",
+    "prompt": "Về mặt công việc, cô ấy rất có kinh nghiệm.",
+    "answers": [
+     "在工作方面，她很有经验。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Đã không có thời gian thì đừng đi nữa.",
+    "answers": [
+     "既然没有时间，就别去了。",
+     "既然没时间，就不要去了。",
+     "既然你没有时间，就别去了。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Kết quả này khiến mọi người rất vui.",
+    "answers": [
+     "这个结果使大家很高兴。",
+     "这个结果让大家很高兴。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "拿这次出差来说，我学到了很多经验。",
+    "answers": [
+     "Lấy chuyến công tác lần này mà nói, tôi học được rất nhiều kinh nghiệm."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "请你提前把计划发给我。",
+    "answers": [
+     "Bạn hãy gửi kế hoạch cho tôi trước."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 56,
+  "zh": "该放松时就放松",
+  "title": "Lúc cần thư giãn thì thư giãn",
+  "topic": "Áp lực công việc, du lịch gần",
+  "grammar": [
+   {
+    "pattern": "不管 …，都 / 也 …",
+    "explain": "Bất kể … cũng …: sau 不管 là từ để hỏi hoặc hai khả năng, kết quả vẫn không đổi.",
+    "examples": [
+     [
+      "不管多忙，他都坚持锻炼。",
+      "Dù bận thế nào anh ấy cũng kiên trì tập luyện."
+     ],
+     [
+      "不管你去不去，我都要去。",
+      "Bất kể bạn có đi hay không, tôi vẫn đi."
+     ]
+    ]
+   },
+   {
+    "pattern": "…，否则 …",
+    "explain": "Nếu không thì …: vế sau là hậu quả nếu không làm như vế trước.",
+    "examples": [
+     [
+      "早点儿走吧，否则要迟到了。",
+      "Đi sớm đi, nếu không thì muộn mất."
+     ]
+    ]
+   },
+   {
+    "pattern": "跟 … 相比，…",
+    "explain": "So với … thì …. Văn viết hay dùng 与 … 相比.",
+    "examples": [
+     [
+      "跟去年相比，今年更热。",
+      "So với năm ngoái, năm nay nóng hơn."
+     ],
+     [
+      "跟市区相比，郊区安静多了。",
+      "So với nội thành, ngoại ô yên tĩnh hơn nhiều."
+     ]
+    ]
+   },
+   {
+    "pattern": "有 A 有 B",
+    "explain": "Có A có B: liệt kê cho thấy sự phong phú, A và B thường là từ một chữ có nghĩa gần hoặc trái nhau.",
+    "examples": [
+     [
+      "那里有山有水，风景很美丽。",
+      "Ở đó có núi có sông, phong cảnh rất đẹp."
+     ],
+     [
+      "来参观的人有老有少。",
+      "Người đến tham quan có già có trẻ."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "都",
+     "要",
+     "按时",
+     "吃饭",
+     "不管",
+     "多忙",
+     "你"
+    ],
+    "answer": "不管多忙你都要按时吃饭",
+    "vi": "Dù bận thế nào bạn cũng phải ăn cơm đúng giờ."
+   },
+   {
+    "type": "vz",
+    "prompt": "Nhanh lên, nếu không chúng ta sẽ muộn mất.",
+    "answers": [
+     "快点儿，否则我们要迟到了。",
+     "快点儿，否则我们会迟到的。",
+     "快一点儿，否则我们就要迟到了。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "So với xe buýt, tàu điện ngầm nhanh hơn.",
+    "answers": [
+     "跟公交车相比，地铁更快。",
+     "与公交车相比，地铁更快。",
+     "跟坐公交车相比，坐地铁更快。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Dù trời mưa hay không, tôi cũng đi.",
+    "answers": [
+     "不管下不下雨，我都去。",
+     "不管下不下雨，我都要去。",
+     "不管下不下雨，我也去。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "他的压力太大了，应该好好放松一下。",
+    "answers": [
+     "Áp lực của anh ấy lớn quá, nên thư giãn một chút."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "这个地方有山有水，值得去看看。",
+    "answers": [
+     "Nơi này có núi có sông, đáng đi xem."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 57,
+  "zh": "遇见你，刚刚好",
+  "title": "Gặp được bạn, thật vừa vặn",
+  "topic": "Tình yêu, tình bạn",
+  "grammar": [
+   {
+    "pattern": "不 …，也 …",
+    "explain": "Không … cũng …: dù không làm điều ở trước, kết quả vẫn chắc chắn. Dùng nhiều khi nói.",
+    "examples": [
+     [
+      "你不说我也知道。",
+      "Bạn không nói tôi cũng biết."
+     ],
+     [
+      "这个菜不放油也很好吃。",
+      "Món này không cho dầu cũng rất ngon."
+     ]
+    ]
+   },
+   {
+    "pattern": "尽管 …，但是 / 可是 …",
+    "explain": "Mặc dù … nhưng …: gần nghĩa với 虽然, nhấn mạnh hơn.",
+    "examples": [
+     [
+      "尽管很累，但是他很高兴。",
+      "Mặc dù rất mệt nhưng anh ấy rất vui."
+     ],
+     [
+      "尽管我们性格不同，可是感情很好。",
+      "Mặc dù tính cách khác nhau nhưng tình cảm chúng tôi rất tốt."
+     ]
+    ]
+   },
+   {
+    "pattern": "此 + N / lượng từ",
+    "explain": "Này, ấy: giống 这 nhưng dùng trong văn viết hoặc lúc trang trọng.",
+    "examples": [
+     [
+      "此事很重要。",
+      "Việc này rất quan trọng."
+     ],
+     [
+      "此次活动办得很顺利。",
+      "Hoạt động lần này tổ chức rất suôn sẻ."
+     ]
+    ]
+   },
+   {
+    "pattern": "从来 + 不 / 没 …",
+    "explain": "Từ trước đến nay không/chưa bao giờ …. 从来都是 …: xưa nay vẫn luôn ….",
+    "examples": [
+     [
+      "他从来不迟到。",
+      "Anh ấy không bao giờ đến muộn."
+     ],
+     [
+      "我从来没去过那儿。",
+      "Tôi chưa từng đến đó."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "他",
+     "每天",
+     "都",
+     "给我",
+     "打电话",
+     "尽管",
+     "工作",
+     "很忙",
+     "但是"
+    ],
+    "answer": "尽管工作很忙但是他每天都给我打电话",
+    "vi": "Mặc dù công việc rất bận nhưng ngày nào anh ấy cũng gọi điện cho tôi."
+   },
+   {
+    "type": "vz",
+    "prompt": "Anh ấy chưa bao giờ tức giận với tôi.",
+    "answers": [
+     "他从来没跟我生过气。",
+     "他从来没有跟我生过气。",
+     "他从来不跟我生气。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Bạn không nói tôi cũng hiểu.",
+    "answers": [
+     "你不说我也懂。",
+     "你不说我也明白。",
+     "你不说，我也懂。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Mặc dù tính cách khác nhau nhưng họ là bạn tốt.",
+    "answers": [
+     "尽管性格不同，但是他们是好朋友。",
+     "尽管他们性格不同，但是他们是好朋友。",
+     "尽管性格不一样，但是他们是好朋友。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "他给我的第一印象很深。",
+    "answers": [
+     "Ấn tượng đầu tiên của tôi về anh ấy rất sâu."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "从此，他们成了好朋友。",
+    "answers": [
+     "Từ đó, họ trở thành bạn tốt."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 58,
+  "zh": "南方不懂北方的冷",
+  "title": "Miền Nam không hiểu cái lạnh miền Bắc",
+  "topic": "Khí hậu, môi trường",
+  "grammar": [
+   {
+    "pattern": "说什么 / 怎么(着) 也得 …",
+    "explain": "Dù thế nào cũng phải …: tỏ ý nhất định, dùng khi nói. 得 đọc là děi.",
+    "examples": [
+     [
+      "妈妈生日，我说什么也得回家。",
+      "Sinh nhật mẹ, dù thế nào tôi cũng phải về nhà."
+     ],
+     [
+      "今天怎么也得把作业写完。",
+      "Hôm nay dù thế nào cũng phải làm xong bài tập."
+     ]
+    ]
+   },
+   {
+    "pattern": "有的是 + N",
+    "explain": "Có đầy, có khối: nhấn mạnh số lượng rất nhiều.",
+    "examples": [
+     [
+      "别着急，我们有的是时间。",
+      "Đừng vội, chúng ta có đầy thời gian."
+     ]
+    ]
+   },
+   {
+    "pattern": "而",
+    "explain": "Từ nối: 1) mà, còn (đối lập); 2) A 而 B: vừa A vừa B; 3) 因为 / 由于 … 而 …: vì … mà ….",
+    "examples": [
+     [
+      "南方很暖和，而北方已经下雪了。",
+      "Miền Nam rất ấm, còn miền Bắc đã có tuyết rồi."
+     ],
+     [
+      "他因为感冒而没来上课。",
+      "Anh ấy vì bị cảm mà không đến lớp."
+     ]
+    ]
+   },
+   {
+    "pattern": "再次 + V",
+    "explain": "Lại một lần nữa: trang trọng hơn 又 / 再.",
+    "examples": [
+     [
+      "再次感谢大家的帮助。",
+      "Một lần nữa cảm ơn sự giúp đỡ của mọi người."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "order",
+    "tokens": [
+     "而",
+     "广州",
+     "很暖和",
+     "北京",
+     "很冷"
+    ],
+    "answer": "北京很冷而广州很暖和",
+    "vi": "Bắc Kinh rất lạnh, còn Quảng Châu rất ấm."
+   },
+   {
+    "type": "vz",
+    "prompt": "Đừng vội, chúng ta có đầy thời gian.",
+    "answers": [
+     "别着急，我们有的是时间。",
+     "不要着急，我们有的是时间。",
+     "别急，我们有的是时间。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Ngày mai dù thế nào tôi cũng phải dậy sớm.",
+    "answers": [
+     "明天我说什么也得早起。",
+     "明天我怎么也得早起。",
+     "明天说什么也得早起。",
+     "明天我怎么着也得早起。"
+    ]
+   },
+   {
+    "type": "vz",
+    "prompt": "Hy vọng có thể gặp lại bạn một lần nữa.",
+    "answers": [
+     "希望能再次见到你。",
+     "我希望能再次见到你。",
+     "希望可以再次见到你。"
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "今天的气温是零下十度，多穿点儿。",
+    "answers": [
+     "Nhiệt độ hôm nay là âm mười độ, mặc nhiều vào."
+    ]
+   },
+   {
+    "type": "zv",
+    "prompt": "我们应该节约用水，保护环境。",
+    "answers": [
+     "Chúng ta nên tiết kiệm nước, bảo vệ môi trường."
+    ]
+   }
+  ]
+ }
+]

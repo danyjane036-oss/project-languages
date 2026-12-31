@@ -130,7 +130,7 @@ export default function SettingsPage() {
           Âm On/Kun, số nét, nghĩa tiếng Anh của kanji: KANJIDIC2 của EDRDG (CC BY-SA 4.0), qua bộ dữ liệu kanji-data (MIT).
         </span>
         <span>Âm Hán Việt: hanviet-pinyin-words (MIT), có chỉnh sửa thủ công. Âm Hán Việt tự động có thể sai với chữ nhiều cách đọc.</span>
-        <span>Danh sách từ HSK 2.0 và HSK 3.0: complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt, chia bài và ngữ pháp: tự soạn.</span>
+        <span>Danh sách từ HSK 2.0 và HSK 3.0: complete-hsk-vocabulary (MIT). Chia bài theo giáo trình HSK mới (3.0). Nghĩa tiếng Việt, giải thích ngữ pháp, ví dụ và bài khoá: tự soạn.</span>
         <span>Ghi âm tiếng Trung: audio-cmn — giọng Chen Wang và Yue Tan (CC BY-SA).</span>
         <span>Thứ tự nét: hanzi-writer (MIT), dữ liệu hanzi-writer-data (Arphic Public License, dựa trên Make Me a Hanzi).</span>
       </Card>

@@ -1,0 +1,1464 @@
+{
+ "4": [
+  {
+   "simplified": "袋子",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "袋子",
+     "transcriptions": {
+      "numeric": "dai4 zi5"
+     },
+     "meanings": [
+      "bag; sack"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "窗",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "窗",
+     "transcriptions": {
+      "numeric": "chuang1"
+     },
+     "meanings": [
+      "window"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "动车",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "動車",
+     "transcriptions": {
+      "numeric": "dong4 che1"
+     },
+     "meanings": [
+      "high-speed (D-class) train"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "换乘",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "換乘",
+     "transcriptions": {
+      "numeric": "huan4 cheng2"
+     },
+     "meanings": [
+      "to transfer (between vehicles)"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "聚餐",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "聚餐",
+     "transcriptions": {
+      "numeric": "ju4 can1"
+     },
+     "meanings": [
+      "to dine together"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "入住",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "入住",
+     "transcriptions": {
+      "numeric": "ru4 zhu4"
+     },
+     "meanings": [
+      "to check in; to move in"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "扫码",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "掃碼",
+     "transcriptions": {
+      "numeric": "sao3 ma3"
+     },
+     "meanings": [
+      "to scan a QR code"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "身",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "身",
+     "transcriptions": {
+      "numeric": "shen1"
+     },
+     "meanings": [
+      "body"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "使馆",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "使館",
+     "transcriptions": {
+      "numeric": "shi3 guan3"
+     },
+     "meanings": [
+      "embassy; consulate"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "售票员",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "售票員",
+     "transcriptions": {
+      "numeric": "shou4 piao4 yuan2"
+     },
+     "meanings": [
+      "ticket seller"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "头痛",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "頭痛",
+     "transcriptions": {
+      "numeric": "tou2 tong4"
+     },
+     "meanings": [
+      "headache"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "网购",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "網購",
+     "transcriptions": {
+      "numeric": "wang3 gou4"
+     },
+     "meanings": [
+      "to shop online"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "线上",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "線上",
+     "transcriptions": {
+      "numeric": "xian4 shang4"
+     },
+     "meanings": [
+      "online"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "线下",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "線下",
+     "transcriptions": {
+      "numeric": "xian4 xia4"
+     },
+     "meanings": [
+      "offline"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "味",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "味",
+     "transcriptions": {
+      "numeric": "wei4"
+     },
+     "meanings": [
+      "taste; smell"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "纸巾",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "紙巾",
+     "transcriptions": {
+      "numeric": "zhi3 jin1"
+     },
+     "meanings": [
+      "paper towel; tissue"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "转发",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "轉發",
+     "transcriptions": {
+      "numeric": "zhuan3 fa1"
+     },
+     "meanings": [
+      "to forward; to share"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "自习",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "自習",
+     "transcriptions": {
+      "numeric": "zi4 xi2"
+     },
+     "meanings": [
+      "to study by oneself"
+     ],
+     "classifiers": []
+    }
+   ]
+  }
+ ],
+ "sach": [
+  {
+   "simplified": "贸易",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "貿易",
+     "transcriptions": {
+      "numeric": "mao4 yi4"
+     },
+     "meanings": [
+      "trade"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "嗯",
+   "pos": [
+    "e"
+   ],
+   "forms": [
+    {
+     "traditional": "嗯",
+     "transcriptions": {
+      "numeric": "en4"
+     },
+     "meanings": [
+      "mm; yes"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "位置",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "位置",
+     "transcriptions": {
+      "numeric": "wei4 zhi5"
+     },
+     "meanings": [
+      "position; place"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "种",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "種",
+     "transcriptions": {
+      "numeric": "zhong4"
+     },
+     "meanings": [
+      "to plant"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "等",
+   "pos": [
+    "u"
+   ],
+   "forms": [
+    {
+     "traditional": "等",
+     "transcriptions": {
+      "numeric": "deng3"
+     },
+     "meanings": [
+      "etc.; when, till"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "个人",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "個人",
+     "transcriptions": {
+      "numeric": "ge4 ren2"
+     },
+     "meanings": [
+      "individual; personal"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "软件",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "軟件",
+     "transcriptions": {
+      "numeric": "ruan3 jian4"
+     },
+     "meanings": [
+      "software; app"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "手段",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "手段",
+     "transcriptions": {
+      "numeric": "shou3 duan4"
+     },
+     "meanings": [
+      "means; method"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "手指",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "手指",
+     "transcriptions": {
+      "numeric": "shou3 zhi3"
+     },
+     "meanings": [
+      "finger"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "网络",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "網絡",
+     "transcriptions": {
+      "numeric": "wang3 luo4"
+     },
+     "meanings": [
+      "network; internet"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "下载",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "下載",
+     "transcriptions": {
+      "numeric": "xia4 zai4"
+     },
+     "meanings": [
+      "to download"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "微信",
+   "pos": [
+    "nz"
+   ],
+   "forms": [
+    {
+     "traditional": "微信",
+     "transcriptions": {
+      "numeric": "wei1 xin4"
+     },
+     "meanings": [
+      "WeChat"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "支付宝",
+   "pos": [
+    "nz"
+   ],
+   "forms": [
+    {
+     "traditional": "支付寶",
+     "transcriptions": {
+      "numeric": "zhi1 fu4 bao3"
+     },
+     "meanings": [
+      "Alipay"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "充电",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "充電",
+     "transcriptions": {
+      "numeric": "chong1 dian4"
+     },
+     "meanings": [
+      "to charge (a battery)"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "辣椒",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "辣椒",
+     "transcriptions": {
+      "numeric": "la4 jiao1"
+     },
+     "meanings": [
+      "chili pepper"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "随意",
+   "pos": [
+    "a"
+   ],
+   "forms": [
+    {
+     "traditional": "隨意",
+     "transcriptions": {
+      "numeric": "sui2 yi4"
+     },
+     "meanings": [
+      "as one pleases"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "主人",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "主人",
+     "transcriptions": {
+      "numeric": "zhu3 ren2"
+     },
+     "meanings": [
+      "host; owner"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "煮",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "煮",
+     "transcriptions": {
+      "numeric": "zhu3"
+     },
+     "meanings": [
+      "to boil; to cook"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "贵州",
+   "pos": [
+    "ns"
+   ],
+   "forms": [
+    {
+     "traditional": "貴州",
+     "transcriptions": {
+      "numeric": "gui4 zhou1"
+     },
+     "meanings": [
+      "Guizhou"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "红烧羊肉",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "紅燒羊肉",
+     "transcriptions": {
+      "numeric": "hong2 shao1 yang2 rou4"
+     },
+     "meanings": [
+      "braised lamb"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "辣子鸡",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "辣子雞",
+     "transcriptions": {
+      "numeric": "la4 zi5 ji1"
+     },
+     "meanings": [
+      "spicy chicken with chili"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "水煮鱼",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "水煮魚",
+     "transcriptions": {
+      "numeric": "shui3 zhu3 yu2"
+     },
+     "meanings": [
+      "Sichuan boiled fish"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "松鼠鳜鱼",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "松鼠鱖魚",
+     "transcriptions": {
+      "numeric": "song1 shu3 gui4 yu2"
+     },
+     "meanings": [
+      "squirrel-shaped mandarin fish"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "酸汤米线",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "酸湯米線",
+     "transcriptions": {
+      "numeric": "suan1 tang1 mi3 xian4"
+     },
+     "meanings": [
+      "rice noodles in sour soup"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "好",
+   "pos": [
+    "c"
+   ],
+   "forms": [
+    {
+     "traditional": "好",
+     "transcriptions": {
+      "numeric": "hao3"
+     },
+     "meanings": [
+      "so as to; so that"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "挂号",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "掛號",
+     "transcriptions": {
+      "numeric": "gua4 hao4"
+     },
+     "meanings": [
+      "to register (at a hospital)"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "治疗",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "治療",
+     "transcriptions": {
+      "numeric": "zhi4 liao2"
+     },
+     "meanings": [
+      "to treat (a disease)"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "笔",
+   "pos": [
+    "q"
+   ],
+   "forms": [
+    {
+     "traditional": "筆",
+     "transcriptions": {
+      "numeric": "bi3"
+     },
+     "meanings": [
+      "(for sums of money, deals)"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "采访",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "採訪",
+     "transcriptions": {
+      "numeric": "cai3 fang3"
+     },
+     "meanings": [
+      "to interview"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "产品",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "產品",
+     "transcriptions": {
+      "numeric": "chan3 pin3"
+     },
+     "meanings": [
+      "product"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "客户",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "客戶",
+     "transcriptions": {
+      "numeric": "ke4 hu4"
+     },
+     "meanings": [
+      "client"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "一下",
+   "pos": [
+    "d"
+   ],
+   "forms": [
+    {
+     "traditional": "一下",
+     "transcriptions": {
+      "numeric": "yi1 xia4"
+     },
+     "meanings": [
+      "all at once"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "熬夜",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "熬夜",
+     "transcriptions": {
+      "numeric": "ao2 ye4"
+     },
+     "meanings": [
+      "to stay up late"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "项目",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "項目",
+     "transcriptions": {
+      "numeric": "xiang4 mu4"
+     },
+     "meanings": [
+      "project; item"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "效率",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "效率",
+     "transcriptions": {
+      "numeric": "xiao4 lü4"
+     },
+     "meanings": [
+      "efficiency"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "故宫",
+   "pos": [
+    "ns"
+   ],
+   "forms": [
+    {
+     "traditional": "故宮",
+     "transcriptions": {
+      "numeric": "gu4 gong1"
+     },
+     "meanings": [
+      "the Palace Museum"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "间",
+   "pos": [
+    "f"
+   ],
+   "forms": [
+    {
+     "traditional": "間",
+     "transcriptions": {
+      "numeric": "jian1"
+     },
+     "meanings": [
+      "between; among"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "经营",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "經營",
+     "transcriptions": {
+      "numeric": "jing1 ying2"
+     },
+     "meanings": [
+      "to run (a business)"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "幸运",
+   "pos": [
+    "a"
+   ],
+   "forms": [
+    {
+     "traditional": "幸運",
+     "transcriptions": {
+      "numeric": "xing4 yun4"
+     },
+     "meanings": [
+      "lucky"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "差别",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "差別",
+     "transcriptions": {
+      "numeric": "cha1 bie2"
+     },
+     "meanings": [
+      "difference"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "冻",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "凍",
+     "transcriptions": {
+      "numeric": "dong4"
+     },
+     "meanings": [
+      "to freeze"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "度",
+   "pos": [
+    "q"
+   ],
+   "forms": [
+    {
+     "traditional": "度",
+     "transcriptions": {
+      "numeric": "du4"
+     },
+     "meanings": [
+      "degree"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "方言",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "方言",
+     "transcriptions": {
+      "numeric": "fang1 yan2"
+     },
+     "meanings": [
+      "dialect"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "分类",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "分類",
+     "transcriptions": {
+      "numeric": "fen1 lei4"
+     },
+     "meanings": [
+      "to classify; to sort"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "较",
+   "pos": [
+    "d"
+   ],
+   "forms": [
+    {
+     "traditional": "較",
+     "transcriptions": {
+      "numeric": "jiao4"
+     },
+     "meanings": [
+      "comparatively; than"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "开展",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "開展",
+     "transcriptions": {
+      "numeric": "kai1 zhan3"
+     },
+     "meanings": [
+      "to carry out"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "亲爱",
+   "pos": [
+    "a"
+   ],
+   "forms": [
+    {
+     "traditional": "親愛",
+     "transcriptions": {
+      "numeric": "qin1 ai4"
+     },
+     "meanings": [
+      "dear"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "资源",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "資源",
+     "transcriptions": {
+      "numeric": "zi1 yuan2"
+     },
+     "meanings": [
+      "resources"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "广州",
+   "pos": [
+    "ns"
+   ],
+   "forms": [
+    {
+     "traditional": "廣州",
+     "transcriptions": {
+      "numeric": "guang3 zhou1"
+     },
+     "meanings": [
+      "Guangzhou"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "哈尔滨",
+   "pos": [
+    "ns"
+   ],
+   "forms": [
+    {
+     "traditional": "哈爾濱",
+     "transcriptions": {
+      "numeric": "ha1 er3 bin1"
+     },
+     "meanings": [
+      "Harbin"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "你好",
+   "pos": [
+    "l"
+   ],
+   "forms": [
+    {
+     "traditional": "你好",
+     "transcriptions": {
+      "numeric": "ni3 hao3"
+     },
+     "meanings": [
+      "hello"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "没事",
+   "pos": [
+    "l"
+   ],
+   "forms": [
+    {
+     "traditional": "沒事",
+     "transcriptions": {
+      "numeric": "mei2 shi4"
+     },
+     "meanings": [
+      "it's nothing; it's OK"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "那个",
+   "pos": [
+    "r"
+   ],
+   "forms": [
+    {
+     "traditional": "那個",
+     "transcriptions": {
+      "numeric": "na4 ge5"
+     },
+     "meanings": [
+      "that; that one"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "这个",
+   "pos": [
+    "r"
+   ],
+   "forms": [
+    {
+     "traditional": "這個",
+     "transcriptions": {
+      "numeric": "zhe4 ge5"
+     },
+     "meanings": [
+      "this; this one"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "哪个",
+   "pos": [
+    "r"
+   ],
+   "forms": [
+    {
+     "traditional": "哪個",
+     "transcriptions": {
+      "numeric": "na3 ge5"
+     },
+     "meanings": [
+      "which; which one"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "医",
+   "pos": [
+    "g"
+   ],
+   "forms": [
+    {
+     "traditional": "醫",
+     "transcriptions": {
+      "numeric": "yi1"
+     },
+     "meanings": [
+      "medicine"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "画笔",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "畫筆",
+     "transcriptions": {
+      "numeric": "hua4 bi3"
+     },
+     "meanings": [
+      "paintbrush"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "爱情片",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "愛情片",
+     "transcriptions": {
+      "numeric": "ai4 qing2 pian4"
+     },
+     "meanings": [
+      "romance film"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "服务台",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "服務臺",
+     "transcriptions": {
+      "numeric": "fu2 wu4 tai2"
+     },
+     "meanings": [
+      "service desk"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "红绿灯",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "紅綠燈",
+     "transcriptions": {
+      "numeric": "hong2 lü4 deng1"
+     },
+     "meanings": [
+      "traffic light"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "充电宝",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "充電寶",
+     "transcriptions": {
+      "numeric": "chong1 dian4 bao3"
+     },
+     "meanings": [
+      "power bank"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "检票",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "檢票",
+     "transcriptions": {
+      "numeric": "jian3 piao4"
+     },
+     "meanings": [
+      "to check tickets"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "电子书",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "電子書",
+     "transcriptions": {
+      "numeric": "dian4 zi3 shu1"
+     },
+     "meanings": [
+      "e-book"
+     ],
+     "classifiers": []
+    }
+   ]
+  }
+ ]
+}

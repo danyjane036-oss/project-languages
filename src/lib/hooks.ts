@@ -89,3 +89,10 @@ export function useSetting<T>(key: string, fallback: T): T {
   const v = useLiveQuery(async () => (await db.settings.get(key))?.value as T | undefined, [key])
   return v ?? fallback
 }
+
+/** Bài tiếng Trung đang học. Chưa chọn lại sau khi đổi cách chia bài thì lấy số bài cũ (HSK 3 nay chỉ còn 18 bài). */
+export function useZhCurrentLesson(): number {
+  const cur = useSetting<number>('zh.lesson', 0)
+  const old = useSetting<number>('zh.currentLesson', 1)
+  return cur || Math.min(old, 48)
+}

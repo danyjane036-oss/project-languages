@@ -1,26 +1,33 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Bar, Card, PillLink } from '../../components/ui'
-import { HanziColored, Pinyin, PinyinOptions, PlayButton, Show3Toggle, ToneColorToggle, VerTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
+import { HanziColored, Pinyin, PinyinOptions, PlayButton, ExtraToggle, ToneColorToggle, ExtraTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
 import { db, logActivity, setSetting, type WritingAttempt } from '../../lib/db'
-import { useCardMap, useSetting } from '../../lib/hooks'
+import { ClozeCard, EssayCard, ListeningCard, PassageCard } from '../../components/ZhSkills'
+import { useCardMap, useSetting, useZhCurrentLesson } from '../../lib/hooks'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
 import { review } from '../../lib/srs'
-import { hanzi, lessonName, lessonView, wordsOfLesson, zhLesson, zhLessons, zhWordClass, type ZhExercise, type ZhWord, type ZhLesson as Lesson, type ZhText, type ZhReading } from '../../lib/zh'
+import { hanzi, lessonName, lessonView, wordsOfLesson, zhFlagKey, zhLesson, zhLessons, zhWordClass, type ZhExercise, type ZhWord, type ZhLesson as Lesson, type ZhText, type ZhReading } from '../../lib/zh'
 import { ZH_STAGES, zhProgress } from './ZhOverview'
 import { POS_TEXT } from '../../lib/ja'
 
-type Tab = (typeof ZH_STAGES)[number]['key']
+type Tab = (typeof ZH_STAGES)[number]['key'] | 'reading' | 'listening'
+
+/** Hai chặng luyện đoạn, chỉ có ở bài HSK 4. */
+const SKILL_STAGES = [
+  { key: 'reading', name: 'Đọc hiểu', color: '#B7E1D1' },
+  { key: 'listening', name: 'Nghe', color: '#A9D3FF' },
+] as const
 
 export default function ZhLesson() {
   const { n = '1' } = useParams()
-  const show3 = useSetting<boolean>('zh.show3', true)
+  const showExtra = useSetting<boolean>('zh.showExtra', true)
   const raw = zhLesson(Number(n))
-  const lesson = raw && lessonView(raw, show3)
+  const lesson = raw && lessonView(raw, showExtra)
   const cards = useCardMap()
   const flags = useLessonFlags()
-  const cur = useSetting<number>('zh.currentLesson', 1)
+  const cur = useZhCurrentLesson()
   const [tab, setTab] = useState<Tab>('chars')
 
   if (!lesson)
@@ -31,10 +38,17 @@ export default function ZhLesson() {
       </Card>
     )
 
-  const flag = flags?.get(`zh:${lesson.n}`)
+  const flag = flags?.get(zhFlagKey(lesson.n))
   const p = cards ? zhProgress(lesson, cards, flag) : undefined
   const prev = zhLessons.find((l) => l.n === lesson.n - 1)
   const next = zhLessons.find((l) => l.n === lesson.n + 1)
+  const skills = lesson.skills
+  const stages: { key: Tab; name: string; color: string }[] = skills ? [...ZH_STAGES.slice(0, 3), ...SKILL_STAGES, ZH_STAGES[3]] : [...ZH_STAGES]
+  const toggleWriting = async (v: boolean) => {
+    await setLessonFlag(zhFlagKey(lesson.n), { writingDone: v })
+    if (v) await logActivity('zh', 'lesson', 1, 10)
+  }
+  const pct = (k: Tab) => (k === 'reading' ? (flag?.readingDone ? 1 : 0) : k === 'listening' ? (flag?.listeningDone ? 1 : 0) : (p?.[k] ?? 0))
 
   return (
     <>
@@ -61,22 +75,24 @@ export default function ZhLesson() {
               {lessonName(lesson.n)} · {lesson.title}
             </h1>
             <span className="text-muted">
-              {lesson.topic} · {lesson.chars.length} chữ · {lesson.words.length} từ · {lesson.exercises.length} bài luyện viết
+              {lesson.topic} · {lesson.chars.length} chữ · {lesson.words.length} từ{lesson.exercises.length ? ` · ${lesson.exercises.length} bài luyện viết` : ''}
             </span>
-            <span className="mt-1">
-              <Show3Toggle />
-            </span>
+            {lesson.level < 4 && (
+              <span className="mt-1">
+                <ExtraToggle />
+              </span>
+            )}
           </div>
           {cur === lesson.n ? (
             <span className="rounded-full bg-sun px-4 py-2 text-sm font-extrabold">Bài đang học</span>
           ) : (
-            <button onClick={() => setSetting('zh.currentLesson', lesson.n)} className="rounded-full border-2 border-ink px-4 py-2 text-sm font-extrabold">
+            <button onClick={() => setSetting('zh.lesson', lesson.n)} className="rounded-full border-2 border-ink px-4 py-2 text-sm font-extrabold">
               Đặt làm bài đang học
             </button>
           )}
         </div>
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-4" role="tablist">
-          {ZH_STAGES.map((s, i) => (
+        <div className={`grid grid-cols-2 gap-3 ${skills ? 'md:grid-cols-3 xl:grid-cols-6' : 'md:grid-cols-4'}`} role="tablist" aria-label="Các chặng của bài">
+          {stages.map((s, i) => (
             <button
               key={s.key}
               role="tab"
@@ -87,37 +103,66 @@ export default function ZhLesson() {
               <span className="text-sm font-extrabold">
                 {i + 1} · {s.name}
               </span>
-              <Bar pct={(p?.[s.key] ?? 0) * 100} color={s.color} />
-              <span className="text-2xs font-bold text-muted">{Math.round((p?.[s.key] ?? 0) * 100)}%</span>
+              <Bar pct={pct(s.key) * 100} color={s.color} />
+              <span className="text-2xs font-bold text-muted">{Math.round(pct(s.key) * 100)}%</span>
             </button>
           ))}
         </div>
       </Card>
 
       {tab === 'chars' && <CharsTab n={lesson.n} chars={lesson.chars} />}
-      {tab === 'words' && <WordsTab n={lesson.n} show3={show3} />}
-      {tab === 'grammar' && lesson.text && <TextCard text={lesson.text} show3={show3} />}
-      {tab === 'grammar' && lesson.reading && <ReadingCard reading={lesson.reading} show3={show3} />}
+      {tab === 'words' && <WordsTab n={lesson.n} showExtra={showExtra} />}
+      {tab === 'grammar' && lesson.text && <TextCard text={lesson.text} showExtra={showExtra && lesson.level < 4} />}
+      {tab === 'grammar' && !lesson.text && <EmptyCard title="Bài khoá" />}
+      {tab === 'grammar' && lesson.reading && <ReadingCard reading={lesson.reading} showExtra={showExtra} />}
       {tab === 'grammar' && (
         <GrammarTab
           lesson={lesson}
           done={!!flag?.grammarDone}
           onToggle={async (v) => {
-            await setLessonFlag(`zh:${lesson.n}`, { grammarDone: v })
+            await setLessonFlag(zhFlagKey(lesson.n), { grammarDone: v })
             if (v) await logActivity('zh', 'lesson', 1, 10)
           }}
         />
       )}
-      {tab === 'writing' && (
-        <WritingTab
-          lesson={lesson}
-          done={!!flag?.writingDone}
-          onToggle={async (v) => {
-            await setLessonFlag(`zh:${lesson.n}`, { writingDone: v })
-            if (v) await logActivity('zh', 'lesson', 1, 10)
-          }}
-        />
+      {tab === 'reading' && skills && (
+        <>
+          <PassageCard key={`r${lesson.n}`} passage={skills.reading} />
+          <ClozeCard key={`c${lesson.n}`} cloze={skills.cloze} />
+          <Done
+            done={!!flag?.readingDone}
+            label={flag?.readingDone ? 'Đã xong đọc hiểu' : 'Đánh dấu đã xong đọc hiểu (+10)'}
+            onToggle={async (v) => {
+              await setLessonFlag(zhFlagKey(lesson.n), { readingDone: v })
+              if (v) await logActivity('zh', 'lesson', 1, 10)
+            }}
+          />
+        </>
       )}
+      {tab === 'listening' && skills && (
+        <>
+          {skills.listening.map((x, i) => (
+            <ListeningCard key={`${lesson.n}-${i}`} item={x} index={i} />
+          ))}
+          <Done
+            done={!!flag?.listeningDone}
+            label={flag?.listeningDone ? 'Đã xong phần nghe' : 'Đánh dấu đã xong phần nghe (+10)'}
+            onToggle={async (v) => {
+              await setLessonFlag(zhFlagKey(lesson.n), { listeningDone: v })
+              if (v) await logActivity('zh', 'lesson', 1, 10)
+            }}
+          />
+        </>
+      )}
+      {tab === 'writing' && skills && <EssayCard key={`e${lesson.n}`} essay={skills.essay} id={`hsk4-${lesson.n}-essay`} />}
+      {tab === 'writing' &&
+        (lesson.exercises.length ? (
+          <WritingTab lesson={lesson} done={!!flag?.writingDone} onToggle={toggleWriting} />
+        ) : (
+          <EmptyCard title="Luyện viết">
+            <Done done={!!flag?.writingDone} onToggle={toggleWriting} label={flag?.writingDone ? 'Đã xong luyện viết' : 'Đánh dấu xong (+10)'} />
+          </EmptyCard>
+        ))}
     </>
   )
 }
@@ -157,7 +202,7 @@ function CharsTab({ n, chars }: { n: number; chars: string[] }) {
                 {pinyin !== 'none' && <Pinyin num={h.num} color={toneColor} className="text-sm font-extrabold" />}
                 <span className="flex items-center gap-1.5 text-sm font-extrabold">
                   {h.hanviet}
-                  <VerTag v3={h.v3} />
+                  <ExtraTag extra={h.extra} />
                 </span>
                 <span className="text-xs text-muted">
                   {h.ja ? (h.jaSame ? `= kanji ${h.ja}` : `kanji: ${h.ja}`) : 'không có trong kanji thường dùng'}
@@ -189,8 +234,8 @@ function ZhClassCell({ w }: { w: ZhWord }) {
   )
 }
 
-function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
-  const words = wordsOfLesson(n, show3)
+function WordsTab({ n, showExtra }: { n: number; showExtra: boolean }) {
+  const words = wordsOfLesson(n, showExtra)
   const cards = useCardMap('vocab')
   const { pinyin, toneColor } = useZhPrefs()
   return (
@@ -230,7 +275,7 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
               <div className="order-4 col-span-2 flex flex-col gap-0.5 sm:order-none sm:col-span-1">
                 <span className="flex items-center gap-2 font-semibold">
                   {w.vi}
-                  <VerTag v3={w.v3} not3={w.not3} />
+                  <ExtraTag extra={w.extra} />
                 </span>
                 <span className="text-xs font-bold text-muted">
                   {[w.hanviet, w.trad && `phồn thể ${w.trad}`, w.classifiers.length ? `lượng từ: ${w.classifiers.join('、')}` : ''].filter(Boolean).join(' · ')}
@@ -258,12 +303,23 @@ function Done({ done, onToggle, label }: { done: boolean; onToggle: (v: boolean)
   )
 }
 
-function TextCard({ text, show3 }: { text: ZhText; show3: boolean }) {
+/** Phần đang để trống (HSK 1–3 chưa có bài khoá, bài luyện). */
+function EmptyCard({ title, children }: { title: string; children?: ReactNode }) {
+  return (
+    <Card className="flex flex-col gap-3 px-8 py-7">
+      <span className="lbl">{title}</span>
+      <div className="rounded-[20px] border-2 border-dashed border-line px-5 py-8 text-center text-sm text-muted">Phần này đang để trống.</div>
+      {children}
+    </Card>
+  )
+}
+
+function TextCard({ text, showExtra }: { text: ZhText; showExtra: boolean }) {
   const known = useKnownHanzi()
   const { pinyin, toneColor } = useZhPrefs()
   const [vi, setVi] = useState(false)
   const all = text.parts.flatMap((p) => p.lines.map((l) => l.zh)).join('')
-  const marks = (hl: number[]) => (show3 ? hl : hl.map((m) => (m === 3 ? 0 : m)))
+  const marks = (hl: number[]) => (showExtra ? hl : hl.map((m) => (m === 3 ? 0 : m)))
   return (
     <Card className="flex flex-col gap-5 px-8 py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -273,9 +329,9 @@ function TextCard({ text, show3 }: { text: ZhText; show3: boolean }) {
             <span className="flex items-center gap-1.5">
               <span className="h-3 w-5 rounded bg-sun/70" /> từ mới của bài
             </span>
-            {show3 && (
+            {showExtra && (
               <span className="flex items-center gap-1.5">
-                <span className="h-3 w-5 rounded bg-sky/70" /> từ mới phần 3.0
+                <span className="h-3 w-5 rounded bg-sky/70" /> từ mới ngoài sách
               </span>
             )}
           </span>
@@ -318,12 +374,12 @@ function TextCard({ text, show3 }: { text: ZhText; show3: boolean }) {
 }
 
 /** Đọc hiểu: đoạn văn ngắn chỉ dùng từ đã học + câu hỏi tự chấm. */
-function ReadingCard({ reading, show3 }: { reading: ZhReading; show3: boolean }) {
+function ReadingCard({ reading, showExtra }: { reading: ZhReading; showExtra: boolean }) {
   const known = useKnownHanzi()
   const { pinyin, toneColor } = useZhPrefs()
   const [vi, setVi] = useState(false)
   const [picked, setPicked] = useState<Record<number, number>>({})
-  const marks = (hl: number[]) => (show3 ? hl : hl.map((m) => (m === 3 ? 0 : m)))
+  const marks = (hl: number[]) => (showExtra ? hl : hl.map((m) => (m === 3 ? 0 : m)))
   const all = reading.sentences.map((s) => s.zh).join('')
   const answered = Object.keys(picked).length
   const right = reading.questions.filter((q, i) => picked[i] === q.answer).length
@@ -337,9 +393,9 @@ function ReadingCard({ reading, show3 }: { reading: ZhReading; show3: boolean })
             <span className="flex items-center gap-1.5">
               <span className="h-3 w-5 rounded bg-sun/70" /> từ mới của bài
             </span>
-            {show3 && (
+            {showExtra && (
               <span className="flex items-center gap-1.5">
-                <span className="h-3 w-5 rounded bg-sky/70" /> từ mới phần 3.0
+                <span className="h-3 w-5 rounded bg-sky/70" /> từ mới ngoài sách
               </span>
             )}
           </span>
@@ -429,17 +485,18 @@ function ReadingCard({ reading, show3 }: { reading: ZhReading; show3: boolean })
 function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean; onToggle: (v: boolean) => void }) {
   const known = useKnownHanzi()
   const { pinyin, toneColor } = useZhPrefs()
+  const hasExamples = lesson.grammar.some((g) => g.examples.length > 0)
   return (
     <Card className="flex flex-col gap-6 px-8 py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <span className="lbl">Ngữ pháp</span>
-        <PinyinOptions />
+        {hasExamples && <PinyinOptions />}
       </div>
       {lesson.grammar.map((g) => (
         <div key={g.pattern} className="flex flex-col gap-3 rounded-[22px] bg-paper p-5">
           <span className="flex items-center gap-2">
             <span className="font-zh text-xl font-bold">{g.pattern}</span>
-            <VerTag v3={g.v3} />
+            <ExtraTag extra={g.extra} />
           </span>
           <span className="leading-relaxed">{g.explain}</span>
           {g.examples.map((e) => (
@@ -453,7 +510,7 @@ function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean;
           ))}
         </div>
       ))}
-      <span className="text-xs text-muted">Câu ví dụ dùng giọng đọc của trình duyệt (bộ ghi âm người thật chỉ có cho từ và âm tiết).</span>
+      {hasExamples && <span className="text-xs text-muted">Câu ví dụ dùng giọng đọc của trình duyệt (bộ ghi âm người thật chỉ có cho từ và âm tiết).</span>}
       <Done done={done} onToggle={onToggle} label={done ? 'Đã xong ngữ pháp' : 'Đánh dấu đã xong ngữ pháp (+10)'} />
     </Card>
   )
@@ -462,7 +519,7 @@ function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean;
 function WritingTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean; onToggle: (v: boolean) => void }) {
   const n = lesson.n
   const [i, setI] = useState(0)
-  const attempts = useLiveQuery(() => db.writing.where('exerciseId').startsWith(`hsk${lesson.level}-${n}-`).toArray(), [n])
+  const attempts = useLiveQuery(() => db.writing.where('exerciseId').startsWith(`nhsk${lesson.level}-${lesson.local}-`).toArray(), [n])
   const last = (id: string) => attempts?.filter((a) => a.exerciseId === id).sort((a, b) => b.at - a.at)[0]?.grade
   const ex = lesson.exercises[Math.min(i, lesson.exercises.length - 1)]
   return (
@@ -480,7 +537,7 @@ function WritingTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean;
               <span className="font-bold">
                 {k + 1}. {e.type === 'order' ? 'Xếp câu' : e.type === 'vz' ? 'Dịch Việt → Trung' : 'Dịch Trung → Việt'}
               </span>
-              <VerTag v3={e.v3} className="ml-auto" />
+              <ExtraTag extra={e.extra} className="ml-auto" />
             </button>
           )
         })}

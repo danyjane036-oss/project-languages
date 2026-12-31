@@ -232,8 +232,8 @@ async function apply(uid: string, rows: RemoteRow[], initial: boolean) {
           const local = await t.get(r.rid)
           if (local) {
             const merged: Row = { ...r.data! }
-            for (const f of ['grammarDone', 'writingDone', 'mapDone', 'dayDone']) merged[f] = !!(local[f] || r.data![f])
-            if (['grammarDone', 'writingDone', 'mapDone', 'dayDone'].some((f) => merged[f] !== !!r.data![f])) keepLocal.push(r)
+            for (const f of ['grammarDone', 'writingDone', 'mapDone', 'dayDone', 'readingDone', 'listeningDone']) merged[f] = !!(local[f] || r.data![f])
+            if (['grammarDone', 'writingDone', 'mapDone', 'dayDone', 'readingDone', 'listeningDone'].some((f) => merged[f] !== !!r.data![f])) keepLocal.push(r)
             await t.put(merged)
             continue
           }

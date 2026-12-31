@@ -67,7 +67,7 @@ export function ZhSentence({
   known?: Set<string>
   color?: boolean
   highlight?: string
-  /** đánh dấu theo từng chữ: 2 = từ mới, 3 = từ mới (3.0) */
+  /** đánh dấu theo từng chữ: 2 = từ mới, 3 = từ mới phần thêm */
   marks?: number[]
   className?: string
 }) {
@@ -166,29 +166,22 @@ export function PinyinOptions() {
 
 export { mark }
 
-/** Nhãn nhỏ: nội dung chỉ có ở HSK 3.0, hoặc từ HSK 2.0 không còn ở 3.0 cấp 1. */
-export function VerTag({ v3, not3, className = '' }: { v3?: boolean; not3?: boolean; className?: string }) {
-  if (v3)
-    return (
-      <span title="Chỉ có ở HSK 3.0 (không có trong HSK 2.0 cùng cấp)" className={`inline-flex shrink-0 items-center rounded-full bg-sky px-1.5 py-px align-middle text-3xs font-bold leading-4 text-ink ${className}`}>
-        3.0
-      </span>
-    )
-  if (not3)
-    return (
-      <span title="Từ HSK 2.0, không còn trong danh sách HSK 3.0 cùng cấp" className={`inline-flex shrink-0 items-center rounded-full border border-[#D9D1C8] px-1.5 py-px align-middle text-3xs font-semibold leading-4 text-[#8A847E] ${className}`}>
-        chỉ 2.0
-      </span>
-    )
-  return null
+/** Nhãn nhỏ: từ, chữ không có trong danh sách từ mới của sách. */
+export function ExtraTag({ extra, className = '' }: { extra?: boolean; className?: string }) {
+  if (!extra) return null
+  return (
+    <span title="Phần thêm: không có trong danh sách từ mới của sách" className={`inline-flex shrink-0 items-center rounded-full bg-sky px-1.5 py-px align-middle text-3xs font-bold leading-4 text-ink ${className}`}>
+      thêm
+    </span>
+  )
 }
 
-/** Bật/tắt phần chỉ có ở HSK 3.0 (từ, chữ, ngữ pháp, bài luyện có nhãn 3.0). */
-export function Show3Toggle() {
-  const show3 = useSetting<boolean>('zh.show3', true)
+/** Bật/tắt phần thêm ngoài danh sách từ mới của sách (từ, chữ có nhãn "thêm"). */
+export function ExtraToggle() {
+  const showExtra = useSetting<boolean>('zh.showExtra', true)
   return (
-    <Switch on={show3} onChange={(v) => setSetting('zh.show3', v)} title="Nền là HSK 2.0. Bật để học thêm phần chỉ có ở HSK 3.0 (có nhãn 3.0).">
-      Thêm phần HSK 3.0 <VerTag v3 />
+    <Switch on={showExtra} onChange={(v) => setSetting('zh.showExtra', v)} title="Chia bài theo giáo trình HSK mới (3.0). Bật để học cả những từ không có trong danh sách từ mới của sách (nhãn thêm).">
+      Từ ngoài sách <ExtraTag extra />
     </Switch>
   )
 }

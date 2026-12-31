@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { Blob } from "../../components/Mascot";
 import { ArrowDot, Bar, Card, LANG_COLOR, PillLink } from "../../components/ui";
-import { useCardMap, useDueCount, useSetting } from "../../lib/hooks";
+import { useCardMap, useDueCount, useSetting, useZhCurrentLesson } from "../../lib/hooks";
 import {
   setSetting,
   type Card as SrsCard,
@@ -15,11 +15,12 @@ import {
   lessonName,
   lessonView,
   ZH_LEVELS,
+  zhFlagKey,
   zhLessons,
   zhWords,
   type ZhLesson,
 } from "../../lib/zh";
-import { Show3Toggle } from "../../components/zh";
+import { ExtraToggle } from "../../components/zh";
 import { Corner, CornerJump } from "../../components/Corner";
 
 export const ZH_STAGES = [
@@ -53,8 +54,8 @@ export default function ZhOverview() {
   const cards = useCardMap();
   const flags = useLessonFlags();
   const due = useDueCount("zh");
-  const cur = useSetting<number>("zh.currentLesson", 1);
-  const show3 = useSetting<boolean>("zh.show3", true);
+  const cur = useZhCurrentLesson();
+  const showExtra = useSetting<boolean>("zh.showExtra", true);
   const navigate = useNavigate();
   const pinyinDone = PINYIN_LESSONS.filter(
     (l) => flags?.get(`zhp:${l.n}`)?.grammarDone,
@@ -97,22 +98,22 @@ export default function ZhOverview() {
           <div className="flex items-center gap-4">
             <Blob color={LANG_COLOR.zh} size={72} />
             <div className="flex flex-col">
-              <span className="lbl">Phòng tiếng Trung · HSK 2.0 + 3.0</span>
+              <span className="lbl">Phòng tiếng Trung · HSK 3.0</span>
               <h1 className="m-0 font-zh text-[40px] font-bold leading-tight">
                 中文
               </h1>
             </div>
           </div>
           <p className="m-0 max-w-[640px] leading-relaxed text-[#3E3A36]">
-            Bắt đầu từ con số 0: <b>Phát âm → HSK 1 → HSK 2 → HSK 3</b>. Khung bài theo{" "}
-            <b>HSK 2.0</b> (HSK 1 và 2 có 15 bài, HSK 3 có 20 bài như giáo trình chuẩn); phần chỉ có ở{" "}
-            <b>HSK 3.0</b> (bản 2025) được thêm vào từng bài và gắn nhãn{" "}
-            <b className="rounded-full bg-sky px-1.5 text-xs">3.0</b>. Mỗi bài
+            Bắt đầu từ con số 0: <b>Phát âm → HSK 1 → HSK 2 → HSK 3 → HSK 4</b>. Số bài, từ mới và
+            điểm ngữ pháp khớp với <b>giáo trình HSK mới (3.0)</b>, nên bạn học song song với sách được. Từ
+            không có trong danh sách từ mới của sách gắn nhãn{" "}
+            <b className="rounded-full bg-sky px-1.5 text-xs">thêm</b>. Mỗi bài
             đi theo <b>Chữ Hán → Từ vựng → Ngữ pháp → Luyện viết</b>, không khoá
             chặng nào.
           </p>
           <div className="rounded-[20px] bg-paper px-5 py-4 text-sm leading-relaxed">
-            <b>Lợi thế của bạn:</b> trong {totalChars} chữ Hán của HSK 1–3 có{" "}
+            <b>Lợi thế của bạn:</b> trong {totalChars} chữ Hán của HSK 1–4 có{" "}
             <b>{sameAsJa}</b> chữ viết giống hệt kanji tiếng Nhật và{" "}
             <b>{diffJa}</b> chữ có kanji tương ứng nhưng khác dạng (giản thể).
             Mỗi chữ đều có âm Hán Việt.
@@ -188,7 +189,7 @@ export default function ZhOverview() {
           },
           {
             to: "/vocab?lang=zh",
-            t: "Flashcard HSK 1–3",
+            t: "Flashcard HSK 1–4",
             s: "Lật thẻ · gõ pinyin · nghe · thanh điệu",
             c: LANG_COLOR.ja,
           },
@@ -257,10 +258,11 @@ export default function ZhOverview() {
                   Giai đoạn {lv} · HSK {lv}
                 </span>
                 <span className="text-xl font-extrabold">
-                  {zhLessons.filter((l) => l.level === lv).length} bài · {ws.filter((w) => !w.v3).length} từ HSK 2.0
-                  {show3 ? ` + ${ws.filter((w) => w.v3).length} từ 3.0` : ""}
+                  {zhLessons.filter((l) => l.level === lv).length} bài · {ws.filter((w) => !w.extra).length} từ{" "}
+                  {lv === 4 ? "trong sách, phần 1 (bài 1–10)" : "trong sách"}
+                  {lv < 4 && showExtra ? ` + ${ws.filter((w) => w.extra).length} từ ngoài sách` : ""}
                 </span>
-                <Show3Toggle />
+                {lv < 4 && <ExtraToggle />}
               </div>
               <div className="flex flex-wrap gap-3 text-xs font-bold">
                 {ZH_STAGES.map((s) => (
@@ -278,9 +280,9 @@ export default function ZhOverview() {
               {zhLessons
                 .filter((l) => l.level === lv)
                 .map((raw) => {
-                  const l = lessonView(raw, show3);
+                  const l = lessonView(raw, showExtra);
                   const p = cards
-                    ? zhProgress(l, cards, flags?.get(`zh:${l.n}`))
+                    ? zhProgress(l, cards, flags?.get(zhFlagKey(l.n)))
                     : undefined;
                   const isCur = cur === l.n;
                   return (
@@ -328,7 +330,7 @@ export default function ZhOverview() {
                         ) : (
                           <button
                             onClick={async () => {
-                              await setSetting("zh.currentLesson", l.n);
+                              await setSetting("zh.lesson", l.n);
                               navigate(`/zh/lesson/${l.n}`);
                             }}
                             className="rounded-full px-2.5 py-1 text-2xs font-extrabold text-muted hover:bg-sand"

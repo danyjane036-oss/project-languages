@@ -1,0 +1,2342 @@
+{
+ "49": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "男",
+      "你好，我想申请国际学生的奖学金。",
+      "Chào chị, em muốn xin học bổng dành cho sinh viên quốc tế."
+     ],
+     [
+      "女",
+      "你是本科生还是研究生？",
+      "Em học đại học hay cao học?"
+     ],
+     [
+      "男",
+      "我读本科，今年三年级。要准备什么材料？",
+      "Em học đại học, năm nay năm thứ ba. Cần chuẩn bị hồ sơ gì ạ?"
+     ],
+     [
+      "女",
+      "护照、成绩，还有一位老师写的信。这个月二十号以前要给我们。",
+      "Hộ chiếu, bảng điểm và một lá thư do thầy cô viết. Phải nộp cho chúng tôi trước ngày 20 tháng này."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "男的现在读几年级？",
+      "vi": "Người nam đang học năm thứ mấy?",
+      "options": [
+       "一年级",
+       "二年级",
+       "三年级"
+      ],
+      "answer": 2,
+      "why": "我读本科，今年三年级。"
+     },
+     {
+      "q": "男的什么时候以前要给材料？",
+      "vi": "Người nam phải nộp hồ sơ trước khi nào?",
+      "options": [
+       "这个月十号",
+       "这个月二十号",
+       "下个月二十号"
+      ],
+      "answer": 1,
+      "why": "这个月二十号以前要给我们。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "同学们，欢迎你们来我们学校学习。",
+      "Các em sinh viên, chào mừng các em đến trường chúng ta học tập."
+     ],
+     [
+      "",
+      "明天上午九点，请大家到图书馆一楼办学生证。",
+      "9 giờ sáng mai, mời các em đến tầng 1 thư viện làm thẻ sinh viên."
+     ],
+     [
+      "",
+      "学生证很重要，去图书馆和食堂都要用。",
+      "Thẻ sinh viên rất quan trọng, đi thư viện và nhà ăn đều cần dùng."
+     ],
+     [
+      "",
+      "明天别忘了带护照和一张照片。",
+      "Ngày mai đừng quên mang hộ chiếu và một tấm ảnh."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "明天上午他们要做什么？",
+      "vi": "Sáng mai họ sẽ làm gì?",
+      "options": [
+       "办学生证",
+       "去食堂吃饭",
+       "开始上课"
+      ],
+      "answer": 0,
+      "why": "请大家到图书馆一楼办学生证。"
+     },
+     {
+      "q": "明天要带什么？",
+      "vi": "Ngày mai phải mang gì?",
+      "options": [
+       "钱和护照",
+       "签证和词典",
+       "护照和照片"
+      ],
+      "answer": 2,
+      "why": "明天别忘了带护照和一张照片。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "大为的新生活",
+   "vi_title": "Cuộc sống mới của Đại Vi",
+   "sentences": [
+    [
+     "大为是去年来中国的，现在在北京读本科。",
+     "Đại Vi đến Trung Quốc năm ngoái, hiện đang học đại học ở Bắc Kinh."
+    ],
+    [
+     "刚入学的时候，他听不懂老师的话，压力很大。",
+     "Lúc mới nhập học, cậu không hiểu lời thầy cô nói, áp lực rất lớn."
+    ],
+    [
+     "他也不适应食堂的饭菜，常常想家。",
+     "Cậu cũng không quen đồ ăn ở nhà ăn, hay nhớ nhà."
+    ],
+    [
+     "后来，学校的一位研究生姐姐开始帮助他。",
+     "Về sau, một chị học cao học của trường bắt đầu giúp cậu."
+    ],
+    [
+     "她告诉大为，要是想提高中文水平，就要多跟中国人交流。",
+     "Chị bảo Đại Vi, nếu muốn nâng cao trình độ tiếng Trung thì phải giao lưu nhiều với người Trung Quốc."
+    ],
+    [
+     "所以大为参加了很多活动，认识了不少新朋友。",
+     "Vì vậy Đại Vi tham gia nhiều hoạt động, quen được không ít bạn mới."
+    ],
+    [
+     "随着中文水平的提高，他的成绩越来越好，今年还获得了奖学金。",
+     "Cùng với trình độ tiếng Trung được nâng cao, thành tích của cậu ngày càng tốt, năm nay còn giành được học bổng."
+    ],
+    [
+     "他说，任何问题都有办法，只要努力，就会越来越好。",
+     "Cậu nói, vấn đề nào cũng có cách giải quyết, chỉ cần cố gắng thì sẽ ngày càng tốt hơn."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "刚入学的时候，大为怎么样？",
+     "vi": "Lúc mới nhập học, Đại Vi thế nào?",
+     "options": [
+      "压力很大",
+      "成绩很好",
+      "朋友很多"
+     ],
+     "answer": 0,
+     "why": "他听不懂老师的话，压力很大。"
+    },
+    {
+     "q": "谁帮助了大为？",
+     "vi": "Ai đã giúp Đại Vi?",
+     "options": [
+      "他的老师",
+      "一位研究生",
+      "食堂的阿姨"
+     ],
+     "answer": 1,
+     "why": "学校的一位研究生姐姐开始帮助他。"
+    },
+    {
+     "q": "今年大为怎么了？",
+     "vi": "Năm nay Đại Vi có chuyện gì?",
+     "options": [
+      "回家了",
+      "换专业了",
+      "获得了奖学金"
+     ],
+     "answer": 2,
+     "why": "今年还获得了奖学金。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "小林想去中国读（1）。她正在准备（2）的材料。她的英语和中文都很好，学习成绩也不错，老师说她很可能会（3）奖学金。小林很高兴，因为有了奖学金，就能减轻家里的经济（4）。",
+   "vi": "Tiểu Lâm muốn sang Trung Quốc học thạc sĩ. Cô đang chuẩn bị hồ sơ xin học. Tiếng Anh và tiếng Trung của cô đều tốt, thành tích học tập cũng khá, thầy giáo nói cô rất có thể sẽ giành được học bổng. Tiểu Lâm rất vui, vì có học bổng thì sẽ giảm được áp lực kinh tế cho gia đình.",
+   "bank": [
+    "申请",
+    "压力",
+    "食堂",
+    "硕士",
+    "获得"
+   ],
+   "answers": [
+    "硕士",
+    "申请",
+    "获得",
+    "压力"
+   ]
+  },
+  "essay": {
+   "title": "我为什么学中文",
+   "vi": "Vì sao bạn học tiếng Trung?",
+   "words": [
+    "专业",
+    "将来",
+    "一方面",
+    "随着",
+    "成为"
+   ],
+   "outline": [
+    "Bạn bắt đầu học khi nào, đang học đến đâu?",
+    "Vì sao bạn học? Thử dùng 一方面 …，另一方面 ….",
+    "Sau này bạn muốn làm gì?"
+   ],
+   "sample": [
+    [
+     "我是两年前开始学中文的。",
+     "Tôi bắt đầu học tiếng Trung từ hai năm trước."
+    ],
+    [
+     "我学中文，一方面是因为我喜欢看中国电影，另一方面是为了将来的工作。",
+     "Tôi học tiếng Trung, một mặt vì thích xem phim Trung Quốc, mặt khác vì công việc sau này."
+    ],
+    [
+     "刚开始学习的时候，我觉得汉字很难，压力很大。",
+     "Lúc mới học, tôi thấy chữ Hán rất khó, áp lực rất lớn."
+    ],
+    [
+     "随着水平的提高，我越来越喜欢中文了。",
+     "Cùng với trình độ được nâng cao, tôi ngày càng thích tiếng Trung."
+    ],
+    [
+     "要是有机会，我想申请奖学金，去中国读硕士。",
+     "Nếu có cơ hội, tôi muốn xin học bổng, sang Trung Quốc học thạc sĩ."
+    ],
+    [
+     "我希望将来能成为一名中文教师。",
+     "Tôi hy vọng sau này có thể trở thành một giáo viên tiếng Trung."
+    ]
+   ]
+  }
+ },
+ "50": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "女",
+      "房子找到了吗？",
+      "Tìm được nhà chưa anh?"
+     ],
+     [
+      "男",
+      "找到了，在公司旁边，走路十分钟就到了。",
+      "Tìm được rồi, ở cạnh công ty, đi bộ mười phút là tới."
+     ],
+     [
+      "女",
+      "房租一定很高吧？",
+      "Tiền thuê chắc cao lắm nhỉ?"
+     ],
+     [
+      "男",
+      "并不高。因为我跟两个同事一起租，一个人只要一千五。",
+      "Không hề cao. Vì anh thuê chung với hai đồng nghiệp, mỗi người chỉ một nghìn rưỡi."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "男的租的房子在哪儿？",
+      "vi": "Nhà người nam thuê ở đâu?",
+      "options": [
+       "学校旁边",
+       "公司旁边",
+       "地铁站旁边"
+      ],
+      "answer": 1,
+      "why": "找到了，在公司旁边。"
+     },
+     {
+      "q": "男的跟谁一起住？",
+      "vi": "Người nam ở cùng ai?",
+      "options": [
+       "两个同事",
+       "两个同学",
+       "他的家人"
+      ],
+      "answer": 0,
+      "why": "因为我跟两个同事一起租。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "我现在住的地方很热闹，楼下有饭馆、咖啡店和电影院。",
+      "Chỗ tôi ở bây giờ rất nhộn nhịp, dưới nhà có quán ăn, quán cà phê và rạp chiếu phim."
+     ],
+     [
+      "",
+      "生活很方便，不过晚上太热闹，我常常睡不好。",
+      "Sinh hoạt rất tiện, nhưng buổi tối náo nhiệt quá, tôi hay ngủ không ngon."
+     ],
+     [
+      "",
+      "所以我打算下个月搬家。",
+      "Vì vậy tôi định tháng sau chuyển nhà."
+     ],
+     [
+      "",
+      "新房子离公司远一点儿，但是周围很安静，房租也便宜。",
+      "Nhà mới xa công ty hơn một chút, nhưng xung quanh rất yên tĩnh, tiền thuê cũng rẻ."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "他为什么想搬家？",
+      "vi": "Vì sao anh ấy muốn chuyển nhà?",
+      "options": [
+       "房租太高",
+       "离公司太远",
+       "晚上太热闹"
+      ],
+      "answer": 2,
+      "why": "不过晚上太热闹，我常常睡不好。"
+     },
+     {
+      "q": "新房子怎么样？",
+      "vi": "Nhà mới thế nào?",
+      "options": [
+       "周围很安静",
+       "楼下有饭馆",
+       "离公司很近"
+      ],
+      "answer": 0,
+      "why": "但是周围很安静，房租也便宜。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "我的第一个家",
+   "vi_title": "Căn nhà đầu tiên của tôi",
+   "sentences": [
+    [
+     "去年夏天，我大学毕业，在北京找到了工作。",
+     "Mùa hè năm ngoái, tôi tốt nghiệp đại học và tìm được việc ở Bắc Kinh."
+    ],
+    [
+     "由于工资不高，我想租一个便宜的房子。",
+     "Do lương không cao, tôi muốn thuê một căn nhà rẻ."
+    ],
+    [
+     "我每天在网上查看出租房子的信息，周末去看房。",
+     "Ngày nào tôi cũng xem thông tin cho thuê nhà trên mạng, cuối tuần thì đi xem nhà."
+    ],
+    [
+     "有的房子太旧，有的离公司太远，都不理想。",
+     "Có nhà cũ quá, có nhà xa công ty quá, đều không như ý."
+    ],
+    [
+     "后来，一位同事建议我去他住的小区看看。",
+     "Sau đó, một đồng nghiệp gợi ý tôi đến xem khu anh ấy ở."
+    ],
+    [
+     "那里的房子不大，不过很干净，周围还有公园和超市。",
+     "Nhà ở đó không to nhưng rất sạch, xung quanh còn có công viên và siêu thị."
+    ],
+    [
+     "房东是一位老奶奶，她种了很多花，对我也很热情。",
+     "Chủ nhà là một bà cụ, bà trồng rất nhiều hoa, đối với tôi cũng rất nhiệt tình."
+    ],
+    [
+     "入住的那天晚上，我在日记里写：“我终于有自己的家了！”",
+     "Tối hôm dọn vào ở, tôi viết trong nhật ký: “Cuối cùng mình cũng có nhà riêng rồi!”"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "他为什么想租便宜的房子？",
+     "vi": "Vì sao anh ấy muốn thuê nhà rẻ?",
+     "options": [
+      "工资不高",
+      "没有工作",
+      "不喜欢大房子"
+     ],
+     "answer": 0,
+     "why": "由于工资不高，我想租一个便宜的房子。"
+    },
+    {
+     "q": "他是怎么找到这个房子的？",
+     "vi": "Anh ấy tìm được căn nhà này bằng cách nào?",
+     "options": [
+      "房东告诉他的",
+      "同事建议他去看的",
+      "在公园看到的"
+     ],
+     "answer": 1,
+     "why": "一位同事建议我去他住的小区看看。"
+    },
+    {
+     "q": "房东是一个什么样的人？",
+     "vi": "Chủ nhà là người thế nào?",
+     "options": [
+      "很年轻",
+      "不爱说话",
+      "很热情"
+     ],
+     "answer": 2,
+     "why": "对我也很热情。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "这个房子的（1）不错，下楼就是地铁站。房子里有两个房间和一个大（2）。房东说，这儿（3）很安静，只有周末人有点儿多。我觉得房子很好，但是（4）有点儿高，一个月要五千块。",
+   "vi": "Vị trí căn nhà này khá tốt, xuống nhà là có ga tàu điện ngầm. Trong nhà có hai phòng và một phòng khách lớn. Chủ nhà nói ở đây ngày thường rất yên tĩnh, chỉ cuối tuần hơi đông người. Tôi thấy nhà rất tốt, nhưng tiền thuê hơi cao, một tháng năm nghìn tệ.",
+   "bank": [
+    "平常",
+    "房租",
+    "日记",
+    "客厅",
+    "位置"
+   ],
+   "answers": [
+    "位置",
+    "客厅",
+    "平常",
+    "房租"
+   ]
+  },
+  "essay": {
+   "title": "我住的地方",
+   "vi": "Nơi bạn đang ở",
+   "words": [
+    "位置",
+    "周围",
+    "热闹",
+    "不过",
+    "客厅"
+   ],
+   "outline": [
+    "Bạn ở đâu, vị trí thế nào?",
+    "Nhà và xung quanh có gì? Thử dùng ….，不过 ….",
+    "Bạn thích và chưa thích điều gì?"
+   ],
+   "sample": [
+    [
+     "我住在一个老小区里，位置很好，离公司只有两站地铁。",
+     "Tôi sống trong một khu nhà cũ, vị trí rất tốt, chỉ cách công ty hai ga tàu điện ngầm."
+    ],
+    [
+     "房子不大，有一个房间、一个客厅和一个小厨房。",
+     "Nhà không to, có một phòng ngủ, một phòng khách và một bếp nhỏ."
+    ],
+    [
+     "周围有超市、饭馆，周末非常热闹。",
+     "Xung quanh có siêu thị, quán ăn, cuối tuần rất nhộn nhịp."
+    ],
+    [
+     "房租有点儿高，不过房东很热情，常常帮助我。",
+     "Tiền thuê hơi cao, nhưng chủ nhà rất nhiệt tình, hay giúp tôi."
+    ],
+    [
+     "我最喜欢客厅，因为那里很亮，我每天在那儿看书、写日记。",
+     "Tôi thích phòng khách nhất, vì ở đó rất sáng, ngày nào tôi cũng đọc sách, viết nhật ký ở đấy."
+    ],
+    [
+     "我觉得这里就是我的家。",
+     "Tôi thấy nơi đây chính là nhà của mình."
+    ]
+   ]
+  }
+ },
+ "51": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "男",
+      "你怎么还用现金？用手机多方便啊。",
+      "Sao em vẫn dùng tiền mặt? Dùng điện thoại tiện biết bao."
+     ],
+     [
+      "女",
+      "方便是方便，不过我常常花很多钱。",
+      "Tiện thì tiện, nhưng em hay tiêu nhiều tiền lắm."
+     ],
+     [
+      "男",
+      "为什么？",
+      "Vì sao?"
+     ],
+     [
+      "女",
+      "用手机支付的时候，看不见钱，就买得更多了。",
+      "Lúc trả bằng điện thoại, không nhìn thấy tiền nên mua nhiều hơn."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "女的喜欢用什么？",
+      "vi": "Người nữ thích dùng gì?",
+      "options": [
+       "手机",
+       "银行卡",
+       "现金"
+      ],
+      "answer": 2,
+      "why": "你怎么还用现金？"
+     },
+     {
+      "q": "用手机支付的时候，女的怎么样？",
+      "vi": "Khi trả bằng điện thoại, người nữ thế nào?",
+      "options": [
+       "花的钱更多",
+       "买得很少",
+       "常常忘了密码"
+      ],
+      "answer": 0,
+      "why": "就买得更多了。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "客人们，欢迎来到我们的商店。",
+      "Quý khách thân mến, chào mừng đến với cửa hàng chúng tôi."
+     ],
+     [
+      "",
+      "今天店里的衣服和鞋都很便宜，用手机支付还能再便宜十块钱。",
+      "Hôm nay quần áo và giày trong cửa hàng đều rất rẻ, trả bằng điện thoại còn được giảm thêm mười tệ."
+     ],
+     [
+      "",
+      "要是不想拿太多东西，我们可以送货，明天就能到。",
+      "Nếu không muốn xách nhiều đồ, chúng tôi có thể giao hàng, ngày mai là đến."
+     ],
+     [
+      "",
+      "结账请到一楼。",
+      "Mời quý khách thanh toán ở tầng 1."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "怎么支付更便宜？",
+      "vi": "Trả bằng cách nào thì rẻ hơn?",
+      "options": [
+       "用现金",
+       "用手机",
+       "用银行卡"
+      ],
+      "answer": 1,
+      "why": "用手机支付还能再便宜十块钱。"
+     },
+     {
+      "q": "在哪儿结账？",
+      "vi": "Thanh toán ở đâu?",
+      "options": [
+       "一楼",
+       "二楼",
+       "门口"
+      ],
+      "answer": 0,
+      "why": "结账请到一楼。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "奶奶学会了网购",
+   "vi_title": "Bà nội biết mua hàng qua mạng rồi",
+   "sentences": [
+    [
+     "我奶奶今年七十岁，以前她从不用手机买东西。",
+     "Bà nội tôi năm nay bảy mươi tuổi, trước kia bà không bao giờ dùng điện thoại mua đồ."
+    ],
+    [
+     "她觉得现金最安全，网络上的东西都不能相信。",
+     "Bà thấy tiền mặt là an toàn nhất, những thứ trên mạng đều không tin được."
+    ],
+    [
+     "有一次下大雨，奶奶不能去超市，家里又没有菜了。",
+     "Có lần mưa to, bà không đi siêu thị được, trong nhà lại hết đồ ăn."
+    ],
+    [
+     "于是我帮她下载了一个购物软件，教她怎么用。",
+     "Thế là tôi tải giúp bà một ứng dụng mua sắm, dạy bà cách dùng."
+    ],
+    [
+     "奶奶用手指点了几下，半个小时以后，菜就送到了家门口。",
+     "Bà dùng ngón tay chạm vài cái, nửa tiếng sau đồ ăn đã được giao đến tận cửa."
+    ],
+    [
+     "奶奶高兴地说：“这个好是好，就是字太小了！”",
+     "Bà vui vẻ nói: “Cái này hay thì hay thật, chỉ là chữ nhỏ quá!”"
+    ],
+    [
+     "现在，她不仅自己网购，甚至还教别的奶奶扫码支付。",
+     "Bây giờ bà không chỉ tự mua hàng trên mạng, thậm chí còn dạy các bà khác quét mã thanh toán."
+    ],
+    [
+     "手机真的改变了她的生活。",
+     "Điện thoại thật sự đã thay đổi cuộc sống của bà."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "以前奶奶为什么不网购？",
+     "vi": "Trước kia vì sao bà không mua hàng qua mạng?",
+     "options": [
+      "不相信网络",
+      "没有手机",
+      "没有钱"
+     ],
+     "answer": 0,
+     "why": "网络上的东西都不能相信。"
+    },
+    {
+     "q": "那天奶奶为什么没去超市？",
+     "vi": "Hôm đó vì sao bà không đi siêu thị?",
+     "options": [
+      "她生病了",
+      "超市关门了",
+      "下大雨了"
+     ],
+     "answer": 2,
+     "why": "有一次下大雨，奶奶不能去超市。"
+    },
+    {
+     "q": "奶奶觉得购物软件怎么样？",
+     "vi": "Bà thấy ứng dụng mua sắm thế nào?",
+     "options": [
+      "不太安全",
+      "很好，但是字太小",
+      "送货太慢"
+     ],
+     "answer": 1,
+     "why": "这个好是好，就是字太小了！"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "昨天我在网上买了一双鞋，今天（1）就到了。鞋很漂亮，不过有点儿小，（2）我给商店打了电话。他们说可以换，让我（3）把鞋寄回去。我觉得网购（4）便宜，而且服务也很好。",
+   "vi": "Hôm qua tôi mua một đôi giày trên mạng, hôm nay hàng đã đến. Giày rất đẹp nhưng hơi nhỏ, thế là tôi gọi điện cho cửa hàng. Họ nói có thể đổi, bảo tôi gửi thẳng giày về. Tôi thấy mua trên mạng không chỉ rẻ mà phục vụ còn tốt.",
+   "bank": [
+    "不仅",
+    "密码",
+    "快递",
+    "直接",
+    "于是"
+   ],
+   "answers": [
+    "快递",
+    "于是",
+    "直接",
+    "不仅"
+   ]
+  },
+  "essay": {
+   "title": "网购和我的生活",
+   "vi": "Mua hàng qua mạng và cuộc sống của bạn",
+   "words": [
+    "网购",
+    "快递",
+    "不仅",
+    "甚至",
+    "于是"
+   ],
+   "outline": [
+    "Bạn hay mua gì trên mạng?",
+    "Mua qua mạng tiện và chưa tiện ở đâu? Thử dùng X 是 X，就是 ….",
+    "Kể một lần mua hàng của bạn."
+   ],
+   "sample": [
+    [
+     "现在我差不多每个星期都网购。",
+     "Bây giờ gần như tuần nào tôi cũng mua hàng qua mạng."
+    ],
+    [
+     "我常常买衣服和书，甚至买菜也用手机。",
+     "Tôi hay mua quần áo và sách, thậm chí mua đồ ăn cũng dùng điện thoại."
+    ],
+    [
+     "网购不仅便宜，而且快递很快，有时候第二天就到了。",
+     "Mua trên mạng không chỉ rẻ mà hàng còn đến nhanh, có khi hôm sau đã tới."
+    ],
+    [
+     "不过，网购方便是方便，就是不能试衣服。",
+     "Tuy nhiên, mua trên mạng tiện thì tiện, chỉ là không thử quần áo được."
+    ],
+    [
+     "有一次，我买的裤子太长，于是我又寄回去了。",
+     "Có lần quần tôi mua dài quá, thế là tôi lại gửi trả."
+    ],
+    [
+     "从那以后，我买东西以前都会看清楚。",
+     "Từ đó, trước khi mua gì tôi đều xem thật kỹ."
+    ]
+   ]
+  }
+ },
+ "52": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "女",
+      "快点儿，火车九点就开了！",
+      "Nhanh lên, chín giờ tàu chạy rồi!"
+     ],
+     [
+      "男",
+      "现在才八点，来得及。",
+      "Bây giờ mới tám giờ, kịp mà."
+     ],
+     [
+      "女",
+      "从这儿到火车站很远，再说这个时间路上车很多。",
+      "Từ đây ra ga xa lắm, vả lại giờ này đường đông xe."
+     ],
+     [
+      "男",
+      "那我们别坐出租车了，坐地铁吧。",
+      "Vậy mình đừng đi taxi nữa, đi tàu điện ngầm đi."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "火车几点开？",
+      "vi": "Mấy giờ tàu chạy?",
+      "options": [
+       "八点",
+       "九点",
+       "十点"
+      ],
+      "answer": 1,
+      "why": "火车九点就开了！"
+     },
+     {
+      "q": "他们打算怎么去火车站？",
+      "vi": "Họ định ra ga bằng gì?",
+      "options": [
+       "坐出租车",
+       "坐公交车",
+       "坐地铁"
+      ],
+      "answer": 2,
+      "why": "坐地铁吧。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "王阿姨是我们小区最热情的人。",
+      "Cô Vương là người nhiệt tình nhất khu nhà tôi."
+     ],
+     [
+      "",
+      "每天早上，她都帮忙不过来的邻居送孩子上学。",
+      "Sáng nào cô cũng đưa con đi học giúp những hàng xóm bận quá."
+     ],
+     [
+      "",
+      "大家想给她钱，她从来不要。",
+      "Mọi người muốn gửi tiền cô, cô không bao giờ nhận."
+     ],
+     [
+      "",
+      "她说：“邻居之间互相帮助，还算什么钱？”",
+      "Cô nói: “Hàng xóm giúp nhau, còn tính tiền nong gì?”"
+     ]
+    ],
+    "questions": [
+     {
+      "q": "王阿姨每天早上做什么？",
+      "vi": "Sáng nào cô Vương cũng làm gì?",
+      "options": [
+       "送孩子上学",
+       "给邻居做饭",
+       "去公园跑步"
+      ],
+      "answer": 0,
+      "why": "送孩子上学。"
+     },
+     {
+      "q": "王阿姨为什么不要钱？",
+      "vi": "Vì sao cô Vương không nhận tiền?",
+      "options": [
+       "钱太少",
+       "她很有钱",
+       "邻居应该互相帮助"
+      ],
+      "answer": 2,
+      "why": "邻居之间互相帮助。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "一束鲜花",
+   "vi_title": "Một bó hoa tươi",
+   "sentences": [
+    [
+     "上个星期一早上，我坐公交车去上班。",
+     "Sáng thứ Hai tuần trước, tôi đi xe buýt đi làm."
+    ],
+    [
+     "车上人很多，一位乘客突然说不舒服，坐了下来。",
+     "Trên xe rất đông, một hành khách bỗng nói khó chịu rồi ngồi thụp xuống."
+    ],
+    [
+     "我问她怎么了，她说早上起得太晚，来不及吃早餐。",
+     "Tôi hỏi cô ấy làm sao, cô ấy nói sáng dậy muộn quá, không kịp ăn sáng."
+    ],
+    [
+     "我的包里正好还剩一个面包和两个鸡蛋，我就给了她。",
+     "Trong túi tôi vừa hay còn một cái bánh mì và hai quả trứng, tôi liền đưa cho cô ấy."
+    ],
+    [
+     "车停了以后，我又跟她一起走到了公司门口。",
+     "Xe dừng rồi, tôi lại đi cùng cô ấy đến tận cửa công ty."
+    ],
+    [
+     "那天我迟到了十分钟，不过心情很愉快。",
+     "Hôm đó tôi muộn mười phút, nhưng tâm trạng rất vui."
+    ],
+    [
+     "昨天，她来我们公司找我，送给我很多鲜花。",
+     "Hôm qua, cô ấy đến công ty tìm tôi, tặng tôi rất nhiều hoa tươi."
+    ],
+    [
+     "其实，帮助别人既能让别人高兴，也能让自己快乐。",
+     "Thật ra, giúp người khác vừa làm họ vui, vừa làm mình vui."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "那位乘客为什么不舒服？",
+     "vi": "Vì sao vị hành khách đó khó chịu?",
+     "options": [
+      "车开得太快",
+      "没吃早餐",
+      "感冒了"
+     ],
+     "answer": 1,
+     "why": "来不及吃早餐。"
+    },
+    {
+     "q": "“我”给了她什么？",
+     "vi": "“Tôi” đã đưa cho cô ấy cái gì?",
+     "options": [
+      "面包和鸡蛋",
+      "鲜花",
+      "水果和水"
+     ],
+     "answer": 0,
+     "why": "我就给了她。"
+    },
+    {
+     "q": "那天“我”的心情怎么样？",
+     "vi": "Hôm đó tâm trạng của “tôi” thế nào?",
+     "options": [
+      "很着急",
+      "很难过",
+      "很愉快"
+     ],
+     "answer": 2,
+     "why": "不过心情很愉快。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "从我家到公司的（1）不远，骑车十五分钟就到了。我觉得骑车是最好的出行（2）：（3）能锻炼身体，又不用花钱。下班的时候，我还能（4）去超市买菜。",
+   "vi": "Khoảng cách từ nhà tôi đến công ty không xa, đạp xe mười lăm phút là tới. Tôi thấy đạp xe là cách đi lại tốt nhất: vừa rèn luyện sức khoẻ vừa không tốn tiền. Lúc tan làm, tôi còn tiện thể đi siêu thị mua đồ ăn được.",
+   "bank": [
+    "顺便",
+    "既",
+    "信号",
+    "方式",
+    "距离"
+   ],
+   "answers": [
+    "距离",
+    "方式",
+    "既",
+    "顺便"
+   ]
+  },
+  "essay": {
+   "title": "一次帮助别人的经历",
+   "vi": "Một lần bạn giúp người khác",
+   "words": [
+    "感谢",
+    "力气",
+    "心情",
+    "来得及",
+    "顺便"
+   ],
+   "outline": [
+    "Chuyện xảy ra khi nào, ở đâu?",
+    "Bạn đã giúp thế nào? Thử dùng 来得及 / 来不及.",
+    "Sau đó bạn thấy thế nào?"
+   ],
+   "sample": [
+    [
+     "上个周末，我在小区门口看见一位老爷爷。",
+     "Cuối tuần trước, tôi gặp một ông cụ ở cổng khu nhà."
+    ],
+    [
+     "他买了很多东西，袋子很重，他没有力气提了。",
+     "Ông mua rất nhiều đồ, túi rất nặng, ông không còn sức xách nữa."
+    ],
+    [
+     "我正好没事，就帮他把东西送到了家里。",
+     "Tôi vừa hay không bận gì, liền giúp ông đưa đồ về tận nhà."
+    ],
+    [
+     "爷爷感谢我，还请我喝茶。",
+     "Ông cảm ơn tôi, còn mời tôi uống trà."
+    ],
+    [
+     "虽然我来不及去看电影了，但是我的心情很愉快。",
+     "Tuy không kịp đi xem phim nữa nhưng tâm trạng tôi rất vui."
+    ],
+    [
+     "我觉得，邻居之间就应该互相帮助。",
+     "Tôi thấy hàng xóm với nhau thì nên giúp đỡ lẫn nhau."
+    ]
+   ]
+  }
+ },
+ "53": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "男",
+      "这个汤怎么样？是我自己做的。",
+      "Canh này thế nào? Anh tự nấu đấy."
+     ],
+     [
+      "女",
+      "很好喝，就是有点儿咸。",
+      "Ngon lắm, chỉ là hơi mặn."
+     ],
+     [
+      "男",
+      "那我再加点儿水，等煮好了你再试试。",
+      "Vậy anh cho thêm ít nước, đợi nấu xong em thử lại nhé."
+     ],
+     [
+      "女",
+      "好，我先去倒茶。",
+      "Vâng, em đi rót trà trước."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "女的觉得汤怎么样？",
+      "vi": "Người nữ thấy canh thế nào?",
+      "options": [
+       "太辣了",
+       "太酸了",
+       "有点儿咸"
+      ],
+      "answer": 2,
+      "why": "就是有点儿咸。"
+     },
+     {
+      "q": "女的要去做什么？",
+      "vi": "Người nữ sẽ đi làm gì?",
+      "options": [
+       "倒茶",
+       "煮汤",
+       "买菜"
+      ],
+      "answer": 0,
+      "why": "我先去倒茶。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "中国很大，每个地方的人爱吃的东西都不同。",
+      "Trung Quốc rất rộng, món người mỗi nơi thích ăn đều khác nhau."
+     ],
+     [
+      "",
+      "有人说，南方人爱吃甜的，北方人爱吃咸的。",
+      "Có người nói người miền Nam thích ăn ngọt, người miền Bắc thích ăn mặn."
+     ],
+     [
+      "",
+      "贵州人最爱吃酸的和辣的。",
+      "Người Quý Châu thích ăn chua và cay nhất."
+     ],
+     [
+      "",
+      "所以，请中国朋友吃饭以前，最好先问问他们喜欢吃什么。",
+      "Vì vậy trước khi mời bạn Trung Quốc ăn cơm, tốt nhất hãy hỏi xem họ thích ăn gì."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "贵州人爱吃什么？",
+      "vi": "Người Quý Châu thích ăn gì?",
+      "options": [
+       "甜的和咸的",
+       "酸的和辣的",
+       "咸的和辣的"
+      ],
+      "answer": 1,
+      "why": "贵州人最爱吃酸的和辣的。"
+     },
+     {
+      "q": "请朋友吃饭以前，最好做什么？",
+      "vi": "Trước khi mời bạn ăn cơm, tốt nhất nên làm gì?",
+      "options": [
+       "问问他们喜欢吃什么",
+       "先买好菜",
+       "选一家大饭馆"
+      ],
+      "answer": 0,
+      "why": "最好先问问他们喜欢吃什么。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "学会吃辣",
+   "vi_title": "Tập ăn cay",
+   "sentences": [
+    [
+     "我从小就不敢吃辣，一点儿辣椒也不行。",
+     "Từ nhỏ tôi đã không dám ăn cay, một chút ớt cũng không được."
+    ],
+    [
+     "去年，我和三个同学一起去贵州旅游。",
+     "Năm ngoái, tôi cùng ba bạn học đi du lịch Quý Châu."
+    ],
+    [
+     "那里的普通饭馆，每道菜都放很多辣椒，甚至汤也是酸辣的。",
+     "Ở đó, trong quán ăn bình thường món nào cũng cho rất nhiều ớt, thậm chí canh cũng chua cay."
+    ],
+    [
+     "第一天，我吃了几口就肚子疼，只喝了一点儿凉茶。",
+     "Ngày đầu, tôi ăn vài miếng đã đau bụng, chỉ uống một chút trà nguội."
+    ],
+    [
+     "饭馆的主人笑着说：“别着急，先吃一点儿，等习惯了再多吃。”",
+     "Chủ quán cười nói: “Đừng vội, ăn một chút trước đã, đợi quen rồi hãy ăn nhiều hơn.”"
+    ],
+    [
+     "他还专门给我做了一道不辣的羊肉。",
+     "Ông còn đặc biệt làm cho tôi một món thịt cừu không cay."
+    ],
+    [
+     "按照他的方法，一个星期以后，我真的能吃辣了。",
+     "Theo cách của ông, một tuần sau tôi ăn cay được thật."
+    ],
+    [
+     "现在我每个星期至少吃一次辣的，同学们都说我变了。",
+     "Bây giờ mỗi tuần tôi ăn cay ít nhất một lần, bạn học đều nói tôi thay đổi rồi."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "第一天在贵州，“我”怎么了？",
+     "vi": "Ngày đầu ở Quý Châu, “tôi” làm sao?",
+     "options": [
+      "头疼",
+      "肚子疼",
+      "感冒了"
+     ],
+     "answer": 1,
+     "why": "我吃了几口就肚子疼。"
+    },
+    {
+     "q": "饭馆的主人专门做了什么？",
+     "vi": "Chủ quán đặc biệt làm món gì?",
+     "options": [
+      "酸辣汤",
+      "辣椒鱼",
+      "不辣的羊肉"
+     ],
+     "answer": 2,
+     "why": "他还专门给我做了一道不辣的羊肉。"
+    },
+    {
+     "q": "现在“我”多长时间吃一次辣的？",
+     "vi": "Bây giờ bao lâu “tôi” ăn cay một lần?",
+     "options": [
+      "至少一个星期一次",
+      "一个月一次",
+      "每天"
+     ],
+     "answer": 0,
+     "why": "现在我每个星期至少吃一次辣的。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "昨天我们公司（1），一共来了二十多个人。经理（2）得很好：（3）大的同事坐里面，年轻人坐外面。大家点了十五（4）菜，有酸的，有甜的，还有辣的，都很好吃。",
+   "vi": "Hôm qua công ty chúng tôi liên hoan, tổng cộng hơn hai mươi người đến. Giám đốc sắp xếp rất ổn: đồng nghiệp lớn tuổi ngồi trong, người trẻ ngồi ngoài. Mọi người gọi mười lăm món, có món chua, có món ngọt, còn có món cay, món nào cũng ngon.",
+   "bank": [
+    "年龄",
+    "聚餐",
+    "至少",
+    "道",
+    "安排"
+   ],
+   "answers": [
+    "聚餐",
+    "安排",
+    "年龄",
+    "道"
+   ]
+  },
+  "essay": {
+   "title": "我最喜欢的一道菜",
+   "vi": "Món ăn bạn thích nhất",
+   "words": [
+    "道",
+    "辣",
+    "汤",
+    "至少",
+    "专门"
+   ],
+   "outline": [
+    "Đó là món gì, vị thế nào?",
+    "Món đó nấu thế nào, ai nấu ngon nhất?",
+    "Bạn hay ăn khi nào? Thử dùng 至少."
+   ],
+   "sample": [
+    [
+     "我最喜欢的一道菜是妈妈做的酸汤鱼。",
+     "Món tôi thích nhất là món cá nấu canh chua mẹ làm."
+    ],
+    [
+     "这道菜又酸又辣，非常好吃。",
+     "Món này vừa chua vừa cay, rất ngon."
+    ],
+    [
+     "妈妈先把鱼洗干净，再放进汤里煮二十分钟。",
+     "Mẹ rửa cá sạch trước, rồi cho vào nước canh nấu hai mươi phút."
+    ],
+    [
+     "等鱼熟了，再放一点儿辣椒。",
+     "Đợi cá chín rồi cho thêm một chút ớt."
+    ],
+    [
+     "每次我回家，妈妈都专门给我做这道菜。",
+     "Lần nào tôi về nhà, mẹ cũng đặc biệt nấu món này cho tôi."
+    ],
+    [
+     "我一个人至少能吃两碗米饭，妈妈看了特别高兴。",
+     "Một mình tôi ăn được ít nhất hai bát cơm, mẹ nhìn thấy vui lắm."
+    ]
+   ]
+  }
+ },
+ "54": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "女",
+      "你昨天去看病，结果怎么样？",
+      "Hôm qua anh đi khám, kết quả thế nào?"
+     ],
+     [
+      "男",
+      "医生说是感冒，不严重，吃几天药就好了。",
+      "Bác sĩ nói là cảm, không nặng, uống thuốc vài ngày là khỏi."
+     ],
+     [
+      "女",
+      "打针了吗？",
+      "Có tiêm không?"
+     ],
+     [
+      "男",
+      "没有。不过这个星期不能运动，要多休息。",
+      "Không. Nhưng tuần này không được vận động, phải nghỉ ngơi nhiều."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "医生说什么？",
+      "vi": "Bác sĩ nói gì?",
+      "options": [
+       "要打针",
+       "病得不严重",
+       "要做检查"
+      ],
+      "answer": 1,
+      "why": "不严重，吃几天药就好了。"
+     },
+     {
+      "q": "这个星期男的不能做什么？",
+      "vi": "Tuần này người nam không được làm gì?",
+      "options": [
+       "运动",
+       "上班",
+       "喝水"
+      ],
+      "answer": 0,
+      "why": "不过这个星期不能运动。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "我爷爷身体很好，很少去医院。",
+      "Ông tôi rất khoẻ, ít khi đi bệnh viện."
+     ],
+     [
+      "",
+      "他每天早上六点醒，喝点儿水，然后去公园走一万步。",
+      "Sáng nào ông cũng thức dậy lúc sáu giờ, uống chút nước rồi ra công viên đi bộ một vạn bước."
+     ],
+     [
+      "",
+      "他吃得很简单，偶尔喝一点儿酒。",
+      "Ông ăn uống đơn giản, thỉnh thoảng uống chút rượu."
+     ],
+     [
+      "",
+      "他常说，最有效的药就是运动。",
+      "Ông hay nói, thuốc hiệu nghiệm nhất chính là vận động."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "爷爷每天早上做什么？",
+      "vi": "Sáng nào ông cũng làm gì?",
+      "options": [
+       "去公园跑步",
+       "喝一点儿酒",
+       "走一万步"
+      ],
+      "answer": 2,
+      "why": "然后去公园走一万步。"
+     },
+     {
+      "q": "爷爷觉得什么药最有效？",
+      "vi": "Ông thấy thuốc nào hiệu nghiệm nhất?",
+      "options": [
+       "多喝水",
+       "运动",
+       "早睡早起"
+      ],
+      "answer": 1,
+      "why": "最有效的药就是运动。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "第一次在中国看病",
+   "vi_title": "Lần đầu đi khám bệnh ở Trung Quốc",
+   "sentences": [
+    [
+     "我身体一直很好，只是偶尔感冒。",
+     "Sức khoẻ tôi trước giờ vẫn tốt, chỉ thỉnh thoảng bị cảm."
+    ],
+    [
+     "可是上个星期，我突然咳得很厉害，体温也很高。",
+     "Nhưng tuần trước, tôi bỗng ho rất dữ, sốt cũng cao."
+    ],
+    [
+     "我的中文不太好，不敢一个人去医院。",
+     "Tiếng Trung của tôi không giỏi lắm, không dám đi bệnh viện một mình."
+    ],
+    [
+     "同学小月知道了我的情况，马上来陪我，还帮我翻译。",
+     "Bạn học Tiểu Nguyệt biết tình hình của tôi, liền đến đi cùng, còn giúp tôi phiên dịch."
+    ],
+    [
+     "医院大厅里人很多，我们先写好表，再排队挂号。",
+     "Sảnh bệnh viện rất đông, chúng tôi điền tờ khai trước rồi xếp hàng lấy số."
+    ],
+    [
+     "医生检查以后说不严重，让我按时吃药，多喝水。",
+     "Bác sĩ khám xong nói không nặng, dặn tôi uống thuốc đúng giờ, uống nhiều nước."
+    ],
+    [
+     "吃了三天药，我的体温降下来了，也不咳嗽了。",
+     "Uống thuốc ba ngày, tôi hạ sốt, cũng hết ho."
+    ],
+    [
+     "小月高兴地说：“你看，看病没有什么好怕的！”",
+     "Tiểu Nguyệt vui vẻ nói: “Cậu thấy chưa, đi khám bệnh chẳng có gì phải sợ!”"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "“我”为什么不敢一个人去医院？",
+     "vi": "Vì sao “tôi” không dám đi bệnh viện một mình?",
+     "options": [
+      "怕打针",
+      "没有钱",
+      "中文不太好"
+     ],
+     "answer": 2,
+     "why": "我的中文不太好，不敢一个人去医院。"
+    },
+    {
+     "q": "小月帮“我”做了什么？",
+     "vi": "Tiểu Nguyệt đã giúp “tôi” việc gì?",
+     "options": [
+      "翻译",
+      "买药",
+      "请假"
+     ],
+     "answer": 0,
+     "why": "还帮我翻译。"
+    },
+    {
+     "q": "医生让“我”怎么做？",
+     "vi": "Bác sĩ dặn “tôi” thế nào?",
+     "options": [
+      "打三天针",
+      "按时吃药",
+      "多运动"
+     ],
+     "answer": 1,
+     "why": "让我按时吃药，多喝水。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "护士告诉我，看病的（1）很简单：先在大厅（2），再去二楼见医生。我排了二十分钟的队。医生看了看我的情况，说不太（3），不用打针，只要（4）吃药，三天就会好。",
+   "vi": "Y tá bảo tôi quy trình khám bệnh rất đơn giản: lấy số ở sảnh trước, rồi lên tầng hai gặp bác sĩ. Tôi xếp hàng hai mươi phút. Bác sĩ xem tình hình của tôi, nói không nặng lắm, không cần tiêm, chỉ cần uống thuốc đúng giờ thì ba ngày là khỏi.",
+   "bank": [
+    "严重",
+    "挂号",
+    "国籍",
+    "过程",
+    "按时"
+   ],
+   "answers": [
+    "过程",
+    "挂号",
+    "严重",
+    "按时"
+   ]
+  },
+  "essay": {
+   "title": "一次生病的经历",
+   "vi": "Một lần bạn bị ốm",
+   "words": [
+    "咳嗽",
+    "厉害",
+    "体温",
+    "陪",
+    "按时"
+   ],
+   "outline": [
+    "Bạn ốm khi nào, khó chịu thế nào?",
+    "Ai đi khám cùng bạn, bác sĩ nói gì? Thử dùng … 得很厉害.",
+    "Sau lần đó bạn thay đổi điều gì?"
+   ],
+   "sample": [
+    [
+     "去年冬天，我生了一次病。",
+     "Mùa đông năm ngoái, tôi bị ốm một lần."
+    ],
+    [
+     "那天我咳嗽得很厉害，体温也很高，难受极了。",
+     "Hôm đó tôi ho rất dữ, sốt cũng cao, khó chịu vô cùng."
+    ],
+    [
+     "妈妈陪我去医院，帮我挂号。",
+     "Mẹ đưa tôi đi bệnh viện, lấy số giúp tôi."
+    ],
+    [
+     "医生说不严重，让我按时吃药，好好休息。",
+     "Bác sĩ nói không nặng, dặn tôi uống thuốc đúng giờ, nghỉ ngơi cho tốt."
+    ],
+    [
+     "我在家休息了四天，身体才好。",
+     "Tôi nghỉ ở nhà bốn ngày mới khoẻ."
+    ],
+    [
+     "从那以后，天气一变冷，我就多穿衣服，也常常去运动。",
+     "Từ đó, cứ trời trở lạnh là tôi mặc thêm áo, cũng hay đi vận động."
+    ]
+   ]
+  }
+ },
+ "55": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "男",
+      "这份材料什么时候要？",
+      "Tài liệu này bao giờ cần?"
+     ],
+     [
+      "女",
+      "本来是星期五，现在提前到星期三了。",
+      "Vốn là thứ Sáu, giờ chuyển sớm lên thứ Tư rồi."
+     ],
+     [
+      "男",
+      "那么快？内容还要改很多呢。",
+      "Nhanh thế? Nội dung còn phải sửa nhiều lắm."
+     ],
+     [
+      "女",
+      "别担心，我来帮你，我们一起做。",
+      "Đừng lo, em giúp anh, mình cùng làm."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "材料什么时候要？",
+      "vi": "Tài liệu bao giờ cần?",
+      "options": [
+       "星期三",
+       "星期四",
+       "星期五"
+      ],
+      "answer": 0,
+      "why": "现在提前到星期三了。"
+     },
+     {
+      "q": "女的打算做什么？",
+      "vi": "Người nữ định làm gì?",
+      "options": [
+       "去出差",
+       "找经理",
+       "帮男的"
+      ],
+      "answer": 2,
+      "why": "我来帮你，我们一起做。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "很多大学生问我，怎么才能找到好工作。",
+      "Nhiều sinh viên hỏi tôi, làm sao mới tìm được việc tốt."
+     ],
+     [
+      "",
+      "我觉得，成绩很重要，但是实际的工作经验更重要。",
+      "Tôi thấy thành tích rất quan trọng, nhưng kinh nghiệm làm việc thực tế còn quan trọng hơn."
+     ],
+     [
+      "",
+      "上大学的时候，可以找一份简单的工作，提前了解社会。",
+      "Hồi học đại học, có thể tìm một công việc đơn giản để hiểu xã hội trước."
+     ],
+     [
+      "",
+      "这样，毕业以后你就会更有能力。",
+      "Như vậy, sau khi tốt nghiệp bạn sẽ có năng lực hơn."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "说话人觉得什么更重要？",
+      "vi": "Người nói thấy điều gì quan trọng hơn?",
+      "options": [
+       "学习成绩",
+       "工作经验",
+       "学校的名字"
+      ],
+      "answer": 1,
+      "why": "但是实际的工作经验更重要。"
+     },
+     {
+      "q": "他建议大学生做什么？",
+      "vi": "Ông ấy khuyên sinh viên làm gì?",
+      "options": [
+       "找一份简单的工作",
+       "多参加考试",
+       "出国留学"
+      ],
+      "answer": 0,
+      "why": "可以找一份简单的工作。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "小李的第一份工作",
+   "vi_title": "Công việc đầu tiên của Tiểu Lý",
+   "sentences": [
+    [
+     "小李大学毕业以后，进了一家公司，专门跟客户联系。",
+     "Tốt nghiệp đại học xong, Tiểu Lý vào một công ty, chuyên liên hệ với khách hàng."
+    ],
+    [
+     "刚开始工作的时候，他以为只要多说产品的优点就行。",
+     "Lúc mới đi làm, anh tưởng chỉ cần nói nhiều về ưu điểm của sản phẩm là được."
+    ],
+    [
+     "有一次，一位客户生气地说：“你为什么不告诉我产品有这个问题？”",
+     "Có lần, một khách hàng tức giận nói: “Sao anh không cho tôi biết sản phẩm có vấn đề này?”"
+    ],
+    [
+     "小李很难过，去找经理谈了谈。",
+     "Tiểu Lý rất buồn, đi tìm giám đốc nói chuyện."
+    ],
+    [
+     "经理告诉他，做生意最重要的是让客户相信你。",
+     "Giám đốc bảo anh, làm ăn quan trọng nhất là để khách hàng tin mình."
+    ],
+    [
+     "从那以后，小李先细心地了解客户的要求，再介绍产品，优点和缺点都说清楚。",
+     "Từ đó, Tiểu Lý tìm hiểu cẩn thận yêu cầu của khách trước rồi mới giới thiệu sản phẩm, nói rõ cả ưu và nhược điểm."
+    ],
+    [
+     "随着经验的积累，他的工作能力提高得很快。",
+     "Cùng với kinh nghiệm tích luỹ được, năng lực làm việc của anh nâng lên rất nhanh."
+    ],
+    [
+     "他说：“在学校方面，我已经毕业了；但是在社会上，我还是一个学生。”",
+     "Anh nói: “Ở trường thì tôi đã tốt nghiệp, nhưng ngoài xã hội tôi vẫn là một học sinh.”"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "客户为什么生气？",
+     "vi": "Vì sao khách hàng tức giận?",
+     "options": [
+      "产品太贵",
+      "小李没说产品的问题",
+      "小李迟到了"
+     ],
+     "answer": 1,
+     "why": "你为什么不告诉我产品有这个问题？"
+    },
+    {
+     "q": "经理觉得做生意什么最重要？",
+     "vi": "Giám đốc thấy làm ăn thì điều gì quan trọng nhất?",
+     "options": [
+      "让客户相信你",
+      "多说优点",
+      "产品便宜"
+     ],
+     "answer": 0,
+     "why": "做生意最重要的是让客户相信你。"
+    },
+    {
+     "q": "现在小李怎么介绍产品？",
+     "vi": "Bây giờ Tiểu Lý giới thiệu sản phẩm thế nào?",
+     "options": [
+      "只说优点",
+      "让经理介绍",
+      "优点和缺点都说"
+     ],
+     "answer": 2,
+     "why": "优点和缺点都说清楚。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "下个月公司让我去上海（1）。这次的（2）是调查那里的市场。我没有去过上海，在这方面也没有（3），所以有点儿担心。同事说：“（4）公司选了你，你就一定能做好！”",
+   "vi": "Tháng sau công ty cử tôi đi công tác Thượng Hải. Nhiệm vụ lần này là khảo sát thị trường ở đó. Tôi chưa từng đến Thượng Hải, về mặt này cũng không có kinh nghiệm nên hơi lo. Đồng nghiệp nói: “Công ty đã chọn cậu thì chắc chắn cậu làm tốt!”",
+   "bank": [
+    "经验",
+    "既然",
+    "打扰",
+    "出差",
+    "任务"
+   ],
+   "answers": [
+    "出差",
+    "任务",
+    "经验",
+    "既然"
+   ]
+  },
+  "essay": {
+   "title": "我的工作（学习）经验",
+   "vi": "Kinh nghiệm làm việc (học tập) của bạn",
+   "words": [
+    "经验",
+    "困难",
+    "方面",
+    "积累",
+    "既然"
+   ],
+   "outline": [
+    "Bạn làm (học) gì, bắt đầu từ khi nào?",
+    "Bạn từng gặp khó khăn gì? Thử dùng 拿 … 来说.",
+    "Bạn học được điều gì?"
+   ],
+   "sample": [
+    [
+     "我现在在一家公司工作，已经两年了。",
+     "Hiện tôi làm việc ở một công ty, đã hai năm rồi."
+    ],
+    [
+     "刚开始的时候，我在很多方面都没有经验。",
+     "Lúc mới bắt đầu, tôi thiếu kinh nghiệm ở nhiều mặt."
+    ],
+    [
+     "拿开会来说，我常常不敢说自己的想法。",
+     "Lấy việc họp mà nói, tôi hay không dám nói ý kiến của mình."
+    ],
+    [
+     "后来，同事告诉我，既然有想法，就应该说出来。",
+     "Sau đó, đồng nghiệp bảo tôi, đã có ý kiến thì nên nói ra."
+    ],
+    [
+     "慢慢地，我积累了很多经验，也不怕困难了。",
+     "Dần dần, tôi tích luỹ được nhiều kinh nghiệm, cũng không sợ khó khăn nữa."
+    ],
+    [
+     "我觉得，工作的过程也是学习的过程。",
+     "Tôi thấy quá trình làm việc cũng là quá trình học tập."
+    ]
+   ]
+  }
+ },
+ "56": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "女",
+      "今年放假你打算去哪儿玩？",
+      "Năm nay nghỉ lễ anh định đi đâu chơi?"
+     ],
+     [
+      "男",
+      "我想在家休息，不管去哪儿，人都太多了。",
+      "Anh muốn nghỉ ở nhà, đi đâu người cũng đông quá."
+     ],
+     [
+      "女",
+      "我们可以去郊区，那里跟景点相比安静多了。",
+      "Mình có thể đi ngoại ô, so với các điểm du lịch thì ở đó yên tĩnh hơn nhiều."
+     ],
+     [
+      "男",
+      "这个主意不错，我们开车去吧。",
+      "Ý này hay đấy, mình lái xe đi nhé."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "男的开始的时候想做什么？",
+      "vi": "Lúc đầu người nam muốn làm gì?",
+      "options": [
+       "出国",
+       "加班",
+       "在家休息"
+      ],
+      "answer": 2,
+      "why": "我想在家休息。"
+     },
+     {
+      "q": "他们打算怎么去郊区？",
+      "vi": "Họ định đi ngoại ô bằng gì?",
+      "options": [
+       "开车",
+       "坐地铁",
+       "骑车"
+      ],
+      "answer": 0,
+      "why": "我们开车去吧。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "各位客人，今天上午我们参观长城。",
+      "Thưa quý khách, sáng nay chúng ta tham quan Trường Thành."
+     ],
+     [
+      "",
+      "山上风很大，请大家多穿一点儿，戴好帽子。",
+      "Trên núi gió rất to, mời mọi người mặc thêm áo, đội mũ cẩn thận."
+     ],
+     [
+      "",
+      "中午十二点，我们在门口见面，一起去吃饭。",
+      "Mười hai giờ trưa, chúng ta gặp nhau ở cổng rồi cùng đi ăn."
+     ],
+     [
+      "",
+      "请大家按时到，否则下午就没有时间去故宫了。",
+      "Xin mọi người đúng giờ, nếu không buổi chiều sẽ không còn thời gian đi Cố Cung."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "为什么要多穿一点儿？",
+      "vi": "Vì sao phải mặc thêm áo?",
+      "options": [
+       "下雪了",
+       "山上风很大",
+       "晚上很冷"
+      ],
+      "answer": 1,
+      "why": "山上风很大，请大家多穿一点儿。"
+     },
+     {
+      "q": "他们下午去哪儿？",
+      "vi": "Buổi chiều họ đi đâu?",
+      "options": [
+       "长城",
+       "公园",
+       "故宫"
+      ],
+      "answer": 2,
+      "why": "否则下午就没有时间去故宫了。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "一个没有手机的周末",
+   "vi_title": "Một ngày cuối tuần không điện thoại",
+   "sentences": [
+    [
+     "张明在一家大公司工作，几乎每天都加班到晚上十点。",
+     "Trương Minh làm việc ở một công ty lớn, hầu như ngày nào cũng tăng ca đến mười giờ tối."
+    ],
+    [
+     "因为压力太大，他常常睡不着，工作效率也下降了。",
+     "Vì áp lực quá lớn, anh hay mất ngủ, hiệu suất làm việc cũng giảm."
+    ],
+    [
+     "医生提醒他：“你应该放松一下，否则会失去健康。”",
+     "Bác sĩ nhắc anh: “Anh nên thư giãn đi, nếu không sẽ mất sức khoẻ đấy.”"
+    ],
+    [
+     "因此，上个周末，他关了手机，和妻子去了郊区。",
+     "Vì thế, cuối tuần trước anh tắt điện thoại, cùng vợ đi ngoại ô."
+    ],
+    [
+     "那里有山有水，景色十分美丽。",
+     "Ở đó có núi có sông, cảnh sắc vô cùng đẹp."
+    ],
+    [
+     "他们白天爬山，晚上坐在外面看月亮。",
+     "Ban ngày họ leo núi, buổi tối ngồi ngoài trời ngắm trăng."
+    ],
+    [
+     "回来之后，张明的心情好多了，两个小时就完成了一天的工作。",
+     "Sau khi trở về, tâm trạng Trương Minh tốt hơn nhiều, hai tiếng đã làm xong việc của cả một ngày."
+    ],
+    [
+     "现在，不管多忙，他每个月都会外出玩一次。",
+     "Bây giờ, dù bận thế nào, mỗi tháng anh cũng ra ngoài chơi một lần."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "张明的工作效率为什么下降了？",
+     "vi": "Vì sao hiệu suất làm việc của Trương Minh giảm?",
+     "options": [
+      "不喜欢工作",
+      "压力太大",
+      "常常出差"
+     ],
+     "answer": 1,
+     "why": "因为压力太大，他常常睡不着，工作效率也下降了。"
+    },
+    {
+     "q": "上个周末他们去了哪儿？",
+     "vi": "Cuối tuần trước họ đi đâu?",
+     "options": [
+      "郊区",
+      "长城",
+      "首都"
+     ],
+     "answer": 0,
+     "why": "和妻子去了郊区。"
+    },
+    {
+     "q": "这段话想告诉我们什么？",
+     "vi": "Đoạn văn muốn nói với chúng ta điều gì?",
+     "options": [
+      "不能用手机",
+      "要多加班",
+      "休息好才能工作好"
+     ],
+     "answer": 2,
+     "why": "两个小时就完成了一天的工作。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "昨天我们去（1）了故宫。因为是周末，（2）很多，我们排了半个小时的队。朋友（3）我们，里面很大，要慢慢走，（4）很容易走错路。",
+   "vi": "Hôm qua chúng tôi đi tham quan Cố Cung. Vì là cuối tuần nên người đi chơi rất đông, chúng tôi xếp hàng nửa tiếng. Bạn tôi nhắc chúng tôi bên trong rất rộng, phải đi từ từ, nếu không rất dễ đi nhầm đường.",
+   "bank": [
+    "提醒",
+    "参观",
+    "熬夜",
+    "游玩的人",
+    "否则"
+   ],
+   "answers": [
+    "参观",
+    "游玩的人",
+    "提醒",
+    "否则"
+   ]
+  },
+  "essay": {
+   "title": "我怎么放松",
+   "vi": "Bạn thư giãn thế nào",
+   "words": [
+    "放松",
+    "压力",
+    "不管",
+    "风景",
+    "否则"
+   ],
+   "outline": [
+    "Bạn thường căng thẳng vì chuyện gì?",
+    "Bạn thư giãn bằng cách nào? Thử dùng 不管 …，都 ….",
+    "Vì sao thư giãn lại quan trọng?"
+   ],
+   "sample": [
+    [
+     "我的工作压力很大，有时候要加班到很晚。",
+     "Công việc của tôi áp lực rất lớn, có khi phải tăng ca đến rất muộn."
+    ],
+    [
+     "不过，不管多忙，我周末都会放松一下。",
+     "Tuy vậy, dù bận thế nào, cuối tuần tôi cũng thư giãn một chút."
+    ],
+    [
+     "我最喜欢去郊区爬山，那里有山有水，风景很美丽。",
+     "Tôi thích nhất là ra ngoại ô leo núi, ở đó có núi có sông, phong cảnh rất đẹp."
+    ],
+    [
+     "如果下雨，我就在家听音乐、看电影。",
+     "Nếu trời mưa thì tôi ở nhà nghe nhạc, xem phim."
+    ],
+    [
+     "我觉得休息十分重要，否则会失去健康。",
+     "Tôi thấy nghỉ ngơi vô cùng quan trọng, nếu không sẽ mất sức khoẻ."
+    ],
+    [
+     "休息好了，工作效率也会提高。",
+     "Nghỉ ngơi tốt rồi thì hiệu suất làm việc cũng tăng."
+    ]
+   ]
+  }
+ },
+ "57": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "女",
+      "昨天的电影你觉得怎么样？",
+      "Anh thấy phim hôm qua thế nào?"
+     ],
+     [
+      "男",
+      "很精彩，尤其是最后，我都感动得哭了。",
+      "Rất hay, nhất là đoạn cuối, anh cảm động đến phát khóc."
+     ],
+     [
+      "女",
+      "真的吗？你从来不哭的。",
+      "Thật à? Anh có bao giờ khóc đâu."
+     ],
+     [
+      "男",
+      "因为那个故事很像我爸爸妈妈的爱情。",
+      "Vì câu chuyện đó rất giống tình yêu của bố mẹ anh."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "男的觉得电影怎么样？",
+      "vi": "Người nam thấy phim thế nào?",
+      "options": [
+       "太长了",
+       "很精彩",
+       "没意思"
+      ],
+      "answer": 1,
+      "why": "很精彩，尤其是最后。"
+     },
+     {
+      "q": "男的为什么哭了？",
+      "vi": "Vì sao người nam khóc?",
+      "options": [
+       "故事很像他爸爸妈妈的爱情",
+       "他生病了",
+       "电影太难懂"
+      ],
+      "answer": 0,
+      "why": "那个故事很像我爸爸妈妈的爱情。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "有人问一位老奶奶：“你们结婚五十年了，为什么感情还这么好？”",
+      "Có người hỏi một bà cụ: “Ông bà cưới nhau năm mươi năm rồi, sao tình cảm vẫn tốt thế?”"
+     ],
+     [
+      "",
+      "老奶奶笑着说：“我们也生过气，但是从来不说难听的话。”",
+      "Bà cụ cười nói: “Ông bà cũng từng giận nhau, nhưng không bao giờ nói lời khó nghe.”"
+     ],
+     [
+      "",
+      "“生气的时候，我们就一起出去走走，回来就好了。”",
+      "“Lúc giận thì ông bà cùng ra ngoài đi dạo, về là lại vui.”"
+     ],
+     [
+      "",
+      "爱情有时候就是这么简单。",
+      "Tình yêu đôi khi chỉ đơn giản thế thôi."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "他们结婚多少年了？",
+      "vi": "Họ cưới nhau bao nhiêu năm rồi?",
+      "options": [
+       "十五年",
+       "五年",
+       "五十年"
+      ],
+      "answer": 2,
+      "why": "你们结婚五十年了。"
+     },
+     {
+      "q": "生气的时候，他们怎么做？",
+      "vi": "Lúc giận nhau, họ làm gì?",
+      "options": [
+       "不说话",
+       "一起出去走走",
+       "给孩子打电话"
+      ],
+      "answer": 1,
+      "why": "我们就一起出去走走。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "雨中的幸运",
+   "vi_title": "May mắn trong mưa",
+   "sentences": [
+    [
+     "李明和王方是在一个下雨天认识的。",
+     "Lý Minh và Vương Phương quen nhau vào một ngày mưa."
+    ],
+    [
+     "当时王方没带伞，站在公司门口不知道怎么办。",
+     "Lúc đó Vương Phương không mang ô, đứng ở cửa công ty không biết làm sao."
+    ],
+    [
+     "李明从来不爱跟人说话，那天他走过去，把自己的伞给了她。",
+     "Lý Minh xưa nay không thích nói chuyện với ai, hôm đó anh bước tới đưa ô của mình cho cô."
+    ],
+    [
+     "从此，两个人慢慢熟悉了起来。",
+     "Từ đó, hai người dần trở nên thân quen."
+    ],
+    [
+     "尽管他们的性格很不一样，但是有很多共同的爱好。",
+     "Mặc dù tính cách rất khác nhau nhưng họ có nhiều sở thích chung."
+    ],
+    [
+     "王方说，李明最吸引她的不是钱，也不是工作，是他的耐心。",
+     "Vương Phương nói, điều hấp dẫn cô nhất ở Lý Minh không phải tiền, cũng không phải công việc, mà là sự kiên nhẫn của anh."
+    ],
+    [
+     "两年以后，他们结婚了，现在经营着一家小咖啡店。",
+     "Hai năm sau họ cưới nhau, bây giờ cùng kinh doanh một quán cà phê nhỏ."
+    ],
+    [
+     "店的门口写着：“遇见你，是我最大的幸运。”",
+     "Trước cửa quán viết: “Gặp được em là may mắn lớn nhất của anh.”"
+    ]
+   ],
+   "questions": [
+    {
+     "q": "他们认识的那天，天气怎么样？",
+     "vi": "Hôm họ quen nhau, thời tiết thế nào?",
+     "options": [
+      "下雨",
+      "下雪",
+      "天气很好"
+     ],
+     "answer": 0,
+     "why": "李明和王方是在一个下雨天认识的。"
+    },
+    {
+     "q": "李明什么地方最吸引王方？",
+     "vi": "Điều gì ở Lý Minh hấp dẫn Vương Phương nhất?",
+     "options": [
+      "他很有钱",
+      "他的工作",
+      "他有耐心"
+     ],
+     "answer": 2,
+     "why": "是他的耐心。"
+    },
+    {
+     "q": "现在他们做什么？",
+     "vi": "Bây giờ họ làm gì?",
+     "options": [
+      "在公司上班",
+      "开咖啡店",
+      "卖伞"
+     ],
+     "answer": 1,
+     "why": "现在经营着一家小咖啡店。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "我和大卫是大学同学。他给我的第一（1）是很幽默，大家都喜欢跟他聊天儿。（2）我们来自不同的国家，但是感情很好。遇到困难的时候，我们相互（3）。毕业以后，我们还常常联系。我觉得这样的（4）最美好。",
+   "vi": "Tôi và David là bạn đại học. Ấn tượng đầu tiên cậu ấy để lại cho tôi là rất hài hước, ai cũng thích trò chuyện với cậu ấy. Mặc dù chúng tôi đến từ các nước khác nhau nhưng tình cảm rất tốt. Lúc gặp khó khăn, chúng tôi ủng hộ lẫn nhau. Tốt nghiệp rồi chúng tôi vẫn hay liên lạc. Tôi thấy tình bạn như thế là đẹp nhất.",
+   "bank": [
+    "友情",
+    "支持",
+    "尽管",
+    "巧克力",
+    "印象"
+   ],
+   "answers": [
+    "印象",
+    "尽管",
+    "支持",
+    "友情"
+   ]
+  },
+  "essay": {
+   "title": "一个对我很重要的人",
+   "vi": "Một người quan trọng với bạn",
+   "words": [
+    "印象",
+    "性格",
+    "支持",
+    "从来",
+    "尽管"
+   ],
+   "outline": [
+    "Người đó là ai, ấn tượng đầu tiên thế nào?",
+    "Tính cách ra sao? Thử dùng 从来 + 不 / 没.",
+    "Vì sao người đó quan trọng với bạn?"
+   ],
+   "sample": [
+    [
+     "对我来说，最重要的朋友是小美。",
+     "Đối với tôi, người bạn quan trọng nhất là Tiểu Mỹ."
+    ],
+    [
+     "我们是十年前认识的，她给我的第一印象很深，因为她很爱笑。",
+     "Chúng tôi quen nhau mười năm trước, ấn tượng đầu tiên về bạn ấy rất sâu, vì bạn ấy rất hay cười."
+    ],
+    [
+     "她性格很好，从来不生气，也很幽默。",
+     "Tính bạn ấy rất tốt, không bao giờ tức giận, lại hài hước."
+    ],
+    [
+     "不管我做什么决定，她都支持我。",
+     "Dù tôi quyết định gì, bạn ấy cũng ủng hộ tôi."
+    ],
+    [
+     "尽管现在我们在不同的城市工作，但是每个星期都会打电话。",
+     "Mặc dù bây giờ chúng tôi làm việc ở các thành phố khác nhau, nhưng tuần nào cũng gọi điện."
+    ],
+    [
+     "有这样的朋友，我觉得很幸福。",
+     "Có một người bạn như thế, tôi thấy rất hạnh phúc."
+    ]
+   ]
+  }
+ },
+ "58": {
+  "listening": [
+   {
+    "name": "Hội thoại",
+    "lines": [
+     [
+      "男",
+      "空调开得太冷了，你不觉得浪费吗？",
+      "Điều hoà mở lạnh quá, em không thấy lãng phí à?"
+     ],
+     [
+      "女",
+      "外面三十八度呢，热得受不了。",
+      "Ngoài trời ba mươi tám độ đấy, nóng không chịu nổi."
+     ],
+     [
+      "男",
+      "房间里二十六度就够了，既舒服又节约。",
+      "Trong phòng hai mươi sáu độ là đủ rồi, vừa dễ chịu vừa tiết kiệm."
+     ],
+     [
+      "女",
+      "好吧，听你的，环保最重要。",
+      "Thôi được, nghe anh, bảo vệ môi trường là quan trọng nhất."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "外面多少度？",
+      "vi": "Ngoài trời bao nhiêu độ?",
+      "options": [
+       "二十六度",
+       "三十八度",
+       "二十八度"
+      ],
+      "answer": 1,
+      "why": "外面三十八度呢。"
+     },
+     {
+      "q": "男的觉得房间里多少度就够了？",
+      "vi": "Người nam thấy trong phòng bao nhiêu độ là đủ?",
+      "options": [
+       "十八度",
+       "二十度",
+       "二十六度"
+      ],
+      "answer": 2,
+      "why": "房间里二十六度就够了。"
+     }
+    ]
+   },
+   {
+    "name": "Đoạn ngắn",
+    "lines": [
+     [
+      "",
+      "各位同学，下个星期五，我们学校要举办环保活动。",
+      "Các em học sinh, thứ Sáu tuần sau trường ta tổ chức hoạt động bảo vệ môi trường."
+     ],
+     [
+      "",
+      "请大家把家里不用的书和衣服带来，跟别的同学换。",
+      "Các em hãy mang sách và quần áo không dùng ở nhà đến để đổi với các bạn khác."
+     ],
+     [
+      "",
+      "这样不仅能节约，还能认识新朋友。",
+      "Như vậy không chỉ tiết kiệm mà còn quen được bạn mới."
+     ],
+     [
+      "",
+      "活动下午两点开始，在学校食堂旁边。",
+      "Hoạt động bắt đầu lúc hai giờ chiều, ở cạnh nhà ăn của trường."
+     ]
+    ],
+    "questions": [
+     {
+      "q": "同学们要带什么？",
+      "vi": "Học sinh cần mang gì?",
+      "options": [
+       "不用的书和衣服",
+       "水和面包",
+       "垃圾"
+      ],
+      "answer": 0,
+      "why": "请大家把家里不用的书和衣服带来。"
+     },
+     {
+      "q": "活动什么时候开始？",
+      "vi": "Hoạt động bắt đầu lúc nào?",
+      "options": [
+       "上午十点",
+       "中午十二点",
+       "下午两点"
+      ],
+      "answer": 2,
+      "why": "活动下午两点开始。"
+     }
+    ]
+   }
+  ],
+  "reading": {
+   "title": "南方人在北方",
+   "vi_title": "Người miền Nam ở miền Bắc",
+   "sentences": [
+    [
+     "我是广州人，那里的冬天气温很少低于十度。",
+     "Tôi là người Quảng Châu, mùa đông ở đó nhiệt độ hiếm khi dưới mười độ."
+    ],
+    [
+     "去年寒假，我去哈尔滨看一个大学同学。",
+     "Kỳ nghỉ đông năm ngoái, tôi đi Cáp Nhĩ Tân thăm một bạn đại học."
+    ],
+    [
+     "去以前，他提醒我说什么也得带厚衣服，可是我没有重视。",
+     "Trước khi đi, cậu ấy nhắc tôi dù thế nào cũng phải mang áo dày, nhưng tôi không để tâm."
+    ],
+    [
+     "下了火车我就后悔了：外面零下二十五度，冻得我说不出话。",
+     "Xuống tàu là tôi hối hận ngay: bên ngoài âm hai mươi lăm độ, rét đến mức tôi không nói nên lời."
+    ],
+    [
+     "同学笑着给我一件大衣，说：“南方人不懂北方的冷！”",
+     "Bạn tôi cười, đưa tôi một chiếc áo khoác dày và nói: “Người miền Nam không hiểu cái lạnh miền Bắc!”"
+    ],
+    [
+     "不过，房间里很暖和，而广州的房间冬天比外面还冷。",
+     "Nhưng trong phòng rất ấm, còn phòng ở Quảng Châu mùa đông lạnh hơn cả ngoài trời."
+    ],
+    [
+     "我们一起看雪、喝热汤，每天都很开心。",
+     "Chúng tôi cùng ngắm tuyết, uống canh nóng, ngày nào cũng rất vui."
+    ],
+    [
+     "离开的时候，我告诉他，明年冬天我要再次来哈尔滨。",
+     "Lúc ra về, tôi nói với cậu ấy mùa đông năm sau tôi sẽ lại đến Cáp Nhĩ Tân."
+    ]
+   ],
+   "questions": [
+    {
+     "q": "“我”去哈尔滨做什么？",
+     "vi": "“Tôi” đi Cáp Nhĩ Tân làm gì?",
+     "options": [
+      "出差",
+      "看同学",
+      "上大学"
+     ],
+     "answer": 1,
+     "why": "我去哈尔滨看一个大学同学。"
+    },
+    {
+     "q": "下火车的时候，“我”为什么后悔？",
+     "vi": "Lúc xuống tàu, vì sao “tôi” hối hận?",
+     "options": [
+      "没带厚衣服",
+      "忘了带手机",
+      "同学没来接"
+     ],
+     "answer": 0,
+     "why": "外面零下二十五度，冻得我说不出话。"
+    },
+    {
+     "q": "广州的房间冬天怎么样？",
+     "vi": "Phòng ở Quảng Châu mùa đông thế nào?",
+     "options": [
+      "很暖和",
+      "跟外面一样",
+      "比外面还冷"
+     ],
+     "answer": 2,
+     "why": "而广州的房间冬天比外面还冷。"
+    }
+   ]
+  },
+  "cloze": {
+   "text": "北方和南方的（1）很不一样。冬天，北方常常下雪，气温在（2）十几度，（3）南方还有很多绿色（4）。所以，冬天很多北方人喜欢去南方旅游。",
+   "vi": "Khí hậu miền Bắc và miền Nam rất khác nhau. Mùa đông, miền Bắc hay có tuyết, nhiệt độ âm mười mấy độ, còn miền Nam vẫn có nhiều cây xanh. Vì vậy mùa đông nhiều người miền Bắc thích đi du lịch miền Nam.",
+   "bank": [
+    "植物",
+    "垃圾",
+    "而",
+    "气候",
+    "零下"
+   ],
+   "answers": [
+    "气候",
+    "零下",
+    "而",
+    "植物"
+   ]
+  },
+  "essay": {
+   "title": "我家乡的天气",
+   "vi": "Thời tiết ở quê bạn",
+   "words": [
+    "气温",
+    "暖和",
+    "而",
+    "植物",
+    "受不了"
+   ],
+   "outline": [
+    "Quê bạn ở đâu, có mấy mùa?",
+    "Mùa hè, mùa đông khác nhau thế nào? Thử dùng 而.",
+    "Bạn thích mùa nào nhất, vì sao?"
+   ],
+   "sample": [
+    [
+     "我的家在越南南方，那里没有冬天。",
+     "Nhà tôi ở miền Nam Việt Nam, ở đó không có mùa đông."
+    ],
+    [
+     "一年有两个季节，五月到十月常常下雨，而别的时候很少下雨。",
+     "Một năm có hai mùa, từ tháng năm đến tháng mười hay mưa, còn lúc khác ít mưa."
+    ],
+    [
+     "四月最热，气温差不多三十八度，热得受不了。",
+     "Tháng tư nóng nhất, nhiệt độ khoảng ba mươi tám độ, nóng không chịu nổi."
+    ],
+    [
+     "十二月最舒服，天气不冷也不热。",
+     "Tháng mười hai dễ chịu nhất, trời không lạnh cũng không nóng."
+    ],
+    [
+     "因为很暖和，所以到处都是绿色的植物。",
+     "Vì trời ấm nên đâu đâu cũng có cây xanh."
+    ],
+    [
+     "我有的是夏天的衣服，但是从来没见过雪。",
+     "Tôi có đầy quần áo mùa hè, nhưng chưa bao giờ thấy tuyết."
+    ]
+   ]
+  }
+ }
+}

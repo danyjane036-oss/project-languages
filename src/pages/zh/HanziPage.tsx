@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import HanziWriter from 'hanzi-writer'
 import { ArrowDot, BackLink, Card } from '../../components/ui'
-import { HanziColored, Pinyin, PinyinOptions, PlayButton, VerTag, useZhPrefs } from '../../components/zh'
+import { HanziColored, Pinyin, PinyinOptions, PlayButton, ExtraTag, useZhPrefs } from '../../components/zh'
 import { PhotoSection } from '../../components/PhotoSection'
 import { db } from '../../lib/db'
 import { previewLabel, review, type Grade } from '../../lib/srs'
@@ -195,7 +195,7 @@ export default function HanziPage() {
           </div>
           <span className="flex items-center gap-2 text-2xl font-extrabold tracking-wide">
             {h.hanviet}
-            <VerTag v3={h.v3} />
+            <ExtraTag extra={h.extra} />
           </span>
           <span className="text-sm font-bold text-[#24423A]">
             {h.strokes ? `${h.strokes} nét` : ''}
@@ -246,7 +246,7 @@ export default function HanziPage() {
 
       <Card className="flex flex-col gap-3 px-8 py-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <span className="lbl">Từ HSK 1–3 có chữ này</span>
+          <span className="lbl">Từ HSK 1–4 có chữ này</span>
           <PinyinOptions />
         </div>
         {words.map((w) => (
@@ -262,7 +262,7 @@ export default function HanziPage() {
               ))}
               {w.vi}
             </span>
-            <VerTag v3={w.v3} not3={w.not3} />
+            <ExtraTag extra={w.extra} />
           </div>
         ))}
         <div className="mt-2 flex flex-wrap items-center gap-2 rounded-2xl bg-sand px-4 py-3">
