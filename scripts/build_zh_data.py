@@ -179,6 +179,8 @@ def sentence(zh: str) -> list[list[str]]:
     return out
 
 
+BLANK_LEVELS = {1, 2, 3}
+
 LEVELS = [
     # cấp, file nghĩa, file bài, file bài khoá, bài bắt đầu (số toàn cục), tiền tố id
     (1, "hsk1-vi.tsv", "lessons.json", "texts1.json", 0, "zh1-"),
@@ -365,6 +367,15 @@ def main():
                     hl += [mark_] * len(tok)
                 new_lines.append({"sp": sp, "zh": zh, "vi": vi, "py": sentence(zh), "hl": hl})
             part["lines"] = new_lines
+
+    # HSK 1–3: Elena muốn để trống phần tự soạn. Nguồn vẫn ở lessons*.json, texts*.json;
+    # muốn hiện lại thì bỏ cấp đó khỏi BLANK_LEVELS (dùng chung với build_zh_reading.py).
+    for L in lessons:
+        if L["level"] in BLANK_LEVELS:
+            L["text"] = None
+            L["exercises"] = []
+            for g in L["grammar"]:
+                g["examples"] = []
 
     # dữ liệu nét chữ + số nét
     for ch, c in chars.items():

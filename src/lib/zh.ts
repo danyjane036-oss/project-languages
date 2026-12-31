@@ -138,7 +138,7 @@ export interface ZhSkills {
 export interface ZhLesson {
   n: number
   level: number
-  local: number // số bài trong cấp (HSK 1, 2: 1–15; HSK 3: 1–20; HSK 4: 1–10, phần 1)
+  local: number // số bài trong cấp (HSK 1, 2: 1–15; HSK 3: 1–18; HSK 4: 1–10, phần 1)
   text?: ZhText | null
   reading?: ZhReading
   skills?: ZhSkills
