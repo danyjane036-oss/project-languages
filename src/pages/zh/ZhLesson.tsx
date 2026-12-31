@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { Fragment, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Bar, Card, PillLink } from '../../components/ui'
@@ -231,6 +231,7 @@ function ZhClassCell({ w }: { w: ZhWord }) {
 
 function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
   const words = wordsOfLesson(n, show3)
+  const hasBook = words.some((w) => w.book)
   const cards = useCardMap('vocab')
   const { pinyin, toneColor } = useZhPrefs()
   return (
@@ -252,11 +253,16 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
           <span>Nghĩa</span>
           <span>Trạng thái</span>
         </div>
-        {words.map((w) => {
+        {words.map((w, i) => {
           const c = cards?.get(`z:${w.id}`)
           return (
+            <Fragment key={w.id}>
+            {hasBook && (i === 0 || !!words[i - 1].book !== !!w.book) && (
+              <span className="mt-4 rounded-2xl bg-sand px-4 py-2 text-sm font-extrabold">
+                {w.book ? `Từ mới trong giáo trình · ${words.filter((x) => x.book).length} từ` : `Từ bổ sung ngoài giáo trình · ${words.filter((x) => !x.book).length} từ`}
+              </span>
+            )}
             <div
-              key={w.id}
               className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 border-b border-[#ECE6DF] py-3 sm:grid-cols-[minmax(170px,1fr)_96px_minmax(180px,1.6fr)_auto]"
             >
               <div className="order-1 flex items-center gap-3 sm:order-none">
@@ -282,6 +288,7 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
                 {!c || c.reps === 0 ? 'mới' : c.state === 'review' ? `ôn sau ${c.interval}n` : 'đang học'}
               </span>
             </div>
+            </Fragment>
           )
         })}
       </div>

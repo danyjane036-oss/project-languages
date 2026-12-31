@@ -324,5 +324,133 @@
     }
    ]
   }
+ ],
+ "sach": [
+  {
+   "simplified": "制冷",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "製冷",
+     "transcriptions": {
+      "numeric": "zhi4 leng3"
+     },
+     "meanings": [
+      "to refrigerate; to cool"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "百分之",
+   "pos": [
+    "m"
+   ],
+   "forms": [
+    {
+     "traditional": "百分之",
+     "transcriptions": {
+      "numeric": "bai3 fen1 zhi1"
+     },
+     "meanings": [
+      "percent"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "会员卡",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "會員卡",
+     "transcriptions": {
+      "numeric": "hui4 yuan2 ka3"
+     },
+     "meanings": [
+      "membership card"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "事半功倍",
+   "pos": [
+    "i"
+   ],
+   "forms": [
+    {
+     "traditional": "事半功倍",
+     "transcriptions": {
+      "numeric": "shi4 ban4 gong1 bei4"
+     },
+     "meanings": [
+      "half the work, twice the result"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "纸袋",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "紙袋",
+     "transcriptions": {
+      "numeric": "zhi3 dai4"
+     },
+     "meanings": [
+      "paper bag"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "弹钢琴",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "彈鋼琴",
+     "transcriptions": {
+      "numeric": "tan2 gang1 qin2"
+     },
+     "meanings": [
+      "to play the piano"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "美人鱼",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "美人魚",
+     "transcriptions": {
+      "numeric": "mei3 ren2 yu2"
+     },
+     "meanings": [
+      "mermaid"
+     ],
+     "classifiers": []
+    }
+   ]
+  }
  ]
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tạo dữ liệu tiếng Trung (HSK 1, HSK 2, HSK 3) cho trang 英花.
 
-Khung bài theo HSK 2.0 (HSK 1, 2: 15 bài; HSK 3: 20 bài); từ/ngữ pháp chỉ có ở HSK 3.0 cùng cấp được gắn nhãn "3.0".
+Khung bài theo HSK 2.0 (HSK 1, 2: 15 bài; HSK 3: 20 bài; HSK 4: 20 bài đúng thứ tự HSK 标准教程 4 上/下); từ/ngữ pháp chỉ có ở HSK 3.0 cùng cấp được gắn nhãn "3.0".
 Bài khoá (texts*.json) tự soạn, chỉ dùng từ đã học; từ mới của bài được tô màu.
 
 Chạy:
@@ -208,6 +208,9 @@ def main():
                 hsk.setdefault(x["simplified"], x)
         for x in EXTRA.get(str(lv), []):
             hsk.setdefault(x["simplified"], x)
+    # từ chỉ có trong giáo trình (bản "S"): không thuộc danh sách HSK 1–4 nào
+    for x in json.load(open(repo / "complete.json", encoding="utf-8")) + EXTRA.get("sach", []):
+        hsk.setdefault(x["simplified"], x)
     hv = load_hanviet(Path(a.hanviet))
     overrides = json.loads((HERE / "zh" / "hanviet-overrides.json").read_text(encoding="utf-8"))
     jp_all = {k for k, v in json.load(open(a.kanjidb, encoding="utf-8")).items() if v.get("grade") or v.get("jlpt_new")}
@@ -231,7 +234,7 @@ def main():
             for l in (HERE / "zh" / tsv).read_text(encoding="utf-8").splitlines()
             if l and not l.startswith("#")
         ]
-        for w, num, vi, lesson, ver in rows:
+        for w, num, vi, lesson, ver, *more in rows:
             if (ver == "2") != (w in old):
                 raise SystemExit(f"Cột bản sai cho {w}: {ver}")
             src = hsk.get(w)
@@ -290,6 +293,7 @@ def main():
                     "v3": ver == "3",
                     "not3": w not in new and ver == "2",
                     "order": len(words),
+                    **({"book": True} if more and more[0] == "S" else {}),
                 }
             )
 
@@ -364,7 +368,7 @@ def main():
         syl_list.append(name)
 
     for L in lessons:
-        L["words"] = [w["id"] for w in sorted(words, key=lambda w: w["v3"]) if w["lesson"] == L["n"]]
+        L["words"] = [w["id"] for w in sorted(words, key=lambda w: (w["level"] == 4 and not w.get("book"), w["v3"])) if w["lesson"] == L["n"]]
         L["chars"] = [c for c, v in sorted(chars.items(), key=lambda kv: kv[1]["v3"]) if v["lesson"] == L["n"]]
 
     (out / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=0), encoding="utf-8")

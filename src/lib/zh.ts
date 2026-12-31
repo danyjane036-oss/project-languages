@@ -15,12 +15,13 @@ export interface ZhWord {
   pos: string[]
   classifiers: string[]
   hanviet: string
-  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30, HSK 3 = 31–50, HSK 4 = 51–86
+  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30, HSK 3 = 31–50, HSK 4 = 51–70
   level: number
   audio: boolean
   order: number
   v3: boolean // chỉ có ở HSK 3.0 cùng cấp (không có trong danh sách HSK 2.0)
   not3: boolean // từ HSK 2.0 không còn ở HSK 3.0 cùng cấp
+  book?: boolean // HSK 4: từ mới của bài trong giáo trình 标准教程 (còn lại là phần bổ sung)
 }
 
 export interface Hanzi {
@@ -139,13 +140,14 @@ export interface ZhSkills {
 export interface ZhLesson {
   n: number
   level: number
-  local: number // số bài trong cấp (HSK 1, 2: 1–15; HSK 3: 1–20; HSK 4: 1–36)
+  local: number // số bài trong cấp (HSK 1, 2: 1–15; HSK 3: 1–20; HSK 4: 1–20)
   text?: ZhText | null
   reading?: ZhReading
   skills?: ZhSkills
   zh: string
   title: string
   topic: string
+  book?: string[] // HSK 4: tên các điểm ngữ pháp của bài trong giáo trình
   grammar: { pattern: string; explain: string; examples: ZhExample[]; v3?: boolean }[]
   exercises: ZhExercise[]
   words: string[]
@@ -166,14 +168,14 @@ export const lessonName = (n: number) => {
   const l = zhLesson(n)
   return l ? `HSK ${l.level} · Bài ${l.local}` : `Bài ${n}`
 }
-export const wordsOfLesson = (n: number, show3 = true) => zhWords.filter((w) => w.lesson === n && (show3 || !w.v3))
+export const wordsOfLesson = (n: number, show3 = true) => zhWords.filter((w) => w.lesson === n && (show3 || !w.v3 || w.book))
 
 /** Bài học sau khi lọc: tắt "Hiện nội dung 3.0" thì chỉ còn phần HSK 2.0. */
 export function lessonView(l: ZhLesson, show3: boolean): ZhLesson {
   if (show3) return l
   return {
     ...l,
-    words: l.words.filter((id) => !wordById.get(id)?.v3),
+    words: l.words.filter((id) => !wordById.get(id)?.v3 || wordById.get(id)?.book),
     chars: l.chars.filter((c) => !hanzi[c]?.v3),
     grammar: l.grammar.filter((g) => !g.v3),
     exercises: l.exercises.filter((e) => !e.v3),
