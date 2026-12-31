@@ -4,6 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Bar, Card, PillLink } from '../../components/ui'
 import { HanziColored, Pinyin, PinyinOptions, PlayButton, ExtraToggle, ToneColorToggle, ExtraTag, ZhSentence, useKnownHanzi, useZhPrefs } from '../../components/zh'
 import { db, logActivity, setSetting, type WritingAttempt } from '../../lib/db'
+import { ZhGrammarList } from '../../components/ZhGrammar'
 import { ClozeCard, EssayCard, ListeningCard, PassageCard } from '../../components/ZhSkills'
 import { useCardMap, useSetting, useZhCurrentLesson } from '../../lib/hooks'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
@@ -483,42 +484,13 @@ function ReadingCard({ reading, showExtra }: { reading: ZhReading; showExtra: bo
 }
 
 function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean; onToggle: (v: boolean) => void }) {
-  const known = useKnownHanzi()
-  const { pinyin, toneColor } = useZhPrefs()
-  const hasExamples = lesson.grammar.some((g) => g.examples.length > 0)
   return (
-    <Card className="flex flex-col gap-6 px-8 py-7">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <span className="lbl">Ngữ pháp</span>
-        {hasExamples && <PinyinOptions />}
-      </div>
-      {lesson.grammar.map((g) => (
-        <div key={g.pattern} className="flex flex-col gap-3 rounded-[22px] bg-paper p-5">
-          <span className="flex items-center gap-2">
-            <span className="font-zh text-xl font-bold">{g.pattern}</span>
-            <ExtraTag extra={g.extra} />
-          </span>
-          {g.book && (
-            <span className="text-sm font-bold text-muted">
-              Trong sách: <span className="font-zh">{g.book}</span>
-            </span>
-          )}
-          <span className="leading-relaxed">{g.explain}</span>
-          {g.examples.map((e) => (
-            <div key={e.zh} className="flex items-start gap-3 rounded-2xl bg-white px-4 py-3">
-              <PlayButton text={e.zh} label="Nghe câu (giọng máy)" />
-              <div className="flex flex-col">
-                <ZhSentence py={e.py} mode={pinyin} known={known} color={toneColor} className="text-2xl leading-[2.2]" />
-                <span className="text-sm text-muted">{e.vi}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-      ))}
-      {!lesson.grammar.length && <div className="rounded-[20px] border-2 border-dashed border-line px-5 py-8 text-center text-sm text-muted">Sách không có điểm ngữ pháp ở bài này.</div>}
-      {hasExamples && <span className="text-xs text-muted">Câu ví dụ dùng giọng đọc của trình duyệt (bộ ghi âm người thật chỉ có cho từ và âm tiết).</span>}
-      <Done done={done} onToggle={onToggle} label={done ? 'Đã xong ngữ pháp' : 'Đánh dấu đã xong ngữ pháp (+10)'} />
-    </Card>
+    <>
+      <ZhGrammarList points={lesson.grammar} />
+      <Card className="flex px-8 py-5">
+        <Done done={done} onToggle={onToggle} label={done ? 'Đã xong ngữ pháp' : 'Đánh dấu đã xong ngữ pháp (+10)'} />
+      </Card>
+    </>
   )
 }
 
