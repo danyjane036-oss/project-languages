@@ -119,6 +119,8 @@ Dùng lại các thành phần này, đừng viết lại:
 
 Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằng SVG, **giữ nguyên hình dáng**), `Heatmap.tsx` (lịch hoạt động), `JaGrammar.tsx` (ngữ pháp + bài đọc + luyện tập), `zh.tsx` (pinyin, chữ Hán, `ZhSentence`), `PhotoSection.tsx` (ảnh bài viết tay), `map.tsx` (bản đồ học từ `/ja/map`: `MapPin` nút trên bản đồ, `MapIcon`, `Furi`/`Mixed` chữ có furigana theo nút tắt/mở, `MapCredit` dòng ghi nguồn hình, không được bỏ).
 
+**Phần Elena tự ghi** (đồng bộ giữa các máy): `Corner.tsx` là hai thẻ "Link tài liệu" và "Ghi chú" ở trang mỗi ngoại ngữ (bảng `clips`), kèm `CornerJump` là nút nhảy xuống ở đầu trang. `Finds.tsx` là "Từ và câu bên ngoài" ở `/vocab` và `/en/vocabulary` (bảng `finds`, thẻ ôn có id `f:<id>`, bộ thẻ `mine` và `zmine`). Mỗi file có sẵn bộ chữ tiếng Việt và tiếng Anh. Thêm ngoại ngữ mới thì đặt `<Corner lang="…" />` vào trang của ngôn ngữ đó.
+
 **Phòng tiếng Anh** (`/en`, `/en/week/:n`, `/en/vocabulary`, `/en/grammar`; toàn bộ chữ bằng tiếng Anh), thành phần ở `en.tsx`: `PhrasePractice` (thẻ ôn / điền chỗ trống / tự viết câu, phím cách và 1–4), `PhraseRow`, `SaveButton`, `ChoiceList` (chọn từ), `DraftArea` / `DraftLine` (ô viết tự lưu, đếm từ), `Checks` (danh sách tự kiểm tra), `Timer`, `Recorder` / `Playback` (ghi âm, mỗi mã giữ một bản mới nhất). Màu kỹ năng ở `SKILLS`: từ vựng `sun`, nói `sky`, viết `pink`. Nội dung ở `src/data/en/`: thêm tuần mới vào `LESSONS` và đặt `ready: true` trong `WEEKS`. Góc Grammar để trống cho tới khi người dùng gửi danh sách.
 
 ## 8. Mẫu tương tác

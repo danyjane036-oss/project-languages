@@ -20,6 +20,7 @@ import {
   type ZhLesson,
 } from "../../lib/zh";
 import { Show3Toggle } from "../../components/zh";
+import { Corner, CornerJump } from "../../components/Corner";
 
 export const ZH_STAGES = [
   { key: "chars", name: "Chữ Hán", color: LANG_COLOR.zh },
@@ -142,6 +143,7 @@ export default function ZhOverview() {
               </button>
             ))}
           </div>
+          <CornerJump lang="zh" />
         </Card>
         <Card className="flex flex-[1_1_300px] flex-col gap-4 !bg-mint px-7 py-7">
           <span className="lbl !text-[#24423A]">Đang học</span>
@@ -208,6 +210,8 @@ export default function ZhOverview() {
           </Link>
         ))}
       </div>
+
+      <Corner lang="zh" />
 
       {tab === "pinyin" && (
         <Card className="flex flex-col gap-4 px-5 py-6 sm:px-8 sm:py-7">

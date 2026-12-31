@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { BackLink, Bar, Card, LANG_COLOR } from '../../components/ui'
 import { Btn, H2, PhrasePractice, PhraseRow } from '../../components/en'
+import { Finds } from '../../components/Finds'
 import { phrases, phraseThemes } from '../../data/en/phrases'
 import { cardId, duePhrases, isNew, warmUp } from '../../lib/en'
 import { useCardMap } from '../../lib/hooks'
@@ -53,6 +54,8 @@ export default function EnVocabulary() {
           </Btn>
         </Card>
       </div>
+
+      <Finds lang="en" />
 
       <div id="practise" className="-mb-5" />
       <Card className="flex flex-col gap-4 px-5 py-6 sm:px-8 sm:py-7">

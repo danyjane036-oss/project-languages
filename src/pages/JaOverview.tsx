@@ -6,6 +6,7 @@ import { useCardMap, useDueCount } from '../lib/hooks'
 import { kanjiGroupsOf, lessonsOf, topics, kanji as kanjiDb } from '../lib/ja'
 import { lessonProgress, useCurrentLesson, useLessonFlags } from '../lib/progress'
 import { setSetting } from '../lib/db'
+import { Corner, CornerJump } from '../components/Corner'
 import { READING_LINKS } from '../lib/links'
 
 const LEVELS = [
@@ -80,6 +81,7 @@ export default function JaOverview() {
               </button>
             ))}
           </div>
+          <CornerJump lang="ja" />
         </Card>
         <Card className="flex flex-[1_1_300px] flex-col gap-4 !bg-pink px-7 py-7">
           <span className="lbl !text-[#4A2830]">Đang học</span>
@@ -123,6 +125,8 @@ export default function JaOverview() {
           </Link>
         ))}
       </div>
+
+      <Corner lang="ja" />
 
       <Card className="flex flex-col gap-4 px-4 py-6 sm:gap-5 sm:px-8 sm:py-7">
         <div className="flex flex-wrap items-end justify-between gap-3 px-1 sm:px-0">

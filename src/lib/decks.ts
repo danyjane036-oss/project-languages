@@ -1,4 +1,5 @@
 import { db, getSetting, type Card } from './db'
+import { findCardId, listFinds } from './corner'
 import { applyEdit, exampleOf, getLesson, kanji as kanjiDb, kanjiGroups, lessons, topics, vocab, type Example } from './ja'
 import type { WordEdit } from './db'
 import { hanzi, lessonName, lessonView, zhWordClassText, wordsOfLesson, zhLesson, zhWord, zhWords, type ZhWord } from './zh'
@@ -67,6 +68,8 @@ export interface Item {
   hanviet: string
   sub?: string // dòng phụ (loại từ, On/Kun…)
   example?: Example
+  /** Từ hoặc câu tự ghi ở "Từ và câu bên ngoài" */
+  own?: 'word' | 'sentence'
   /** Tiếng Trung: chỉ có ở HSK 3.0 / từ HSK 2.0 không còn ở 3.0 cấp 1 */
   v3?: boolean
   not3?: boolean
@@ -182,6 +185,22 @@ export async function videoWordItems(): Promise<Item[]> {
   return out
 }
 
+/** Từ và câu tự ghi ở trang từ vựng. */
+async function findItems(lang: 'ja' | 'zh'): Promise<Item[]> {
+  return (await listFinds(lang)).map((f) => ({
+    cardId: findCardId(f),
+    lang,
+    kind: 'vocab',
+    own: f.kind,
+    front: f.text,
+    reading: f.reading,
+    readings: lang === 'ja' ? f.reading.split(/[/／、,]/).map(cleanReading).filter(Boolean) : [],
+    meaning: f.meaning,
+    hanviet: '',
+    sub: f.source,
+  }))
+}
+
 /** Lấy danh sách thẻ của một bộ. */
 export async function loadDeck(deck: string, edits: Map<string, WordEdit>, cards: Map<string, Card>): Promise<Item[]> {
   const [kind, ...rest] = deck.split(':')
@@ -194,13 +213,19 @@ export async function loadDeck(deck: string, edits: Map<string, WordEdit>, cards
       const l = zhLesson(Number(arg))
       return (l ? lessonView(l, await getSetting('zh.show3', true)).chars : []).map(hanziItem).filter((x): x is Item => !!x)
     }
+    case 'mine':
+      return findItems('ja')
+    case 'zmine':
+      return findItems('zh')
     case 'zstar':
-    case 'zdue':
+    case 'zdue': {
+      const own = new Map((await findItems('zh')).map((i) => [i.cardId, i]))
       return [...cards.values()]
         .filter((c) => c.lang === 'zh' && c.kind !== 'writing' && (kind === 'zstar' ? c.starred : c.state !== 'new' && c.due <= now))
         .sort((a, b) => a.due - b.due)
-        .map((c) => zhItemFromCardId(c.id))
+        .map((c) => own.get(c.id) ?? zhItemFromCardId(c.id))
         .filter((x): x is Item => !!x)
+    }
     case 'l':
       return (getLesson(arg)?.words ?? []).map((w) => vocabItem(w, edits))
     case 'lk':
@@ -211,18 +236,20 @@ export async function loadDeck(deck: string, edits: Map<string, WordEdit>, cards
       return topicItems(arg, edits)
     case 'video':
       return videoWordItems()
-    case 'star':
+    case 'star': {
+      const own = new Map((await findItems('ja')).map((i) => [i.cardId, i]))
       return [...cards.values()]
         .filter((c) => c.starred)
-        .map((c) => itemFromCardId(c.id, edits))
+        .map((c) => own.get(c.id) ?? itemFromCardId(c.id, edits))
         .filter((x): x is Item => !!x)
+    }
     case 'due':
     default: {
-      const vids = new Map((await videoWordItems()).map((i) => [i.cardId, i]))
+      const extra = new Map([...(await videoWordItems()), ...(await findItems('ja'))].map((i) => [i.cardId, i]))
       return [...cards.values()]
         .filter((c) => c.lang === 'ja' && c.state !== 'new' && c.due <= now)
         .sort((a, b) => a.due - b.due)
-        .map((c) => vids.get(c.id) ?? itemFromCardId(c.id, edits))
+        .map((c) => extra.get(c.id) ?? itemFromCardId(c.id, edits))
         .filter((x): x is Item => !!x)
     }
   }
@@ -250,6 +277,10 @@ export function deckName(deck: string): string {
     }
     case 't':
       return topics.find((t) => t.id === arg)?.name ?? 'Chủ đề'
+    case 'mine':
+      return 'Từ và câu bên ngoài'
+    case 'zmine':
+      return 'Tiếng Trung · từ và câu bên ngoài'
     case 'video':
       return 'Từ lưu từ video'
     case 'star':
