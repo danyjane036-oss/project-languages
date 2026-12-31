@@ -246,7 +246,7 @@ export default function HanziPage() {
 
       <Card className="flex flex-col gap-3 px-8 py-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <span className="lbl">Từ HSK 1–3 có chữ này</span>
+          <span className="lbl">Từ HSK 1–4 có chữ này</span>
           <PinyinOptions />
         </div>
         {words.map((w) => (

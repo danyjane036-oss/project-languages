@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Tạo dữ liệu tiếng Trung (HSK 1, HSK 2, HSK 3) cho trang 英花.
+"""Tạo dữ liệu tiếng Trung (HSK 1–4) cho trang 英花.
 
-Khung bài theo HSK 2.0 (HSK 1, 2: 15 bài; HSK 3: 20 bài; HSK 4: 20 bài đúng thứ tự HSK 标准教程 4 上/下); từ/ngữ pháp chỉ có ở HSK 3.0 cùng cấp được gắn nhãn "3.0".
+Khung bài theo HSK 2.0 (HSK 1, 2: 15 bài; HSK 3: 20 bài; HSK 4: 10 bài phần 1 của giáo trình HSK 4 mới, chuẩn 3.0); từ/ngữ pháp chỉ có ở HSK 3.0 cùng cấp được gắn nhãn "3.0".
 Bài khoá (texts*.json) tự soạn, chỉ dùng từ đã học; từ mới của bài được tô màu.
 
 Chạy:
@@ -50,6 +50,13 @@ PINYIN_FIX = [
     (re.compile(r"行李"), 0, "háng", "xíng"),
     (re.compile(r"不得不"), 1, "de", "dé"),
     (re.compile(r"(?<![^，。？！我你他她就])得(?=[打加管赶])"), 0, "de", "děi"),  # 得打针
+    (re.compile(r"也得(?=[早带把再回])"), 1, "de", "děi"),  # 说什么也得早起
+    (re.compile(r"也得(?=[早带把再回])"), 1, "dé", "děi"),
+    (re.compile(r"[慢心气兴]地(?=[，了说])"), 1, "dì", "de"),  # 高兴地说
+    (re.compile(r"[受加]得了"), 2, "le", "liǎo"),  # 受得了
+    (re.compile(r"睡不着"), 2, "zhe", "zháo"),
+    (re.compile(r"[很太多]长(?=[时，])"), 1, "zhǎng", "cháng"),
+    (re.compile(r"她种了"), 1, "zhǒng", "zhòng"),
     (re.compile(r"大夫"), 0, "dà", "dài"),
     (re.compile(r"大夫"), 1, "fū", "fu"),
 ]
@@ -208,9 +215,8 @@ def main():
                 hsk.setdefault(x["simplified"], x)
         for x in EXTRA.get(str(lv), []):
             hsk.setdefault(x["simplified"], x)
-    # từ chỉ có trong giáo trình (bản "S"): không thuộc danh sách HSK 1–4 nào
-    for x in json.load(open(repo / "complete.json", encoding="utf-8")) + EXTRA.get("sach", []):
-        hsk.setdefault(x["simplified"], x)
+    # từ giáo trình thêm ngoài danh sách HSK 4, hoặc nghĩa mới của từ đã học (bản "S")
+    sach = {x["simplified"]: x for x in EXTRA.get("sach", [])}
     hv = load_hanviet(Path(a.hanviet))
     overrides = json.loads((HERE / "zh" / "hanviet-overrides.json").read_text(encoding="utf-8"))
     jp_all = {k for k, v in json.load(open(a.kanjidb, encoding="utf-8")).items() if v.get("grade") or v.get("jlpt_new")}
@@ -234,10 +240,10 @@ def main():
             for l in (HERE / "zh" / tsv).read_text(encoding="utf-8").splitlines()
             if l and not l.startswith("#")
         ]
-        for w, num, vi, lesson, ver, *more in rows:
+        for w, num, vi, lesson, ver in rows:
             if (ver == "2") != (w in old):
                 raise SystemExit(f"Cột bản sai cho {w}: {ver}")
-            src = hsk.get(w)
+            src = (sach.get(w) if lv == 4 else None) or hsk.get(w)
             if not src:
                 raise SystemExit(f"Không có trong danh sách HSK: {w}")
             # chọn dạng có pinyin khớp (bỏ qua các dạng là họ, nghĩa cổ…)
@@ -248,7 +254,8 @@ def main():
             trad = form["traditional"] if len(form["traditional"]) == len(w) else w
             syls = char_syllables(w, num)
             gl = int(lesson) + off
-            has_audio = (audio / "hsk" / f"cmn-{w}.mp3").exists()
+            # chữ nhiều âm: bản ghi âm có thể là âm khác, nên ghép từ âm tiết
+            has_audio = (audio / "hsk" / f"cmn-{w}.mp3").exists() and not (lv == 4 and w in "种倒重转")
             if has_audio:
                 shutil.copy(audio / "hsk" / f"cmn-{w}.mp3", pub / "audio" / "words" / f"{w}.mp3")
             hv_word = []
@@ -270,9 +277,10 @@ def main():
                         "words": [],
                         "lesson": gl,
                         "level": lv,
-                        "v3": True,
+                        "v3": lv < 4,
                     }
-                chars[ch]["words"].append(w)
+                if w not in chars[ch]["words"]:
+                    chars[ch]["words"].append(w)
                 if ver == "2" and chars[ch]["level"] == lv:
                     chars[ch]["v3"] = False  # chữ Hán có trong ít nhất một từ HSK 2.0 của bài
             words.append(
@@ -290,10 +298,9 @@ def main():
                     "lesson": gl,
                     "level": lv,
                     "audio": has_audio,
-                    "v3": ver == "3",
-                    "not3": w not in new and ver == "2",
+                    "v3": ver == "3" and lv < 4,  # HSK 4 theo giáo trình 3.0 nên không tách phần 2.0 / 3.0
+                    "not3": w not in new and ver == "2" and lv < 4,
                     "order": len(words),
-                    **({"book": True} if more and more[0] == "S" else {}),
                 }
             )
 
@@ -368,7 +375,7 @@ def main():
         syl_list.append(name)
 
     for L in lessons:
-        L["words"] = [w["id"] for w in sorted(words, key=lambda w: (w["level"] == 4 and not w.get("book"), w["v3"])) if w["lesson"] == L["n"]]
+        L["words"] = [w["id"] for w in sorted(words, key=lambda w: w["v3"]) if w["lesson"] == L["n"]]
         L["chars"] = [c for c, v in sorted(chars.items(), key=lambda kv: kv[1]["v3"]) if v["lesson"] == L["n"]]
 
     (out / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=0), encoding="utf-8")

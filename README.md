@@ -24,7 +24,7 @@ python3 scripts/build_ja_data.py --vocab tuvung.xlsx --kanji-n5 kanji_n5.xlsx --
 
 Id từ vựng dựa trên nội dung (cấp-bài-từ) nên tiến độ không mất khi nhập lại.
 
-## Cập nhật dữ liệu tiếng Trung (HSK 1, HSK 2, HSK 3)
+## Cập nhật dữ liệu tiếng Trung (HSK 1–4)
 
 ```bash
 pip install pypinyin
@@ -33,6 +33,8 @@ python3 scripts/build_zh_data.py --hsk-repo <complete-hsk-vocabulary> --hanviet 
 ```
 
 Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, `scripts/zh/hsk2-vi.tsv`, `scripts/zh/hsk3-vi.tsv`; ngữ pháp + bài luyện trong `scripts/zh/lessons.json` (HSK 1), `scripts/zh/lessons2.json` (HSK 2, bài số 16–30), `scripts/zh/lessons3.json` (HSK 3, bài số 31–50); bài khoá trong `scripts/zh/texts1.json`, `texts2.json`, `texts3.json`. Script tự tô màu từ mới của bài trong bài khoá và báo từ chưa học (thêm `--check`).
+
+HSK 4 (bài số 51–60) theo thứ tự bài, từ và điểm ngữ pháp phần 1 của giáo trình HSK 4 mới (3.0): `hsk4-vi.tsv`, `lessons4.json`, `texts4.json`; từ HSK 4 chưa vào bài nào để ở `hsk4-con-lai.tsv`. Phần Đọc hiểu, Nghe và Viết đoạn nằm trong `skills4.json`, thêm vào `lessons.json` bằng `python3 scripts/build_zh_skills.py` (chạy sau `build_zh_data.py` và `build_zh_reading.py`).
 
 ## Cập nhật ngữ pháp tiếng Nhật (N5, N4)
 

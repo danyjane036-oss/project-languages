@@ -1,204 +1,759 @@
 {
  "51": {
-  "title": "简单的爱情",
+  "title": "我们来中国学习了",
   "parts": [
    {
-    "scene": "Hai người bạn nói chuyện",
+    "scene": "Ngày nhập học",
     "lines": [
      [
       "A",
-      "听说你有男朋友了？他怎么样？",
-      "Nghe nói cậu có bạn trai rồi à? Anh ấy thế nào?"
+      "你好！我是来入学的。请问，要带什么证件？",
+      "Chào bạn! Mình đến làm thủ tục nhập học. Cho hỏi cần mang giấy tờ gì?"
      ],
      [
       "B",
-      "他不仅很聪明，而且性格很好，从来不生气。",
-      "Anh ấy không chỉ thông minh mà tính còn rất tốt, chẳng bao giờ tức giận."
+      "带上护照、签证和学校的通知就可以了。你学什么专业？",
+      "Mang hộ chiếu, visa và giấy báo của trường là được. Bạn học ngành gì?"
      ],
      [
       "A",
-      "你们是怎么认识的？",
-      "Hai người quen nhau thế nào?"
+      "我来读硕士，专业是国际贸易。你呢？",
+      "Mình đến học thạc sĩ, ngành thương mại quốc tế. Còn bạn?"
      ],
      [
       "B",
-      "他刚来我们公司的时候，我们常常一起加班，慢慢就熟悉了。",
-      "Hồi anh ấy mới vào công ty, bọn mình hay tăng ca cùng nhau, dần dần thành thân."
+      "我读本科，学的是教育。我将来想当中文教师。",
+      "Mình học đại học, ngành giáo dục. Sau này mình muốn làm giáo viên tiếng Trung."
      ],
      [
       "A",
-      "他最吸引你的是什么？",
-      "Điều gì ở anh ấy hấp dẫn cậu nhất?"
+      "太好了！我刚来，对这里的生活还不太适应。",
+      "Hay quá! Mình mới đến, chưa quen cuộc sống ở đây lắm."
      ],
      [
       "B",
-      "他很幽默，也很浪漫。即使工作很累，他也会跟我开玩笑。",
-      "Anh ấy hài hước, lại lãng mạn. Dù làm việc rất mệt anh ấy vẫn đùa với mình."
-     ],
-     [
-      "A",
-      "真羡慕你们俩！",
-      "Ghen tị với hai người quá!"
+      "别担心，要是有任何问题，你就来找我。",
+      "Đừng lo, nếu có bất cứ vấn đề gì thì cứ đến tìm mình."
      ]
     ]
    },
    {
-    "scene": "Hỏi mẹ về bố",
+    "scene": "Nói chuyện ở nhà ăn",
     "lines": [
      [
       "A",
-      "妈妈，爸爸给你的第一印象怎么样？",
-      "Mẹ ơi, ấn tượng đầu tiên của mẹ về bố thế nào?"
+      "你为什么来中国读研究生？",
+      "Sao cậu lại đến Trung Quốc học cao học?"
      ],
      [
       "B",
-      "印象很深。那天他太着急了，把茶放在了自己的帽子里。",
-      "Ấn tượng sâu lắm. Hôm đó bố cuống quá, đặt cả trà vào mũ của mình."
+      "一方面，我想学习更多的专业知识；另一方面，会中文的人更容易找到工作。",
+      "Một mặt mình muốn học thêm kiến thức chuyên ngành, mặt khác người biết tiếng Trung dễ tìm việc hơn."
      ],
      [
       "A",
-      "你们结婚二十年了，还是这么浪漫。",
-      "Bố mẹ cưới nhau hai mươi năm rồi mà vẫn lãng mạn thế."
+      "我想申请奖学金，这样能减轻经济压力。",
+      "Mình muốn xin học bổng, như vậy sẽ giảm được áp lực kinh tế."
      ],
      [
       "B",
-      "幸福很简单：在生活上互相照顾，也接受他的缺点。",
-      "Hạnh phúc đơn giản lắm: chăm sóc nhau trong cuộc sống, và chấp nhận cả khuyết điểm của bố."
+      "我也想申请。材料准备好了吗？",
+      "Mình cũng muốn xin. Cậu chuẩn bị xong hồ sơ chưa?"
+     ],
+     [
+      "A",
+      "还没有。对了，这个周末有国际学生的交流活动，你去吗？",
+      "Chưa. À, cuối tuần này có buổi giao lưu của sinh viên quốc tế, cậu đi không?"
+     ],
+     [
+      "B",
+      "去！通过这些活动，我认识了很多朋友。",
+      "Đi chứ! Nhờ những hoạt động này mà mình quen được nhiều bạn."
+     ]
+    ]
+   }
+  ]
+ },
+ "52": {
+  "title": "租到了合适的房子",
+  "parts": [
+   {
+    "scene": "Đi xem nhà",
+    "lines": [
+     [
+      "A",
+      "您好，我想看看您出租的房子。",
+      "Chào cô, cháu muốn xem căn nhà cô cho thuê."
+     ],
+     [
+      "B",
+      "请进。这是客厅，厨房在左边。房间不大，不过很亮。",
+      "Mời vào. Đây là phòng khách, bếp ở bên trái. Phòng không to nhưng rất sáng."
+     ],
+     [
+      "A",
+      "位置也很好，离地铁站很近。周围热闹吗？",
+      "Vị trí cũng tốt, gần ga tàu điện ngầm. Xung quanh có ồn ào không ạ?"
+     ],
+     [
+      "B",
+      "平常很安静，周末热闹一点儿。",
+      "Ngày thường rất yên tĩnh, cuối tuần thì nhộn nhịp hơn một chút."
+     ],
+     [
+      "A",
+      "房租是多少？",
+      "Tiền thuê bao nhiêu ạ?"
+     ],
+     [
+      "B",
+      "一个月三千。这个价格并不高，你可以再想一想。",
+      "Ba nghìn một tháng. Giá này không hề cao, cháu có thể nghĩ thêm."
+     ],
+     [
+      "A",
+      "好，我决定了就给您打电话。",
+      "Vâng, quyết định xong cháu sẽ gọi cho cô."
+     ],
+     [
+      "B",
+      "别着急，想好了告诉我就是了。",
+      "Không vội, nghĩ kỹ rồi báo cô là được."
+     ]
+    ]
+   },
+   {
+    "scene": "Bạn hỏi chuyện thuê nhà",
+    "lines": [
+     [
+      "A",
+      "听说你毕业以后就搬家了，顺利吗？",
+      "Nghe nói tốt nghiệp xong cậu chuyển nhà luôn, có suôn sẻ không?"
+     ],
+     [
+      "B",
+      "很顺利。我在网上查找了一个星期，找到了现在的房子。",
+      "Rất suôn sẻ. Mình tìm trên mạng một tuần thì được căn nhà bây giờ."
+     ],
+     [
+      "A",
+      "怎么没租离公司近一点儿的？",
+      "Sao không thuê chỗ gần công ty hơn?"
+     ],
+     [
+      "B",
+      "由于那边很热闹，房租也高，恐怕要用我一半的工资。",
+      "Vì bên đó sầm uất, tiền thuê cũng cao, e là tốn mất một nửa tiền lương của mình."
+     ],
+     [
+      "A",
+      "东西都收拾好了吗？",
+      "Đồ đạc dọn xong hết chưa?"
+     ],
+     [
+      "B",
+      "基本上收拾好了，就是客厅里还少一台电视。",
+      "Về cơ bản xong rồi, chỉ là phòng khách còn thiếu một cái ti vi."
+     ]
+    ]
+   }
+  ]
+ },
+ "53": {
+  "title": "手机扫一下",
+  "parts": [
+   {
+    "scene": "Thanh toán ở siêu thị",
+    "lines": [
+     [
+      "A",
+      "您好，一共八十五块。现金还是扫码？",
+      "Xin chào, tổng cộng 85 tệ. Tiền mặt hay quét mã ạ?"
+     ],
+     [
+      "B",
+      "可以用手机支付吗？我刚下载了支付宝。",
+      "Trả bằng điện thoại được không? Tôi vừa tải Alipay."
+     ],
+     [
+      "A",
+      "可以，您用手机扫一下这儿就行。",
+      "Được ạ, anh quét điện thoại vào đây là xong."
+     ],
+     [
+      "B",
+      "好了吗？这么快！",
+      "Xong rồi à? Nhanh thế!"
+     ],
+     [
+      "A",
+      "好了。现在很多人出门甚至不带钱包。",
+      "Xong rồi ạ. Bây giờ nhiều người ra đường thậm chí không mang ví."
+     ],
+     [
+      "B",
+      "方便是方便，就是手机不能没电。",
+      "Tiện thì tiện thật, chỉ là điện thoại không được hết pin."
+     ]
+    ]
+   },
+   {
+    "scene": "Nói về mua hàng qua mạng",
+    "lines": [
+     [
+      "A",
+      "你的快递又到了？你买了什么？",
+      "Hàng của cậu lại đến à? Cậu mua gì thế?"
+     ],
+     [
+      "B",
+      "一个包，正好我需要。网购不仅便宜，而且送货很快。",
+      "Một cái túi, đúng thứ mình đang cần. Mua trên mạng không chỉ rẻ mà giao hàng còn nhanh."
+     ],
+     [
+      "A",
+      "我不太放心。那些软件要很多个人信息，能保证安全吗？",
+      "Mình không yên tâm lắm. Mấy ứng dụng đó đòi nhiều thông tin cá nhân, có đảm bảo an toàn không?"
+     ],
+     [
+      "B",
+      "现在有法律保护个人信息。你别随便告诉别人密码就行。",
+      "Bây giờ có luật bảo vệ thông tin cá nhân. Cậu đừng tuỳ tiện cho người khác biết mật khẩu là được."
+     ],
+     [
+      "A",
+      "要是买的东西不合适呢？",
+      "Thế nếu đồ mua không vừa thì sao?"
+     ],
+     [
+      "B",
+      "直接寄回去就是了。上次的鞋太小，于是我换了一双大的。",
+      "Gửi trả lại luôn là được. Lần trước giày nhỏ quá, thế là mình đổi đôi to hơn."
+     ]
+    ]
+   }
+  ]
+ },
+ "54": {
+  "title": "很高兴能帮到你",
+  "parts": [
+   {
+    "scene": "Xách đồ giúp hàng xóm",
+    "lines": [
+     [
+      "A",
+      "奶奶，您的袋子这么重，我帮您提吧。",
+      "Bà ơi, túi của bà nặng thế, để cháu xách giúp bà."
+     ],
+     [
+      "B",
+      "太感谢你了！我老了，没有力气了。",
+      "Cảm ơn cháu nhiều quá! Bà già rồi, không còn sức nữa."
+     ],
+     [
+      "A",
+      "您别客气。您怎么买了这么多东西？",
+      "Bà đừng khách sáo. Sao bà mua nhiều đồ thế ạ?"
+     ],
+     [
+      "B",
+      "女儿明天回来，我想多做几个菜。你不用去上班吗？",
+      "Mai con gái bà về, bà muốn nấu thêm vài món. Cháu không phải đi làm à?"
+     ],
+     [
+      "A",
+      "来得及，再说邻居之间就要互相帮助。",
+      "Kịp ạ, vả lại hàng xóm với nhau thì phải giúp nhau chứ."
+     ],
+     [
+      "B",
+      "你真好！明天来我家吃饭吧，菜多，我们吃不了。",
+      "Cháu tốt quá! Mai sang nhà bà ăn cơm nhé, nhiều món lắm, nhà bà ăn không hết."
+     ]
+    ]
+   },
+   {
+    "scene": "Đi làm bằng gì?",
+    "lines": [
+     [
+      "A",
+      "你今天怎么骑电动车来的？",
+      "Sao hôm nay cậu đi xe điện đến?"
+     ],
+     [
+      "B",
+      "这几天路上车太多，坐公交车往往来不及。",
+      "Mấy hôm nay đường đông xe quá, đi xe buýt thường không kịp."
+     ],
+     [
+      "A",
+      "电动车速度快吗？",
+      "Xe điện có nhanh không?"
+     ],
+     [
+      "B",
+      "不慢，再说既省钱又方便。",
+      "Không chậm, vả lại vừa tiết kiệm vừa tiện."
+     ],
+     [
+      "A",
+      "充电要多少钱？",
+      "Sạc điện hết bao nhiêu tiền?"
+     ],
+     [
+      "B",
+      "公司楼下可以免费充电。你要是想买，我顺便帮你问问。",
+      "Dưới công ty sạc miễn phí được. Nếu cậu muốn mua, mình tiện thể hỏi giúp cho."
+     ]
+    ]
+   }
+  ]
+ },
+ "55": {
+  "title": "“不怕辣”和“怕不辣”",
+  "parts": [
+   {
+    "scene": "Gọi món ở quán ăn",
+    "lines": [
+     [
+      "A",
+      "你能吃辣吗？这家店的菜够辣的。",
+      "Cậu ăn cay được không? Món của quán này cay ra phết đấy."
+     ],
+     [
+      "B",
+      "没问题，我不怕辣，就怕不辣！",
+      "Không vấn đề, mình không sợ cay, chỉ sợ không cay thôi!"
+     ],
+     [
+      "A",
+      "那我们点一个水煮鱼，再要一个酸辣汤。",
+      "Vậy mình gọi một món cá nấu cay, thêm một bát canh chua cay."
+     ],
+     [
+      "B",
+      "两个人，三个菜够了吗？",
+      "Hai người, ba món đủ chưa?"
+     ],
+     [
+      "A",
+      "够了，不够再点。今天我请客。",
+      "Đủ rồi, thiếu thì gọi thêm. Hôm nay mình mời."
+     ],
+     [
+      "B",
+      "别客气，我们还是各付各的吧。",
+      "Đừng khách sáo, mình cứ ai trả phần người nấy đi."
+     ]
+    ]
+   },
+   {
+    "scene": "Lần đầu đến nhà bạn Trung Quốc ăn cơm",
+    "lines": [
+     [
+      "A",
+      "明天我去中国朋友家聚餐，要注意什么？",
+      "Mai tớ đến nhà bạn Trung Quốc ăn cơm, cần chú ý gì?"
+     ],
+     [
+      "B",
+      "座位很重要。等主人安排好了，你再坐。",
+      "Chỗ ngồi rất quan trọng. Đợi chủ nhà sắp xếp xong cậu hãy ngồi."
+     ],
+     [
+      "A",
+      "有什么顺序吗？",
+      "Có thứ tự gì không?"
+     ],
+     [
+      "B",
+      "按照年龄，请老人先坐。正式的聚餐都很重视这一点。",
+      "Theo tuổi tác, mời người già ngồi trước. Những bữa tiệc trang trọng đều rất coi trọng điểm này."
+     ],
+     [
+      "A",
+      "主人给我倒茶的时候呢？",
+      "Còn lúc chủ nhà rót trà cho tớ thì sao?"
+     ],
+     [
+      "B",
+      "说“谢谢”就行。最重要的是尊重别人。",
+      "Nói “cảm ơn” là được. Quan trọng nhất là tôn trọng người khác."
+     ]
+    ]
+   }
+  ]
+ },
+ "56": {
+  "title": "我陪你去看病",
+  "parts": [
+   {
+    "scene": "Bạn cùng phòng bị ốm",
+    "lines": [
+     [
+      "A",
+      "你怎么还没起床？哪儿不舒服？",
+      "Sao cậu vẫn chưa dậy? Khó chịu ở đâu à?"
+     ],
+     [
+      "B",
+      "我咳嗽得很厉害，出了一身汗，难受极了。",
+      "Mình ho dữ lắm, mồ hôi ra khắp người, khó chịu vô cùng."
+     ],
+     [
+      "A",
+      "你的脸很红，体温一定很高。赶快去医院吧，我陪你去。",
+      "Mặt cậu đỏ lắm, chắc là sốt cao rồi. Mau đi bệnh viện đi, mình đi cùng cậu."
+     ],
+     [
+      "B",
+      "你下午还有课，让你陪我，真不好意思。",
+      "Chiều cậu còn có tiết, để cậu đi cùng thật ngại quá."
+     ],
+     [
+      "A",
+      "咱们是朋友，有什么好客气的！",
+      "Bọn mình là bạn bè, có gì mà phải khách sáo!"
+     ],
+     [
+      "B",
+      "那我先洗洗脸，咱们十分钟以后走。",
+      "Vậy mình rửa mặt đã, mười phút nữa mình đi."
+     ]
+    ]
+   },
+   {
+    "scene": "Ở bệnh viện",
+    "lines": [
+     [
+      "A",
+      "您好，请先写一下这张表：姓名、性别和国籍。",
+      "Chào bạn, mời bạn điền tờ này trước: họ tên, giới tính và quốc tịch."
+     ],
+     [
+      "B",
+      "写好了。然后呢？",
+      "Tôi viết xong rồi. Sau đó thì sao ạ?"
+     ],
+     [
+      "A",
+      "去那边排队挂号，医生好了解您的情况。",
+      "Bạn sang bên kia xếp hàng lấy số, để bác sĩ còn nắm được tình hình của bạn."
+     ],
+     [
+      "B",
+      "护士，我要打针吗？我最怕打针。",
+      "Chị y tá ơi, tôi có phải tiêm không? Tôi sợ tiêm nhất."
+     ],
+     [
+      "A",
+      "如果不严重，按时吃药就行。打针也没什么好怕的。",
+      "Nếu không nặng thì uống thuốc đúng giờ là được. Tiêm cũng chẳng có gì phải sợ."
+     ],
+     [
+      "B",
+      "谢谢您，我感觉好多了。",
+      "Cảm ơn chị, tôi thấy đỡ hơn nhiều rồi."
      ]
     ]
    }
   ]
  },
  "57": {
-  "title": "最好的医生是自己",
+  "title": "在工作中学习",
   "parts": [
    {
-    "scene": "Ở phòng khám",
+    "scene": "Trước chuyến công tác đầu tiên",
     "lines": [
      [
       "A",
-      "大夫，我肚子疼，全身都不舒服。",
-      "Bác sĩ ơi, tôi đau bụng, khắp người khó chịu."
+      "经理，打扰一下。出差的计划我写好了，您看看。",
+      "Giám đốc, xin phép làm phiền ạ. Kế hoạch đi công tác em viết xong rồi, anh xem giúp."
      ],
      [
       "B",
-      "咳嗽吗？先看看体温吧。",
-      "Có ho không? Xem nhiệt độ trước nhé."
+      "内容不错。不过在时间安排方面，还要改一改。",
+      "Nội dung khá tốt. Nhưng về mặt sắp xếp thời gian thì cần sửa thêm."
      ],
      [
       "A",
-      "咳嗽，昨天晚上也没睡好。",
-      "Có ho, tối qua cũng không ngủ được."
+      "您觉得哪儿有问题？",
+      "Anh thấy chỗ nào có vấn đề ạ?"
      ],
      [
       "B",
-      "体温有点儿高，估计是感冒了，不太严重。",
-      "Hơi sốt, chắc là cảm rồi, không nặng lắm."
+      "既然只去三天，就应该提前跟客户联系好。",
+      "Đã chỉ đi ba ngày thì nên liên hệ trước với khách hàng."
      ],
      [
       "A",
-      "要吃药吗？",
-      "Có phải uống thuốc không ạ?"
+      "明白了。我今天就给他们打电话。",
+      "Em hiểu rồi ạ. Hôm nay em sẽ gọi cho họ ngay."
      ],
      [
       "B",
-      "既要吃药，也要好好休息。要是明天还不舒服，就再来找我。",
-      "Vừa phải uống thuốc, vừa phải nghỉ ngơi. Nếu mai vẫn khó chịu thì lại đến tìm tôi."
+      "好。这是你第一次出差，多听听客户的看法，积累经验。",
+      "Tốt. Đây là chuyến công tác đầu tiên của em, nghe nhiều ý kiến khách hàng để tích luỹ kinh nghiệm nhé."
      ]
     ]
    },
    {
-    "scene": "Buổi sáng ở công viên",
+    "scene": "Sau khi đi công tác về",
     "lines": [
      [
       "A",
-      "老李，你每天早上都来散步啊？",
-      "Ông Lý, sáng nào ông cũng đi dạo à?"
+      "这次出差怎么样？任务完成了吗？",
+      "Chuyến công tác lần này thế nào? Hoàn thành nhiệm vụ chưa?"
      ],
      [
       "B",
-      "对，这里空气好。每天散散步，身体越来越好。",
-      "Ừ, ở đây không khí tốt. Ngày nào cũng đi dạo một chút, người khoẻ hẳn ra."
+      "完成了，就是开始的时候有点儿困难。",
+      "Xong rồi, chỉ là lúc đầu hơi khó khăn."
      ],
      [
       "A",
-      "我也想减肥，可是工作太辛苦，来不及锻炼。",
-      "Tôi cũng muốn giảm cân, mà công việc vất vả quá, không kịp tập."
+      "什么困难？",
+      "Khó khăn gì?"
      ],
      [
       "B",
-      "别等身体出现了问题再后悔。",
-      "Đừng để sức khoẻ có vấn đề rồi mới hối hận."
+      "拿介绍产品来说，我光说优点，客户不太相信。",
+      "Lấy việc giới thiệu sản phẩm mà nói, mình toàn nói ưu điểm, khách không tin lắm."
      ],
      [
       "A",
-      "你说得对。明天早上我也来，我们一起跑跑步、聊聊天儿。",
-      "Ông nói đúng. Sáng mai tôi cũng đến, mình cùng chạy bộ, trò chuyện nhé."
+      "后来呢？",
+      "Rồi sau đó?"
+     ],
+     [
+      "B",
+      "后来我把缺点也说清楚了，效果一下就好了。这次出差使我学到了很多。",
+      "Sau đó mình nói rõ cả nhược điểm, hiệu quả tốt lên ngay. Chuyến công tác này giúp mình học được rất nhiều."
      ]
     ]
    }
   ]
  },
- "64": {
-  "title": "保护地球母亲",
+ "58": {
+  "title": "该放松时就放松",
   "parts": [
    {
-    "scene": "Mang túi đi mua đồ",
+    "scene": "Khuyên bạn đừng làm việc quá sức",
     "lines": [
      [
       "A",
-      "你怎么不用塑料袋了？",
-      "Sao cậu không dùng túi ni lông nữa?"
+      "你怎么又熬夜了？眼睛这么红。",
+      "Sao cậu lại thức khuya nữa? Mắt đỏ thế kia."
      ],
      [
       "B",
-      "塑料袋会污染环境。我自己带了一个袋子，够用了。",
-      "Túi ni lông gây ô nhiễm môi trường. Mình tự mang một cái túi, đủ dùng rồi."
+      "没办法，这个项目很紧张，我天天加班。",
+      "Biết làm sao được, dự án này gấp lắm, ngày nào mình cũng tăng ca."
      ],
      [
       "A",
-      "一个人的作用太小了吧？",
-      "Tác dụng của một người nhỏ quá nhỉ?"
+      "不管多忙，都要休息，否则工作效率会下降。",
+      "Dù bận thế nào cũng phải nghỉ, nếu không hiệu suất làm việc sẽ giảm."
      ],
      [
       "B",
-      "既然大家都知道污染很严重，就应该从自己开始。",
-      "Ai cũng biết ô nhiễm nghiêm trọng thì nên bắt đầu từ chính mình."
+      "你说得对。我最近看什么都记不住。",
+      "Cậu nói đúng. Dạo này mình đọc gì cũng không nhớ."
      ],
      [
       "A",
-      "你说得对。我以后也少开车，乘坐地铁上班。",
-      "Cậu nói đúng. Sau này mình cũng ít lái xe, đi làm bằng tàu điện ngầm."
+      "这个周末暂停工作，我们去郊区玩吧。",
+      "Cuối tuần này tạm dừng công việc, mình đi ngoại ô chơi đi."
+     ],
+     [
+      "B",
+      "好主意！我也该放松一下了。",
+      "Ý hay đấy! Mình cũng nên thư giãn một chút rồi."
      ]
     ]
    },
    {
-    "scene": "Giờ học về môi trường",
+    "scene": "Đi leo Trường Thành",
     "lines": [
      [
       "A",
-      "为了保护地球，我们能做些什么？",
-      "Để bảo vệ Trái Đất, chúng ta làm được gì?"
+      "呀，长城的风景真美丽！",
+      "Ôi, phong cảnh Trường Thành đẹp quá!"
      ],
      [
       "B",
-      "别把空盒子、塑料袋什么的随便扔掉，减少垃圾。",
-      "Đừng vứt bừa hộp rỗng, túi ni lông các thứ, giảm bớt rác."
+      "是啊，有山有树。跟市区相比，这里也安静多了。",
+      "Đúng thế, có núi có cây. So với nội thành, ở đây cũng yên tĩnh hơn nhiều."
      ],
      [
       "A",
-      "说得好，还有呢？",
-      "Nói hay lắm, còn gì nữa?"
+      "戴上帽子吧，今天太阳很大。",
+      "Đội mũ vào đi, hôm nay nắng to lắm."
      ],
      [
       "B",
-      "以前我们小区很脏，于是我和朋友们周末一起打扫，还放了两个新的垃圾桶。",
-      "Trước đây khu em rất bẩn, thế là cuối tuần em cùng các bạn dọn dẹp, còn đặt thêm hai thùng rác mới."
+      "谢谢你提醒我。明天我们去哪儿？",
+      "Cảm ơn cậu nhắc mình. Mai mình đi đâu?"
      ],
      [
       "A",
-      "作为学生，你们做得很好！我们要鼓励更多的人参加。",
-      "Là học sinh mà các em làm rất tốt! Chúng ta phải khuyến khích nhiều người tham gia hơn."
+      "去参观故宫吧，来首都一定要去看看。",
+      "Đi tham quan Cố Cung đi, đến thủ đô nhất định phải đi xem."
+     ],
+     [
+      "B",
+      "好，明天我们乘坐地铁去，否则路上要花很长时间。",
+      "Được, mai mình đi tàu điện ngầm, nếu không đi đường mất rất nhiều thời gian."
+     ]
+    ]
+   }
+  ]
+ },
+ "59": {
+  "title": "遇见你，刚刚好",
+  "parts": [
+   {
+    "scene": "Kể chuyện quen nhau",
+    "lines": [
+     [
+      "A",
+      "你和你爱人是怎么认识的？",
+      "Cậu và chồng quen nhau thế nào?"
+     ],
+     [
+      "B",
+      "五年前，我们一起负责一个活动。当时我对他的印象并不好。",
+      "Năm năm trước, bọn mình cùng phụ trách một hoạt động. Lúc đó ấn tượng của mình về anh ấy không hề tốt."
+     ],
+     [
+      "A",
+      "为什么？",
+      "Vì sao?"
+     ],
+     [
+      "B",
+      "他从来不笑。后来我才发现，他其实很幽默，也很有责任感。",
+      "Anh ấy chẳng bao giờ cười. Sau này mình mới phát hiện thật ra anh ấy rất hài hước, lại có tinh thần trách nhiệm."
+     ],
+     [
+      "A",
+      "他做过什么浪漫的事吗？",
+      "Anh ấy từng làm chuyện gì lãng mạn chưa?"
+     ],
+     [
+      "B",
+      "有一次我心情不好，我不说他也知道，马上给我买了巧克力。",
+      "Có lần tâm trạng mình không tốt, mình không nói anh ấy cũng biết, liền mua sô cô la cho mình."
+     ]
+    ]
+   },
+   {
+    "scene": "Giận nhau với bạn thân",
+    "lines": [
+     [
+      "A",
+      "你和小月怎么了？你们的感情不是一直很好吗？",
+      "Cậu với Tiểu Nguyệt làm sao thế? Tình cảm hai cậu vẫn luôn tốt mà?"
+     ],
+     [
+      "B",
+      "我们昨天都生气了。尽管是小事，可是我很难过。",
+      "Hôm qua hai đứa đều giận nhau. Mặc dù là chuyện nhỏ nhưng mình rất buồn."
+     ],
+     [
+      "A",
+      "朋友间要相互理解。耐心听听对方的想法吧。",
+      "Bạn bè với nhau phải thông cảm cho nhau. Kiên nhẫn nghe suy nghĩ của bạn ấy đi."
+     ],
+     [
+      "B",
+      "你说得对，她一直很支持我。",
+      "Cậu nói đúng, bạn ấy vẫn luôn ủng hộ mình."
+     ],
+     [
+      "A",
+      "别错过这么好的朋友。",
+      "Đừng để lỡ mất một người bạn tốt như thế."
+     ],
+     [
+      "B",
+      "嗯，我现在就去找她。",
+      "Ừ, mình đi tìm bạn ấy ngay đây."
+     ]
+    ]
+   }
+  ]
+ },
+ "60": {
+  "title": "南方不懂北方的冷",
+  "parts": [
+   {
+    "scene": "Chuẩn bị đi Cáp Nhĩ Tân",
+    "lines": [
+     [
+      "A",
+      "寒假我想去哈尔滨看雪，你去过吗？",
+      "Nghỉ đông mình muốn đi Cáp Nhĩ Tân ngắm tuyết, cậu đi bao giờ chưa?"
+     ],
+     [
+      "B",
+      "去过。那里冬天零下二十多度，你受得了吗？",
+      "Đi rồi. Mùa đông ở đó âm hơn hai mươi độ, cậu chịu được không?"
+     ],
+     [
+      "A",
+      "没问题，我有的是厚衣服。",
+      "Không sao, mình có đầy áo dày."
+     ],
+     [
+      "B",
+      "在广州穿的衣服不够厚。你说什么也得再买一件。",
+      "Quần áo mặc ở Quảng Châu không đủ dày đâu. Dù thế nào cậu cũng phải mua thêm một chiếc."
+     ],
+     [
+      "A",
+      "这么冷，房间里怎么办？",
+      "Lạnh thế thì trong phòng làm sao?"
+     ],
+     [
+      "B",
+      "别担心，房间里很暖和，甚至可以穿短裤。",
+      "Đừng lo, trong phòng rất ấm, thậm chí mặc quần đùi được."
+     ]
+    ]
+   },
+   {
+    "scene": "Phân loại rác",
+    "lines": [
+     [
+      "A",
+      "小伙子，垃圾要分类，别都放在一起。",
+      "Cháu ơi, rác phải phân loại, đừng bỏ chung một chỗ."
+     ],
+     [
+      "B",
+      "不好意思，我刚搬来，还不习惯。",
+      "Cháu xin lỗi, cháu mới chuyển đến, chưa quen ạ."
+     ],
+     [
+      "A",
+      "没关系。你看，绿色的放食物，黄色的放纸和瓶子。",
+      "Không sao. Cháu xem, thùng xanh lá bỏ thức ăn, thùng vàng bỏ giấy và chai lọ."
+     ],
+     [
+      "B",
+      "明白了。分类以后，这些东西还能再次使用吧？",
+      "Cháu hiểu rồi. Phân loại xong, những thứ này còn dùng lại được đúng không ạ?"
+     ],
+     [
+      "A",
+      "对，这样既环保，又不浪费资源。",
+      "Đúng, như vậy vừa bảo vệ môi trường, vừa không lãng phí tài nguyên."
+     ],
+     [
+      "B",
+      "谢谢您！我以后一定注意。",
+      "Cảm ơn bác! Sau này cháu nhất định sẽ chú ý."
      ]
     ]
    }

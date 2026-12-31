@@ -82,7 +82,7 @@ function DeckPicker({ lang }: { lang: 'ja' | 'zh' }) {
           </span>
           <div className="flex flex-col gap-2">
             <span className="lbl">Flashcard</span>
-            <h1 className="m-0 text-3xl font-extrabold sm:text-4xl">{zh ? 'Tiếng Trung · HSK 1–3' : 'Từ vựng & Kanji'}</h1>
+            <h1 className="m-0 text-3xl font-extrabold sm:text-4xl">{zh ? 'Tiếng Trung · HSK 1–4' : 'Từ vựng & Kanji'}</h1>
             <p className="m-0 text-muted">
               {zh
                 ? '4 cách học: lật thẻ · gõ pinyin · nghe chọn từ · chọn thanh điệu.'

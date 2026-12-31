@@ -1,4 +1,4 @@
-import { Fragment, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BackLink, Bar, Card, PillLink } from '../../components/ui'
@@ -73,9 +73,11 @@ export default function ZhLesson() {
             <span className="text-muted">
               {lesson.topic} · {lesson.chars.length} chữ · {lesson.words.length} từ · {lesson.exercises.length} bài luyện viết
             </span>
-            <span className="mt-1">
-              <Show3Toggle />
-            </span>
+            {lesson.level < 4 && (
+              <span className="mt-1">
+                <Show3Toggle />
+              </span>
+            )}
           </div>
           {cur === lesson.n ? (
             <span className="rounded-full bg-sun px-4 py-2 text-sm font-extrabold">Bài đang học</span>
@@ -106,7 +108,7 @@ export default function ZhLesson() {
 
       {tab === 'chars' && <CharsTab n={lesson.n} chars={lesson.chars} />}
       {tab === 'words' && <WordsTab n={lesson.n} show3={show3} />}
-      {tab === 'grammar' && lesson.text && <TextCard text={lesson.text} show3={show3} />}
+      {tab === 'grammar' && lesson.text && <TextCard text={lesson.text} show3={show3 && lesson.level < 4} />}
       {tab === 'grammar' && lesson.reading && <ReadingCard reading={lesson.reading} show3={show3} />}
       {tab === 'grammar' && (
         <GrammarTab
@@ -231,7 +233,6 @@ function ZhClassCell({ w }: { w: ZhWord }) {
 
 function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
   const words = wordsOfLesson(n, show3)
-  const hasBook = words.some((w) => w.book)
   const cards = useCardMap('vocab')
   const { pinyin, toneColor } = useZhPrefs()
   return (
@@ -253,16 +254,11 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
           <span>Nghĩa</span>
           <span>Trạng thái</span>
         </div>
-        {words.map((w, i) => {
+        {words.map((w) => {
           const c = cards?.get(`z:${w.id}`)
           return (
-            <Fragment key={w.id}>
-            {hasBook && (i === 0 || !!words[i - 1].book !== !!w.book) && (
-              <span className="mt-4 rounded-2xl bg-sand px-4 py-2 text-sm font-extrabold">
-                {w.book ? `Từ mới trong giáo trình · ${words.filter((x) => x.book).length} từ` : `Từ bổ sung ngoài giáo trình · ${words.filter((x) => !x.book).length} từ`}
-              </span>
-            )}
             <div
+              key={w.id}
               className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 border-b border-[#ECE6DF] py-3 sm:grid-cols-[minmax(170px,1fr)_96px_minmax(180px,1.6fr)_auto]"
             >
               <div className="order-1 flex items-center gap-3 sm:order-none">
@@ -288,7 +284,6 @@ function WordsTab({ n, show3 }: { n: number; show3: boolean }) {
                 {!c || c.reps === 0 ? 'mới' : c.state === 'review' ? `ôn sau ${c.interval}n` : 'đang học'}
               </span>
             </div>
-            </Fragment>
           )
         })}
       </div>
