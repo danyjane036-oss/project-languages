@@ -498,6 +498,11 @@ function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean;
             <span className="font-zh text-xl font-bold">{g.pattern}</span>
             <ExtraTag extra={g.extra} />
           </span>
+          {g.book && (
+            <span className="text-sm font-bold text-muted">
+              Trong sách: <span className="font-zh">{g.book}</span>
+            </span>
+          )}
           <span className="leading-relaxed">{g.explain}</span>
           {g.examples.map((e) => (
             <div key={e.zh} className="flex items-start gap-3 rounded-2xl bg-white px-4 py-3">
@@ -510,6 +515,7 @@ function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean;
           ))}
         </div>
       ))}
+      {!lesson.grammar.length && <div className="rounded-[20px] border-2 border-dashed border-line px-5 py-8 text-center text-sm text-muted">Sách không có điểm ngữ pháp ở bài này.</div>}
       {hasExamples && <span className="text-xs text-muted">Câu ví dụ dùng giọng đọc của trình duyệt (bộ ghi âm người thật chỉ có cho từ và âm tiết).</span>}
       <Done done={done} onToggle={onToggle} label={done ? 'Đã xong ngữ pháp' : 'Đánh dấu đã xong ngữ pháp (+10)'} />
     </Card>

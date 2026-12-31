@@ -145,7 +145,7 @@ export interface ZhLesson {
   zh: string
   title: string
   topic: string
-  grammar: { pattern: string; explain: string; examples: ZhExample[]; extra?: boolean }[]
+  grammar: { book?: string /* tên trong mục lục sách */; pattern: string; explain: string; examples: ZhExample[]; extra?: boolean }[]
   exercises: ZhExercise[]
   words: string[]
   chars: string[]

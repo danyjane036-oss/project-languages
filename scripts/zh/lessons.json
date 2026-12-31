@@ -4,50 +4,7 @@
   "zh": "AI小语，你好！",
   "title": "Chào Tiểu Ngữ AI!",
   "topic": "Chào hỏi, cảm ơn, tạm biệt",
-  "grammar": [
-   {
-    "pattern": "你好 / 您好",
-    "explain": "Câu chào dùng mọi lúc. 您 là dạng lịch sự của 你, dùng với người lớn tuổi, khách, thầy cô. Đáp lại bằng chính câu đó.",
-    "examples": [
-     [
-      "你好！",
-      "Xin chào!"
-     ],
-     [
-      "老师，您好！",
-      "Em chào thầy/cô ạ!"
-     ]
-    ]
-   },
-   {
-    "pattern": "Người + 们 (số nhiều)",
-    "explain": "Thêm 们 sau từ chỉ người để chỉ số nhiều: 你们 các bạn, 同学们 các bạn học. 大家 đã có nghĩa là mọi người nên không thêm 们.",
-    "examples": [
-     [
-      "你们好！",
-      "Chào các bạn!"
-     ],
-     [
-      "同学们好！",
-      "Chào các em (các bạn học sinh)!"
-     ]
-    ]
-   },
-   {
-    "pattern": "谢谢 — 不客气",
-    "explain": "谢谢 = cảm ơn, có thể thêm người được cảm ơn ở sau: 谢谢您. Đáp lại bằng 不客气 = không có gì.",
-    "examples": [
-     [
-      "谢谢老师！",
-      "Cảm ơn thầy/cô!"
-     ],
-     [
-      "不客气。",
-      "Không có gì."
-     ]
-    ]
-   }
-  ],
+  "grammar": [],
   "exercises": [
    {
     "type": "order",
@@ -90,46 +47,10 @@
   "topic": "Hỏi tên, xin lỗi, làm quen",
   "grammar": [
    {
-    "pattern": "A 是 B / A 不是 B",
-    "explain": "是 = là, nối hai danh từ. Phủ định thêm 不 trước 是.",
-    "examples": [
-     [
-      "我是学生。",
-      "Tôi là học sinh."
-     ],
-     [
-      "我不是老师。",
-      "Tôi không phải giáo viên."
-     ]
-    ]
-   },
-   {
-    "pattern": "你叫什么名字？",
-    "explain": "叫 = tên là. 什么 = gì, đứng đúng chỗ của câu trả lời, không đảo lên đầu câu.",
-    "examples": [
-     [
-      "你叫什么名字？",
-      "Bạn tên là gì?"
-     ],
-     [
-      "我叫李月。",
-      "Tôi tên là Lý Nguyệt."
-     ]
-    ]
-   },
-   {
-    "pattern": "Chủ ngữ + 很 + tính từ; 也",
-    "explain": "Câu có tính từ làm vị ngữ thường cần 很 đứng trước (không nhất thiết dịch là \"rất\"), không dùng 是. 也 = cũng, đứng trước 很, 是 và động từ.",
-    "examples": [
-     [
-      "认识你很高兴。",
-      "Rất vui được quen bạn."
-     ],
-     [
-      "我也很高兴。",
-      "Tôi cũng rất vui."
-     ]
-    ]
+    "book": "汉语的基本语序",
+    "pattern": "Chủ ngữ + động từ + tân ngữ",
+    "explain": "Trật tự câu cơ bản giống tiếng Việt: ai, làm gì, cái gì: 我叫李文 (tôi tên là Lý Văn). Câu hỏi giữ nguyên trật tự, từ để hỏi đứng đúng chỗ của câu trả lời: 你叫什么名字. Các từ như 不, 也, 很 đứng trước động từ, tính từ.",
+    "examples": []
    }
   ],
   "exercises": [
@@ -176,20 +97,13 @@
   "topic": "Quốc tịch, bạn bè, hỏi thăm qua điện thoại",
   "grammar": [
    {
-    "pattern": "Câu + 吗？",
-    "explain": "Thêm 吗 vào cuối câu kể là thành câu hỏi có/không, trật tự từ giữ nguyên.",
-    "examples": [
-     [
-      "你是中国人吗？",
-      "Bạn là người Trung Quốc à?"
-     ],
-     [
-      "你工作忙吗？",
-      "Công việc của bạn có bận không?"
-     ]
-    ]
+    "book": "“是”字句",
+    "pattern": "A 是 B / A 不是 B",
+    "explain": "是 = là, nói người hoặc vật là ai, là gì, thuộc nhóm nào. Phủ định thêm 不 trước 是.",
+    "examples": []
    },
    {
+    "book": "结构助词“的”",
     "pattern": "A 的 B",
     "explain": "A 的 B = B của A. Với người thân và bạn bè thường bỏ 的: 我姐姐, 我们老师.",
     "examples": [
@@ -204,16 +118,17 @@
     ]
    },
    {
-    "pattern": "谁 / 哪",
-    "explain": "谁 = ai, 哪 = nào. Đặt đúng chỗ của câu trả lời. Hỏi quốc tịch: 哪国人.",
+    "book": "用“吗”的是非问句",
+    "pattern": "Câu + 吗？",
+    "explain": "Thêm 吗 vào cuối câu kể là thành câu hỏi có/không, trật tự từ giữ nguyên.",
     "examples": [
      [
-      "她是谁？",
-      "Cô ấy là ai?"
+      "你是中国人吗？",
+      "Bạn là người Trung Quốc à?"
      ],
      [
-      "您是哪国人？",
-      "Ông/bà là người nước nào?"
+      "你工作忙吗？",
+      "Công việc của bạn có bận không?"
      ]
     ]
    }
@@ -263,6 +178,7 @@
   "topic": "Gia đình, tuổi, số đếm",
   "grammar": [
    {
+    "book": "“有”字句（1）",
     "pattern": "有 / 没有",
     "explain": "有 = có. Phủ định luôn là 没有, không nói 不有.",
     "examples": [
@@ -277,34 +193,13 @@
     ]
    },
    {
-    "pattern": "Số + lượng từ + danh từ",
-    "explain": "Giữa số và danh từ phải có lượng từ. 个 dùng chung nhất, 口 dùng cho số người trong nhà. Trước lượng từ dùng 两, không dùng 二.",
-    "examples": [
-     [
-      "我有两个妹妹。",
-      "Tôi có hai em gái."
-     ],
-     [
-      "我家有五口人。",
-      "Nhà tôi có năm người."
-     ]
-    ]
+    "book": "数字的表达",
+    "pattern": "Cách đọc số",
+    "explain": "Số từ 11 đến 99 ghép như tiếng Việt: 十二 (12), 二十 (20), 三十五 (35). 百 = trăm, 千 = nghìn; số 0 ở giữa đọc 零: 二百零八 (208). Số 2 khi đếm và trong số thứ tự là 二, trước lượng từ là 两: 两个.",
+    "examples": []
    },
    {
-    "pattern": "几 / 多少 / 多大",
-    "explain": "几 hỏi số nhỏ (thường dưới 10) và cần lượng từ; 多少 hỏi số bất kỳ. Hỏi tuổi trẻ con: 几岁; hỏi tuổi người lớn: 多大.",
-    "examples": [
-     [
-      "你家有几口人？",
-      "Nhà bạn có mấy người?"
-     ],
-     [
-      "你今年多大？",
-      "Năm nay bạn bao nhiêu tuổi?"
-     ]
-    ]
-   },
-   {
+    "book": "语气助词“呢”（1）",
     "pattern": "…呢？",
     "explain": "Hỏi lại đúng câu vừa nói cho người khác: còn … thì sao?",
     "examples": [
@@ -315,6 +210,21 @@
      [
       "我没有哥哥，你呢？",
       "Tôi không có anh trai, còn bạn?"
+     ]
+    ]
+   },
+   {
+    "book": "名量词和名量结构",
+    "pattern": "Số + lượng từ + danh từ",
+    "explain": "Giữa số và danh từ phải có lượng từ. 个 dùng chung nhất, 口 dùng cho số người trong nhà. Trước lượng từ dùng 两, không dùng 二.",
+    "examples": [
+     [
+      "我有两个妹妹。",
+      "Tôi có hai em gái."
+     ],
+     [
+      "我家有五口人。",
+      "Nhà tôi có năm người."
      ]
     ]
    }
@@ -363,6 +273,7 @@
   "topic": "Ngày tháng, việc nhà, đồ ăn",
   "grammar": [
    {
+    "book": "时间的表达（1）",
     "pattern": "… 月 … 号，星期 …",
     "explain": "Trật tự ngày tháng từ lớn đến bé: tháng, ngày, thứ. 号 dùng khi nói, 日 dùng khi viết. Thứ Hai là 星期一, Chủ nhật là 星期日 hoặc 星期天.",
     "examples": [
@@ -377,6 +288,7 @@
     ]
    },
    {
+    "book": "名词谓语句",
     "pattern": "Danh từ làm vị ngữ",
     "explain": "Nói ngày, tuổi, giá tiền thì không cần 是: 今天星期天. Phủ định thì phải thêm 是: 今天不是星期天.",
     "examples": [
@@ -391,6 +303,7 @@
     ]
    },
    {
+    "book": "能愿动词“会”",
     "pattern": "会 + động từ",
     "explain": "会 = biết làm (nhờ học mà có). Phủ định: 不会.",
     "examples": [
@@ -449,6 +362,7 @@
   "topic": "Số điện thoại, đi siêu thị, ăn uống",
   "grammar": [
    {
+    "book": "能愿动词“想”",
     "pattern": "想 + động từ",
     "explain": "想 = muốn, định (làm gì). Phủ định: 不想.",
     "examples": [
@@ -463,20 +377,13 @@
     ]
    },
    {
-    "pattern": "去 + nơi chốn + động từ",
-    "explain": "Hai động từ nói theo thứ tự xảy ra: đi đâu trước, làm gì sau.",
-    "examples": [
-     [
-      "我去超市买牛奶。",
-      "Tôi đi siêu thị mua sữa."
-     ],
-     [
-      "明天我们去吃包子。",
-      "Ngày mai chúng ta đi ăn bánh bao."
-     ]
-    ]
+    "book": "连动句（1）",
+    "pattern": "Động từ 1 + (tân ngữ) + động từ 2",
+    "explain": "Hai động từ cùng một chủ ngữ nói liền nhau theo thứ tự xảy ra. Thường là đi đâu để làm gì: 去超市买东西; hoặc đi bằng gì: 坐出租车去.",
+    "examples": []
    },
    {
+    "book": "疑问代词“怎么”",
     "pattern": "怎么 + động từ",
     "explain": "Hỏi cách làm: làm thế nào.",
     "examples": [
@@ -487,20 +394,6 @@
      [
       "这个菜怎么做？",
       "Món này nấu thế nào?"
-     ]
-    ]
-   },
-   {
-    "pattern": "Số điện thoại",
-    "explain": "Đọc từng chữ số. Số 1 trong dãy số thường đọc là yāo. Hỏi bằng 多少.",
-    "examples": [
-     [
-      "你的手机号是多少？",
-      "Số di động của bạn là bao nhiêu?"
-     ],
-     [
-      "我的电话是六二三五八八九零。",
-      "Số điện thoại của tôi là 62358890."
      ]
     ]
    }
@@ -550,46 +443,28 @@
   "topic": "Giờ giấc, hẹn gặp",
   "grammar": [
    {
-    "pattern": "… 点 … 分 / 半",
-    "explain": "Nói giờ: 点 = giờ, 分 = phút, 半 = rưỡi. Buổi nói trước giờ: 下午三点.",
-    "examples": [
-     [
-      "现在八点二十分。",
-      "Bây giờ là tám giờ hai mươi phút."
-     ],
-     [
-      "我早上七点半去上班。",
-      "Tôi đi làm lúc bảy giờ rưỡi sáng."
-     ]
-    ]
+    "book": "时间的表达（2）",
+    "pattern": "… 点 … 分 / 半; 上午, 下午, 晚上",
+    "explain": "点 = giờ, 分 = phút, 半 = rưỡi. Có thể bỏ 分, trừ khi đúng 10 phút (十分); dưới 10 phút thì đọc thêm 零. Buổi nói trước giờ: 下午三点.",
+    "examples": []
    },
    {
-    "pattern": "Thời gian đứng trước động từ",
-    "explain": "Từ chỉ thời gian đặt trước hoặc sau chủ ngữ, nhưng luôn trước động từ; không để cuối câu như tiếng Việt.",
-    "examples": [
-     [
-      "我晚上六点下班。",
-      "Tôi tan làm lúc sáu giờ tối."
-     ],
-     [
-      "下午你有事吗？",
-      "Buổi chiều bạn có việc gì không?"
-     ]
-    ]
+    "book": "语气助词“吧”（1）",
+    "pattern": "… 吧",
+    "explain": "吧 cuối câu để rủ, đề nghị, khuyên hoặc nhờ nhẹ nhàng: … nhé, … đi.",
+    "examples": []
    },
    {
-    "pattern": "… 吧 / … 呢",
-    "explain": "吧 cuối câu để rủ hoặc đề nghị: … nhé, … đi. 呢 cuối câu cho biết việc đang diễn ra hoặc nhấn mạnh tình trạng hiện tại.",
-    "examples": [
-     [
-      "我们去看电影吧。",
-      "Chúng ta đi xem phim đi."
-     ],
-     [
-      "他在上课呢。",
-      "Cậu ấy đang trong giờ học."
-     ]
-    ]
+    "book": "副词、时间词语作状语的位置",
+    "pattern": "Phó từ, thời gian + động từ",
+    "explain": "Phó từ (也, 还, 都…) và từ chỉ thời gian đứng trước động từ hoặc tính từ, không để cuối câu như tiếng Việt. Từ chỉ thời gian có thể đặt trước hoặc sau chủ ngữ.",
+    "examples": []
+   },
+   {
+    "book": "语气助词“呢”（2）",
+    "pattern": "… 呢 (câu kể)",
+    "explain": "呢 cuối câu kể để khẳng định, nhấn mạnh tình trạng đang có hoặc việc đang diễn ra; hay đi với 还.",
+    "examples": []
    }
   ],
   "exercises": [
@@ -637,20 +512,13 @@
   "topic": "Vị trí, nơi làm việc",
   "grammar": [
    {
-    "pattern": "A 在 + nơi chốn",
-    "explain": "A ở đâu. Từ chỉ vị trí đứng sau danh từ: 桌子下 dưới bàn, 房间里 trong phòng, 学校外 ngoài trường.",
-    "examples": [
-     [
-      "猫在桌子下。",
-      "Con mèo ở dưới bàn."
-     ],
-     [
-      "妈妈在房间里。",
-      "Mẹ ở trong phòng."
-     ]
-    ]
+    "book": "方位词",
+    "pattern": "Danh từ + 上 / 下 / 里 / 外",
+    "explain": "Từ chỉ vị trí đứng sau danh từ, ngược với tiếng Việt: 桌子下 dưới bàn, 房间里 trong phòng, 学校外 ngoài trường.",
+    "examples": []
    },
    {
+    "book": "介词“在”",
     "pattern": "在 + nơi chốn + động từ",
     "explain": "Nơi xảy ra hành động đứng trước động từ, khác với tiếng Việt.",
     "examples": [
@@ -665,6 +533,7 @@
     ]
    },
    {
+    "book": "能愿动词“能”",
     "pattern": "能 + động từ",
     "explain": "能 = có thể (có khả năng, điều kiện cho phép). Phủ định: 不能.",
     "examples": [
@@ -723,6 +592,7 @@
   "topic": "Đồ đạc trong nhà, học và chơi",
   "grammar": [
    {
+    "book": "存现句（1）",
     "pattern": "Nơi chốn + 有 + vật",
     "explain": "Ở đâu có cái gì (vật chưa xác định). So sánh: 书在桌子上 = quyển sách (đã biết) ở trên bàn.",
     "examples": [
@@ -737,6 +607,7 @@
     ]
    },
    {
+    "book": "时间词语和处所词语同时作状语的顺序",
     "pattern": "Thời gian + 在 nơi chốn + động từ",
     "explain": "Thứ tự: ai, lúc nào, ở đâu, làm gì.",
     "examples": [
@@ -751,6 +622,7 @@
     ]
    },
    {
+    "book": "表示序数的“第”",
     "pattern": "第 + số",
     "explain": "第 đứng trước số đếm để chỉ thứ tự: 第一 thứ nhất, 第二 thứ hai. Vẫn cần lượng từ trước danh từ.",
     "examples": [
@@ -810,6 +682,7 @@
   "topic": "Mua sắm, giá tiền",
   "grammar": [
    {
+    "book": "钱数的表达",
     "pattern": "Nói giá tiền",
     "explain": "Khi nói dùng 块, khi viết dùng 元. Hỏi giá: 多少钱. Giá theo đơn vị: 一斤五块 = năm đồng một cân (nửa kilô).",
     "examples": [
@@ -824,6 +697,7 @@
     ]
    },
    {
+    "book": "形容词谓语句",
     "pattern": "Tính từ làm vị ngữ",
     "explain": "Tính từ đi thẳng sau chủ ngữ, có 很, 真, 太, 不… ở trước, không dùng 是.",
     "examples": [
@@ -838,6 +712,7 @@
     ]
    },
    {
+    "book": "疑问代词“怎么样”",
     "pattern": "… 怎么样？",
     "explain": "Hỏi ý kiến hoặc tình trạng: thế nào?",
     "examples": [
@@ -895,6 +770,7 @@
   "topic": "Đang làm gì, trường học",
   "grammar": [
    {
+    "book": "正反问",
     "pattern": "A 不 A (câu hỏi chính phản)",
     "explain": "Lặp lại động từ hoặc tính từ với 不 ở giữa để hỏi có hay không; cuối câu không thêm 吗. Với 有 thì hỏi 有没有.",
     "examples": [
@@ -909,6 +785,7 @@
     ]
    },
    {
+    "book": "时间副词“在 / 正在”",
     "pattern": "在 / 正在 + động từ (+ 呢)",
     "explain": "Việc đang diễn ra. 正在 nhấn mạnh đúng lúc này. Phủ định dùng 没在.",
     "examples": [
@@ -923,6 +800,7 @@
     ]
    },
    {
+    "book": "能愿动词“要”",
     "pattern": "要 + động từ",
     "explain": "要 = muốn, cần, định làm. Muốn nói \"không muốn\" thì dùng 不想.",
     "examples": [
@@ -982,20 +860,7 @@
   "topic": "Thời tiết, ốm đau",
   "grammar": [
    {
-    "pattern": "了 cuối câu",
-    "explain": "了 cuối câu cho biết việc đã xảy ra hoặc tình hình đã thay đổi: … rồi.",
-    "examples": [
-     [
-      "昨天下雪了。",
-      "Hôm qua tuyết đã rơi."
-     ],
-     [
-      "他生病了。",
-      "Anh ấy ốm rồi."
-     ]
-    ]
-   },
-   {
+    "book": "非主谓句",
     "pattern": "Câu không có chủ ngữ",
     "explain": "Nói về thời tiết thì không cần chủ ngữ: 下雨了 (mưa rồi), 下雪了 (tuyết rơi rồi).",
     "examples": [
@@ -1010,18 +875,25 @@
     ]
    },
    {
-    "pattern": "太 + tính từ + 了; 有点儿 + tính từ",
-    "explain": "太 … 了 = … quá. 有点儿 = hơi, thường dùng cho điều không vừa ý.",
+    "book": "语气助词“了（1）”",
+    "pattern": "了 cuối câu",
+    "explain": "了 cuối câu cho biết việc đã xảy ra hoặc tình hình đã thay đổi: … rồi.",
     "examples": [
      [
-      "今天太热了！",
-      "Hôm nay nóng quá!"
+      "昨天下雪了。",
+      "Hôm qua tuyết đã rơi."
      ],
      [
-      "我觉得有点儿冷。",
-      "Tôi thấy hơi lạnh."
+      "他生病了。",
+      "Anh ấy ốm rồi."
      ]
     ]
+   },
+   {
+    "book": "“太……了”格式",
+    "pattern": "太 + tính từ + 了",
+    "explain": "… quá, … lắm: nói mức độ cao, khi khen hoặc khi chê. Phủ định 不太 … (không … lắm) thì không có 了.",
+    "examples": []
    }
   ],
   "exercises": [
@@ -1070,6 +942,7 @@
   "topic": "Gọi đồ ăn, nhờ vả",
   "grammar": [
    {
+    "book": "能愿动词“可以”",
     "pattern": "可以 + động từ",
     "explain": "可以 = có thể, được phép. Xin phép: 可以 … 吗？ Từ chối thường nói 不行 hoặc 不可以.",
     "examples": [
@@ -1084,6 +957,7 @@
     ]
    },
    {
+    "book": "“动词 + 一下”结构",
     "pattern": "Động từ + 一下",
     "explain": "Làm một chút, làm thử; nói nhẹ nhàng, lịch sự hơn.",
     "examples": [
@@ -1098,6 +972,7 @@
     ]
    },
    {
+    "book": "双宾语句（1）",
     "pattern": "给 + người + vật",
     "explain": "Câu có hai tân ngữ: đưa cho ai cái gì, người đứng trước vật.",
     "examples": [
@@ -1157,6 +1032,7 @@
   "topic": "Việc đã làm, trường học",
   "grammar": [
    {
+    "book": "动态助词“了（2）”",
     "pattern": "Động từ + 了 + số lượng + danh từ",
     "explain": "了 ngay sau động từ cho biết hành động đã hoàn thành. Phủ định: 没 + động từ, bỏ 了.",
     "examples": [
@@ -1171,20 +1047,7 @@
     ]
    },
    {
-    "pattern": "都",
-    "explain": "都 = đều, đứng sau nhóm người hoặc vật được nhắc đến và trước động từ.",
-    "examples": [
-     [
-      "他们都是中学生。",
-      "Họ đều là học sinh trung học."
-     ],
-     [
-      "这些字我都会写。",
-      "Những chữ này tôi đều biết viết."
-     ]
-    ]
-   },
-   {
+    "book": "离合词（1）",
     "pattern": "Động từ ly hợp",
     "explain": "说话, 睡觉, 上课, 看病… vốn gồm động từ + tân ngữ, nên 了 và số lượng chen vào giữa, và phía sau không thêm tân ngữ nữa.",
     "examples": [
@@ -1195,6 +1058,21 @@
      [
       "昨天我没睡觉。",
       "Hôm qua tôi không ngủ."
+     ]
+    ]
+   },
+   {
+    "book": "范围副词“都”",
+    "pattern": "都",
+    "explain": "都 = đều, đứng sau nhóm người hoặc vật được nhắc đến và trước động từ.",
+    "examples": [
+     [
+      "他们都是中学生。",
+      "Họ đều là học sinh trung học."
+     ],
+     [
+      "这些字我都会写。",
+      "Những chữ này tôi đều biết viết."
      ]
     ]
    }
@@ -1244,6 +1122,7 @@
   "topic": "Đi lại, đón người, gia đình",
   "grammar": [
    {
+    "book": "并列复句“……，还 / 也……”",
     "pattern": "…，还 / 也 …",
     "explain": "Nối hai ý ngang nhau, không cần từ \"và\": vế sau thêm 还 (còn, ngoài ra) hoặc 也 (cũng).",
     "examples": [
@@ -1254,34 +1133,6 @@
      [
       "他会开车，也会做饭。",
       "Anh ấy biết lái xe, cũng biết nấu ăn."
-     ]
-    ]
-   },
-   {
-    "pattern": "几 (số ước chừng)",
-    "explain": "Trong câu kể, 几 = vài, mấy.",
-    "examples": [
-     [
-      "我在北京住了几天。",
-      "Tôi đã ở Bắc Kinh vài ngày."
-     ],
-     [
-      "家里有几个朋友。",
-      "Trong nhà có mấy người bạn."
-     ]
-    ]
-   },
-   {
-    "pattern": "小时 / 点 / 时间",
-    "explain": "小时 là khoảng thời gian (tiếng), dùng với 个: 两个小时. 点 là thời điểm (giờ): 两点. 时间 là thời gian nói chung.",
-    "examples": [
-     [
-      "坐飞机要三个小时。",
-      "Đi máy bay mất ba tiếng."
-     ],
-     [
-      "明天你有时间吗？",
-      "Mai bạn có thời gian không?"
      ]
     ]
    }

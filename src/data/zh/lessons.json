@@ -4,23 +4,7 @@
 "zh": "AI小语，你好！",
 "title": "Chào Tiểu Ngữ AI!",
 "topic": "Chào hỏi, cảm ơn, tạm biệt",
-"grammar": [
-{
-"pattern": "你好 / 您好",
-"explain": "Câu chào dùng mọi lúc. 您 là dạng lịch sự của 你, dùng với người lớn tuổi, khách, thầy cô. Đáp lại bằng chính câu đó.",
-"examples": []
-},
-{
-"pattern": "Người + 们 (số nhiều)",
-"explain": "Thêm 们 sau từ chỉ người để chỉ số nhiều: 你们 các bạn, 同学们 các bạn học. 大家 đã có nghĩa là mọi người nên không thêm 们.",
-"examples": []
-},
-{
-"pattern": "谢谢 — 不客气",
-"explain": "谢谢 = cảm ơn, có thể thêm người được cảm ơn ở sau: 谢谢您. Đáp lại bằng 不客气 = không có gì.",
-"examples": []
-}
-],
+"grammar": [],
 "exercises": [],
 "level": 1,
 "local": 1,
@@ -66,18 +50,9 @@
 "topic": "Hỏi tên, xin lỗi, làm quen",
 "grammar": [
 {
-"pattern": "A 是 B / A 不是 B",
-"explain": "是 = là, nối hai danh từ. Phủ định thêm 不 trước 是.",
-"examples": []
-},
-{
-"pattern": "你叫什么名字？",
-"explain": "叫 = tên là. 什么 = gì, đứng đúng chỗ của câu trả lời, không đảo lên đầu câu.",
-"examples": []
-},
-{
-"pattern": "Chủ ngữ + 很 + tính từ; 也",
-"explain": "Câu có tính từ làm vị ngữ thường cần 很 đứng trước (không nhất thiết dịch là \"rất\"), không dùng 是. 也 = cũng, đứng trước 很, 是 và động từ.",
+"book": "汉语的基本语序",
+"pattern": "Chủ ngữ + động từ + tân ngữ",
+"explain": "Trật tự câu cơ bản giống tiếng Việt: ai, làm gì, cái gì: 我叫李文 (tôi tên là Lý Văn). Câu hỏi giữ nguyên trật tự, từ để hỏi đứng đúng chỗ của câu trả lời: 你叫什么名字. Các từ như 不, 也, 很 đứng trước động từ, tính từ.",
 "examples": []
 }
 ],
@@ -136,18 +111,21 @@
 "topic": "Quốc tịch, bạn bè, hỏi thăm qua điện thoại",
 "grammar": [
 {
-"pattern": "Câu + 吗？",
-"explain": "Thêm 吗 vào cuối câu kể là thành câu hỏi có/không, trật tự từ giữ nguyên.",
+"book": "“是”字句",
+"pattern": "A 是 B / A 不是 B",
+"explain": "是 = là, nói người hoặc vật là ai, là gì, thuộc nhóm nào. Phủ định thêm 不 trước 是.",
 "examples": []
 },
 {
+"book": "结构助词“的”",
 "pattern": "A 的 B",
 "explain": "A 的 B = B của A. Với người thân và bạn bè thường bỏ 的: 我姐姐, 我们老师.",
 "examples": []
 },
 {
-"pattern": "谁 / 哪",
-"explain": "谁 = ai, 哪 = nào. Đặt đúng chỗ của câu trả lời. Hỏi quốc tịch: 哪国人.",
+"book": "用“吗”的是非问句",
+"pattern": "Câu + 吗？",
+"explain": "Thêm 吗 vào cuối câu kể là thành câu hỏi có/không, trật tự từ giữ nguyên.",
 "examples": []
 }
 ],
@@ -208,23 +186,27 @@
 "topic": "Gia đình, tuổi, số đếm",
 "grammar": [
 {
+"book": "“有”字句（1）",
 "pattern": "有 / 没有",
 "explain": "有 = có. Phủ định luôn là 没有, không nói 不有.",
 "examples": []
 },
 {
-"pattern": "Số + lượng từ + danh từ",
-"explain": "Giữa số và danh từ phải có lượng từ. 个 dùng chung nhất, 口 dùng cho số người trong nhà. Trước lượng từ dùng 两, không dùng 二.",
+"book": "数字的表达",
+"pattern": "Cách đọc số",
+"explain": "Số từ 11 đến 99 ghép như tiếng Việt: 十二 (12), 二十 (20), 三十五 (35). 百 = trăm, 千 = nghìn; số 0 ở giữa đọc 零: 二百零八 (208). Số 2 khi đếm và trong số thứ tự là 二, trước lượng từ là 两: 两个.",
 "examples": []
 },
 {
-"pattern": "几 / 多少 / 多大",
-"explain": "几 hỏi số nhỏ (thường dưới 10) và cần lượng từ; 多少 hỏi số bất kỳ. Hỏi tuổi trẻ con: 几岁; hỏi tuổi người lớn: 多大.",
-"examples": []
-},
-{
+"book": "语气助词“呢”（1）",
 "pattern": "…呢？",
 "explain": "Hỏi lại đúng câu vừa nói cho người khác: còn … thì sao?",
+"examples": []
+},
+{
+"book": "名量词和名量结构",
+"pattern": "Số + lượng từ + danh từ",
+"explain": "Giữa số và danh từ phải có lượng từ. 个 dùng chung nhất, 口 dùng cho số người trong nhà. Trước lượng từ dùng 两, không dùng 二.",
 "examples": []
 }
 ],
@@ -308,16 +290,19 @@
 "topic": "Ngày tháng, việc nhà, đồ ăn",
 "grammar": [
 {
+"book": "时间的表达（1）",
 "pattern": "… 月 … 号，星期 …",
 "explain": "Trật tự ngày tháng từ lớn đến bé: tháng, ngày, thứ. 号 dùng khi nói, 日 dùng khi viết. Thứ Hai là 星期一, Chủ nhật là 星期日 hoặc 星期天.",
 "examples": []
 },
 {
+"book": "名词谓语句",
 "pattern": "Danh từ làm vị ngữ",
 "explain": "Nói ngày, tuổi, giá tiền thì không cần 是: 今天星期天. Phủ định thì phải thêm 是: 今天不是星期天.",
 "examples": []
 },
 {
+"book": "能愿动词“会”",
 "pattern": "会 + động từ",
 "explain": "会 = biết làm (nhờ học mà có). Phủ định: 不会.",
 "examples": []
@@ -387,23 +372,21 @@
 "topic": "Số điện thoại, đi siêu thị, ăn uống",
 "grammar": [
 {
+"book": "能愿动词“想”",
 "pattern": "想 + động từ",
 "explain": "想 = muốn, định (làm gì). Phủ định: 不想.",
 "examples": []
 },
 {
-"pattern": "去 + nơi chốn + động từ",
-"explain": "Hai động từ nói theo thứ tự xảy ra: đi đâu trước, làm gì sau.",
+"book": "连动句（1）",
+"pattern": "Động từ 1 + (tân ngữ) + động từ 2",
+"explain": "Hai động từ cùng một chủ ngữ nói liền nhau theo thứ tự xảy ra. Thường là đi đâu để làm gì: 去超市买东西; hoặc đi bằng gì: 坐出租车去.",
 "examples": []
 },
 {
+"book": "疑问代词“怎么”",
 "pattern": "怎么 + động từ",
 "explain": "Hỏi cách làm: làm thế nào.",
-"examples": []
-},
-{
-"pattern": "Số điện thoại",
-"explain": "Đọc từng chữ số. Số 1 trong dãy số thường đọc là yāo. Hỏi bằng 多少.",
 "examples": []
 }
 ],
@@ -471,18 +454,27 @@
 "topic": "Giờ giấc, hẹn gặp",
 "grammar": [
 {
-"pattern": "… 点 … 分 / 半",
-"explain": "Nói giờ: 点 = giờ, 分 = phút, 半 = rưỡi. Buổi nói trước giờ: 下午三点.",
+"book": "时间的表达（2）",
+"pattern": "… 点 … 分 / 半; 上午, 下午, 晚上",
+"explain": "点 = giờ, 分 = phút, 半 = rưỡi. Có thể bỏ 分, trừ khi đúng 10 phút (十分); dưới 10 phút thì đọc thêm 零. Buổi nói trước giờ: 下午三点.",
 "examples": []
 },
 {
-"pattern": "Thời gian đứng trước động từ",
-"explain": "Từ chỉ thời gian đặt trước hoặc sau chủ ngữ, nhưng luôn trước động từ; không để cuối câu như tiếng Việt.",
+"book": "语气助词“吧”（1）",
+"pattern": "… 吧",
+"explain": "吧 cuối câu để rủ, đề nghị, khuyên hoặc nhờ nhẹ nhàng: … nhé, … đi.",
 "examples": []
 },
 {
-"pattern": "… 吧 / … 呢",
-"explain": "吧 cuối câu để rủ hoặc đề nghị: … nhé, … đi. 呢 cuối câu cho biết việc đang diễn ra hoặc nhấn mạnh tình trạng hiện tại.",
+"book": "副词、时间词语作状语的位置",
+"pattern": "Phó từ, thời gian + động từ",
+"explain": "Phó từ (也, 还, 都…) và từ chỉ thời gian đứng trước động từ hoặc tính từ, không để cuối câu như tiếng Việt. Từ chỉ thời gian có thể đặt trước hoặc sau chủ ngữ.",
+"examples": []
+},
+{
+"book": "语气助词“呢”（2）",
+"pattern": "… 呢 (câu kể)",
+"explain": "呢 cuối câu kể để khẳng định, nhấn mạnh tình trạng đang có hoặc việc đang diễn ra; hay đi với 还.",
 "examples": []
 }
 ],
@@ -543,16 +535,19 @@
 "topic": "Vị trí, nơi làm việc",
 "grammar": [
 {
-"pattern": "A 在 + nơi chốn",
-"explain": "A ở đâu. Từ chỉ vị trí đứng sau danh từ: 桌子下 dưới bàn, 房间里 trong phòng, 学校外 ngoài trường.",
+"book": "方位词",
+"pattern": "Danh từ + 上 / 下 / 里 / 外",
+"explain": "Từ chỉ vị trí đứng sau danh từ, ngược với tiếng Việt: 桌子下 dưới bàn, 房间里 trong phòng, 学校外 ngoài trường.",
 "examples": []
 },
 {
+"book": "介词“在”",
 "pattern": "在 + nơi chốn + động từ",
 "explain": "Nơi xảy ra hành động đứng trước động từ, khác với tiếng Việt.",
 "examples": []
 },
 {
+"book": "能愿动词“能”",
 "pattern": "能 + động từ",
 "explain": "能 = có thể (có khả năng, điều kiện cho phép). Phủ định: 不能.",
 "examples": []
@@ -607,16 +602,19 @@
 "topic": "Đồ đạc trong nhà, học và chơi",
 "grammar": [
 {
+"book": "存现句（1）",
 "pattern": "Nơi chốn + 有 + vật",
 "explain": "Ở đâu có cái gì (vật chưa xác định). So sánh: 书在桌子上 = quyển sách (đã biết) ở trên bàn.",
 "examples": []
 },
 {
+"book": "时间词语和处所词语同时作状语的顺序",
 "pattern": "Thời gian + 在 nơi chốn + động từ",
 "explain": "Thứ tự: ai, lúc nào, ở đâu, làm gì.",
 "examples": []
 },
 {
+"book": "表示序数的“第”",
 "pattern": "第 + số",
 "explain": "第 đứng trước số đếm để chỉ thứ tự: 第一 thứ nhất, 第二 thứ hai. Vẫn cần lượng từ trước danh từ.",
 "examples": []
@@ -670,16 +668,19 @@
 "topic": "Mua sắm, giá tiền",
 "grammar": [
 {
+"book": "钱数的表达",
 "pattern": "Nói giá tiền",
 "explain": "Khi nói dùng 块, khi viết dùng 元. Hỏi giá: 多少钱. Giá theo đơn vị: 一斤五块 = năm đồng một cân (nửa kilô).",
 "examples": []
 },
 {
+"book": "形容词谓语句",
 "pattern": "Tính từ làm vị ngữ",
 "explain": "Tính từ đi thẳng sau chủ ngữ, có 很, 真, 太, 不… ở trước, không dùng 是.",
 "examples": []
 },
 {
+"book": "疑问代词“怎么样”",
 "pattern": "… 怎么样？",
 "explain": "Hỏi ý kiến hoặc tình trạng: thế nào?",
 "examples": []
@@ -749,16 +750,19 @@
 "topic": "Đang làm gì, trường học",
 "grammar": [
 {
+"book": "正反问",
 "pattern": "A 不 A (câu hỏi chính phản)",
 "explain": "Lặp lại động từ hoặc tính từ với 不 ở giữa để hỏi có hay không; cuối câu không thêm 吗. Với 有 thì hỏi 有没有.",
 "examples": []
 },
 {
+"book": "时间副词“在 / 正在”",
 "pattern": "在 / 正在 + động từ (+ 呢)",
 "explain": "Việc đang diễn ra. 正在 nhấn mạnh đúng lúc này. Phủ định dùng 没在.",
 "examples": []
 },
 {
+"book": "能愿动词“要”",
 "pattern": "要 + động từ",
 "explain": "要 = muốn, cần, định làm. Muốn nói \"không muốn\" thì dùng 不想.",
 "examples": []
@@ -820,18 +824,21 @@
 "topic": "Thời tiết, ốm đau",
 "grammar": [
 {
-"pattern": "了 cuối câu",
-"explain": "了 cuối câu cho biết việc đã xảy ra hoặc tình hình đã thay đổi: … rồi.",
-"examples": []
-},
-{
+"book": "非主谓句",
 "pattern": "Câu không có chủ ngữ",
 "explain": "Nói về thời tiết thì không cần chủ ngữ: 下雨了 (mưa rồi), 下雪了 (tuyết rơi rồi).",
 "examples": []
 },
 {
-"pattern": "太 + tính từ + 了; 有点儿 + tính từ",
-"explain": "太 … 了 = … quá. 有点儿 = hơi, thường dùng cho điều không vừa ý.",
+"book": "语气助词“了（1）”",
+"pattern": "了 cuối câu",
+"explain": "了 cuối câu cho biết việc đã xảy ra hoặc tình hình đã thay đổi: … rồi.",
+"examples": []
+},
+{
+"book": "“太……了”格式",
+"pattern": "太 + tính từ + 了",
+"explain": "… quá, … lắm: nói mức độ cao, khi khen hoặc khi chê. Phủ định 不太 … (không … lắm) thì không có 了.",
 "examples": []
 }
 ],
@@ -885,16 +892,19 @@
 "topic": "Gọi đồ ăn, nhờ vả",
 "grammar": [
 {
+"book": "能愿动词“可以”",
 "pattern": "可以 + động từ",
 "explain": "可以 = có thể, được phép. Xin phép: 可以 … 吗？ Từ chối thường nói 不行 hoặc 不可以.",
 "examples": []
 },
 {
+"book": "“动词 + 一下”结构",
 "pattern": "Động từ + 一下",
 "explain": "Làm một chút, làm thử; nói nhẹ nhàng, lịch sự hơn.",
 "examples": []
 },
 {
+"book": "双宾语句（1）",
 "pattern": "给 + người + vật",
 "explain": "Câu có hai tân ngữ: đưa cho ai cái gì, người đứng trước vật.",
 "examples": []
@@ -945,18 +955,21 @@
 "topic": "Việc đã làm, trường học",
 "grammar": [
 {
+"book": "动态助词“了（2）”",
 "pattern": "Động từ + 了 + số lượng + danh từ",
 "explain": "了 ngay sau động từ cho biết hành động đã hoàn thành. Phủ định: 没 + động từ, bỏ 了.",
 "examples": []
 },
 {
-"pattern": "都",
-"explain": "都 = đều, đứng sau nhóm người hoặc vật được nhắc đến và trước động từ.",
+"book": "离合词（1）",
+"pattern": "Động từ ly hợp",
+"explain": "说话, 睡觉, 上课, 看病… vốn gồm động từ + tân ngữ, nên 了 và số lượng chen vào giữa, và phía sau không thêm tân ngữ nữa.",
 "examples": []
 },
 {
-"pattern": "Động từ ly hợp",
-"explain": "说话, 睡觉, 上课, 看病… vốn gồm động từ + tân ngữ, nên 了 và số lượng chen vào giữa, và phía sau không thêm tân ngữ nữa.",
+"book": "范围副词“都”",
+"pattern": "都",
+"explain": "都 = đều, đứng sau nhóm người hoặc vật được nhắc đến và trước động từ.",
 "examples": []
 }
 ],
@@ -1004,18 +1017,9 @@
 "topic": "Đi lại, đón người, gia đình",
 "grammar": [
 {
+"book": "并列复句“……，还 / 也……”",
 "pattern": "…，还 / 也 …",
 "explain": "Nối hai ý ngang nhau, không cần từ \"và\": vế sau thêm 还 (còn, ngoài ra) hoặc 也 (cũng).",
-"examples": []
-},
-{
-"pattern": "几 (số ước chừng)",
-"explain": "Trong câu kể, 几 = vài, mấy.",
-"examples": []
-},
-{
-"pattern": "小时 / 点 / 时间",
-"explain": "小时 là khoảng thời gian (tiếng), dùng với 个: 两个小时. 点 là thời điểm (giờ): 两点. 时间 là thời gian nói chung.",
 "examples": []
 }
 ],
@@ -1054,18 +1058,21 @@
 "topic": "Đón bạn, mời và giới thiệu",
 "grammar": [
 {
+"book": "语气助词“吧”（2）",
+"pattern": "… 吧？ (phỏng đoán)",
+"explain": "吧 cuối câu hỏi khi người nói đã đoán được phần nào: chắc là … nhỉ?",
+"examples": []
+},
+{
+"book": "“是……的”句",
 "pattern": "是 … 的",
 "explain": "Việc đã xảy ra rồi, muốn nhấn mạnh lúc nào, ở đâu, ai làm hoặc bằng cách nào thì đặt phần đó giữa 是 và 的. Phủ định: 不是 … 的.",
 "examples": []
 },
 {
+"book": "兼语句",
 "pattern": "请 / 让 / 叫 + người + động từ",
 "explain": "Bảo, để, mời ai làm gì. Người đứng giữa vừa là đối tượng của động từ trước, vừa là người làm việc sau.",
-"examples": []
-},
-{
-"pattern": "… 吧？ (phỏng đoán)",
-"explain": "吧 cuối câu hỏi khi người nói đã đoán được phần nào: chắc là … nhỉ?",
 "examples": []
 }
 ],
@@ -1109,16 +1116,19 @@
 "topic": "Đi lại, trường lớp",
 "grammar": [
 {
+"book": "固定格式“还是……吧”",
 "pattern": "还是 … 吧",
 "explain": "Sau khi cân nhắc, khuyên chọn cách này: hay là … đi.",
 "examples": []
 },
 {
+"book": "用“多”表达概数",
 "pattern": "Số + 多 (hơn …)",
 "explain": "多 sau số tròn = hơn: 二十多 hơn hai mươi. Với số lẻ có đơn vị đo thì 多 đứng sau lượng từ: 三个多小时 hơn ba tiếng.",
 "examples": []
 },
 {
+"book": "动词或动词性短语、主谓短语作定语",
 "pattern": "Động từ / cụm chủ vị + 的 + danh từ",
 "explain": "Phần bổ nghĩa dài mấy cũng đứng trước danh từ và nối bằng 的, ngược với tiếng Việt.",
 "examples": []
@@ -1170,18 +1180,21 @@
 "topic": "Kế hoạch đi chơi, việc hằng ngày",
 "grammar": [
 {
+"book": "结果补语",
 "pattern": "Động từ + kết quả (bổ ngữ kết quả)",
 "explain": "Thêm 完 (xong), 懂 (hiểu), 到 (được), 好 (xong xuôi)… ngay sau động từ để nói kết quả. Phủ định: 没 + động từ + kết quả.",
 "examples": []
 },
 {
-"pattern": "Lặp động từ một âm tiết: AA / A一A",
-"explain": "Làm một chút, làm thử; giọng nhẹ nhàng: 看看, 想一想.",
+"book": "动词重叠（1）",
+"pattern": "Lặp động từ: A(一)A / ABAB / AAB",
+"explain": "Làm một chút, làm thử; giọng nhẹ nhàng, hay dùng khi nói. Một âm tiết: 看看, 想一想. Hai âm tiết: 休息休息. Động từ ly hợp chỉ lặp phần đầu: 说说话.",
 "examples": []
 },
 {
-"pattern": "Lặp động từ hai âm tiết: ABAB",
-"explain": "休息休息, 介绍介绍. Động từ ly hợp chỉ lặp phần đầu: 说说话, 洗洗手.",
+"book": "动词重叠（2）",
+"pattern": "Lặp động từ cho việc đã xảy ra: A 了 A",
+"explain": "Việc đã làm rồi thì chen 了 vào giữa: 看了看; động từ ly hợp: 说了说话. Động từ hai âm tiết thường không lặp mà dùng … 了一下: 介绍了一下.",
 "examples": []
 }
 ],
@@ -1226,16 +1239,19 @@
 "topic": "Mua quần áo, màu sắc",
 "grammar": [
 {
+"book": "动态助词“过”",
 "pattern": "Động từ + 过",
 "explain": "Đã từng làm. Phủ định: 没 + động từ + 过, không dùng 了 cùng.",
 "examples": []
 },
 {
+"book": "因果复句“因为……，所以……”",
 "pattern": "因为 …，所以 …",
 "explain": "Bởi vì … nên …. Có thể bỏ một trong hai từ.",
 "examples": []
 },
 {
+"book": "“的”字短语",
 "pattern": "Cụm 的 thay cho danh từ",
 "explain": "Khi đã biết đang nói vật gì thì bỏ danh từ, giữ 的: 红色的 = cái màu đỏ, 我的 = cái của tôi.",
 "examples": []
@@ -1287,16 +1303,19 @@
 "topic": "Thăm nhà, lên xuống ra vào",
 "grammar": [
 {
+"book": "简单趋向补语（1）",
 "pattern": "Động từ + 来 / 去",
 "explain": "来: hướng về phía người nói; 去: hướng ra xa người nói. 上来 lên đây, 上去 lên đó, 进来 vào đây.",
 "examples": []
 },
 {
-"pattern": "Động từ + nơi chốn + 来 / 去",
-"explain": "Nơi chốn chen giữa động từ và 来 / 去: 回家去, 进房间来. Không nói 回去家.",
+"book": "简单趋向补语（2）",
+"pattern": "Động từ + tân ngữ + 来 / 去",
+"explain": "Tân ngữ là nơi chốn thì chen trước 来 / 去: 回家去, 进房间来; không nói 回去家. Tân ngữ là đồ vật thì đứng trước hay sau 来 / 去 đều được.",
 "examples": []
 },
 {
+"book": "固定格式“都……了”",
 "pattern": "都 … 了",
 "explain": "Nhấn mạnh đã muộn, đã nhiều: đã … rồi.",
 "examples": []
@@ -1349,16 +1368,19 @@
 "topic": "Sinh nhật, quà tặng",
 "grammar": [
 {
+"book": "形容词重叠",
 "pattern": "Lặp tính từ: AA 的 / AABB 的",
 "explain": "Tính từ lặp lại tả sinh động hơn: 长长的 dài dài, 高高兴兴的 vui vui vẻ vẻ. Phía trước không thêm 很.",
 "examples": []
 },
 {
+"book": "固定短语“什么的”",
 "pattern": "… 什么的",
 "explain": "… v.v., đại loại thế; đứng sau các ví dụ được liệt kê.",
 "examples": []
 },
 {
+"book": "结构助词“地”",
 "pattern": "Tính từ + 地 + động từ",
 "explain": "地 (đọc de) nối phần tả cách làm với động từ phía sau.",
 "examples": []
@@ -1408,18 +1430,21 @@
 "topic": "Thể thao, sở thích",
 "grammar": [
 {
+"book": "紧缩复句“一……就……”",
+"pattern": "一 … 就 …",
+"explain": "Vừa … là … ngay; hoặc hễ … là ….",
+"examples": []
+},
+{
+"book": "状态补语（1）",
 "pattern": "Động từ + 得 + tính từ",
 "explain": "Nhận xét hành động làm thế nào. Phủ định đặt ở tính từ: 跑得不快. Hỏi: 跑得快不快？",
 "examples": []
 },
 {
+"book": "状态补语（2）",
 "pattern": "(Động từ) + tân ngữ + động từ + 得 …",
 "explain": "Có tân ngữ thì phải lặp động từ, hoặc đưa tân ngữ lên trước: 他打篮球打得很好 = 他篮球打得很好.",
-"examples": []
-},
-{
-"pattern": "一 … 就 …",
-"explain": "Vừa … là … ngay; hoặc hễ … là ….",
 "examples": []
 }
 ],
@@ -1467,16 +1492,19 @@
 "topic": "So sánh, chuyện vợ chồng, phim ảnh",
 "grammar": [
 {
+"book": "比较句（1）",
 "pattern": "A 比 B + tính từ",
-"explain": "A hơn B. Không thêm 很 hay 非常 trước tính từ.",
+"explain": "A … hơn B. Chỗ của A và B giống như trong tiếng Việt, nhưng tính từ đứng cuối.",
 "examples": []
 },
 {
-"pattern": "A 没有 B + (这么 / 那么) + tính từ",
-"explain": "Phủ định của câu 比: A không … bằng B.",
+"book": "比较句（2）",
+"pattern": "A 比 B + 更 / 还 + tính từ",
+"explain": "Cả hai đều …, nhưng A còn … hơn. Trong câu 比 không dùng 很, 非常 trước tính từ, chỉ dùng 更 hoặc 还.",
 "examples": []
 },
 {
+"book": "转折复句“虽然……，但是……”",
 "pattern": "虽然 …，但是 …",
 "explain": "Tuy … nhưng …. Khác tiếng Việt nói gọn, 但是 ở vế sau thường phải có.",
 "examples": []
@@ -1527,16 +1555,19 @@
 "topic": "Khoảng cách, thời lượng",
 "grammar": [
 {
-"pattern": "A 比 B + tính từ + số lượng / 一点儿 / 多了",
-"explain": "Nói rõ hơn kém bao nhiêu: đặt con số, 一点儿 hoặc 多了 sau tính từ.",
+"book": "比较句（3）",
+"pattern": "A 没有 B + (这么 / 那么) + tính từ",
+"explain": "A không … bằng B. 这么 / 那么 nhấn mạnh mức độ của B. Dạng khẳng định 有 hay dùng trong câu hỏi: A 有 B 高吗？ (A có cao bằng B không?)",
 "examples": []
 },
 {
-"pattern": "A 离 B + 远 / 近 / khoảng cách",
-"explain": "A cách B. Có thể kèm con số cụ thể.",
+"book": "动词“离”",
+"pattern": "A 离 B …",
+"explain": "A cách B: dùng cho cả khoảng cách nơi chốn lẫn thời gian. Phía sau là 远, 近 hoặc con số cụ thể.",
 "examples": []
 },
 {
+"book": "时量补语（1）",
 "pattern": "Động từ + khoảng thời gian",
 "explain": "Làm trong bao lâu: khoảng thời gian đứng sau động từ. Thời điểm thì ngược lại, đứng trước động từ.",
 "examples": []
@@ -1582,18 +1613,21 @@
 "topic": "Thi cử, học tập",
 "grammar": [
 {
-"pattern": "要 / 快要 / 就要 … 了",
-"explain": "Sắp … rồi. Có mốc thời gian cụ thể thì dùng 就要, không dùng 快要: 明天就要考试了.",
+"book": "主谓谓语句",
+"pattern": "Chủ ngữ lớn + (chủ ngữ nhỏ + vị ngữ)",
+"explain": "Nói về một người hay vật, rồi nhận xét một phần của nó: 他个子很高 = anh ấy (thì) dáng người cao.",
 "examples": []
 },
 {
+"book": "选择问句",
 "pattern": "A 还是 B？",
 "explain": "Câu hỏi lựa chọn: A hay B? Cuối câu không thêm 吗.",
 "examples": []
 },
 {
-"pattern": "Chủ ngữ lớn + (chủ ngữ nhỏ + vị ngữ)",
-"explain": "Nói về một người hay vật, rồi nhận xét một phần của nó: 他个子很高 = anh ấy (thì) dáng người cao.",
+"book": "固定格式“要 / 快 / 快要 / 就要……了”",
+"pattern": "要 / 快 / 快要 / 就要 … 了",
+"explain": "Sắp … rồi. Có mốc thời gian cụ thể thì thường dùng 就要: 明天就要考试了.",
 "examples": []
 }
 ],
@@ -1630,16 +1664,19 @@
 "topic": "Sức khoẻ, thói quen",
 "grammar": [
 {
+"book": "动态助词“着”（1）",
 "pattern": "Động từ + 着",
 "explain": "着 cho biết trạng thái đang kéo dài: 门开着 cửa đang mở. Phủ định: 没 + động từ + 着.",
 "examples": []
 },
 {
-"pattern": "V1 着 + V2",
-"explain": "Làm V2 trong lúc hoặc trong tư thế V1.",
+"book": "动态助词“着”（2）",
+"pattern": "Động từ + 着 + tân ngữ",
+"explain": "Tân ngữ đứng sau 着: 穿着红衣服 đang mặc áo đỏ. Hỏi: thêm 吗 hoặc 没有 ở cuối câu, hoặc động từ + 没 + động từ + 着.",
 "examples": []
 },
 {
+"book": "程度副词“最”",
 "pattern": "最 + tính từ / động từ cảm xúc",
 "explain": "最 = nhất.",
 "examples": []
@@ -1680,18 +1717,21 @@
 "topic": "Thời tiết, so sánh mức độ",
 "grammar": [
 {
-"pattern": "A 比 B + 更 / 还 + tính từ",
-"explain": "Cả hai đều …, nhưng A còn … hơn. Không dùng 很, 非常.",
-"examples": []
-},
-{
+"book": "比较句（4）",
 "pattern": "A 比 B + tính từ + 多了 / 得多",
 "explain": "Hơn hẳn, hơn nhiều.",
 "examples": []
 },
 {
-"pattern": "A 有 B + (这么 / 那么) + tính từ",
-"explain": "A đạt tới mức như B: … bằng B. Hay dùng trong câu hỏi; phủ định là 没有.",
+"book": "比较句（5）",
+"pattern": "A 比 B + động từ + 得 + tính từ",
+"explain": "So sánh cách làm. 比 đứng trước hay sau động từ đều được: 他比我跑得快 = 他跑得比我快.",
+"examples": []
+},
+{
+"book": "比较句（6）",
+"pattern": "So sánh khi động từ có tân ngữ",
+"explain": "Đưa tân ngữ lên trước hoặc lặp lại động từ: 他汉字写得比我好 = 他写汉字写得比我好. Động từ ly hợp thì lặp phần đầu: 跑步跑得比我快.",
 "examples": []
 }
 ],
@@ -1725,18 +1765,21 @@
 "topic": "Lớp học, năm mới",
 "grammar": [
 {
-"pattern": "教 / 告诉 / 送 / 问 + người + việc",
-"explain": "Hai tân ngữ đi liền, người trước việc sau, không cần 给.",
+"book": "双宾语句（2）",
+"pattern": "Động từ + 给 + người + vật",
+"explain": "拿, 送, 卖 + 给: đưa, tặng, bán cho ai cái gì. Người đứng trước, vật đứng sau: 送给她一本书.",
 "examples": []
 },
 {
-"pattern": "A 比 B + động từ + 得 + tính từ",
-"explain": "So sánh cách làm: 他比我跑得快 = 他跑得比我快.",
+"book": "比较句（7）",
+"pattern": "A 比 B + tính từ + số lượng",
+"explain": "Hơn kém cụ thể bao nhiêu thì đặt con số sau tính từ: 大三岁 lớn hơn ba tuổi.",
 "examples": []
 },
 {
-"pattern": "A 没有 B + động từ + 得 + tính từ",
-"explain": "Dạng phủ định của mẫu trên: làm không … bằng.",
+"book": "比较句（8）",
+"pattern": "A 比 B + tính từ + 一点儿 / 一些",
+"explain": "Hơn một chút. Chênh nhiều thì dùng 多了 / 得多.",
 "examples": []
 }
 ],
@@ -1771,18 +1814,21 @@
 "topic": "Tết, tả người",
 "grammar": [
 {
-"pattern": "Nơi chốn + động từ + 着 / 了 + người, vật",
-"explain": "Ở đâu có ai hoặc cái gì trong trạng thái nào. Người, vật đứng sau và chưa xác định.",
+"book": "存现句（2）",
+"pattern": "Nơi chốn + động từ + 着 + người, vật",
+"explain": "Ở đâu đang có ai hoặc cái gì trong trạng thái nào. Người, vật đứng sau và chưa xác định.",
 "examples": []
 },
 {
-"pattern": "多 (么) + tính từ + 啊！",
-"explain": "Cảm thán: … biết bao!, … thật đấy!",
+"book": "程度副词“多”",
+"pattern": "多 + tính từ + 啊！",
+"explain": "Câu cảm thán: … biết bao!, … thật đấy!",
 "examples": []
 },
 {
-"pattern": "Động từ + 上/下/进/出/回/过/起 + 来 / 去",
-"explain": "Bổ ngữ xu hướng kép: vừa nói hướng, vừa nói về phía hay ra xa người nói. Nơi chốn đứng trước 来 / 去.",
+"book": "复合趋向补语",
+"pattern": "Động từ + 上 / 下 / 进 / 出 / 回 / 过 + 来 / 去; 起来",
+"explain": "Bổ ngữ xu hướng kép: vừa nói hướng, vừa nói về phía hay ra xa người nói. Tân ngữ nơi chốn đứng trước 来 / 去: 走出教室去; đồ vật thì đứng trước hay sau đều được.",
 "examples": []
 }
 ],
@@ -1820,18 +1866,21 @@
 "topic": "Đi nước ngoài, số lần",
 "grammar": [
 {
+"book": "动量补语（1）",
 "pattern": "Động từ + số lần (次)",
-"explain": "Số lần đứng sau động từ, trước danh từ: 看过两次电影.",
+"explain": "Số lần đứng sau động từ. Có tân ngữ là tên người hoặc tên nơi chốn thì đặt trước hay sau số lần đều được: 去过一次北京 = 去过北京一次.",
 "examples": []
 },
 {
-"pattern": "Tân ngữ chỉ người / nơi chốn và số lần",
-"explain": "Tân ngữ là đại từ thì đứng trước số lần: 我找过他两次. Tên nơi chốn đứng trước hay sau đều được.",
+"book": "动量补语（2）",
+"pattern": "Số lần với tân ngữ là vật / đại từ",
+"explain": "Tân ngữ là vật thì đứng sau số lần: 看过两次电影. Tân ngữ là đại từ thì đứng trước: 我找过他两次.",
 "examples": []
 },
 {
-"pattern": "有 + con số / … 那么 + tính từ",
-"explain": "有 dùng để ước lượng hoặc so bằng: chừng, bằng.",
+"book": "“有”字句（2）",
+"pattern": "有 + số lượng",
+"explain": "Đạt tới một mức nào đó: chừng, được, tới. Dùng cho thời gian, tuổi, giá tiền: 有十岁, 有一年.",
 "examples": []
 }
 ],
@@ -1863,16 +1912,19 @@
 "topic": "Đón người, tìm hành lý",
 "grammar": [
 {
+"book": "固定短语“看上去 / 看起来”",
 "pattern": "看上去 / 看起来 + tính từ",
 "explain": "Trông có vẻ …, nhận xét qua những gì nhìn thấy.",
 "examples": []
 },
 {
+"book": "疑问代词的非疑问用法（1）",
 "pattern": "Từ để hỏi chỉ điều không xác định",
 "explain": "哪儿, 什么, 谁 trong câu kể = đâu đó, cái gì đó, ai đó.",
 "examples": []
 },
 {
+"book": "多项定语",
 "pattern": "Nhiều phần bổ nghĩa trước danh từ",
 "explain": "Tất cả đứng trước danh từ, thường theo thứ tự: của ai / ở đâu, số lượng, tả thế nào.",
 "examples": []
@@ -1943,23 +1995,21 @@
 "topic": "Ở nhà hàng, gọi đồ ăn",
 "grammar": [
 {
+"book": "并列复句“又……又……”",
 "pattern": "又 + A + 又 + B",
 "explain": "Vừa A vừa B, hai tính chất cùng có.",
 "examples": []
 },
 {
+"book": "疑问代词的非疑问用法（2）",
 "pattern": "Từ để hỏi + 都 / 也",
 "explain": "Bất cứ ai, bất cứ cái gì, ở đâu cũng …",
 "examples": []
 },
 {
+"book": "疑问代词的非疑问用法（3）",
 "pattern": "Từ để hỏi …, (chủ ngữ) 就 + từ để hỏi đó",
 "explain": "… nào thì … nấy. Hai từ để hỏi giống nhau chỉ cùng một thứ.",
-"examples": []
-},
-{
-"pattern": "上 / 下 + 次, 个月, 个星期",
-"explain": "上 = trước, 下 = sau: 上次 lần trước, 下个月 tháng sau.",
 "examples": []
 }
 ],
@@ -2031,16 +2081,19 @@
 "topic": "Thuê nhà, chuyển nhà",
 "grammar": [
 {
+"book": "程度副词“挺”",
 "pattern": "挺 + tính từ + 的",
 "explain": "Khá, tương đối; dùng nhiều khi nói. Cuối câu thường có 的.",
 "examples": []
 },
 {
+"book": "程度补语（1）",
 "pattern": "Tính từ + 坏了",
 "explain": "… chết đi được, … lắm rồi.",
 "examples": []
 },
 {
+"book": "“就”和“才”",
 "pattern": "就 / 才",
 "explain": "就: sớm, nhanh, dễ hơn mong đợi. 才: muộn, chậm, khó hơn mong đợi. Câu có 才 thường không thêm 了.",
 "examples": []
@@ -2117,16 +2170,19 @@
 "topic": "Du lịch, khách sạn",
 "grammar": [
 {
+"book": "固定格式“一……也 / 都 + 不 / 没……”",
 "pattern": "一 + lượng từ + danh từ + 也 / 都 + 不 / 没",
-"explain": "Một … cũng không: phủ định hoàn toàn.",
+"explain": "Một … cũng không: phủ định hoàn toàn. Có thể thay bằng 一点儿; trước tính từ thì dùng 一点儿也不 …: chẳng … chút nào.",
 "examples": []
 },
 {
+"book": "比较句（9）",
 "pattern": "A 跟 B (不)一样 (+ tính từ)",
 "explain": "A giống / không giống B; A … như B.",
 "examples": []
 },
 {
+"book": "固定格式“除了……（以外），……都 / 还 / 也……”",
 "pattern": "除了 …(以外)，都 / 还 / 也 …",
 "explain": "Có 都: ngoài … ra thì tất cả đều (loại trừ). Có 还 / 也: ngoài … ra còn (bổ sung).",
 "examples": []
@@ -2198,21 +2254,25 @@
 "topic": "Leo núi, chụp ảnh, sở thích",
 "grammar": [
 {
+"book": "程度补语（2）",
 "pattern": "Tính từ + 得很",
 "explain": "Rất …, dùng nhiều khi nói.",
 "examples": []
 },
 {
+"book": "量词重叠",
 "pattern": "Lặp lượng từ: 张张, 天天, 个个",
 "explain": "Mọi …, … nào cũng. Phía sau thường có 都.",
 "examples": []
 },
 {
+"book": "存现句（3）",
 "pattern": "Nơi chốn + động từ + xu hướng / kết quả + 了 + người, vật",
 "explain": "Nói có người hoặc vật xuất hiện hay rời đi ở một nơi.",
 "examples": []
 },
 {
+"book": "紧缩复句“……了……就……”",
 "pattern": "V1 + 了 + (tân ngữ) + 就 + V2",
 "explain": "Làm xong V1 là làm V2 ngay.",
 "examples": []
@@ -2288,23 +2348,21 @@
 "topic": "Đi tàu, chuẩn bị ra ngoài",
 "grammar": [
 {
+"book": "固定格式“该……了”",
 "pattern": "该 + động từ + 了",
 "explain": "Đến lúc phải … rồi.",
 "examples": []
 },
 {
+"book": "假设复句“如果……，就……”",
 "pattern": "如果 …，就 …",
 "explain": "Nếu … thì …. Chủ ngữ của vế sau đứng trước 就.",
 "examples": []
 },
 {
+"book": "固定短语“越来越”",
 "pattern": "越来越 + tính từ / động từ cảm xúc",
 "explain": "Càng ngày càng …. Không thêm 很.",
-"examples": []
-},
-{
-"pattern": "Động từ + 上 (đạt được)",
-"explain": "上 sau động từ cho biết đã đạt được điều mong hoặc đã gắn vào, mặc vào.",
 "examples": []
 }
 ],
@@ -2372,26 +2430,25 @@
 "topic": "Mua sắm, chọn đồ",
 "grammar": [
 {
+"book": "连动句（2）",
 "pattern": "V1 + 着 + V2",
 "explain": "V1 cho biết tư thế hoặc cách làm khi thực hiện V2.",
 "examples": []
 },
 {
-"pattern": "A 比 B + 还 / 更 + tính từ",
-"explain": "A còn … hơn B (B cũng đã …).",
-"examples": []
-},
-{
+"book": "比较句（10）",
 "pattern": "A 不比 B + tính từ",
-"explain": "A không … hơn B, tức là ngang hoặc kém. Khác với A 没有 B (A kém B).",
+"explain": "A chẳng … hơn B là mấy, hai bên gần như nhau. Hay dùng để bác lại ý người khác. Khác với A 没有 B (A kém B).",
 "examples": []
 },
 {
+"book": "程度补语（3）",
 "pattern": "Tính từ + 极了",
 "explain": "Cực kỳ …; đứng sau tính từ, không thêm 很.",
 "examples": []
 },
 {
+"book": "递进复句“不但……，而且……”",
 "pattern": "不但 …，而且 …",
 "explain": "Không những … mà còn …. Hai vế khác chủ ngữ thì chủ ngữ đứng sau 不但 và 而且.",
 "examples": []
@@ -2467,23 +2524,27 @@
 "topic": "Sức khoẻ, thói quen tốt",
 "grammar": [
 {
+"book": "趋向补语的引申用法（1）",
 "pattern": "Động từ / tính từ + 下去",
 "explain": "Tiếp tục làm, tiếp tục kéo dài: … tiếp.",
 "examples": []
 },
 {
+"book": "离合词（2）",
 "pattern": "Bổ ngữ chen giữa động từ ly hợp",
 "explain": "考试, 住院, 睡觉, 生病…: kết quả, số lần, thời lượng chen vào giữa. Muốn nói với ai thì dùng 跟 + người đứng trước.",
 "examples": []
 },
 {
+"book": "时量补语（2）",
 "pattern": "Động từ + (tân ngữ) + thời gian + 了",
 "explain": "Tính từ lúc việc xảy ra đến nay đã bao lâu.",
 "examples": []
 },
 {
-"pattern": "… 以前 / … 以后",
-"explain": "Trước khi … / sau khi …. Đứng sau mốc thời gian, ngược với tiếng Việt.",
+"book": "固定格式“……以前 / 以后 / 前 / 后”",
+"pattern": "… 以前 / 以后 / 前 / 后",
+"explain": "Trước khi … / sau khi …. Đứng sau mốc thời gian hoặc sự việc, ngược với tiếng Việt: 睡前 trước khi ngủ, 下班后 sau khi tan làm.",
 "examples": []
 }
 ],
@@ -2552,16 +2613,19 @@
 "topic": "Thi đấu thể thao",
 "grammar": [
 {
+"book": "目的复句“为了……，……”",
 "pattern": "为了 + mục đích，…",
 "explain": "Để …, vì …; nêu mục đích trước, việc làm sau.",
 "examples": []
 },
 {
+"book": "可能补语",
 "pattern": "Động từ + 得 / 不 + kết quả, xu hướng",
 "explain": "Có thể / không thể đạt kết quả: 听得懂 nghe hiểu được, 听不懂 nghe không hiểu.",
 "examples": []
 },
 {
+"book": "固定格式“越 A 越 B”",
 "pattern": "越 A 越 B",
 "explain": "Càng A càng B.",
 "examples": []
@@ -2626,18 +2690,21 @@
 "topic": "Học tập, ghi bài",
 "grammar": [
 {
+"book": "“把”字句（1）",
 "pattern": "把 + vật + động từ + 在 / 到 + nơi chốn",
 "explain": "Tác động làm vật chuyển đến hoặc nằm ở đâu.",
 "examples": []
 },
 {
-"pattern": "把 + vật + động từ + 给 + người",
-"explain": "Đưa, trả, gửi vật cho ai.",
+"book": "固定格式“在……上 / 中 / 下”",
+"pattern": "在 … 上 / 中 / 下",
+"explain": "上: về mặt; 中: trong quá trình; 下: dưới điều kiện, nhờ ….",
 "examples": []
 },
 {
-"pattern": "在 … 上 / 中 / 下",
-"explain": "上: về mặt; 中: trong quá trình; 下: dưới điều kiện, nhờ ….",
+"book": "“把”字句（2）",
+"pattern": "把 + vật + động từ + 给 + người",
+"explain": "Đưa, trả, gửi vật cho ai.",
 "examples": []
 }
 ],
@@ -2718,21 +2785,25 @@
 "topic": "Họp hành, công việc",
 "grammar": [
 {
+"book": "“还是”和“或者”",
 "pattern": "还是 và 或者",
 "explain": "还是 dùng trong câu hỏi lựa chọn; 或者 dùng trong câu kể.",
 "examples": []
 },
 {
+"book": "固定短语“看来”",
 "pattern": "看来，…",
 "explain": "Xem ra …, suy ra từ dấu hiệu nào đó; vẫn có thể sai.",
 "examples": []
 },
 {
+"book": "“把”字句（3）",
 "pattern": "把 + vật + động từ + kết quả",
 "explain": "Làm cho vật có kết quả nào đó. 没 và động từ năng nguyện đứng trước 把.",
 "examples": []
 },
 {
+"book": "固定格式“对……来说”",
 "pattern": "对 + người + 来说",
 "explain": "Đối với …, xét từ phía ….",
 "examples": []
@@ -2797,28 +2868,27 @@
 "topic": "Bốn mùa, thời tiết",
 "grammar": [
 {
+"book": "选择复句“或者……，或者……”",
 "pattern": "或者 …，或者 …",
 "explain": "Hoặc là …, hoặc là …; nêu các lựa chọn.",
 "examples": []
 },
 {
+"book": "趋向补语的引申用法（2）",
 "pattern": "Động từ / tính từ + 起来",
 "explain": "Bắt đầu và tiếp diễn: … lên. Tân ngữ chen trước 来: 下起雨来.",
 "examples": []
 },
 {
+"book": "范围副词“就”",
 "pattern": "就 (chỉ)",
-"explain": "就 đứng trước chủ ngữ hoặc động từ để nhấn mạnh ít hoặc chỉ riêng: chỉ ….",
+"explain": "Trước động từ có kèm số lượng: chỉ, ý là ít: 就看了十分钟. Trước chủ ngữ: chỉ riêng … là khác: 就我没去.",
 "examples": []
 },
 {
+"book": "趋向补语的引申用法（3）",
 "pattern": "Động từ + 下来",
-"explain": "Từ trước đến nay, làm được đến cùng: 坚持下来, 学下来.",
-"examples": []
-},
-{
-"pattern": "不 A 不 B",
-"explain": "Hai tính từ trái nghĩa: vừa phải; hai từ gần nghĩa: không … cũng không ….",
+"explain": "Làm được đến cùng một việc tốn thời gian, công sức hoặc khó khăn: 坚持下来, 学下来.",
 "examples": []
 }
 ],
@@ -2888,16 +2958,19 @@
 "topic": "Hàng xóm, làm khách",
 "grammar": [
 {
+"book": "假设复句“……的话，就……”",
 "pattern": "… 的话，就 …",
 "explain": "Nếu … thì …. Có thể đi cùng 如果 ở đầu câu.",
 "examples": []
 },
 {
+"book": "“把”字句（4）",
 "pattern": "把 + vật + động từ + xu hướng / 得 …",
 "explain": "Bổ ngữ sau động từ có thể là hướng (进来, 上去) hoặc cụm 得 tả kết quả.",
 "examples": []
 },
 {
+"book": "并列复句“一边……，一边……”",
 "pattern": "一边 …，一边 …",
 "explain": "Vừa … vừa …, hai hành động cùng lúc. (又 … 又 … dùng cho tính chất.)",
 "examples": []
@@ -2957,16 +3030,19 @@
 "topic": "Thư viện, biểu diễn ở trường",
 "grammar": [
 {
+"book": "被动句（1）",
 "pattern": "Chủ ngữ + 被 + (người) + động từ + kết quả",
 "explain": "Bị / được. Sau động từ phải có thành phần khác (了, kết quả). 没, 已经 đứng trước 被.",
 "examples": []
 },
 {
+"book": "承接复句“先……，再 / 然后……”",
 "pattern": "先 …，再 / 然后 …",
 "explain": "Trước tiên … rồi ….",
 "examples": []
 },
 {
+"book": "固定格式“×什么（啊）”",
 "pattern": "X 什么 (啊)！",
 "explain": "Lặp lại lời lo lắng hoặc nhận xét + 什么 để bác đi: … gì mà …",
 "examples": []
@@ -3025,21 +3101,25 @@
 "topic": "Thành phố, tham quan",
 "grammar": [
 {
+"book": "介词“根据”",
 "pattern": "根据 + căn cứ，…",
 "explain": "Theo, dựa vào ….",
 "examples": []
 },
 {
+"book": "数量重叠“数词 + 量词 + 数词 + 量词”",
 "pattern": "Lặp số lượng: 一 A 一 A, 两个两个",
 "explain": "Từng … một, từng nhóm một. Trước động từ có thể thêm 地.",
 "examples": []
 },
 {
+"book": "固定短语“在……看来”",
 "pattern": "在 + người + 看来",
 "explain": "Theo cách nhìn của ….",
 "examples": []
 },
 {
+"book": "固定短语“不一会儿”",
 "pattern": "不一会儿，… 就 …",
 "explain": "Chẳng mấy chốc, một lát sau đã ….",
 "examples": []
@@ -3099,28 +3179,27 @@
 "topic": "Động vật, gấu trúc",
 "grammar": [
 {
+"book": "并列复句“一会儿……，一会儿……”",
 "pattern": "一会儿 …，一会儿 …",
 "explain": "Lúc thì …, lúc thì ….",
 "examples": []
 },
 {
+"book": "介词“关于”",
 "pattern": "关于 + chủ đề",
 "explain": "Về …. Đứng đầu câu, hoặc bổ nghĩa cho danh từ: 关于 … 的 + danh từ.",
 "examples": []
 },
 {
+"book": "固定短语“一般来说”",
 "pattern": "一般来说，…",
 "explain": "Nói chung thì …, thường thì ….",
 "examples": []
 },
 {
+"book": "比较句（11）",
 "pattern": "A 比 B + 多 / 少 / 早 / 晚 + động từ + số lượng",
 "explain": "So sánh số lượng, thời gian: 多吃 ăn nhiều hơn, 早来 đến sớm hơn.",
-"examples": []
-},
-{
-"pattern": "又 (lặp lại, đã xảy ra)",
-"explain": "又 = lại, việc lặp lại đã xảy ra. Việc chưa xảy ra dùng 再.",
 "examples": []
 }
 ],
@@ -3178,21 +3257,25 @@
 "topic": "Cảm xúc, khích lệ, dự định",
 "grammar": [
 {
+"book": "介词“向”",
 "pattern": "向 + người / hướng + động từ",
 "explain": "向 = hướng về, từ (ai): 向他学习 học hỏi anh ấy.",
 "examples": []
 },
 {
+"book": "反问句“不是……吗？”",
 "pattern": "不是 … 吗？",
 "explain": "Chẳng phải … sao? Hỏi để xác nhận hoặc tỏ ý ngạc nhiên.",
 "examples": []
 },
 {
+"book": "递进复句“……，更……”",
 "pattern": "… (không) …，更 …",
 "explain": "Vế sau tiến thêm một bậc: càng ….",
 "examples": []
 },
 {
+"book": "条件复句“只有……，才……”",
 "pattern": "只有 …，才 …",
 "explain": "Chỉ có … mới …: điều kiện bắt buộc.",
 "examples": []
@@ -3250,21 +3333,25 @@
 "topic": "Ngày lễ, trưởng thành, mục tiêu",
 "grammar": [
 {
+"book": "概数表达法",
 "pattern": "Hai số liền nhau (ước chừng)",
 "explain": "七八天 = bảy tám ngày, 两三个 = hai ba cái.",
 "examples": []
 },
 {
+"book": "“刚才”和“刚刚”",
 "pattern": "刚才 và 刚刚 / 刚",
 "explain": "刚才 là danh từ chỉ thời gian (lúc nãy), đứng được đầu câu. 刚刚 / 刚 là phó từ, đứng ngay trước động từ, có thể chỉ việc xa hơn.",
 "examples": []
 },
 {
+"book": "条件复句“只要……，就……”",
 "pattern": "只要 …，就 …",
 "explain": "Chỉ cần … là …: điều kiện đủ. So với 只有 … 才 … (điều kiện bắt buộc).",
 "examples": []
 },
 {
+"book": "固定格式“从……起”",
 "pattern": "从 … 起",
 "explain": "Kể từ … trở đi.",
 "examples": []
