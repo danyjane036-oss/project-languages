@@ -2,7 +2,7 @@ import Dexie, { type EntityTable } from 'dexie'
 
 export type Lang = 'ja' | 'en' | 'zh'
 
-/** Thẻ ôn tập (lặp lại ngắt quãng). id: "v:<vocabId>" | "k:<kanji>" | "w:<exerciseId>" */
+/** Thẻ ôn tập (lặp lại ngắt quãng). id: "v:<vocabId>" | "k:<kanji>" | "w:<exerciseId>" | "f:<id từ bên ngoài>" */
 export interface Card {
   id: string
   lang: Lang
@@ -90,6 +90,30 @@ export interface Recording {
   createdAt: number
 }
 
+/** Link tài liệu hoặc ghi chú tự thêm ở trang mỗi ngoại ngữ (src/components/Corner.tsx). id là uuid nên dùng chung giữa các máy. */
+export interface Clip {
+  id: string
+  lang: Lang
+  kind: 'link' | 'note'
+  title: string
+  text: string
+  url?: string // chỉ có ở link
+  pinned?: boolean
+  at: number
+}
+
+/** Từ hoặc câu gặp ở bên ngoài, tự ghi ở trang từ vựng (src/components/Finds.tsx). Thẻ ôn: "f:<id>". */
+export interface Find {
+  id: string
+  lang: Lang
+  kind: 'word' | 'sentence'
+  text: string
+  reading: string
+  meaning: string
+  source: string
+  at: number
+}
+
 export interface Setting {
   key: string
   value: unknown
@@ -106,6 +130,8 @@ export const db = new Dexie('eika') as Dexie & {
   settings: EntityTable<Setting, 'key'>
   purchases: EntityTable<Purchase, 'id'>
   recordings: EntityTable<Recording, 'id'>
+  clips: EntityTable<Clip, 'id'>
+  finds: EntityTable<Find, 'id'>
 }
 
 db.version(1).stores({
@@ -120,6 +146,7 @@ db.version(1).stores({
 })
 db.version(2).stores({ purchases: 'id, at' })
 db.version(3).stores({ recordings: '++id, key, createdAt' })
+db.version(4).stores({ clips: 'id, lang', finds: 'id, lang' })
 
 export function todayKey(d = new Date()): string {
   const y = d.getFullYear()

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Bar, Card, LANG_COLOR, PillLink } from '../../components/ui'
 import { Blob } from '../../components/Mascot'
 import { CornerLink, H2, SKILLS } from '../../components/en'
+import { Corner, CornerJump } from '../../components/Corner'
 import { DAYS, WEEKS, WORK_WEEKS } from '../../data/en/weeks'
 import { currentWeek, daysDone, duePhrases } from '../../lib/en'
 import { useCardMap } from '../../lib/hooks'
@@ -73,6 +74,7 @@ export default function EnOverview() {
               </button>
             ))}
           </div>
+          <CornerJump lang="en" />
         </Card>
         <Card className="flex flex-[1_1_380px] flex-col gap-4 !bg-sky px-7 py-7">
           <span className="text-sm font-extrabold text-[#1F3A57]">Week {cur.n} of 8</span>
@@ -145,6 +147,8 @@ export default function EnOverview() {
         <CornerLink to="/en/vocabulary" title="Vocabulary" color={LANG_COLOR.mix} text={due ? `${due} ${due === 1 ? 'phrase is' : 'phrases are'} due. Review, fill gaps, write your own.` : 'Everyday phrases by theme. Review, fill gaps, write your own.'} />
         <CornerLink to="/en/grammar" title="Grammar" color={LANG_COLOR.zh} text="Empty for now. It fills up with the points you ask for." />
       </nav>
+
+      <Corner lang="en" />
 
       <Card className="flex flex-col gap-4 px-5 py-6 sm:px-8 sm:py-7">
         <H2>Your week, one hour a day</H2>

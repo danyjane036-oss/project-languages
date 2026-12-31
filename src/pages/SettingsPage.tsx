@@ -4,7 +4,7 @@ import { Card } from '../components/ui'
 import { SyncCard } from '../components/SyncCard'
 import { db, setSetting, todayKey } from '../lib/db'
 
-const TABLES = ['cards', 'activity', 'writing', 'videos', 'lessons', 'edits', 'settings', 'purchases'] as const
+const TABLES = ['cards', 'activity', 'writing', 'videos', 'lessons', 'edits', 'settings', 'purchases', 'clips', 'finds'] as const
 /** Bảng có tệp đính kèm: ảnh bài viết tay và ghi âm tiếng Anh. */
 const BLOB_TABLES = ['photos', 'recordings'] as const
 
@@ -91,6 +91,8 @@ export default function SettingsPage() {
               'ảnh kanji': counts.photos,
               'ghi âm': counts.recordings,
               video: counts.videos,
+              'link, ghi chú': counts.clips,
+              'từ, câu bên ngoài': counts.finds,
             }).map(([k, n]) => (
               <span key={k} className="rounded-full bg-sand px-4 py-2 font-bold">
                 {n} {k}
