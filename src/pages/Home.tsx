@@ -2,9 +2,9 @@ import { Link } from 'react-router'
 import { Mascot, Blob } from '../components/Mascot'
 import { ArrowDot, Bar, Card, LANG_COLOR, PillLink } from '../components/ui'
 import { Heatmap, HeatmapLegend } from '../components/Heatmap'
-import { useCardMap, useDueCount, useSetting, useStats } from '../lib/hooks'
+import { useCardMap, useDueCount, useSetting, useZhCurrentLesson, useStats } from '../lib/hooks'
 import { PINYIN_LESSONS } from '../lib/pinyin-lessons'
-import { lessonName, lessonView, zhLesson } from '../lib/zh'
+import { lessonName, lessonView, zhFlagKey, zhLesson } from '../lib/zh'
 import { zhProgress } from './zh/ZhOverview'
 import { lessonProgress, useCurrentLesson, useLessonFlags } from '../lib/progress'
 import { DAYS, WEEKS } from '../data/en/weeks'
@@ -21,12 +21,12 @@ export default function Home() {
   const cards = useCardMap()
   const flags = useLessonFlags()
   const year = new Date().getFullYear()
-  const zhCur = useSetting<number>('zh.currentLesson', 1)
+  const zhCur = useZhCurrentLesson()
   const zhPinyinDone = PINYIN_LESSONS.filter((l) => flags?.get(`zhp:${l.n}`)?.grammarDone).length
-  const zhShow3 = useSetting<boolean>('zh.show3', true)
+  const zhExtra = useSetting<boolean>('zh.showExtra', true)
   const zhRaw = zhLesson(zhCur)
-  const zhL = zhRaw && lessonView(zhRaw, zhShow3)
-  const zhP = zhL && cards ? zhProgress(zhL, cards, flags?.get(`zh:${zhCur}`)) : undefined
+  const zhL = zhRaw && lessonView(zhRaw, zhExtra)
+  const zhP = zhL && cards ? zhProgress(zhL, cards, flags?.get(zhFlagKey(zhCur))) : undefined
   const zhPct =
     zhPinyinDone < PINYIN_LESSONS.length
       ? (zhPinyinDone / PINYIN_LESSONS.length) * 100

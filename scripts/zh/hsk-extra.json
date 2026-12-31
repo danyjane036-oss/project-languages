@@ -1225,6 +1225,240 @@
      "classifiers": []
     }
    ]
+  },
+  {
+   "simplified": "你好",
+   "pos": [
+    "l"
+   ],
+   "forms": [
+    {
+     "traditional": "你好",
+     "transcriptions": {
+      "numeric": "ni3 hao3"
+     },
+     "meanings": [
+      "hello"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "没事",
+   "pos": [
+    "l"
+   ],
+   "forms": [
+    {
+     "traditional": "沒事",
+     "transcriptions": {
+      "numeric": "mei2 shi4"
+     },
+     "meanings": [
+      "it's nothing; it's OK"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "那个",
+   "pos": [
+    "r"
+   ],
+   "forms": [
+    {
+     "traditional": "那個",
+     "transcriptions": {
+      "numeric": "na4 ge5"
+     },
+     "meanings": [
+      "that; that one"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "这个",
+   "pos": [
+    "r"
+   ],
+   "forms": [
+    {
+     "traditional": "這個",
+     "transcriptions": {
+      "numeric": "zhe4 ge5"
+     },
+     "meanings": [
+      "this; this one"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "哪个",
+   "pos": [
+    "r"
+   ],
+   "forms": [
+    {
+     "traditional": "哪個",
+     "transcriptions": {
+      "numeric": "na3 ge5"
+     },
+     "meanings": [
+      "which; which one"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "医",
+   "pos": [
+    "g"
+   ],
+   "forms": [
+    {
+     "traditional": "醫",
+     "transcriptions": {
+      "numeric": "yi1"
+     },
+     "meanings": [
+      "medicine"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "画笔",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "畫筆",
+     "transcriptions": {
+      "numeric": "hua4 bi3"
+     },
+     "meanings": [
+      "paintbrush"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "爱情片",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "愛情片",
+     "transcriptions": {
+      "numeric": "ai4 qing2 pian4"
+     },
+     "meanings": [
+      "romance film"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "服务台",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "服務臺",
+     "transcriptions": {
+      "numeric": "fu2 wu4 tai2"
+     },
+     "meanings": [
+      "service desk"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "红绿灯",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "紅綠燈",
+     "transcriptions": {
+      "numeric": "hong2 lü4 deng1"
+     },
+     "meanings": [
+      "traffic light"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "充电宝",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "充電寶",
+     "transcriptions": {
+      "numeric": "chong1 dian4 bao3"
+     },
+     "meanings": [
+      "power bank"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "检票",
+   "pos": [
+    "v"
+   ],
+   "forms": [
+    {
+     "traditional": "檢票",
+     "transcriptions": {
+      "numeric": "jian3 piao4"
+     },
+     "meanings": [
+      "to check tickets"
+     ],
+     "classifiers": []
+    }
+   ]
+  },
+  {
+   "simplified": "电子书",
+   "pos": [
+    "n"
+   ],
+   "forms": [
+    {
+     "traditional": "電子書",
+     "transcriptions": {
+      "numeric": "dian4 zi3 shu1"
+     },
+     "meanings": [
+      "e-book"
+     ],
+     "classifiers": []
+    }
+   ]
   }
  ]
 }

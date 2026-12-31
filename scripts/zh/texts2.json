@@ -1,819 +1,824 @@
 {
  "16": {
-  "title": "九月去北京旅游最好",
+  "title": "她请我们吃了北京烤鸭",
   "parts": [
    {
-    "scene": "Lên kế hoạch du lịch",
+    "scene": "Đón ở sân bay",
     "lines": [
      [
       "A",
-      "我想去北京旅游，什么时候去最好？",
-      "Mình muốn đi Bắc Kinh du lịch, khi nào đi là tốt nhất?"
+      "您是王先生吧？我是李月，是公司让我来接您的。",
+      "Chắc anh là anh Vương? Tôi là Lý Nguyệt, công ty bảo tôi đến đón anh."
      ],
      [
       "B",
-      "九月去北京旅游最好，不冷也不热。",
-      "Tháng 9 đi Bắc Kinh là tốt nhất, không lạnh cũng không nóng."
+      "你好！谢谢你来接我。",
+      "Chào cô! Cảm ơn cô đến đón tôi."
      ],
      [
       "A",
-      "你觉得坐飞机去还是坐火车去？",
-      "Bạn thấy đi máy bay hay đi tàu hoả?"
+      "不客气。您是第一次来北京吗？",
+      "Không có gì. Anh đến Bắc Kinh lần đầu ạ?"
      ],
      [
       "B",
-      "坐飞机去吧，机票不贵。",
-      "Đi máy bay đi, vé máy bay không đắt."
+      "不是，去年已经来了一次，是来旅游的。",
+      "Không, năm ngoái tôi đến một lần rồi, đến du lịch."
      ]
     ]
    },
    {
-    "scene": "Ở sân bay",
+    "scene": "Giới thiệu bạn",
     "lines": [
      [
       "A",
-      "今天天气怎么样？",
-      "Hôm nay thời tiết thế nào?"
+      "我给你介绍一下，这是我朋友大卫。",
+      "Để mình giới thiệu, đây là David bạn mình."
      ],
      [
       "B",
-      "上午晴，下午阴。",
-      "Buổi sáng nắng, buổi chiều âm u."
+      "认识你很高兴！你会说中文吗？",
+      "Rất vui được quen bạn! Bạn biết nói tiếng Trung không?"
      ],
      [
       "A",
-      "我们怎么去酒店？",
-      "Chúng ta đến khách sạn bằng gì?"
+      "他会一点儿，有时不懂，我们可以帮忙。",
+      "Cậu ấy biết một chút, có lúc không hiểu thì chúng mình giúp."
      ],
      [
       "B",
-      "坐出租车去吧。",
-      "Đi taxi nhé."
+      "好！晚上我请你们吃饭吧。",
+      "Được! Tối nay mình mời các cậu ăn cơm nhé."
      ]
     ]
    }
   ]
  },
  "17": {
-  "title": "我每天六点起床",
+  "title": "还是打车去北大吧",
   "parts": [
    {
-    "scene": "Nói về thói quen",
+    "scene": "Đi bằng gì",
     "lines": [
      [
       "A",
-      "你每天几点起床？",
-      "Mỗi ngày bạn dậy lúc mấy giờ?"
+      "北大远不远？我们怎么去？",
+      "Đại học Bắc Kinh có xa không? Mình đi bằng gì?"
      ],
      [
       "B",
-      "我每天六点起床，起床后去跑步。",
-      "Ngày nào mình cũng dậy lúc 6 giờ, dậy xong đi chạy bộ."
+      "很远，坐公交车要一个多小时。",
+      "Xa lắm, đi xe buýt mất hơn một tiếng."
      ],
      [
       "A",
-      "你每天跑多少分钟？",
-      "Mỗi ngày bạn chạy bao nhiêu phút?"
+      "啊！车站人也多，还是打车去吧。",
+      "Ôi! Bến xe cũng đông, hay là bắt taxi đi."
      ],
      [
       "B",
-      "三十分钟。我经常运动，身体很好。",
-      "30 phút. Mình hay vận động, sức khoẻ rất tốt."
+      "好，我在网上叫车。",
+      "Được, để mình gọi xe trên mạng."
      ]
     ]
    },
    {
-    "scene": "Không khoẻ",
+    "scene": "Trong trường",
     "lines": [
      [
       "A",
-      "你怎么了？身体不舒服吗？",
-      "Bạn sao vậy? Không khoẻ à?"
+      "大学里有多少外国学生？",
+      "Trong trường có bao nhiêu sinh viên nước ngoài?"
      ],
      [
       "B",
-      "我头有点儿疼，也很累。",
-      "Mình hơi đau đầu, cũng rất mệt."
+      "有三千多名。你看，过来的那个人就是我们老师。",
+      "Hơn ba nghìn. Cậu xem, người đang đi tới kia chính là thầy bọn mình."
      ],
      [
       "A",
-      "药店在前面，我们去买药吧。",
-      "Hiệu thuốc ngay phía trước, mình đi mua thuốc nhé."
+      "他是中文老师吗？",
+      "Thầy ấy dạy tiếng Trung à?"
      ],
      [
       "B",
-      "好，买了药我回家休息。",
-      "Ừ, mua thuốc xong mình về nhà nghỉ."
+      "对，但我有时听不懂他的话。",
+      "Ừ, nhưng có lúc mình nghe không hiểu."
      ]
     ]
    }
   ]
  },
  "18": {
-  "title": "左边那个红色的是我的",
+  "title": "我想去西安旅游",
   "parts": [
    {
-    "scene": "Tìm cốc",
+    "scene": "Rủ đi du lịch",
     "lines": [
      [
       "A",
-      "这儿有很多杯子，哪个是你的？",
-      "Ở đây nhiều cốc quá, cái nào là của bạn?"
+      "我想去西安旅游，你去不去？",
+      "Mình muốn đi du lịch Tây An, cậu đi không?"
      ],
      [
       "B",
-      "左边那个红色的是我的。",
-      "Cái màu đỏ bên trái là của mình."
+      "为什么想去西安？",
+      "Sao lại muốn đi Tây An?"
      ],
      [
       "A",
-      "右边那个白色的呢？",
-      "Còn cái màu trắng bên phải?"
+      "朋友说那儿不错，东西也好吃。",
+      "Bạn mình bảo ở đó hay lắm, đồ ăn cũng ngon."
      ],
      [
       "B",
-      "白色的是王老师的。",
-      "Cái màu trắng là của thầy Vương."
+      "好啊，我们一起去吧。让我看看哪天有时间。",
+      "Được đấy, mình cùng đi đi. Để mình xem hôm nào có thời gian."
      ]
     ]
    },
    {
-    "scene": "Hỏi vị trí",
+    "scene": "Về đến nhà",
     "lines": [
      [
       "A",
-      "你家在哪儿？",
-      "Nhà bạn ở đâu?"
+      "我回来了！今天太累了。",
+      "Con về rồi! Hôm nay mệt quá."
      ],
      [
       "B",
-      "我家在学校旁边，商店的上面。",
-      "Nhà mình ở cạnh trường, phía trên cửa hàng."
+      "洗洗手，休息休息，饭已经做好了。",
+      "Rửa tay, nghỉ chút đi, cơm nấu xong rồi."
      ],
      [
       "A",
-      "你喜欢什么颜色？",
-      "Bạn thích màu gì?"
+      "妈妈，你每天都这么忙，我自己拿吧。",
+      "Mẹ ngày nào cũng bận thế, để con tự lấy."
      ],
      [
       "B",
-      "我最喜欢绿色，不喜欢黑色。",
-      "Mình thích màu xanh lá nhất, không thích màu đen."
+      "吃完了，我开车送你回去。",
+      "Ăn xong mẹ lái xe đưa con về."
      ]
     ]
    }
   ]
  },
  "19": {
-  "title": "这个工作是他帮我介绍的",
+  "title": "你穿红色的很好看",
   "parts": [
    {
-    "scene": "Công việc mới",
+    "scene": "Thử quần áo",
     "lines": [
      [
       "A",
-      "你的新工作怎么样？",
-      "Công việc mới của bạn thế nào?"
+      "这家商场我来过，衣服不错，我们进去看看。",
+      "Trung tâm này mình từng đến, quần áo khá đẹp, mình vào xem đi."
      ],
      [
       "B",
-      "很好。这个工作是我朋友帮我介绍的。",
-      "Rất tốt. Công việc này là bạn mình giới thiệu giúp."
+      "好。你喜欢什么颜色的裤子？",
+      "Ừ. Cậu thích quần màu gì?"
      ],
      [
       "A",
-      "你的朋友姓什么？",
-      "Bạn của bạn họ gì?"
+      "黑色的。这条可以试试吗？",
+      "Màu đen. Cái này thử được không?"
      ],
      [
       "B",
-      "他姓张，是那个公司的服务员。",
-      "Anh ấy họ Trương, là nhân viên phục vụ của công ty đó."
+      "可以。啊，你穿黑色的真好看！",
+      "Được chứ. Ôi, cậu mặc màu đen đẹp thật!"
      ]
     ]
    },
    {
-    "scene": "Đến nhà chơi",
+    "scene": "Chọn cặp sách",
     "lines": [
      [
       "A",
-      "欢迎欢迎！我来介绍一下，这是我丈夫，这是我爷爷和奶奶。",
-      "Hoan nghênh! Để mình giới thiệu, đây là chồng mình, đây là ông bà nội."
+      "这个红色的书包怎么样？",
+      "Cái cặp đỏ này thế nào?"
      ],
      [
       "B",
-      "你们好！这些菜是谁做的？",
-      "Chào mọi người! Những món này ai nấu vậy?"
+      "好看，但白色的更好看。",
+      "Đẹp, nhưng cái màu trắng còn đẹp hơn."
      ],
      [
       "A",
-      "是我妻子自己做的。",
-      "Là vợ tôi tự nấu."
+      "因为你喜欢白色，所以什么都买白色的！",
+      "Vì cậu thích màu trắng nên cái gì cũng mua màu trắng!"
      ],
      [
       "B",
-      "太好吃了！谢谢你们帮了我很多忙。",
-      "Ngon quá! Cảm ơn mọi người đã giúp mình nhiều."
+      "对！你看过去，那边还有一个小的。",
+      "Đúng thế! Cậu nhìn sang kia, còn một cái nhỏ nữa."
      ]
     ]
    }
   ]
  },
  "20": {
-  "title": "就买这件吧",
+  "title": "第一次去中国朋友家",
   "parts": [
    {
-    "scene": "Ở trung tâm thương mại",
+    "scene": "Dưới nhà",
     "lines": [
      [
       "A",
-      "这件衣服怎么样？",
-      "Chiếc áo này thế nào?"
+      "喂，我到了，在你家下面呢。",
+      "A lô, mình đến rồi, đang ở dưới nhà cậu."
      ],
      [
       "B",
-      "很漂亮。你要红色的还是白色的？",
-      "Rất đẹp. Bạn muốn màu đỏ hay màu trắng?"
+      "你等一会儿，我下去接你。",
+      "Cậu đợi một lát, mình xuống đón."
      ],
      [
       "A",
-      "红色的有点儿贵，白色的便宜一点儿。",
-      "Màu đỏ hơi đắt, màu trắng rẻ hơn một chút."
+      "别下来，我自己上去吧。",
+      "Không cần xuống đâu, mình tự lên."
      ],
      [
       "B",
-      "那就买这件白色的吧。",
-      "Vậy mua luôn chiếc màu trắng này đi."
+      "好，你快上来！",
+      "Được, cậu lên nhanh nhé!"
      ]
     ]
    },
    {
-    "scene": "Ở chợ",
+    "scene": "Vào nhà",
     "lines": [
      [
       "A",
-      "西瓜多少钱一公斤？",
-      "Dưa hấu bao nhiêu tiền một kg?"
+      "快进来！这是我爷爷和奶奶。",
+      "Vào nhanh đi! Đây là ông bà mình."
      ],
      [
       "B",
-      "五块钱。你还要什么？",
-      "Năm tệ. Bạn còn cần gì nữa?"
+      "爷爷奶奶好！这是我准备的礼物。",
+      "Cháu chào ông bà ạ! Đây là món quà cháu chuẩn bị."
      ],
      [
       "A",
-      "我还要一条鱼和两公斤羊肉。",
-      "Tôi lấy thêm một con cá và hai kg thịt cừu."
+      "谢谢你！来，喝奶茶。",
+      "Cảm ơn cháu! Lại đây uống trà sữa."
      ],
      [
       "B",
-      "好的，八十块。",
-      "Được, 80 tệ."
+      "谢谢！……都九点了，我要走了，跟朋友说好在酒店见。",
+      "Cảm ơn! … Đã chín giờ rồi, mình phải đi đây, hẹn bạn gặp ở khách sạn."
      ]
     ]
    }
   ]
  },
  "21": {
-  "title": "你怎么不吃了",
+  "title": "小雪，生日快乐！",
   "parts": [
    {
-    "scene": "Bữa trưa",
+    "scene": "Tiệc sinh nhật",
     "lines": [
      [
       "A",
-      "你怎么不吃了？",
-      "Sao bạn không ăn nữa?"
+      "小雪，生日快乐！",
+      "Tiểu Tuyết, chúc mừng sinh nhật!"
      ],
      [
       "B",
-      "因为我中午吃了很多，所以现在不想吃。",
-      "Vì trưa mình ăn nhiều nên giờ không muốn ăn."
+      "谢谢你们！你们没忘我的生日！",
+      "Cảm ơn các cậu! Các cậu không quên sinh nhật mình!"
      ],
      [
       "A",
-      "那你喝一点儿茶吧。",
-      "Vậy bạn uống chút trà nhé."
+      "这是大家给你买的礼物，打开看看吧。",
+      "Đây là quà mọi người mua cho cậu, mở ra xem đi."
      ],
      [
       "B",
-      "好，谢谢。",
-      "Được, cảm ơn."
+      "啊，是画笔！我很想学画画！",
+      "Ôi, bút vẽ! Mình rất muốn học vẽ!"
      ]
     ]
    },
    {
-    "scene": "Xem phim",
+    "scene": "Trong bếp",
     "lines": [
      [
       "A",
-      "这个电影有意思吗？",
-      "Bộ phim này hay không?"
+      "妈妈，今天晚上吃什么？",
+      "Mẹ ơi, tối nay ăn gì ạ?"
      ],
      [
       "B",
-      "虽然人很多，但是很有意思。",
-      "Tuy đông người nhưng rất hay."
+      "有鱼、肉、饺子什么的，还有大大的蛋糕。",
+      "Có cá, thịt, sủi cảo các thứ, còn có cái bánh kem to to nữa."
      ],
      [
       "A",
-      "你为什么笑？",
-      "Sao bạn cười?"
+      "太好了！过生日真快乐！",
+      "Tuyệt quá! Sinh nhật vui thật!"
      ],
      [
       "B",
-      "不好意思，我想到了电影里的事情。",
-      "Ngại quá, mình nghĩ đến chuyện trong phim."
+      "去叫爷爷吧，他在床上休息呢。",
+      "Đi gọi ông đi, ông đang nghỉ trên giường."
      ]
     ]
    }
   ]
  },
  "22": {
-  "title": "你家离公司远吗",
+  "title": "他篮球打得很好",
   "parts": [
    {
-    "scene": "Hỏi đường đi làm",
+    "scene": "Trên sân bóng",
     "lines": [
      [
       "A",
-      "你家离公司远吗？",
-      "Nhà bạn có xa công ty không?"
+      "那个打篮球的人是谁？打得真好！",
+      "Người chơi bóng rổ kia là ai thế? Chơi hay thật!"
      ],
      [
       "B",
-      "很远。从我家到公司要坐一个小时地铁。",
-      "Rất xa. Từ nhà mình đến công ty phải đi tàu điện ngầm một tiếng."
+      "他是我哥哥。他足球也踢得不错。",
+      "Anh trai mình đấy. Anh ấy đá bóng cũng khá."
      ],
      [
       "A",
-      "你怎么不坐公共汽车？",
-      "Sao bạn không đi xe buýt?"
+      "你的爱好也是运动吗？",
+      "Sở thích của cậu cũng là thể thao à?"
      ],
      [
       "B",
-      "路上车太多了，坐地铁好一点儿。",
-      "Trên đường xe nhiều quá, đi tàu điện ngầm tốt hơn."
+      "对，但我篮球打得不好，我喜欢游泳。",
+      "Ừ, nhưng mình chơi bóng rổ kém, mình thích bơi."
      ]
     ]
    },
    {
-    "scene": "Chỉ đường",
+    "scene": "Chạy bộ buổi sáng",
     "lines": [
      [
       "A",
-      "请问，车站怎么走？",
-      "Xin hỏi, bến xe đi thế nào?"
+      "你每天都跑步吗？",
+      "Ngày nào cậu cũng chạy bộ à?"
      ],
      [
       "B",
-      "往前走，到了医院往右走，就到了。",
-      "Đi thẳng, đến bệnh viện thì rẽ phải là tới."
+      "对，我一起床就去跑，从家往学校跑。",
+      "Ừ, mình ngủ dậy là chạy luôn, chạy từ nhà về phía trường."
      ],
      [
       "A",
-      "离这儿近吗？",
-      "Có gần đây không?"
+      "你跑得快不快？",
+      "Cậu chạy có nhanh không?"
      ],
      [
       "B",
-      "很近，走路五分钟。",
-      "Rất gần, đi bộ 5 phút."
+      "不太快。明天我们一起跑吧！",
+      "Không nhanh lắm. Mai chúng mình cùng chạy đi!"
      ]
     ]
    }
   ]
  },
  "23": {
-  "title": "让我想想再告诉你",
+  "title": "虽然你忘了，但是我记得",
   "parts": [
    {
-    "scene": "Rủ đi chơi",
+    "scene": "Kỷ niệm",
     "lines": [
      [
       "A",
-      "星期六我们一起去看电影吧。",
-      "Thứ bảy chúng mình cùng đi xem phim nhé."
+      "今天是几月几号，你记得吗？",
+      "Hôm nay là ngày mấy tháng mấy, anh có nhớ không?"
      ],
      [
       "B",
-      "让我想想再告诉你。",
-      "Để mình nghĩ đã rồi nói bạn."
+      "啊……是你的生日吗？",
+      "À… là sinh nhật em à?"
      ],
      [
       "A",
-      "你星期六要学习吗？",
-      "Thứ bảy bạn phải học à?"
+      "不是！是我们认识的第一天。虽然你忘了，但是我记得。",
+      "Không phải! Là ngày đầu tiên mình quen nhau. Tuy anh quên nhưng em nhớ."
      ],
      [
       "B",
-      "不是，我要去机场送朋友。",
-      "Không, mình phải ra sân bay tiễn bạn."
+      "对不起！晚上我请你去饭馆吃饭，再给你买花。",
+      "Anh xin lỗi! Tối anh mời em đi ăn nhà hàng, rồi mua hoa tặng em."
      ]
     ]
    },
    {
-    "scene": "Hẹn gặp",
+    "scene": "Chọn quà cho vợ",
     "lines": [
      [
       "A",
-      "我们几点出门？",
-      "Mấy giờ chúng ta ra ngoài?"
+      "左边的手表和右边的，哪个好看？",
+      "Cái đồng hồ bên trái với cái bên phải, cái nào đẹp?"
      ],
      [
       "B",
-      "下午三点，我在门口等你。",
-      "Ba giờ chiều, mình đợi bạn ở cửa."
+      "右边的比左边的好看，但是也比左边的贵。",
+      "Cái bên phải đẹp hơn cái bên trái, nhưng cũng đắt hơn."
      ],
      [
       "A",
-      "好，你等一会儿，我就来。",
-      "Được, bạn đợi một lát, mình tới ngay."
+      "没事，这是给我妻子的礼物。",
+      "Không sao, đây là quà cho vợ tôi."
      ],
      [
       "B",
-      "希望你不要来晚了。",
-      "Mong bạn đừng đến muộn."
+      "你真是一个好丈夫！点菜吧，我们一会儿去看爱情片。",
+      "Anh đúng là người chồng tốt! Gọi món đi, lát nữa mình đi xem phim tình cảm."
      ]
     ]
    }
   ]
  },
  "24": {
-  "title": "题太多，我没做完",
+  "title": "我去买杯奶茶",
   "parts": [
    {
-    "scene": "Sau giờ thi",
+    "scene": "Mua trà sữa",
     "lines": [
      [
       "A",
-      "今天的考试怎么样？",
-      "Bài thi hôm nay thế nào?"
+      "我去买杯奶茶，你喝什么？",
+      "Mình đi mua cốc trà sữa, cậu uống gì?"
      ],
      [
       "B",
-      "题太多了，我没做完。",
-      "Nhiều câu quá, mình làm chưa xong."
+      "我喝咖啡。店离这儿远吗？",
+      "Mình uống cà phê. Quán có xa đây không?"
      ],
      [
       "A",
-      "第一个题你回答对了吗？",
-      "Câu thứ nhất bạn trả lời đúng không?"
+      "很近，就在学校门口旁边，走路五分钟。",
+      "Gần lắm, ngay cạnh cổng trường, đi bộ năm phút."
      ],
      [
       "B",
-      "我写错了一个字。",
-      "Mình viết sai một chữ."
+      "那么近！我跟你一起去吧。",
+      "Gần thế! Mình đi cùng cậu."
      ]
     ]
    },
    {
-    "scene": "Trong lớp",
+    "scene": "Xem ảnh lớp",
     "lines": [
      [
       "A",
-      "老师说的你听懂了吗？",
-      "Thầy nói bạn nghe hiểu không?"
+      "这个高个子男孩儿是谁？",
+      "Cậu bé cao cao này là ai?"
      ],
      [
       "B",
-      "听懂了。",
-      "Hiểu rồi."
+      "是我弟弟，他比我小两岁，但比我高多了。",
+      "Em trai mình, nó kém mình hai tuổi nhưng cao hơn mình nhiều."
      ],
      [
       "A",
-      "下个星期开学，你准备好了吗？",
-      "Tuần sau khai giảng, bạn chuẩn bị xong chưa?"
+      "你们这周见过吗？",
+      "Tuần này hai chị em gặp nhau chưa?"
      ],
      [
       "B",
-      "还没有，我还要买书包、本子和笔。",
-      "Chưa, mình còn phải mua cặp, vở và bút."
+      "见过，我们打了两个小时篮球。他这样的人，每天都要运动。",
+      "Gặp rồi, bọn mình chơi bóng rổ hai tiếng. Người như nó ngày nào cũng phải vận động."
      ]
     ]
    }
   ]
  },
  "25": {
-  "title": "别找了，手机在桌子上呢",
+  "title": "就要考试了",
   "parts": [
    {
-    "scene": "Tìm điện thoại",
+    "scene": "Trước kỳ thi",
     "lines": [
      [
       "A",
-      "我的手机呢？我找了半个小时了。",
-      "Điện thoại của mình đâu? Mình tìm nửa tiếng rồi."
+      "明天就要考试了，你准备好了吗？",
+      "Mai thi rồi, cậu chuẩn bị xong chưa?"
      ],
      [
       "B",
-      "别找了，手机在桌子上呢。",
-      "Đừng tìm nữa, điện thoại ở trên bàn kìa."
+      "还没有。词太多了，我都忘了。",
+      "Chưa. Nhiều từ quá, mình quên hết rồi."
      ],
      [
       "A",
-      "我的手表也不见了。",
-      "Đồng hồ của mình cũng mất rồi."
+      "我帮你吧。你想看词还是做题？",
+      "Để mình giúp cậu. Cậu muốn xem từ hay làm bài?"
      ],
      [
       "B",
-      "手表在床上呢。",
-      "Đồng hồ ở trên giường kìa."
+      "做题吧，我每次都做错。",
+      "Làm bài đi, lần nào mình cũng làm sai."
      ]
     ]
    },
    {
-    "scene": "Trước khi ra ngoài",
+    "scene": "Thi xong",
     "lines": [
      [
       "A",
-      "别忘了拿报纸。",
-      "Đừng quên cầm tờ báo."
+      "考得怎么样？",
+      "Thi thế nào?"
      ],
      [
       "B",
-      "我记得。你打开门吧。",
-      "Mình nhớ mà. Bạn mở cửa đi."
+      "还可以，就错了一个题。你笑什么？",
+      "Cũng được, sai mỗi một câu. Cậu cười gì thế?"
      ],
      [
       "A",
-      "门坏了，不能开。",
-      "Cửa hỏng rồi, không mở được."
+      "你的笔在我这儿！你考试的时候没有笔吗？",
+      "Bút của cậu ở chỗ mình này! Lúc thi cậu không có bút à?"
      ],
      [
       "B",
-      "那我们从那个门出去吧。",
-      "Vậy chúng ta ra bằng cửa kia nhé."
+      "没有，是后面的同学帮了我。",
+      "Không có, bạn ngồi sau đã giúp mình."
      ]
     ]
    }
   ]
  },
  "26": {
-  "title": "他比我大三岁",
+  "title": "我最喜欢吃中国菜",
   "parts": [
    {
-    "scene": "Xem ảnh gia đình",
+    "scene": "Đau đầu",
     "lines": [
      [
       "A",
-      "这是你哥哥吗？他多大了？",
-      "Đây là anh trai bạn à? Anh ấy bao nhiêu tuổi?"
+      "你怎么了？身体不舒服吗？",
+      "Cậu sao thế? Người không khoẻ à?"
      ],
      [
       "B",
-      "他比我大三岁，今年二十五岁。",
-      "Anh ấy lớn hơn mình ba tuổi, năm nay 25 tuổi."
+      "头有点儿疼，在路上就开始疼了。",
+      "Hơi đau đầu, trên đường đã bắt đầu đau rồi."
      ],
      [
       "A",
-      "他的个子比你高。",
-      "Anh ấy cao hơn bạn."
+      "你坐着别动，我去药店给你买药。",
+      "Cậu ngồi yên đừng động đậy, mình đi hiệu thuốc mua thuốc cho."
      ],
      [
       "B",
-      "是啊，他从小就很高。",
-      "Đúng vậy, anh ấy cao từ nhỏ."
+      "谢谢你！走慢点儿，外边下着雨呢。",
+      "Cảm ơn cậu! Đi chậm thôi, ngoài kia đang mưa."
      ]
     ]
    },
    {
-    "scene": "So sánh thời tiết",
+    "scene": "Món ăn yêu thích",
     "lines": [
      [
       "A",
-      "今天比昨天冷吗？",
-      "Hôm nay có lạnh hơn hôm qua không?"
+      "你经常吃中国菜吗？",
+      "Cậu có hay ăn món Trung Quốc không?"
      ],
      [
       "B",
-      "今天没有昨天冷。",
-      "Hôm nay không lạnh bằng hôm qua."
+      "经常吃，我最喜欢吃饺子。",
+      "Hay ăn, mình thích ăn sủi cảo nhất."
      ],
      [
       "A",
-      "明天呢？",
-      "Còn ngày mai?"
+      "我也是！那家店的饺子最好吃，门开着呢，进去吧！",
+      "Mình cũng thế! Sủi cảo quán kia ngon nhất, cửa đang mở kìa, vào đi!"
      ],
      [
       "B",
-      "明天可能会下雨，比今天冷一点儿。",
-      "Ngày mai có lẽ sẽ mưa, lạnh hơn hôm nay một chút."
+      "好，吃饭时再说。",
+      "Ừ, vào ăn rồi nói tiếp."
      ]
     ]
    }
   ]
  },
  "27": {
-  "title": "你穿得太少了",
+  "title": "这里比北京冷多了",
   "parts": [
    {
-    "scene": "Ra ngoài trời lạnh",
+    "scene": "Gọi điện hỏi thăm",
     "lines": [
      [
       "A",
-      "外面很冷，你穿得太少了。",
-      "Bên ngoài rất lạnh, bạn mặc ít quá."
+      "喂，你那儿天气怎么样？北京今天是晴天。",
+      "A lô, chỗ cậu thời tiết thế nào? Bắc Kinh hôm nay nắng."
      ],
      [
       "B",
-      "没关系，我跑得很快。",
-      "Không sao, mình chạy nhanh lắm."
+      "这里是阴天，外面正下着雪呢。",
+      "Ở đây trời âm u, bên ngoài đang có tuyết."
      ],
      [
       "A",
-      "你每天都跑步吗？",
-      "Ngày nào bạn cũng chạy bộ à?"
+      "冷不冷？",
+      "Có lạnh không?"
      ],
      [
       "B",
-      "是，我的爱好是跑步和踢足球。",
-      "Ừ, sở thích của mình là chạy bộ và đá bóng."
+      "这里比北京冷多了！我在地铁站里，不想出去。",
+      "Ở đây lạnh hơn Bắc Kinh nhiều! Mình đang ở trong ga tàu điện ngầm, chẳng muốn ra ngoài."
      ]
     ]
    },
    {
-    "scene": "Sau buổi hát",
+    "scene": "Chuyện hồi nhỏ",
     "lines": [
      [
       "A",
-      "她唱歌唱得怎么样？",
-      "Cô ấy hát thế nào?"
+      "你从小就住在这个楼里吗？",
+      "Cậu ở toà nhà này từ nhỏ à?"
      ],
      [
       "B",
-      "唱得非常好，跳舞也不错。",
-      "Hát rất hay, nhảy cũng khá."
+      "对。小时候的楼没有现在的这么高。",
+      "Ừ. Nhà hồi mình bé không cao như bây giờ."
      ],
      [
       "A",
-      "你游泳游得怎么样？",
-      "Bạn bơi thế nào?"
+      "你小时候有我现在这么高吗？",
+      "Hồi nhỏ cậu có cao bằng mình bây giờ không?"
      ],
      [
       "B",
-      "游得不太好，没有她游得那么快。",
-      "Bơi không giỏi lắm, không nhanh bằng cô ấy."
+      "没有，现在高多了。好了，我还有事情，再见！",
+      "Không, giờ mới cao hơn nhiều. Thôi, mình còn có việc, tạm biệt!"
      ]
     ]
    }
   ]
  },
  "28": {
-  "title": "门开着呢",
+  "title": "我们爱上中文课",
   "parts": [
    {
-    "scene": "Đến văn phòng",
+    "scene": "Trong lớp",
     "lines": [
      [
       "A",
-      "王老师在吗？",
-      "Thầy Vương có ở đây không?"
+      "谁教你们班中文？",
+      "Ai dạy lớp cậu tiếng Trung?"
      ],
      [
       "B",
-      "在，门开着呢，你进去吧。",
-      "Có, cửa đang mở đấy, bạn vào đi."
+      "李老师。她教得比别的老师有意思。",
+      "Cô Lý. Cô dạy thú vị hơn các thầy cô khác."
      ],
      [
       "A",
-      "老师，您好！",
-      "Em chào thầy!"
+      "你们班谁说得最好？",
+      "Lớp cậu ai nói giỏi nhất?"
      ],
      [
-      "C",
-      "请进来，别站着，坐下来吧。",
-      "Mời vào, đừng đứng, ngồi xuống đi."
+      "B",
+      "大卫。我没有他说得好，但我写得比他好。",
+      "David. Mình nói không giỏi bằng cậu ấy, nhưng viết đẹp hơn."
      ]
     ]
    },
    {
-    "scene": "Tìm người",
+    "scene": "Trang trí năm mới",
     "lines": [
      [
       "A",
-      "那位穿着白衣服的人是谁？",
-      "Người đang mặc áo trắng kia là ai?"
+      "新年要到了，我们给教室买一些花吧。",
+      "Sắp năm mới rồi, chúng mình mua ít hoa cho lớp đi."
      ],
      [
       "B",
-      "是张先生，他手里拿着一本书。",
-      "Là ông Trương, trong tay đang cầm một quyển sách."
+      "好，花要红色的。可能还要买一些笔。",
+      "Được, lấy hoa màu đỏ. Có lẽ còn phải mua mấy cây bút."
      ],
      [
       "A",
-      "他在跟谁说话？",
-      "Ông ấy đang nói chuyện với ai?"
+      "我上网看看。那样的花怎么样？",
+      "Mình lên mạng xem. Hoa như thế kia được không?"
      ],
      [
       "B",
-      "跟他女儿。他们说着笑着过来了。",
-      "Với con gái ông ấy. Họ vừa nói vừa cười đi lại đây."
+      "真好看！希望老师喜欢。",
+      "Đẹp thật! Mong cô giáo thích."
      ]
     ]
    }
   ]
  },
  "29": {
-  "title": "你看过那个电影吗",
+  "title": "一个人过年多没意思啊",
   "parts": [
    {
-    "scene": "Nói về phim",
+    "scene": "Rủ về ăn Tết",
     "lines": [
      [
       "A",
-      "你看过那个电影吗？",
-      "Bạn đã xem bộ phim đó chưa?"
+      "过年你回家吗？",
+      "Tết cậu có về nhà không?"
      ],
      [
       "B",
-      "看过，我看过两次。",
-      "Xem rồi, mình xem hai lần rồi."
+      "不回，票太贵了，我一个人过年。",
+      "Không, vé máy bay đắt quá, mình ăn Tết một mình."
      ],
      [
       "A",
-      "有意思吗？",
-      "Có hay không?"
+      "一个人过年多没意思啊！来我家吧！",
+      "Ăn Tết một mình chán lắm! Đến nhà mình đi!"
      ],
      [
       "B",
-      "非常有意思。我在网上看的。",
-      "Rất hay. Mình xem trên mạng."
+      "真的吗？太谢谢你了！",
+      "Thật à? Cảm ơn cậu nhiều quá!"
      ]
     ]
    },
    {
-    "scene": "Du lịch",
+    "scene": "Đến nhà bạn",
     "lines": [
      [
       "A",
-      "你去过中国吗？",
-      "Bạn đã đi Trung Quốc chưa?"
+      "你看，房子前面站着的那位就是我奶奶。",
+      "Cậu xem, người đang đứng trước nhà chính là bà mình."
      ],
      [
       "B",
-      "去过一次，去年去的。你呢？",
-      "Đi một lần rồi, năm ngoái. Còn bạn?"
+      "她的眼睛真好看！那些小孩儿是谁？",
+      "Mắt bà đẹp thật! Mấy đứa nhỏ kia là ai?"
      ],
      [
       "A",
-      "我还没去过。我已经买了下个周的机票。",
-      "Mình chưa đi bao giờ. Mình đã mua vé máy bay tuần sau rồi."
+      "是我姐姐的孩子，那个跳舞的女孩儿五岁。",
+      "Con của chị mình, bé gái đang nhảy múa năm tuổi."
      ],
      [
       "B",
-      "太好了！",
-      "Tuyệt quá!"
+      "他们跑过来了！我包里有礼物，拿出来给他们。",
+      "Chúng chạy đến kìa! Trong túi mình có quà, lấy ra cho các bé."
      ]
     ]
    }
   ]
  },
  "30": {
-  "title": "新年就要到了",
+  "title": "我想再去一次中国",
   "parts": [
    {
-    "scene": "Trước Tết",
+    "scene": "Kể chuyện đi xa",
     "lines": [
      [
       "A",
-      "新年就要到了，你回家过年吗？",
-      "Năm mới sắp đến rồi, bạn có về nhà ăn Tết không?"
+      "你出过国吗？",
+      "Cậu từng ra nước ngoài chưa?"
      ],
      [
       "B",
-      "回家。我已经买了火车票。",
-      "Về. Mình đã mua vé tàu rồi."
+      "出过，高中的时候去过一次中国。",
+      "Rồi, hồi cấp ba mình đi Trung Quốc một lần."
      ],
      [
       "A",
-      "火车什么时候开？",
-      "Tàu khi nào chạy?"
+      "好玩儿吗？",
+      "Có vui không?"
      ],
      [
       "B",
-      "明天早上，我正准备东西呢。",
-      "Sáng mai, mình đang chuẩn bị đồ đây."
+      "非常好玩儿！我想再去一次，这次想去西安。",
+      "Vui cực! Mình muốn đi thêm một lần nữa, lần này muốn đi Tây An."
      ]
     ]
    },
    {
-    "scene": "Sinh nhật",
+    "scene": "Ra sân bay",
     "lines": [
      [
       "A",
-      "今天是我的生日。",
-      "Hôm nay là sinh nhật mình."
+      "都八点了，快出门吧，去机场的路很远。",
+      "Tám giờ rồi, ra khỏi nhà nhanh thôi, đường ra sân bay xa lắm."
      ],
      [
       "B",
-      "祝你生日快乐！这是送你的。",
-      "Chúc bạn sinh nhật vui vẻ! Cái này tặng bạn."
+      "机票呢？我找了两次都没找到。",
+      "Vé máy bay đâu nhỉ? Mình tìm hai lần rồi không thấy."
      ],
      [
       "A",
-      "谢谢！我们进去吃饭吧。",
-      "Cảm ơn! Chúng ta vào ăn cơm thôi."
+      "好像在你的包里。",
+      "Hình như trong túi cậu đấy."
+     ],
+     [
+      "B",
+      "啊，在这儿！上面写着我的姓名呢。",
+      "À, đây rồi! Trên đó có ghi họ tên mình này."
      ]
     ]
    }

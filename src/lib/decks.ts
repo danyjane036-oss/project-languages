@@ -19,8 +19,7 @@ function zhWordItem(w: ZhWord): Item {
     meaning: w.vi,
     hanviet: w.hanviet,
     sub: [zhWordClassText(w), w.trad && `phồn thể ${w.trad}`, w.classifiers.length ? `lượng từ ${w.classifiers.join('、')}` : '', lessonName(w.lesson)].filter(Boolean).join(' · '),
-    v3: w.v3,
-    not3: w.not3,
+    extra: w.extra,
   }
 }
 
@@ -42,7 +41,7 @@ function hanziItem(ch: string): Item | undefined {
       .join(' · '),
     hanviet: h.hanviet,
     sub: h.ja ? (h.jaSame ? `= kanji ${h.ja}` : `kanji tiếng Nhật: ${h.ja}`) : '',
-    v3: h.v3,
+    extra: h.extra,
   }
 }
 
@@ -70,9 +69,8 @@ export interface Item {
   example?: Example
   /** Từ hoặc câu tự ghi ở "Từ và câu bên ngoài" */
   own?: 'word' | 'sentence'
-  /** Tiếng Trung: chỉ có ở HSK 3.0 / từ HSK 2.0 không còn ở 3.0 cấp 1 */
-  v3?: boolean
-  not3?: boolean
+  /** Tiếng Trung: phần thêm, không có trong danh sách từ mới của sách */
+  extra?: boolean
 }
 
 export interface DeckInfo {
@@ -208,10 +206,10 @@ export async function loadDeck(deck: string, edits: Map<string, WordEdit>, cards
   const now = Date.now()
   switch (kind) {
     case 'zl':
-      return wordsOfLesson(Number(arg), await getSetting('zh.show3', true)).map(zhWordItem)
+      return wordsOfLesson(Number(arg), await getSetting('zh.showExtra', true)).map(zhWordItem)
     case 'zc': {
       const l = zhLesson(Number(arg))
-      return (l ? lessonView(l, await getSetting('zh.show3', true)).chars : []).map(hanziItem).filter((x): x is Item => !!x)
+      return (l ? lessonView(l, await getSetting('zh.showExtra', true)).chars : []).map(hanziItem).filter((x): x is Item => !!x)
     }
     case 'mine':
       return findItems('ja')
@@ -290,16 +288,16 @@ export function deckName(deck: string): string {
   }
 }
 
-export function zhDecks(show3 = true): DeckInfo[] {
+export function zhDecks(showExtra = true): DeckInfo[] {
   const out: DeckInfo[] = []
   const ns = [...new Set(zhWords.map((w) => w.lesson))].sort((a, b) => a - b)
   for (const n of ns) {
     const l = zhLesson(n)
-    out.push({ id: `zl:${n}`, name: `Bài ${l?.local ?? n} · ${l?.title ?? ''}`, group: `HSK ${l?.level ?? 1} · Từ vựng`, count: wordsOfLesson(n, show3).length })
+    out.push({ id: `zl:${n}`, name: `Bài ${l?.local ?? n} · ${l?.title ?? ''}`, group: `HSK ${l?.level ?? 1} · Từ vựng`, count: wordsOfLesson(n, showExtra).length })
   }
   for (const n of ns) {
     const l = zhLesson(n)
-    const chars = l ? lessonView(l, show3).chars : []
+    const chars = l ? lessonView(l, showExtra).chars : []
     if (chars.length) out.push({ id: `zc:${n}`, name: `Bài ${l!.local} · ${l!.title}`, group: `HSK ${l!.level} · Chữ Hán`, count: chars.length })
   }
   return out

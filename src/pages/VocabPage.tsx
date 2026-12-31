@@ -7,7 +7,7 @@ import { Finds } from '../components/Finds'
 import { db, type Card as SrsCard } from '../lib/db'
 import { allDecks, deckName, loadDeck, zhDecks, type Item } from '../lib/decks'
 import { FuriToggle, useFuri } from '../components/topics'
-import { HanziColored, Pinyin, Show3Toggle, ToneColorToggle, VerTag, useZhPrefs } from '../components/zh'
+import { HanziColored, Pinyin, ExtraToggle, ToneColorToggle, ExtraTag, useZhPrefs } from '../components/zh'
 import { TONE_COLOR, checkPinyin, mark, playSyllable, playWord, speakZh, toneOf } from '../lib/zh'
 import { useCardMap, useEdits, useSetting } from '../lib/hooks'
 import { newCard, previewLabel, review, type Grade } from '../lib/srs'
@@ -60,8 +60,8 @@ export default function VocabPage() {
 
 function DeckPicker({ lang }: { lang: 'ja' | 'zh' }) {
   const cards = useCardMap()
-  const show3 = useSetting<boolean>('zh.show3', true)
-  const decks = useMemo(() => (lang === 'zh' ? zhDecks(show3) : allDecks()), [lang, show3])
+  const showExtra = useSetting<boolean>('zh.showExtra', true)
+  const decks = useMemo(() => (lang === 'zh' ? zhDecks(showExtra) : allDecks()), [lang, showExtra])
   const now = Date.now()
   const due = cards ? [...cards.values()].filter((c) => c.lang === lang && c.kind !== 'writing' && c.state !== 'new' && c.due <= now).length : 0
   const starred = cards ? [...cards.values()].filter((c) => c.lang === lang && c.starred).length : 0
@@ -101,7 +101,7 @@ function DeckPicker({ lang }: { lang: 'ja' | 'zh' }) {
                 English
               </Link>
             </div>
-            {zh && <Show3Toggle />}
+            {zh && <ExtraToggle />}
           </div>
         </Card>
         <div className="flex flex-[1_1_300px] flex-col gap-5">
@@ -613,10 +613,10 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
             )}
             {item.hanviet && <span className="text-sm font-extrabold tracking-wide">{item.hanviet}</span>}
             {!front && <span className="text-2xl font-extrabold">{item.meaning}</span>}
-            {(item.kind === 'vocab' || zh) && (item.sub || item.v3 || item.not3) && (
+            {(item.kind === 'vocab' || zh) && (item.sub || item.extra) && (
               <span className="flex items-center gap-1.5 text-xs font-bold text-muted">
                 {item.sub}
-                <VerTag v3={item.v3} not3={item.not3} />
+                <ExtraTag extra={item.extra} />
               </span>
             )}
             {item.example && (

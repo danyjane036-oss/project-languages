@@ -4,7 +4,7 @@
 Chạy SAU build_zh_data.py và build_zh_reading.py:
     python3 scripts/build_zh_skills.py
 
-Nguồn: scripts/zh/skills4.json (tự soạn), khoá là số bài toàn cục (HSK 4 · Bài 1 = 51).
+Nguồn: scripts/zh/skills4.json (tự soạn), khoá là số bài toàn cục (HSK 4 · Bài 1 = 49).
 Script báo từ chưa học tới bài đó và bài mẫu viết đoạn ngắn hơn 80 chữ.
 """
 import json
@@ -38,7 +38,7 @@ def main():
             w = first.get(tok)
             if not w or w["lesson"] > n:
                 problems.append((n, zh[max(0, i - 2) : i + 3]))
-            hl += [((3 if w["v3"] else 2) if w and w["lesson"] == n else 0)] * len(tok)
+            hl += [((3 if w["extra"] else 2) if w and w["lesson"] == n else 0)] * len(tok)
             i += len(tok)
         return hl
 

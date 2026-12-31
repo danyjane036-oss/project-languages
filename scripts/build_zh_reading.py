@@ -66,7 +66,7 @@ def main():
                     tok, w = zh[i], first[zh[i]]
                 if not w or w["lesson"] > n:
                     problems.append((n, tok))
-                mark = (3 if w["v3"] else 2) if w and w["lesson"] == n else 0
+                mark = (3 if w["extra"] else 2) if w and w["lesson"] == n else 0
                 hl += [mark] * len(tok)
                 i += len(tok)
             sents.append({"zh": zh, "vi": vi, "py": sentence(zh), "hl": hl})

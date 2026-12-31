@@ -15,12 +15,11 @@ export interface ZhWord {
   pos: string[]
   classifiers: string[]
   hanviet: string
-  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30, HSK 3 = 31–50, HSK 4 = 51–60, phần 1
+  lesson: number // số bài toàn cục: HSK 1 = 1–15, HSK 2 = 16–30, HSK 3 = 31–48, HSK 4 = 49–58 (phần 1); theo bài của giáo trình HSK mới (3.0)
   level: number
   audio: boolean
   order: number
-  v3: boolean // chỉ có ở HSK 3.0 cùng cấp (không có trong danh sách HSK 2.0)
-  not3: boolean // từ HSK 2.0 không còn ở HSK 3.0 cùng cấp
+  extra: boolean // phần thêm: không có trong danh sách từ mới của sách
 }
 
 export interface Hanzi {
@@ -36,7 +35,7 @@ export interface Hanzi {
   level: number
   strokes: number | null
   radical?: string
-  v3: boolean // chỉ xuất hiện trong từ HSK 3.0
+  extra: boolean // chỉ xuất hiện trong từ thuộc phần thêm
 }
 
 export type PySentence = [string, string][] // [chữ, pinyin]
@@ -57,7 +56,7 @@ export interface ZhExercise {
   answers?: string[]
   note?: string
   py?: PySentence
-  v3?: boolean
+  extra?: boolean
 }
 
 export interface ZhTextLine {
@@ -65,7 +64,7 @@ export interface ZhTextLine {
   zh: string
   vi: string
   py: PySentence
-  hl: number[] // theo từng chữ: 2 = từ mới HSK 2.0 của bài, 3 = từ mới chỉ có ở 3.0, 0 = không
+  hl: number[] // theo từng chữ: 2 = từ mới của bài, 3 = từ mới thuộc phần thêm, 0 = không
 }
 
 export interface ZhText {
@@ -146,7 +145,7 @@ export interface ZhLesson {
   zh: string
   title: string
   topic: string
-  grammar: { pattern: string; explain: string; examples: ZhExample[]; v3?: boolean }[]
+  grammar: { pattern: string; explain: string; examples: ZhExample[]; extra?: boolean }[]
   exercises: ZhExercise[]
   words: string[]
   chars: string[]
@@ -161,22 +160,24 @@ const wordById = new Map(zhWords.map((w) => [w.id, w]))
 export const zhWord = (id: string) => wordById.get(id)
 export const zhLesson = (n: number) => zhLessons.find((l) => l.n === n)
 export const ZH_LEVELS = [...new Set(zhLessons.map((l) => l.level))]
+/** Khoá lưu tiến độ bài. Bản cũ dùng "zh:<số>" theo cách chia bài trước 1/2027, nội dung bài khác nên không dùng lại. */
+export const zhFlagKey = (n: number) => `zhn:${n}`
 /** "HSK 2 · Bài 3" cho bài số toàn cục 18. */
 export const lessonName = (n: number) => {
   const l = zhLesson(n)
   return l ? `HSK ${l.level} · Bài ${l.local}` : `Bài ${n}`
 }
-export const wordsOfLesson = (n: number, show3 = true) => zhWords.filter((w) => w.lesson === n && (show3 || !w.v3))
+export const wordsOfLesson = (n: number, showExtra = true) => zhWords.filter((w) => w.lesson === n && (showExtra || !w.extra))
 
-/** Bài học sau khi lọc: tắt "Hiện nội dung 3.0" thì chỉ còn phần HSK 2.0. */
-export function lessonView(l: ZhLesson, show3: boolean): ZhLesson {
-  if (show3) return l
+/** Bài học sau khi lọc: tắt "Từ ngoài sách" thì chỉ còn từ mới của sách. */
+export function lessonView(l: ZhLesson, showExtra: boolean): ZhLesson {
+  if (showExtra) return l
   return {
     ...l,
-    words: l.words.filter((id) => !wordById.get(id)?.v3),
-    chars: l.chars.filter((c) => !hanzi[c]?.v3),
-    grammar: l.grammar.filter((g) => !g.v3),
-    exercises: l.exercises.filter((e) => !e.v3),
+    words: l.words.filter((id) => !wordById.get(id)?.extra),
+    chars: l.chars.filter((c) => !hanzi[c]?.extra),
+    grammar: l.grammar.filter((g) => !g.extra),
+    exercises: l.exercises.filter((e) => !e.extra),
   }
 }
 
