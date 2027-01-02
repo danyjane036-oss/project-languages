@@ -1,5 +1,5 @@
 [
-{"title":"Shinkanzen bổ sung · Thời gian, điều kiện","intro":"Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば.",
+{"title":"Shinkanzen bổ sung · Thời gian, điều kiện","intro":"Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば, ところに／ところへ.",
 "points":[
 {"p":"～あいだ／～あいだに","m":"trong suốt lúc … / trong lúc … thì","f":"V-る・V-ている・V-ない ・ N の + 間（に）",
 "x":["間: vế sau kéo dài suốt cùng khoảng thời gian, kết thúc cùng lúc.","間に: vế sau xảy ra một lần trong khoảng đó, có thể là việc của mình hoặc của người khác."],
@@ -19,9 +19,13 @@
 "e":[["手術したばかりだから、お見舞いに行ってはかえって迷惑だろう。","Vừa mổ xong, đi thăm lại làm phiền anh ấy."],["こんなに寒くては、外で遊べない。","Lạnh thế này thì không chơi ngoài trời được."]]},
 {"p":"～さえ ～ば／なら","m":"chỉ cần … là …","f":"N + さえ + V-ば ・ V-ます + さえすれば ・ N + さえ + あれば",
 "x":["Chỉ cần một điều kiện đó là đủ, còn lại không quan trọng."],
-"e":[["君さえそばにいれば、ほかには何もいらない。","Chỉ cần em ở bên, anh không cần gì khác."],["この薬を飲みさえすれば、すぐ治りますよ。","Chỉ cần uống thuốc này là khỏi ngay."]]}
+"e":[["君さえそばにいれば、ほかには何もいらない。","Chỉ cần em ở bên, anh không cần gì khác."],["この薬を飲みさえすれば、すぐ治りますよ。","Chỉ cần uống thuốc này là khỏi ngay."]]},
+{"p":"～ところに／ところへ","m":"đúng lúc … thì (có việc khác xảy đến)","f":"V-る／V-ている／V-た + ところに／ところへ",
+"x":["Đang ở đúng thời điểm đó thì người khác đến hoặc việc khác xảy ra, làm thay đổi tình hình."],
+"n":["ところを + 見られる／見つかる: bị bắt gặp đúng lúc (xem mẫu ところだ ở trên)."],
+"e":[["出かけようとしているところに、友達が来た。","Đúng lúc tôi định ra ngoài thì bạn đến."],["電話をかけようと思っていたところへ、彼から電話が来た。","Đúng lúc tôi đang định gọi thì anh ấy gọi đến."]]}
 ]},
-{"title":"Shinkanzen bổ sung · So sánh, nguyên nhân","intro":"くらいなら, に限る, 反面, 一方で, ため(に) (nguyên nhân).",
+{"title":"Shinkanzen bổ sung · So sánh, nguyên nhân, cảm xúc","intro":"くらいなら, に限る, 反面, 一方で, ため(に) (nguyên nhân), ことから, ものだから, ずにはいられない.",
 "points":[
 {"p":"V-る + くらいなら／ぐらいなら","m":"nếu phải … thì thà … còn hơn","f":"V-る + くらいなら、～ほうがいい／～ない",
 "x":["V1 là điều rất không muốn; người nói chọn V2."],
@@ -38,7 +42,18 @@
 {"p":"～ため（に）(nguyên nhân)","m":"vì …, do …","f":"V／Aい (thường) ・ Aな + な ・ N + の + ため（に）",
 "x":["Văn cứng, thông báo; vế sau không phải yêu cầu, rủ rê."],
 "n":["Phân biệt ために (mục đích, N4) với ため (nguyên nhân)."],
-"e":[["出張のため、会議を欠席します。","Vì đi công tác nên tôi vắng họp."],["大雪のため、電車が止まっている。","Do tuyết lớn, tàu đang ngừng chạy."]]}
+"e":[["出張のため、会議を欠席します。","Vì đi công tác nên tôi vắng họp."],["大雪のため、電車が止まっている。","Do tuyết lớn, tàu đang ngừng chạy."]]},
+{"p":"～ことから","m":"vì (có dấu hiệu, đặc điểm) … nên …","f":"V／Aい (thường) ・ Aな + な／である ・ N + である + ことから",
+"x":["Nêu căn cứ để suy đoán, hoặc lý do đặt tên. Văn viết."],
+"e":[["道がぬれていることから、昨夜雨が降ったことが分かる。","Vì đường ướt nên biết là đêm qua trời mưa."],["形が眼鏡に似ていることから、この橋は「{眼鏡|めがね}{橋|ばし}」と呼ばれている。","Vì hình dáng giống cái kính nên cây cầu này được gọi là 'cầu mắt kính'."]]},
+{"p":"～ものだから","m":"(tại) vì … nên","f":"V／Aい (thường) ・ Aな／N + な + ものだから",
+"x":["Giải thích lý do của mình như lời phân trần, xin thông cảm.","Vế sau không dùng mệnh lệnh, nhờ vả, rủ rê."],
+"n":["Nói thân mật: もんだから. So với んだもん (tuần 4): ものだから lịch sự hơn, không nũng nịu."],
+"e":[["道が混んでいたものだから、遅れてしまいました。","Tại đường đông nên tôi đến muộn mất."],["日本は初めてなものだから、まだ何も分かりません。","Vì lần đầu đến Nhật nên tôi chưa biết gì cả."]]},
+{"p":"V-ずにはいられない／V-ないではいられない","m":"không thể không …, không nhịn được mà …","f":"V-ない (bỏ ない) + ずにはいられない ・ V-ない + ではいられない ・ する → せずにはいられない",
+"x":["Cảm xúc hoặc phản xạ tự nhiên, muốn kìm cũng không được."],
+"n":["Chủ ngữ là người nói; nói về người khác thì thêm ようだ, らしい… ở cuối."],
+"e":[["この曲を聞くと、踊らずにはいられない。","Nghe bài này là tôi không thể không nhảy."],["彼の話がおかしくて、笑わないではいられなかった。","Chuyện anh ấy kể buồn cười quá, tôi không nhịn được cười."]]}
 ]},
 {"title":"Shinkanzen bổ sung · Nghe nói, lời khuyên, quy định","intro":"とのことだ, と言われている, とか, という (nghe nói), ばいい／たらどうか, こと (quy định), つもり (tưởng rằng).",
 "points":[

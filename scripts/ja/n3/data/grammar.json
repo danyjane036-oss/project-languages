@@ -3295,7 +3295,7 @@
 {
 "key": "N3:37",
 "title": "Shinkanzen bổ sung · Thời gian, điều kiện",
-"intro": "Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば.",
+"intro": "Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば, ところに／ところへ.",
 "points": [
 {
 "id": "n3-37-g1",
@@ -3432,6 +3432,30 @@
 }
 ],
 "make": []
+},
+{
+"id": "n3-37-g7",
+"pattern": "～ところに／ところへ",
+"meaning": "đúng lúc … thì (có việc khác xảy đến)",
+"form": "V-る／V-ている／V-た + ところに／ところへ",
+"explain": [
+"Đang ở đúng thời điểm đó thì người khác đến hoặc việc khác xảy ra, làm thay đổi tình hình."
+],
+"notes": [
+"ところを + 見られる／見つかる: bị bắt gặp đúng lúc (xem mẫu ところだ ở trên)."
+],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "{出|で}かけようとしているところに、{友達|ともだち}が{来|き}た。",
+"vi": "Đúng lúc tôi định ra ngoài thì bạn đến."
+},
+{
+"ja": "{電話|でんわ}をかけようと{思|おも}っていたところへ、{彼|かれ}から{電話|でんわ}が{来|き}た。",
+"vi": "Đúng lúc tôi đang định gọi thì anh ấy gọi đến."
+}
+],
+"make": []
 }
 ],
 "reading": null,
@@ -3439,8 +3463,8 @@
 },
 {
 "key": "N3:38",
-"title": "Shinkanzen bổ sung · So sánh, nguyên nhân",
-"intro": "くらいなら, に限る, 反面, 一方で, ため(に) (nguyên nhân).",
+"title": "Shinkanzen bổ sung · So sánh, nguyên nhân, cảm xúc",
+"intro": "くらいなら, に限る, 反面, 一方で, ため(に) (nguyên nhân), ことから, ものだから, ずにはいられない.",
 "points": [
 {
 "id": "n3-38-g1",
@@ -3550,6 +3574,77 @@
 {
 "ja": "{大雪|おおゆき}のため、{電車|でんしゃ}が{止|と}まっている。",
 "vi": "Do tuyết lớn, tàu đang ngừng chạy."
+}
+],
+"make": []
+},
+{
+"id": "n3-38-g6",
+"pattern": "～ことから",
+"meaning": "vì (có dấu hiệu, đặc điểm) … nên …",
+"form": "V／Aい (thường) ・ Aな + な／である ・ N + である + ことから",
+"explain": [
+"Nêu căn cứ để suy đoán, hoặc lý do đặt tên. Văn viết."
+],
+"notes": [],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "{道|みち}がぬれていることから、{昨夜|さくや}{雨|あめ}が{降|ふ}ったことが{分|わ}かる。",
+"vi": "Vì đường ướt nên biết là đêm qua trời mưa."
+},
+{
+"ja": "{形|かたち}が{眼鏡|めがね}に{似|に}ていることから、この{橋|はし}は「{眼鏡|めがね}{橋|ばし}」と{呼|よ}ばれている。",
+"vi": "Vì hình dáng giống cái kính nên cây cầu này được gọi là 'cầu mắt kính'."
+}
+],
+"make": []
+},
+{
+"id": "n3-38-g7",
+"pattern": "～ものだから",
+"meaning": "(tại) vì … nên",
+"form": "V／Aい (thường) ・ Aな／N + な + ものだから",
+"explain": [
+"Giải thích lý do của mình như lời phân trần, xin thông cảm.",
+"Vế sau không dùng mệnh lệnh, nhờ vả, rủ rê."
+],
+"notes": [
+"Nói thân mật: もんだから. So với んだもん (tuần 4): ものだから lịch sự hơn, không nũng nịu."
+],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "{道|みち}が{混|こ}んでいたものだから、{遅|おく}れてしまいました。",
+"vi": "Tại đường đông nên tôi đến muộn mất."
+},
+{
+"ja": "{日本|にほん}は{初|はじ}めてなものだから、まだ{何|なに}も{分|わ}かりません。",
+"vi": "Vì lần đầu đến Nhật nên tôi chưa biết gì cả."
+}
+],
+"make": []
+},
+{
+"id": "n3-38-g8",
+"pattern": "V-ずにはいられない／V-ないではいられない",
+"meaning": "không thể không …, không nhịn được mà …",
+"form": "V-ない (bỏ ない) + ずにはいられない ・ V-ない + ではいられない ・ する → せずにはいられない",
+"explain": [
+"Cảm xúc hoặc phản xạ tự nhiên, muốn kìm cũng không được."
+],
+"notes": [
+"Chủ ngữ là người nói; nói về người khác thì thêm ようだ, らしい… ở cuối."
+],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "この{曲|きょく}を{聞|き}くと、{踊|おど}らずにはいられない。",
+"vi": "Nghe bài này là tôi không thể không nhảy."
+},
+{
+"ja": "{彼|かれ}の{話|はなし}がおかしくて、{笑|わら}わないではいられなかった。",
+"vi": "Chuyện anh ấy kể buồn cười quá, tôi không nhịn được cười."
 }
 ],
 "make": []
