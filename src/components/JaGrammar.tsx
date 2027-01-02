@@ -366,6 +366,15 @@ function ReadingCard({
           </p>
         ))}
       </div>
+      {r.source && (
+        <p className="m-0 text-sm text-muted">
+          Nguồn:{' '}
+          <a href={r.source.url} target="_blank" rel="noreferrer" className="font-bold">
+            {r.source.name} ↗
+          </a>{' '}
+          · {r.source.license}
+        </p>
+      )}
       {showVi && <p className="m-0 rounded-2xl bg-sand px-5 py-4 leading-relaxed">{r.vi}</p>}
       <div className="flex flex-col gap-4">
         <span className="text-xs font-extrabold text-muted">CÂU HỎI ĐỌC HIỂU</span>

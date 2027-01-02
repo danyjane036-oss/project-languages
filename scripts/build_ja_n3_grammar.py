@@ -36,7 +36,10 @@ def main():
 
     def reading(key):
         r = readings.get(key)
+        if r:
+            assert r.get("source", {}).keys() >= {"name", "url", "license"}, f"{key}: bài đọc phải có nguồn (source: name, url, license)"
         return r and {
+            "source": r["source"],
             "title": furi.ruby(r["title"]), "paragraphs": [furi.ruby(p) for p in r["paragraphs"]], "vi": r["vi"],
             "questions": [{"q": furi.ruby(q["q"]), "options": [furi.ruby(o) for o in q["options"]], "answer": q["answer"], "vi": ""} for q in r["questions"]],
         }
