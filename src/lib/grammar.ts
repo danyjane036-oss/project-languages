@@ -39,6 +39,8 @@ export interface GrammarLesson {
     title: string
     paragraphs: string[]
     vi: string
+    /** Nguồn bài đọc (N3): hiện dưới bài, bắt buộc với bài lấy từ nơi khác */
+    source?: { name: string; url: string; license: string }
     questions: { q: string; options: string[]; answer: number; vi: string }[]
   } | null
   drills: Drill[]
