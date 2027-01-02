@@ -1,10 +1,12 @@
 import { useMemo, useState, type ReactNode } from 'react'
+import { Link } from 'react-router'
 import { Card, Ruby, SpeakButton, type ReadingMode } from './ui'
 import { FuriToggle, useFuri } from './topics'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
 import { formGroupsOf, type FormGroup, type GroupTone } from '../lib/grammar-groups'
 import { newWordForms, POS_LABEL, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { READING_LINKS } from '../lib/links'
+import { similarOf } from '../lib/topics'
 
 type Sub = 'points' | 'reading' | 'drills'
 
@@ -203,6 +205,8 @@ function PointRow({ p, index, furi, known, words, maxEx }: PointRowProps) {
   const [open, setOpen] = useState(false)
   const examples = p.examples.slice(0, maxEx)
   const groups = formGroupsOf(p.id)
+  const similar = similarOf(p.id)
+  const hasMore = p.explain.length > 0 || p.notes.length > 0
   return (
     <div className="flex flex-col gap-2 border-b border-[#ECE6DF] py-4 last:border-0">
       <div className="flex items-start gap-2">
@@ -236,10 +240,19 @@ function PointRow({ p, index, furi, known, words, maxEx }: PointRowProps) {
           ))}
         </div>
       )}
-      {(p.explain.length > 0 || p.notes.length > 0) && (
-        <button onClick={() => setOpen(!open)} className="self-start rounded-full px-3 py-1.5 text-sm font-bold text-muted hover:bg-sand">
-          {open ? 'Ẩn giải thích' : 'Xem giải thích'}
-        </button>
+      {(hasMore || similar) && (
+        <div className="flex flex-wrap items-center gap-2">
+          {hasMore && (
+            <button onClick={() => setOpen(!open)} aria-expanded={open} className="rounded-full px-3 py-1.5 text-sm font-bold text-muted hover:bg-sand">
+              {open ? 'Ẩn giải thích' : 'Xem giải thích'}
+            </button>
+          )}
+          {similar && (
+            <Link to={`/ja/similar/${similar.level}#${similar.id}`} className="rounded-2xl bg-sand px-3 py-1.5 text-sm font-bold no-underline hover:bg-line">
+              So sánh: <span className="font-jp">{similar.title}</span> →
+            </Link>
+          )}
+        </div>
       )}
       {open && (
         <div className="flex flex-col gap-2">

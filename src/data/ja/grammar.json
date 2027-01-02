@@ -14473,7 +14473,7 @@
 {
 "id": "n4-33-d1",
 "type": "mc",
-"q": "{社長|しゃちょう}は{何|なん}と（　）か。（tônkínhcủa{言|ゆ}う）",
+"q": "{社長|しゃちょう}は{何|なん}と（　）か。（tônkínhcủa{言|い}う）",
 "options": [
 "おっしゃいました",
 "{申|もう}しました",
@@ -15692,7 +15692,9 @@
 "explain": [
 "Kết quả khác với điều thường nghĩ về N (ngạc nhiên)."
 ],
-"notes": [],
+"notes": [
+"Hay đi với N, V; với tính từ thì thường dùng わりに."
+],
 "dm": "Soumatome N3 · Tuần 3 Ngày 2",
 "examples": [
 {
