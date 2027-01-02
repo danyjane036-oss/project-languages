@@ -32,12 +32,21 @@ READ_FIX = {
     "私": "わたし", "日本": "にほん", "今日": "きょう", "明日": "あした", "昨日": "きのう", "一人": "ひとり",
     "二人": "ふたり", "大人": "おとな", "上手": "じょうず", "下手": "へた", "一日": "いちにち", "一番": "いちばん",
     "今年": "ことし", "二十歳": "はたち", "お茶": "おちゃ", "何で": "なんで",
+    "鶏肉": "とりにく", "弾け": "ひけ", "込む": "こむ",
 }
 # Đọc theo cụm (UniDic tách 何+時 …)
 PHRASE_FIX = {"何時": "なんじ", "何人": "なんにん", "何歳": "なんさい", "何曜日": "なんようび", "何月": "なんがつ",
               "何日": "なんにち", "何回": "なんかい", "何階": "なんがい", "何本": "なんぼん", "何枚": "なんまい",
               "何台": "なんだい", "何分": "なんぷん", "一つ": "ひとつ", "二つ": "ふたつ", "三つ": "みっつ",
-              "上手": "じょうず", "下手": "へた", "日本語": "にほんご", "日本人": "にほんじん", "二十歳": "はたち"}
+              "上手": "じょうず", "下手": "へた", "日本語": "にほんご", "日本人": "にほんじん", "二十歳": "はたち",
+              "富士山": "ふじさん", "一回": "いっかい",
+              "父さん": "とうさん", "母さん": "かあさん", "兄さん": "にいさん", "姉さん": "ねえさん", "有名人": "ゆうめいじん",
+              "世界中": "せかいじゅう", "一週間": "いっしゅうかん", "誕生日": "たんじょうび", "洗濯物": "せんたくもの", "四つ": "よっつ", "二日": "ふつか", "この間": "このあいだ",
+              **{f"{d}曜日": f"{k}ようび" for d, k in zip("月火水木金土日", ("げつ", "か", "すい", "もく", "きん", "ど", "にち"))}}
+# Ngày trong tháng / số ngày đọc đặc biệt (viết bằng chữ số: 2日 → ふつか)
+DAY_FIX = {"2": "ふつか", "3": "みっか", "4": "よっか", "5": "いつか", "6": "むいか", "7": "なのか", "8": "ようか",
+           "9": "ここのか", "10": "とおか", "14": "じゅうよっか", "20": "はつか", "24": "にじゅうよっか"}
+NUM = str.maketrans("０１２３４５６７８９", "0123456789")
 
 
 def kata2hira(s: str) -> str:
@@ -61,11 +70,37 @@ class Furi:
             if i + 1 < len(toks):
                 pair = toks[i].surface + toks[i + 1].surface
                 if pair in PHRASE_FIX:
-                    out.append(f"{{{pair}|{PHRASE_FIX[pair]}}}")
+                    out.append(align(pair, PHRASE_FIX[pair]))
                     i += 2
                     continue
             w = toks[i]
             s = w.surface
+            if re.fullmatch(r"[0-9０-９]+", s):  # UniDic tách từng chữ số: gom lại để biết cách đọc của từ đếm theo sau
+                j = i
+                while j < len(toks) and re.fullmatch(r"[0-9０-９]+", toks[j].surface):
+                    j += 1
+                raw = "".join(t.surface for t in toks[i:j])
+                num = raw.translate(NUM)
+                unit = toks[j].surface if j < len(toks) else ""
+                if unit == "日" and num in DAY_FIX:
+                    out.append(f"{{{raw}日|{DAY_FIX[num]}}}")
+                    i = j + 1
+                    continue
+                if unit == "日":
+                    out.append(f"{raw}{{日|にち}}")
+                    i = j + 1
+                    continue
+                if unit == "分":  # 1, 3, 4, 6, 8, 10 phút → ぷん
+                    out.append(f"{raw}{{分|{'ぷん' if num[-1] in '134680' else 'ふん'}}}")
+                    i = j + 1
+                    continue
+                if unit == "階" and num[-1] == "3":
+                    out.append(f"{raw}{{階|がい}}")
+                    i = j + 1
+                    continue
+                out.append(raw)
+                i = j
+                continue
             if not KANJI.search(s):
                 out.append(s)
                 i += 1
@@ -73,6 +108,15 @@ class Furi:
             kana = READ_FIX.get(s) or PHRASE_FIX.get(s) or kata2hira(getattr(w.feature, "kana", None) or "")
             if s == "人" and i and re.fullmatch(r"[ァ-ヶー・]+", toks[i - 1].surface):
                 kana = "じん"  # ベトナム人, アメリカ人
+            nxt = toks[i + 1].surface if i + 1 < len(toks) else ""
+            if s == "国" and not (i and re.fullmatch(r"[0-9０-９一二三四五六七八九十何数か]", toks[i - 1].surface)) and not KANJI.search(nxt):
+                kana = "くに"  # 国で, 国へ (đứng một mình)
+            if s == "何" and (nxt in ("を", "が", "か", "も", "に", "から", "は", "より", "へ") or nxt.startswith("（")):
+                kana = "なに"  # 何を, 何が, 何か…; còn 何で, 何と, 何の, 何ですか, 何度 là なん
+            if s == "形" and kana == "がた":
+                kana = "けい"  # 普通形, 受身形
+            if s.startswith("開") and kana.startswith("ひら") and not (i and toks[i - 1].surface == "を"):
+                kana = "あ" + kana[2:]  # 窓が開く, ドアが開く (tự động từ あく)
             if not kana or kana == "*":
                 out.append(s)
                 i += 1

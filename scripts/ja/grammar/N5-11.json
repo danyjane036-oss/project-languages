@@ -12,7 +12,7 @@
 {"p":"Khoảng thời gian に 〜回 V","m":"V … lần trong (khoảng thời gian)","dm":"DũngMori N5 · 7B",
 "x":["Diễn tả tần suất: 1週間に2回, 1か月に1回."],
 "e":[["1週間に3回テニスをします。","Một tuần tôi chơi tennis 3 lần."],["1か月に2回田舎へ帰ります。","Một tháng tôi về quê 2 lần."]],
-"s":[{"vi":"Một năm tôi về nước một lần.","w":["1年","1回","帰ります"],"a":["1年に1回国へ帰ります。"]}]},
+"s":[{"vi":"Một năm tôi về nước một lần.","w":["1年","1回","帰ります"],"a":["1年に1{回|かい}{国|くに}へ帰ります。"]}]},
 {"p":"どのくらい〜かかりますか","m":"mất bao lâu?","dm":"DũngMori N5 · 8A",
 "x":["かかります: tốn (thời gian, tiền). Khoảng thời gian: 〜時間, 〜分, 〜日, 〜週間, 〜か月, 〜年.","ぐらい／くらい: khoảng (đứng sau số lượng)."],
 "e":[["A：ハノイからホーチミン市まで飛行機でどのくらいかかりますか。B：2時間ぐらいかかります。","A: Từ Hà Nội vào TP.HCM bằng máy bay mất bao lâu? B: Khoảng 2 tiếng."]],
