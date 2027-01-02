@@ -340,32 +340,52 @@ function ReadingCard({
 }) {
   const [showVi, setShowVi] = useState(false)
   const [picked, setPicked] = useState<Record<number, number>>({})
+  // Bài chỉ đặt link: đọc ở bản gốc, web chỉ có câu hỏi.
+  const linkOnly = r.paragraphs.length === 0
   return (
     <Card className="flex flex-col gap-5 px-5 py-6 sm:px-8 sm:py-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <span className="flex flex-wrap items-center gap-3">
           <span className="lbl">Bài đọc</span>
-          <span className="text-xs font-bold text-muted">
-            <PosKey />
-          </span>
+          {!linkOnly && (
+            <span className="text-xs font-bold text-muted">
+              <PosKey />
+            </span>
+          )}
         </span>
-        <div className="flex items-center gap-2">
-          <SpeakButton text={r.paragraphs.join('')} />
-          <button onClick={() => setShowVi(!showVi)} className="rounded-full border-2 border-line px-4 py-2 text-sm font-bold">
-            {showVi ? 'Ẩn bản dịch' : 'Xem bản dịch'}
-          </button>
-        </div>
+        {!linkOnly && (
+          <div className="flex items-center gap-2">
+            <SpeakButton text={r.paragraphs.join('')} />
+            <button onClick={() => setShowVi(!showVi)} className="rounded-full border-2 border-line px-4 py-2 text-sm font-bold">
+              {showVi ? 'Ẩn bản dịch' : 'Xem bản dịch'}
+            </button>
+          </div>
+        )}
       </div>
       <h3 className="m-0 text-center font-jp text-2xl font-bold">
         <Ruby text={r.title} mode={furi} known={known} />
       </h3>
-      <div className="flex flex-col gap-3 rounded-[22px] bg-paper px-1 py-3 text-xl sm:px-6 sm:py-5 leading-[2.3]">
-        {r.paragraphs.map((p, i) => (
-          <p key={i} className="m-0 indent-[1em]">
-            <Ruby text={p} mode={furi} known={known} words={words} />
-          </p>
-        ))}
-      </div>
+      {linkOnly && r.source ? (
+        <div className="flex flex-col items-center gap-4 rounded-[22px] bg-sand px-5 py-6 text-center">
+          <p className="m-0 leading-relaxed">Đọc bài ở bản gốc (có tranh ảnh và furigana), rồi quay lại trả lời câu hỏi.</p>
+          <a
+            href={r.source.url}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full bg-ink px-6 py-3 font-bold text-white hover:bg-[#2a2a2a]"
+          >
+            Mở bài đọc (PDF) ↗
+          </a>
+        </div>
+      ) : (
+        <div className="flex flex-col gap-3 rounded-[22px] bg-paper px-1 py-3 text-xl sm:px-6 sm:py-5 leading-[2.3]">
+          {r.paragraphs.map((p, i) => (
+            <p key={i} className="m-0 indent-[1em]">
+              <Ruby text={p} mode={furi} known={known} words={words} />
+            </p>
+          ))}
+        </div>
+      )}
       {r.source && (
         <p className="m-0 text-sm text-muted">
           Nguồn:{' '}

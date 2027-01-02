@@ -24,4 +24,5 @@ build_ja_data.py và build_ja_grammar.py tự gộp lại N3 khi dựng lại N5
 ## Bài đọc N3
 
 `readings.json`: bài đọc theo khoá bài (`N3:6` = ngày cuối tuần 1), LẤY TỪ NGUỒN có giấy phép cho chép lại, không tự viết; mỗi bài phải có `source` {name, url, license}. Chỉ bài có `"duyet": true` mới lên web.
+`paragraphs` rỗng = bài chỉ đặt link: web hiện tên bài, nút mở bản gốc và câu hỏi. Cả 6 bài KCよむよむ đang để như vậy, vì Trung tâm Kansai muốn được liên hệ trước khi bài đã chỉnh (thêm bản dịch, câu hỏi) được đăng lên web. Không chép chữ của bài vào kho khi chưa được đồng ý.
 Xem thử bài chưa duyệt trên máy: `python3 scripts/build_ja_n3_grammar.py --nhap`, rồi `python3 scripts/build_ja_grammar.py`; xem xong chạy lại không có `--nhap`.
