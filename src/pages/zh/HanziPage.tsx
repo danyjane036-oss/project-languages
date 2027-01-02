@@ -206,7 +206,8 @@ export default function HanziPage() {
         </Card>
         <Card className="flex flex-[2_1_480px] flex-col gap-4 px-8 py-7">
           <div className="flex flex-wrap items-start gap-6">
-            {!learnedJa && <StrokeAnimation ch={ch} />}
+            {/* chữ trong bài tự thêm chưa có dữ liệu nét */}
+            {!learnedJa && h.strokes != null && <StrokeAnimation ch={ch} />}
             <div className="flex min-w-[220px] flex-1 flex-col gap-3">
               <span className="lbl">So với tiếng Nhật</span>
               {h.ja ? (
@@ -222,7 +223,7 @@ export default function HanziPage() {
                   </span>
                 </div>
               ) : (
-                <span className="text-sm text-muted">Chữ này không có trong kanji thường dùng của tiếng Nhật.</span>
+                <span className="text-sm text-muted">{h.strokes == null ? 'Chữ trong bài tự thêm, chưa có phần so sánh với kanji và thứ tự nét.' : 'Chữ này không có trong kanji thường dùng của tiếng Nhật.'}</span>
               )}
               {learnedJa ? (
                 <div className="flex flex-col items-start gap-2 rounded-2xl bg-paper px-4 py-3 text-sm">
@@ -234,10 +235,12 @@ export default function HanziPage() {
                   {kanjiLink}
                 </div>
               ) : (
-                <>
-                  <span className="lbl mt-2">Thứ tự nét</span>
-                  <StrokeSteps ch={ch} />
-                </>
+                h.strokes != null && (
+                  <>
+                    <span className="lbl mt-2">Thứ tự nét</span>
+                    <StrokeSteps ch={ch} />
+                  </>
+                )
               )}
             </div>
           </div>

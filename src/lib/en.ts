@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { db, logActivity, setSetting, type Card, type LessonFlag } from './db'
+import { db, logActivity, setSetting, todayKey, type Card, type LessonFlag } from './db'
 import { isDue, newCard, schedule, type Grade } from './srs'
 import { phrases, type Phrase } from '../data/en/phrases'
 import { DAYS, WEEKS } from '../data/en/weeks'
@@ -68,7 +68,7 @@ export function nextReview(card: Card | undefined, grade: Grade): string {
 /* ───────── Progress ───────── */
 
 type Flags = Map<string, LessonFlag> | undefined
-const dayId = (week: number, day: number) => `en:w${week}:d${day}`
+export const dayId = (week: number, day: number) => `en:w${week}:d${day}`
 export const daysDone = (flags: Flags, week: number) => DAYS.map((_, i) => i).filter((i) => flags?.get(dayId(week, i))?.dayDone)
 /** The first ready week that is not finished (or the last ready one). */
 export function currentWeek(flags: Flags): number {
@@ -81,6 +81,8 @@ export async function finishDay(week: number, day: number) {
   const old = await db.lessons.get(id)
   if (old?.dayDone) return
   await db.lessons.put({ ...old, id, dayDone: true })
+  // đánh dấu luôn ở lộ trình trên trang chủ
+  await db.lessons.put({ id: `plan:${todayKey()}:en`, planItem: id })
   await logActivity('en', 'lesson', 1, 10)
 }
 

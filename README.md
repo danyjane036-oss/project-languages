@@ -13,6 +13,10 @@ npm run dev      # http://localhost:5173
 npm run build
 ```
 
+## Tự thêm bài mới (cách dễ nhất)
+
+Tạo file chữ trong thư mục [`bai-tu-them/`](bai-tu-them/README.md), không cần chạy gì thêm. Các mục bên dưới là cách cập nhật bộ dữ liệu chính, cần chạy script.
+
 ## Cập nhật dữ liệu từ vựng
 
 Tải các file xlsx từ Drive rồi chạy:

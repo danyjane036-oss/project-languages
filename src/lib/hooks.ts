@@ -94,5 +94,6 @@ export function useSetting<T>(key: string, fallback: T): T {
 export function useZhCurrentLesson(): number {
   const cur = useSetting<number>('zh.lesson', 0)
   const old = useSetting<number>('zh.currentLesson', 1)
-  return cur || Math.min(old, 48)
+  return currentZh(cur, old)
 }
+export const currentZh = (cur: number, old: number) => cur || Math.min(old, 48)

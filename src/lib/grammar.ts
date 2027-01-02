@@ -1,4 +1,5 @@
 import raw from '../data/ja/grammar.json'
+import { addGrammar } from './them'
 
 export interface GrammarExample {
   ja: string // có ruby {漢字|かんじ}
@@ -43,6 +44,7 @@ export interface GrammarLesson {
   drills: Drill[]
 }
 
-export const grammarLessons = raw as GrammarLesson[]
+// gồm cả bài tự thêm ở bai-tu-them/nhat
+export const grammarLessons = addGrammar(raw as GrammarLesson[])
 const byKey = new Map(grammarLessons.map((l) => [l.key, l]))
 export const grammarOf = (key: string) => byKey.get(key)
