@@ -2,11 +2,11 @@ import Dexie, { type EntityTable } from 'dexie'
 
 export type Lang = 'ja' | 'en' | 'zh'
 
-/** Thẻ ôn tập (lặp lại ngắt quãng). id: "v:<vocabId>" | "k:<kanji>" | "w:<exerciseId>" | "f:<id từ bên ngoài>" */
+/** Thẻ ôn tập (lặp lại ngắt quãng). id: "v:<vocabId>" | "k:<kanji>" | "w:<exerciseId>" | "f:<id từ bên ngoài>" | "g:<id mẫu ngữ pháp>" */
 export interface Card {
   id: string
   lang: Lang
-  kind: 'vocab' | 'kanji' | 'writing'
+  kind: 'vocab' | 'kanji' | 'writing' | 'grammar'
   state: 'new' | 'learning' | 'review'
   due: number
   interval: number // ngày

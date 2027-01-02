@@ -273,15 +273,15 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
 
   const item = queue?.[pos]
   const card = item ? cards?.get(item.cardId) : undefined
-  // Từ và câu tự ghi: chỉ gõ được khi có hiragana, không có thanh điệu từng chữ, và cần vài thẻ khác để nghe chọn
+  // Mẫu ngữ pháp: luôn lật thẻ. Từ và câu tự ghi: chỉ gõ được khi có hiragana, không có thanh điệu từng chữ, và cần vài thẻ khác để nghe chọn
   const effMode: Mode =
-    item?.own && (mode === 'tone' || (mode === 'type' && (zh || item.own === 'sentence' || !item.readings.length)) || (mode === 'listen' && (all?.length ?? 0) < 2))
+    item?.kind === 'grammar' || (item?.own && (mode === 'tone' || (mode === 'type' && (zh || item.own === 'sentence' || !item.readings.length)) || (mode === 'listen' && (all?.length ?? 0) < 2)))
       ? 'flip'
       : mode
 
   const options = useMemo(() => {
     if (!item || !all || effMode !== 'listen') return []
-    const pool = shuffle(all.filter((i) => i.cardId !== item.cardId && i.front !== item.front)).slice(0, 3)
+    const pool = shuffle(all.filter((i) => i.kind !== 'grammar' && i.cardId !== item.cardId && i.front !== item.front)).slice(0, 3)
     return shuffle([item, ...pool])
   }, [item, all, effMode])
 
@@ -297,7 +297,9 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
 
   const playItem = useCallback(() => {
     if (!item) return
-    if (item.own) {
+    if (item.kind === 'grammar') {
+      if (item.example) speak(item.example.ja)
+    } else if (item.own) {
       if (item.lang === 'zh') speakZh(item.front)
       else speak(item.own === 'word' && item.reading ? item.reading : item.front)
     } else if (item.lang === 'zh') {
@@ -468,7 +470,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
           ★
         </button>
         <span className="text-xs font-extrabold text-muted">
-          {item.kind === 'kanji' ? (zh ? 'CHỮ HÁN' : 'KANJI') : item.own === 'sentence' ? 'CÂU' : 'TỪ VỰNG'} · {!card || card.reps === 0 ? 'thẻ mới' : `đã ôn ${card.reps} lần`}
+          {item.kind === 'grammar' ? 'NGỮ PHÁP' : item.kind === 'kanji' ? (zh ? 'CHỮ HÁN' : 'KANJI') : item.own === 'sentence' ? 'CÂU' : 'TỪ VỰNG'} · {!card || card.reps === 0 ? 'thẻ mới' : `đã ôn ${card.reps} lần`}
         </span>
 
         {/* MẶT TRƯỚC */}
@@ -479,7 +481,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
         ) : front && !revealed ? (
           <span className="text-3xl font-extrabold">{item.meaning}</span>
         ) : (
-          <span className={`${zh ? 'font-zh' : 'font-jp'} font-bold leading-tight ${item.own === 'sentence' ? 'text-3xl sm:text-5xl' : item.front.length > 6 ? 'text-5xl' : 'text-7xl'}`}>
+          <span className={`${zh ? 'font-zh' : 'font-jp'} font-bold leading-tight ${item.own === 'sentence' || item.kind === 'grammar' ? 'text-3xl sm:text-5xl' : item.front.length > 6 ? 'text-5xl' : 'text-7xl'}`}>
             {zh && revealed && item.num ? <HanziColored hanzi={item.front} num={item.num} color={toneColor} /> : item.front}
           </span>
         )}
@@ -590,7 +592,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
         {revealed && (
           <div className="flex w-full flex-col items-center gap-3 border-t-2 border-dashed border-line pt-5">
             {front && (
-              <span className={`${zh ? 'font-zh' : 'font-jp'} text-6xl font-bold`}>
+              <span className={`${zh ? 'font-zh' : 'font-jp'} font-bold ${item.kind === 'grammar' ? 'text-3xl sm:text-5xl' : 'text-6xl'}`}>
                 {zh && item.num ? <HanziColored hanzi={item.front} num={item.num} color={toneColor} /> : item.front}
               </span>
             )}
@@ -605,7 +607,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
                   <span className="text-2xl font-extrabold">{item.reading}</span>
                 )}
               </div>
-            ) : (
+            ) : item.kind === 'grammar' ? null : (
               <div className="flex items-center gap-2">
                 <SpeakButton text={item.own === 'sentence' ? item.front : item.reading || item.front} />
                 <span className="font-jp text-2xl">{item.kind === 'kanji' ? item.sub : item.reading !== item.front ? item.reading : ''}</span>
@@ -613,7 +615,7 @@ function Session({ deck, onExit }: { deck: string; onExit: () => void }) {
             )}
             {item.hanviet && <span className="text-sm font-extrabold tracking-wide">{item.hanviet}</span>}
             {!front && <span className="text-2xl font-extrabold">{item.meaning}</span>}
-            {(item.kind === 'vocab' || zh) && (item.sub || item.extra) && (
+            {(item.kind !== 'kanji' || zh) && (item.sub || item.extra) && (
               <span className="flex items-center gap-1.5 text-xs font-bold text-muted">
                 {item.sub}
                 <ExtraTag extra={item.extra} />

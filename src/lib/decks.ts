@@ -2,6 +2,7 @@ import { db, getSetting, type Card } from './db'
 import { findCardId, listFinds } from './corner'
 import { applyEdit, exampleOf, getLesson, kanji as kanjiDb, kanjiGroups, lessons, topics, vocab, type Example } from './ja'
 import type { WordEdit } from './db'
+import { grammarLessons, type GrammarPoint } from './grammar'
 import { hanzi, lessonName, lessonView, zhWordClassText, wordsOfLesson, zhLesson, zhWord, zhWords, type ZhWord } from './zh'
 
 /* ───────── Tiếng Trung ───────── */
@@ -52,11 +53,11 @@ function zhItemFromCardId(id: string): Item | undefined {
 }
 
 
-/** Một thẻ flashcard hiển thị được (từ vựng hoặc kanji). */
+/** Một thẻ flashcard hiển thị được (từ vựng, kanji hoặc mẫu ngữ pháp). */
 export interface Item {
   cardId: string
   lang: 'ja' | 'zh'
-  kind: 'vocab' | 'kanji'
+  kind: 'vocab' | 'kanji' | 'grammar'
   /** Tiếng Trung: pinyin dạng số (zhong1 guo2) + có ghi âm cả từ hay không */
   num?: string
   audio?: boolean
@@ -144,11 +145,34 @@ function topicItems(id: string, edits: Map<string, WordEdit>): Item[] {
   })
 }
 
+/** Mẫu ngữ pháp: thẻ "g:<id mẫu>", chỉ có khi bạn bấm "Chưa nhớ" ở bài ngữ pháp. */
+export const grammarCardId = (p: Pick<GrammarPoint, 'id'>) => `g:${p.id}`
+const grammarItems = new Map(
+  grammarLessons.flatMap((l) =>
+    l.points.map((p): [string, Item] => [
+      grammarCardId(p),
+      {
+        cardId: grammarCardId(p),
+        lang: 'ja',
+        kind: 'grammar',
+        front: p.pattern,
+        reading: p.pattern,
+        readings: [],
+        meaning: p.meaning,
+        hanviet: '',
+        sub: [p.form, l.key.replace(':', ' · bài ')].filter(Boolean).join(' | '),
+        example: p.examples[0],
+      },
+    ]),
+  ),
+)
+
 const byId = new Map(vocab.map((w) => [w.id, w]))
 
 /** Tìm thẻ hiển thị từ id thẻ (dùng cho bộ "đến hạn" và "đánh dấu sao"). */
 export function itemFromCardId(id: string, edits: Map<string, WordEdit>): Item | undefined {
   if (id.startsWith('k:')) return kanjiItem(id.slice(2))
+  if (id.startsWith('g:')) return grammarItems.get(id)
   if (!id.startsWith('v:')) return undefined
   const wid = id.slice(2)
   const w = byId.get(wid)

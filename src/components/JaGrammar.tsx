@@ -1,11 +1,15 @@
 import { useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { Card, Ruby, SpeakButton, type ReadingMode } from './ui'
+import { Card, Ruby, SpeakButton, Switch, type ReadingMode } from './ui'
 import { FuriToggle, useFuri } from './topics'
 import { grammarOf, type GrammarPoint } from '../lib/grammar'
 import { formGroupsOf, type FormGroup, type GroupTone } from '../lib/grammar-groups'
 import { newWordForms, POS_LABEL, POS_TEXT, type Pos, type WordMark } from '../lib/ja'
 import { READING_LINKS } from '../lib/links'
+import { db, type Card as SrsCard } from '../lib/db'
+import { grammarCardId } from '../lib/decks'
+import { useCardMap } from '../lib/hooks'
+import { isDue, review } from '../lib/srs'
 import { similarOf } from '../lib/topics'
 
 type Sub = 'points' | 'reading' | 'drills'
@@ -16,6 +20,8 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
   const words = useMemo(() => newWordForms(lessonKey), [lessonKey])
   const [picked, setSub] = useState<Sub>('points')
   const { furi, known } = useFuri()
+  const [recall, setRecall] = useState(false)
+  const cards = useCardMap('grammar')
 
   if (!L)
     return (
@@ -58,6 +64,11 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
               ))}
             </div>
           )}
+          {n3 && sub === 'points' && (
+            <Switch on={recall} onChange={setRecall} title="Chỉ hiện tên mẫu, tự nhớ nghĩa rồi mới xem đáp án">
+              Ẩn để tự nhớ
+            </Switch>
+          )}
           <FuriToggle />
         </div>
       </Card>
@@ -67,7 +78,7 @@ export function JaGrammarTab({ lessonKey, done, onToggle }: { lessonKey: string;
           <Card className="flex flex-col px-6 py-3 sm:px-8">
             <Legend />
             {L.points.map((p, i) => (
-              <PointRow key={p.id} p={p} index={i + 1} furi={furi} known={known} words={words} maxEx={n3 ? 2 : 1} />
+              <PointRow key={`${p.id}-${recall}`} recall={recall} card={cards?.get(grammarCardId(p))} p={p} index={i + 1} furi={furi} known={known} words={words} maxEx={n3 ? 2 : 1} />
             ))}
           </Card>
           <Card className="flex flex-wrap items-center justify-between gap-4 px-8 py-5">
@@ -199,10 +210,20 @@ interface PointRowProps {
   words: WordMark[]
   /** Số câu ví dụ hiện ra */
   maxEx: number
+  /** Chỉ hiện tên mẫu, tự nhớ rồi mới xem đáp án */
+  recall: boolean
+  card?: SrsCard
 }
 
-function PointRow({ p, index, furi, known, words, maxEx }: PointRowProps) {
+function PointRow({ p, index, furi, known, words, maxEx, recall, card }: PointRowProps) {
   const [open, setOpen] = useState(false)
+  const [shown, setShown] = useState(!recall)
+  const [answer, setAnswer] = useState<'again' | 'good' | null>(null)
+  const grade = async (g: 'again' | 'good') => {
+    setAnswer(g)
+    // "Nhớ" chỉ tính khi thẻ đã có và tới hạn, để không đẩy lịch ôn đi sớm
+    if (g === 'again' || isDue(card)) await review(grammarCardId(p), 'ja', 'grammar', g)
+  }
   const examples = p.examples.slice(0, maxEx)
   const groups = formGroupsOf(p.id)
   const similar = similarOf(p.id)
@@ -213,59 +234,91 @@ function PointRow({ p, index, furi, known, words, maxEx }: PointRowProps) {
         <div className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-3 gap-y-1">
           <span className="text-xs font-extrabold text-muted">{index}</span>
           <h3 className="m-0 font-jp text-xl font-bold">{p.pattern}</h3>
-          <span className="font-extrabold">→ {p.meaning}</span>
+          {shown && <span className="font-extrabold">→ {p.meaning}</span>}
         </div>
       </div>
-      {groups ? <FormGroups groups={groups} /> : p.form && (
-        <div className="flex flex-col gap-1 self-start rounded-2xl bg-mint px-4 py-2.5">
-          <span className="text-2xs font-extrabold tracking-[.08em] text-[#1F3D33]">CẤU TRÚC</span>
-          <span className="font-jp text-lg font-bold leading-relaxed">
-            <FormText form={p.form} />
-          </span>
-        </div>
-      )}
-      {examples.length > 0 && (
-        <div className="flex flex-col gap-2 rounded-2xl bg-sand px-3 py-2">
-          <span className="text-2xs font-extrabold tracking-[.08em] text-muted">VÍ DỤ</span>
-          {examples.map((ex) => (
-            <div key={ex.ja} className="flex items-start gap-2">
-              <SpeakButton text={ex.ja} />
-              <div className="flex min-w-0 flex-col">
-                <span className="text-lg leading-[2]">
-                  <Ruby text={ex.ja} mode={furi} known={known} words={words} />
-                </span>
-                <span className="text-sm text-muted">{ex.vi}</span>
-              </div>
+      {shown ? (
+        <>
+          {groups ? <FormGroups groups={groups} /> : p.form && (
+            <div className="flex flex-col gap-1 self-start rounded-2xl bg-mint px-4 py-2.5">
+              <span className="text-2xs font-extrabold tracking-[.08em] text-[#1F3D33]">CẤU TRÚC</span>
+              <span className="font-jp text-lg font-bold leading-relaxed">
+                <FormText form={p.form} />
+              </span>
             </div>
-          ))}
-        </div>
+          )}
+          {examples.length > 0 && (
+            <div className="flex flex-col gap-2 rounded-2xl bg-sand px-3 py-2">
+              <span className="text-2xs font-extrabold tracking-[.08em] text-muted">VÍ DỤ</span>
+              {examples.map((ex) => (
+                <div key={ex.ja} className="flex items-start gap-2">
+                  <SpeakButton text={ex.ja} />
+                  <div className="flex min-w-0 flex-col">
+                    <span className="text-lg leading-[2]">
+                      <Ruby text={ex.ja} mode={furi} known={known} words={words} />
+                    </span>
+                    <span className="text-sm text-muted">{ex.vi}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+          {(hasMore || similar) && (
+            <div className="flex flex-wrap items-center gap-2">
+              {hasMore && (
+                <button onClick={() => setOpen(!open)} aria-expanded={open} className="rounded-full px-3 py-1.5 text-sm font-bold text-muted hover:bg-sand">
+                  {open ? 'Ẩn giải thích' : 'Xem giải thích'}
+                </button>
+              )}
+              {similar && (
+                <Link to={`/ja/similar/${similar.level}#${similar.id}`} className="rounded-2xl bg-sand px-3 py-1.5 text-sm font-bold no-underline hover:bg-line">
+                  So sánh: <span className="font-jp">{similar.title}</span> →
+                </Link>
+              )}
+            </div>
+          )}
+          {open && (
+            <div className="flex flex-col gap-2">
+              <ul className="m-0 flex flex-col gap-1.5 pl-5 leading-relaxed">
+                {p.explain.map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
+              {p.notes.map((n) => (
+                <div key={n} className="rounded-2xl bg-sun/60 px-4 py-2.5 text-sm leading-relaxed">
+                  <b>Lưu ý:</b> {n}
+                </div>
+              ))}
+            </div>
+          )}
+        </>
+      ) : (
+        <button onClick={() => setShown(true)} className="self-start rounded-full border-2 border-line px-4 py-2 text-sm font-bold hover:border-ink">
+          Xem đáp án
+        </button>
       )}
-      {(hasMore || similar) && (
+      {recall && shown && !answer && (
         <div className="flex flex-wrap items-center gap-2">
-          {hasMore && (
-            <button onClick={() => setOpen(!open)} aria-expanded={open} className="rounded-full px-3 py-1.5 text-sm font-bold text-muted hover:bg-sand">
-              {open ? 'Ẩn giải thích' : 'Xem giải thích'}
-            </button>
-          )}
-          {similar && (
-            <Link to={`/ja/similar/${similar.level}#${similar.id}`} className="rounded-2xl bg-sand px-3 py-1.5 text-sm font-bold no-underline hover:bg-line">
-              So sánh: <span className="font-jp">{similar.title}</span> →
-            </Link>
-          )}
+          <span className="text-sm font-bold text-muted">Bạn có nhớ không?</span>
+          <button onClick={() => grade('again')} className="rounded-full bg-pink px-4 py-2 text-sm font-extrabold">
+            Chưa nhớ
+          </button>
+          <button onClick={() => grade('good')} className="rounded-full bg-mint px-4 py-2 text-sm font-extrabold">
+            Nhớ
+          </button>
         </div>
       )}
-      {open && (
-        <div className="flex flex-col gap-2">
-          <ul className="m-0 flex flex-col gap-1.5 pl-5 leading-relaxed">
-            {p.explain.map((x) => (
-              <li key={x}>{x}</li>
-            ))}
-          </ul>
-          {p.notes.map((n) => (
-            <div key={n} className="rounded-2xl bg-sun/60 px-4 py-2.5 text-sm leading-relaxed">
-              <b>Lưu ý:</b> {n}
-            </div>
-          ))}
+      {(answer === 'good' || card) && (
+        <div className="flex flex-wrap items-center gap-2 text-sm font-bold text-muted" role="status">
+          {answer === 'good' && <span>Bạn đã nhớ mẫu này.</span>}
+          {card && (
+            <>
+              <span>Mẫu này có trong thẻ ôn.</span>
+              <button onClick={() => db.cards.delete(card.id)} className="rounded-full px-3 py-1.5 underline hover:bg-sand">
+                Bỏ khỏi thẻ ôn
+              </button>
+            </>
+          )}
         </div>
       )}
     </div>
