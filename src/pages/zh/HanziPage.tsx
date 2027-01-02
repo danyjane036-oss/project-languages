@@ -1,3 +1,4 @@
+import { radicalOf, radicalPath } from '../../lib/radicals'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -137,6 +138,7 @@ export default function HanziPage() {
     )
 
   const lesson = zhLesson(h.lesson)!
+  const rad = radicalOf.get(ch)
   const i = lesson.chars.indexOf(ch)
   const prev = lesson.chars[i - 1]
   const next = lesson.chars[i + 1]
@@ -200,7 +202,18 @@ export default function HanziPage() {
           <span className="text-sm font-bold text-[#24423A]">
             {h.strokes ? `${h.strokes} nét` : ''}
             {h.trad ? ` · phồn thể ${h.trad}` : ''}
-            {h.radical ? ` · bộ ${h.radical}` : ''}
+            {rad ? (
+              <>
+                {' · '}
+                <Link to={radicalPath(rad)} className="font-extrabold">
+                  bộ {rad.hv} (<span className="font-zh">{rad.r}</span>)
+                </Link>
+              </>
+            ) : h.radical ? (
+              ` · bộ ${h.radical}`
+            ) : (
+              ''
+            )}
           </span>
           {kanjiLink}
         </Card>

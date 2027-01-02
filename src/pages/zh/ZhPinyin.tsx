@@ -7,6 +7,7 @@ import { db, logActivity } from '../../lib/db'
 import { FINALS, INITIALS, PINYIN_LESSONS, fileSyl, spell, type PinyinLesson } from '../../lib/pinyin-lessons'
 import { TONE_COLOR, TONE_NAME, hasSyllable, mark, playSyllable } from '../../lib/zh'
 import { setLessonFlag, useLessonFlags } from '../../lib/progress'
+import { RADICAL_LESSONS, RADICALS, radicalFlag, radicalPath } from '../../lib/radicals'
 
 const TONES = [1, 2, 3, 4] as const
 
@@ -55,43 +56,77 @@ export default function ZhPinyin() {
   return <PinyinHome />
 }
 
+/** Trang chính của Giai đoạn 0: các bài phát âm, rồi các bài bộ thủ. */
 function PinyinHome() {
   const flags = useLessonFlags()
-  const done = PINYIN_LESSONS.filter((l) => flags?.get(`zhp:${l.n}`)?.grammarDone).length
+  const sound = PINYIN_LESSONS.map((l) => ({ to: `/zh/pinyin/${l.n}`, n: l.n, title: l.title, short: l.short, done: !!flags?.get(`zhp:${l.n}`)?.grammarDone }))
+  const radical = RADICAL_LESSONS.map((l) => ({
+    to: `/zh/radicals/${l.n}`,
+    n: l.n,
+    title: l.title,
+    short: l.items.map((r) => r.r).join(' '),
+    done: !!flags?.get(radicalFlag(l.n))?.grammarDone,
+  }))
+  const all = [...sound, ...radical]
+  const done = all.filter((l) => l.done).length
   return (
     <>
-      <Card className="flex flex-wrap items-center gap-6 px-8 py-7">
+      <Card className="flex flex-wrap items-center gap-6 px-6 py-7 sm:px-8">
         <Blob color={LANG_COLOR.zh} size={72} />
-        <div className="flex flex-1 flex-col gap-1">
+        <div className="flex flex-[1_1_260px] flex-col gap-1">
           <BackLink to="/zh">中文</BackLink>
-          <h1 className="m-0 text-3xl font-extrabold">Giai đoạn 0 · Phát âm</h1>
-          <span className="text-muted">8 bài ngắn về pinyin và thanh điệu. Toàn bộ âm thanh là ghi âm giọng người bản xứ.</span>
+          <h1 className="m-0 text-3xl font-extrabold">Giai đoạn 0 · Phát âm và bộ thủ</h1>
+          <span className="text-muted">
+            {sound.length} bài phát âm với ghi âm giọng người bản xứ, và {radical.length} bài về {RADICALS.length} bộ thủ hay gặp trong chữ HSK 1–4.
+          </span>
         </div>
         <div className="flex w-[220px] flex-col gap-1.5">
           <span className="text-sm font-extrabold">
-            {done}/{PINYIN_LESSONS.length} bài đã xong
+            {done}/{all.length} bài đã xong
           </span>
-          <Bar pct={(done / PINYIN_LESSONS.length) * 100} color={LANG_COLOR.zh} />
+          <Bar pct={(done / all.length) * 100} color={LANG_COLOR.zh} />
         </div>
       </Card>
-      <div className="grid grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4">
-        {PINYIN_LESSONS.map((l) => {
-          const d = flags?.get(`zhp:${l.n}`)?.grammarDone
-          return (
-            <Link key={l.n} to={`/zh/pinyin/${l.n}`} className={`card flex flex-col gap-2 px-6 py-5 no-underline ${d ? '!bg-mint' : ''}`}>
-              <span className="text-xs font-extrabold text-muted">BÀI {l.n}</span>
-              <span className="text-lg font-extrabold">{l.title}</span>
-              <span className="text-sm text-muted">{l.short}</span>
-              <span className="mt-1 text-xs font-extrabold">{d ? '✓ Đã xong' : 'Chưa học'}</span>
-            </Link>
-          )
-        })}
-      </div>
+      <LessonGrid title="Phát âm" items={sound} />
       <div className="flex flex-wrap gap-3">
         <PillLink to="/zh/practice">Luyện nghe thanh điệu &amp; âm</PillLink>
       </div>
       <PinyinChart />
+      <LessonGrid title="Bộ thủ" items={radical} zh />
+      <Card className="flex flex-col gap-4 px-5 py-6 sm:px-7">
+        <div className="flex flex-col">
+          <span className="lbl">Bảng {RADICALS.length} bộ thủ</span>
+          <span className="text-sm text-muted">Bấm vào một bộ để xem cách nhớ và chữ ví dụ.</span>
+        </div>
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(104px,1fr))] gap-2">
+          {RADICALS.map((r) => (
+            <Link key={r.id} to={radicalPath(r)} className="flex flex-col items-center gap-0.5 rounded-2xl border-2 border-line bg-white px-2 py-2.5 text-center no-underline hover:border-ink">
+              <span className="font-zh text-2xl font-bold">{r.r}</span>
+              <span className="text-xs font-extrabold">{r.hv}</span>
+              <span className="text-2xs text-muted">{r.mean}</span>
+            </Link>
+          ))}
+        </div>
+      </Card>
     </>
+  )
+}
+
+function LessonGrid({ title, items, zh }: { title: string; items: { to: string; n: number; title: string; short: string; done: boolean }[]; zh?: boolean }) {
+  return (
+    <section className="flex flex-col gap-3">
+      <h2 className="m-0 px-2 text-xl font-extrabold">{title}</h2>
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,260px),1fr))] gap-4">
+        {items.map((l) => (
+          <Link key={l.to} to={l.to} className={`card flex flex-col gap-2 px-6 py-5 no-underline ${l.done ? '!bg-mint' : ''}`}>
+            <span className="text-xs font-extrabold text-muted">BÀI {l.n}</span>
+            <span className="text-lg font-extrabold">{l.title}</span>
+            <span className={zh ? 'font-zh text-lg font-bold' : 'text-sm text-muted'}>{l.short}</span>
+            <span className="mt-auto pt-1 text-xs font-extrabold">{l.done ? '✓ Đã xong' : 'Chưa học'}</span>
+          </Link>
+        ))}
+      </div>
+    </section>
   )
 }
 
@@ -167,7 +202,7 @@ function PinyinLessonView({ lesson }: { lesson: PinyinLesson }) {
     <>
       <Card className="flex flex-col gap-4 px-8 py-7">
         <div className="flex items-center justify-between">
-          <BackLink to="/zh/pinyin">Phát âm</BackLink>
+          <BackLink to="/zh/pinyin">Giai đoạn 0</BackLink>
           {next && (
             <Link to={`/zh/pinyin/${next.n}`} className="text-sm font-bold no-underline">
               Bài {next.n}: {next.title} →
@@ -221,7 +256,7 @@ function PinyinLessonView({ lesson }: { lesson: PinyinLesson }) {
         >
           {done ? '✓ Đã xong bài này' : 'Đánh dấu đã học xong (+10)'}
         </button>
-        {next && <PillLink to={`/zh/pinyin/${next.n}`}>Bài tiếp</PillLink>}
+        {next ? <PillLink to={`/zh/pinyin/${next.n}`}>Bài tiếp</PillLink> : <PillLink to="/zh/radicals/1">Sang bộ thủ</PillLink>}
       </div>
     </>
   )

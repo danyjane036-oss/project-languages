@@ -1,0 +1,2474 @@
+{
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Con người và khuôn mặt",
+   "short": "Người, phụ nữ, trẻ con và các bộ phận trên mặt",
+   "items": [
+    {
+     "id": "nhân",
+     "r": "亻",
+     "full": "人",
+     "hv": "NHÂN",
+     "name": "单人旁",
+     "py": "dān rén páng",
+     "pos": "bên trái",
+     "mean": "người",
+     "hint": "Hình một người đứng nghiêng. Chữ có bộ này thường nói về người hoặc việc người làm.",
+     "ja": "",
+     "chars": "你他们做休住什作会便件候介但从体位像信假健低使伞借任何价保仅份供付停倒偶优值伙人"
+    },
+    {
+     "id": "nữ",
+     "r": "女",
+     "full": "",
+     "hv": "NỮ",
+     "name": "女字旁",
+     "py": "nǚ zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "phụ nữ",
+     "hint": "Gặp nhiều ở chữ chỉ người nữ trong nhà: mẹ, chị, em gái.",
+     "ja": "",
+     "chars": "妈姐妹她奶婚好始妻姓如姨女"
+    },
+    {
+     "id": "tử",
+     "r": "子",
+     "full": "",
+     "hv": "TỬ",
+     "name": "子字旁",
+     "py": "zǐ zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "con, trẻ nhỏ",
+     "hint": "Hình đứa bé quấn tã dang hai tay.",
+     "ja": "",
+     "chars": "孩学季字子"
+    },
+    {
+     "id": "khẩu",
+     "r": "口",
+     "full": "",
+     "hv": "KHẨU",
+     "name": "口字旁",
+     "py": "kǒu zì páng",
+     "pos": "thường bên trái",
+     "mean": "miệng",
+     "hint": "Việc làm bằng miệng như ăn, uống, hát, và các từ để hỏi, cảm thán cuối câu.",
+     "ja": "",
+     "chars": "吃喝唱叫吗呢同名哪喂哥和号喜吧后只听售员商司可啊右咖啡周告台咱哈哭合啤响史句叶嘴向另嗯否各咸咳嗽品呀吸口"
+    },
+    {
+     "id": "mục",
+     "r": "目",
+     "full": "",
+     "hv": "MỤC",
+     "name": "目字旁",
+     "py": "mù zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "mắt",
+     "hint": "Hình con mắt dựng đứng, hai vạch giữa là con ngươi.",
+     "ja": "",
+     "chars": "看眼睛睡直省真着相目"
+    },
+    {
+     "id": "nhĩ",
+     "r": "耳",
+     "full": "",
+     "hv": "NHĨ",
+     "name": "耳字旁",
+     "py": "ěr zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "tai",
+     "hint": "Chữ 聪 (thông minh) có bộ này: người sáng dạ là người biết nghe.",
+     "ja": "",
+     "chars": "聊聪联聚耳"
+    },
+    {
+     "id": "hiệt",
+     "r": "页",
+     "full": "",
+     "hv": "HIỆT",
+     "name": "页字旁",
+     "py": "yè zì páng",
+     "pos": "bên phải",
+     "mean": "đầu, trang giấy",
+     "hint": "Nghĩa gốc là cái đầu, nên gặp ở chữ chỉ phần đầu, mặt: 题 (trán, rồi thành đề bài), 颜 (vẻ mặt).",
+     "ja": "頁",
+     "chars": "题颜顾顺项频页"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Nói, nghĩ và làm",
+   "short": "Lời nói, cảm xúc và những việc làm bằng tay",
+   "items": [
+    {
+     "id": "ngôn",
+     "r": "讠",
+     "full": "言",
+     "hv": "NGÔN",
+     "name": "言字旁",
+     "py": "yán zì páng",
+     "pos": "bên trái",
+     "mean": "lời nói",
+     "hint": "Nói, hỏi, mời, cảm ơn đều dùng đến lời.",
+     "ja": "言",
+     "chars": "说话语请谢课认识谁读让试记词诉该调讲议证订译访计谈误言"
+    },
+    {
+     "id": "khiếm",
+     "r": "欠",
+     "full": "",
+     "hv": "KHIẾM",
+     "name": "欠字旁",
+     "py": "qiàn zì páng",
+     "pos": "bên phải",
+     "mean": "há miệng, thiếu",
+     "hint": "Hình người há miệng lấy hơi: hát (歌) cần há miệng.",
+     "ja": "",
+     "chars": "歌欢次"
+    },
+    {
+     "id": "tâm",
+     "r": "忄",
+     "full": "心",
+     "hv": "TÂM",
+     "name": "竖心旁",
+     "py": "shù xīn páng",
+     "pos": "忄 bên trái, 心 ở dưới",
+     "mean": "tim, lòng",
+     "hint": "Hai dạng của cùng một bộ. Chữ chỉ cảm xúc và suy nghĩ hầu như đều có.",
+     "ja": "",
+     "chars": "忙快怕想忘您息怎意思懂情慢急总感必惯愿怪恐悉愉性悔心"
+    },
+    {
+     "id": "thủ",
+     "r": "扌",
+     "full": "手",
+     "hv": "THỦ",
+     "name": "提手旁",
+     "py": "tí shǒu páng",
+     "pos": "bên trái",
+     "mean": "tay",
+     "hint": "Động tác dùng tay: đánh, tìm, đẩy, đưa.",
+     "ja": "",
+     "chars": "打找接把挂拿护换挺扫搬才拍择担提报据持拾技指排按扰拒摄手"
+    },
+    {
+     "id": "phộc",
+     "r": "攵",
+     "full": "攴",
+     "hv": "PHỘC",
+     "name": "反文旁",
+     "py": "fǎn wén páng",
+     "pos": "bên phải",
+     "mean": "tay cầm roi, tác động",
+     "hint": "Giống chữ 文 viết hở. Nghĩa gốc là cầm roi gõ, nên thường là tác động để thay đổi: dạy, sửa, thả.",
+     "ja": "",
+     "chars": "教放收改数故敢整效"
+    },
+    {
+     "id": "đao",
+     "r": "刂",
+     "full": "刀",
+     "hv": "ĐAO",
+     "name": "立刀旁",
+     "py": "lì dāo páng",
+     "pos": "刂 bên phải, 刀 ở dưới",
+     "mean": "dao",
+     "hint": "Con dao dựng đứng. Gặp ở chữ có ý cắt, chia, cạo.",
+     "ja": "",
+     "chars": "到别刻刷刮分前初刚利剩划则"
+    },
+    {
+     "id": "lực",
+     "r": "力",
+     "full": "",
+     "hv": "LỰC",
+     "name": "力字旁",
+     "py": "lì zì páng",
+     "pos": "bên phải hoặc ở dưới",
+     "mean": "sức lực",
+     "hint": "Hình cánh tay gồng. Việc cần ra sức.",
+     "ja": "",
+     "chars": "动助加努办力"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Đi lại và thân thể",
+   "short": "Bước chân và các bộ phận cơ thể",
+   "items": [
+    {
+     "id": "sước",
+     "r": "辶",
+     "full": "辵",
+     "hv": "SƯỚC",
+     "name": "走之底",
+     "py": "zǒu zhī dǐ",
+     "pos": "ôm bên trái và dưới",
+     "mean": "đi, đường đi",
+     "hint": "Nét cuối kéo dài như con đường. Xa, gần, đi qua, tiến vào đều có bộ này.",
+     "ja": "",
+     "chars": "这远近进过送还边道运选迎迟适遍遇通递速达"
+    },
+    {
+     "id": "xích",
+     "r": "彳",
+     "full": "",
+     "hv": "XÍCH",
+     "name": "双人旁",
+     "py": "shuāng rén páng",
+     "pos": "bên trái",
+     "mean": "bước chân, đường đi",
+     "hint": "Tên tiếng Trung là \"hai người\", nhưng nghĩa gốc là bước chân trái ở ngã tư đường.",
+     "ja": "",
+     "chars": "往得很律微"
+    },
+    {
+     "id": "túc",
+     "r": "足",
+     "full": "",
+     "hv": "TÚC",
+     "name": "足字旁",
+     "py": "zú zì páng",
+     "pos": "bên trái",
+     "mean": "chân",
+     "hint": "Đứng bên trái thì hai nét cuối thu gọn lại. Động tác của chân: chạy, nhảy, đá.",
+     "ja": "",
+     "chars": "跑跳踢路跟距足"
+    },
+    {
+     "id": "tẩu",
+     "r": "走",
+     "full": "",
+     "hv": "TẨU",
+     "name": "走字旁",
+     "py": "zǒu zì páng",
+     "pos": "ôm bên trái và dưới",
+     "mean": "đi, chạy",
+     "hint": "Hình người vung tay bước đi. Đứng dậy, vượt qua, đuổi kịp.",
+     "ja": "",
+     "chars": "起超越赶趣走"
+    },
+    {
+     "id": "nhục",
+     "r": "月",
+     "full": "肉",
+     "hv": "NHỤC",
+     "name": "月字旁",
+     "py": "yuè zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "thịt, cơ thể",
+     "hint": "Trông như mặt trăng nhưng vốn là chữ 肉 (thịt). Bộ phận cơ thể hầu như đều có: não, chân, mặt.",
+     "ja": "",
+     "chars": "脑腿脚脸胖肚能育脏肉"
+    },
+    {
+     "id": "nạch",
+     "r": "疒",
+     "full": "",
+     "hv": "NẠCH",
+     "name": "病字旁",
+     "py": "bìng zì páng",
+     "pos": "ôm bên trái và trên",
+     "mean": "bệnh",
+     "hint": "Hình người nằm trên giường. Thấy bộ này là biết chữ nói về đau ốm.",
+     "ja": "",
+     "chars": "病疼疗瘦"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Trời và nước",
+   "short": "Mặt trời, mặt trăng, mưa, nước và lửa",
+   "items": [
+    {
+     "id": "nhật",
+     "r": "日",
+     "full": "",
+     "hv": "NHẬT",
+     "name": "日字旁",
+     "py": "rì zì páng",
+     "pos": "bên trái hoặc ở trên",
+     "mean": "mặt trời, ngày",
+     "hint": "Thời gian và ánh sáng: sáng, tối, hôm qua.",
+     "ja": "",
+     "chars": "明时早晚昨星是晴旧普春景易暂暖日"
+    },
+    {
+     "id": "nguyệt",
+     "r": "月",
+     "full": "",
+     "hv": "NGUYỆT",
+     "name": "月字旁",
+     "py": "yuè zì páng",
+     "pos": "bên phải",
+     "mean": "mặt trăng, tháng",
+     "hint": "Khi đứng bên phải thường là mặt trăng, chỉ thời gian: 期 (kỳ hạn).",
+     "ja": "",
+     "chars": "期朋望有服月"
+    },
+    {
+     "id": "tịch",
+     "r": "夕",
+     "full": "",
+     "hv": "TỊCH",
+     "name": "夕字旁",
+     "py": "xī zì páng",
+     "pos": "nhiều vị trí",
+     "mean": "chiều tối",
+     "hint": "Mặt trăng thiếu một nét: trăng vừa ló khi trời tối.",
+     "ja": "",
+     "chars": "夜外多够"
+    },
+    {
+     "id": "vũ",
+     "r": "雨",
+     "full": "",
+     "hv": "VŨ",
+     "name": "雨字头",
+     "py": "yǔ zì tóu",
+     "pos": "ở trên",
+     "mean": "mưa",
+     "hint": "Bốn chấm là hạt mưa. Hiện tượng thời tiết rơi từ trên xuống.",
+     "ja": "",
+     "chars": "雪零需雨"
+    },
+    {
+     "id": "thuỷ",
+     "r": "氵",
+     "full": "水",
+     "hv": "THUỶ",
+     "name": "三点水",
+     "py": "sān diǎn shuǐ",
+     "pos": "bên trái",
+     "mean": "nước",
+     "hint": "Ba giọt nước. Sông, biển, canh, rửa, bơi đều có.",
+     "ja": "",
+     "chars": "河海洗汤游泳没汉漂汽渴汁澡满沙注法清活演泉油流济汗温治浪漫深源滨水"
+    },
+    {
+     "id": "băng",
+     "r": "冫",
+     "full": "",
+     "hv": "BĂNG",
+     "name": "两点水",
+     "py": "liǎng diǎn shuǐ",
+     "pos": "bên trái",
+     "mean": "băng, lạnh",
+     "hint": "Chỉ có hai chấm, ít hơn bộ nước một chấm. Thường là lạnh, đông cứng.",
+     "ja": "",
+     "chars": "冷冰冻凉净准决减况"
+    },
+    {
+     "id": "hoả",
+     "r": "灬",
+     "full": "火",
+     "hv": "HOẢ",
+     "name": "四点底",
+     "py": "sì diǎn dǐ",
+     "pos": "灬 ở dưới, 火 bên trái",
+     "mean": "lửa",
+     "hint": "Bốn chấm dưới đáy là ngọn lửa: nóng, nấu, chín. Đứng bên trái thì viết 火.",
+     "ja": "",
+     "chars": "热煮熟点灯烧然照炼熊熬火"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Đất, đá và của cải",
+   "short": "Ruộng đất, vật liệu và tiền bạc",
+   "items": [
+    {
+     "id": "thổ",
+     "r": "土",
+     "full": "",
+     "hv": "THỔ",
+     "name": "提土旁",
+     "py": "tí tǔ páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "đất",
+     "hint": "Đứng bên trái thì nét ngang dưới hất lên. Nơi chốn: sân, thành phố, mặt đất.",
+     "ja": "",
+     "chars": "地场城块坐境在坏坚堂基址垃圾"
+    },
+    {
+     "id": "thạch",
+     "r": "石",
+     "full": "",
+     "hv": "THẠCH",
+     "name": "石字旁",
+     "py": "shí zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "đá",
+     "hint": "Vật cứng như đá: bát sứ, khoáng sản, đá mài.",
+     "ja": "",
+     "chars": "碗矿码础研硕"
+    },
+    {
+     "id": "ngọc",
+     "r": "王",
+     "full": "玉",
+     "hv": "NGỌC",
+     "name": "王字旁",
+     "py": "wáng zì páng",
+     "pos": "bên trái",
+     "mean": "ngọc",
+     "hint": "Viết như chữ vua nhưng nghĩa là ngọc 玉, bỏ đi một chấm.",
+     "ja": "",
+     "chars": "玩球班现理环"
+    },
+    {
+     "id": "điền",
+     "r": "田",
+     "full": "",
+     "hv": "ĐIỀN",
+     "name": "田字旁",
+     "py": "tián zì páng",
+     "pos": "ở trên hoặc ở dưới",
+     "mean": "ruộng",
+     "hint": "Thửa ruộng chia bốn. 男 (con trai) là người dùng sức 力 ngoài ruộng 田.",
+     "ja": "",
+     "chars": "男界留画申由"
+    },
+    {
+     "id": "kim",
+     "r": "钅",
+     "full": "金",
+     "hv": "KIM",
+     "name": "金字旁",
+     "py": "jīn zì páng",
+     "pos": "bên trái",
+     "mean": "kim loại, tiền",
+     "hint": "Đồ bằng kim loại và tiền bạc: tiền, chuông, kim, gương.",
+     "ja": "金",
+     "chars": "钱钟铁银镜针错锻铅金"
+    },
+    {
+     "id": "bối",
+     "r": "贝",
+     "full": "",
+     "hv": "BỐI",
+     "name": "贝字旁",
+     "py": "bèi zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "vỏ sò, tiền",
+     "hint": "Ngày xưa dùng vỏ sò làm tiền, nên chữ về mua bán, đắt rẻ có bộ này.",
+     "ja": "貝",
+     "chars": "贵费账购货资赛贸负责"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Cây cỏ",
+   "short": "Cây, cỏ, tre và lương thực",
+   "items": [
+    {
+     "id": "mộc",
+     "r": "木",
+     "full": "",
+     "hv": "MỘC",
+     "name": "木字旁",
+     "py": "mù zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "cây, gỗ",
+     "hint": "Hình cây có cành và rễ. Đồ bằng gỗ: bàn, ghế, cốc.",
+     "ja": "",
+     "chars": "树桌椅杯校机条本果样来楼李束检查梯极朵楚板根末概标材格术椒松植"
+    },
+    {
+     "id": "thảo",
+     "r": "艹",
+     "full": "艸",
+     "hv": "THẢO",
+     "name": "草字头",
+     "py": "cǎo zì tóu",
+     "pos": "ở trên",
+     "mean": "cỏ, cây nhỏ",
+     "hint": "Hai ngọn cỏ. Hoa, trà, rau, thuốc đều từ cây cỏ.",
+     "ja": "",
+     "chars": "花草茶菜药苹蕉葡萄节蓝获苦营"
+    },
+    {
+     "id": "trúc",
+     "r": "⺮",
+     "full": "竹",
+     "hv": "TRÚC",
+     "name": "竹字头",
+     "py": "zhú zì tóu",
+     "pos": "ở trên",
+     "mean": "tre",
+     "hint": "Đồ xưa làm bằng tre: bút, rổ, đũa, thùng.",
+     "ja": "",
+     "chars": "笔篮筷箱笑答第等简算签管籍竹"
+    },
+    {
+     "id": "hoà",
+     "r": "禾",
+     "full": "",
+     "hv": "HOÀ",
+     "name": "禾木旁",
+     "py": "hé mù páng",
+     "pos": "bên trái",
+     "mean": "lúa",
+     "hint": "Là chữ 木 thêm nét phẩy trên đầu, giống bông lúa trĩu xuống.",
+     "ja": "",
+     "chars": "秋种租科程积"
+    },
+    {
+     "id": "mễ",
+     "r": "米",
+     "full": "",
+     "hv": "MỄ",
+     "name": "米字旁",
+     "py": "mǐ zì páng",
+     "pos": "bên trái",
+     "mean": "gạo",
+     "hint": "Hình các hạt gạo toả ra. Đồ ăn làm từ bột, gạo: bánh, đường.",
+     "ja": "",
+     "chars": "糖糕精米"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Con vật và xe cộ",
+   "short": "Con vật quen thuộc và phương tiện đi lại",
+   "items": [
+    {
+     "id": "khuyển",
+     "r": "犭",
+     "full": "犬",
+     "hv": "KHUYỂN",
+     "name": "反犬旁",
+     "py": "fǎn quǎn páng",
+     "pos": "bên trái",
+     "mean": "chó, thú vật",
+     "hint": "Con thú đứng thẳng cong lưng. Dùng cho thú bốn chân.",
+     "ja": "",
+     "chars": "狗猫"
+    },
+    {
+     "id": "điểu",
+     "r": "鸟",
+     "full": "",
+     "hv": "ĐIỂU",
+     "name": "鸟字旁",
+     "py": "niǎo zì páng",
+     "pos": "bên phải",
+     "mean": "chim",
+     "hint": "Chấm ở giữa là mắt chim. Kanji còn đủ bốn chấm, giản thể thay bằng một nét ngang.",
+     "ja": "鳥",
+     "chars": "鸡鸟"
+    },
+    {
+     "id": "ngư",
+     "r": "鱼",
+     "full": "",
+     "hv": "NGƯ",
+     "name": "鱼字旁",
+     "py": "yú zì páng",
+     "pos": "bên trái",
+     "mean": "cá",
+     "hint": "Giản thể thay bốn chấm ở đuôi cá bằng một nét ngang.",
+     "ja": "魚",
+     "chars": "鲜鳜鱼"
+    },
+    {
+     "id": "mã",
+     "r": "马",
+     "full": "",
+     "hv": "MÃ",
+     "name": "马字旁",
+     "py": "mǎ zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "ngựa",
+     "hint": "Giản thể chỉ còn ba nét. Cưỡi ngựa, rồi đến đi xe đạp đều dùng 骑.",
+     "ja": "馬",
+     "chars": "骑验马"
+    },
+    {
+     "id": "ngưu",
+     "r": "牛",
+     "full": "牜",
+     "hv": "NGƯU",
+     "name": "牛字旁",
+     "py": "niú zì páng",
+     "pos": "bên trái",
+     "mean": "trâu, bò",
+     "hint": "Đứng bên trái thì nét ngang dưới hất lên. Chữ 物 (đồ vật) có con bò, của cải lớn ngày xưa.",
+     "ja": "",
+     "chars": "物特牛"
+    },
+    {
+     "id": "xa",
+     "r": "车",
+     "full": "",
+     "hv": "XA",
+     "name": "车字旁",
+     "py": "chē zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "xe",
+     "hint": "Giản thể rút gọn mạnh so với kanji. Chữ về xe và sự chuyển động.",
+     "ja": "車",
+     "chars": "辆转软轻较车"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Ăn và mặc",
+   "short": "Đồ ăn, rượu, quần áo và vải sợi",
+   "items": [
+    {
+     "id": "thực",
+     "r": "饣",
+     "full": "食",
+     "hv": "THỰC",
+     "name": "食字旁",
+     "py": "shí zì páng",
+     "pos": "bên trái",
+     "mean": "ăn",
+     "hint": "Chữ liên quan đến ăn uống, no đói: cơm, sủi cảo, quán ăn.",
+     "ja": "食",
+     "chars": "饭饿饱饺馆饮餐食"
+    },
+    {
+     "id": "dậu",
+     "r": "酉",
+     "full": "",
+     "hv": "DẬU",
+     "name": "酉字旁",
+     "py": "yǒu zì páng",
+     "pos": "bên trái",
+     "mean": "bình rượu",
+     "hint": "Hình cái bình có rượu bên trong. Rượu, chua, tỉnh rượu.",
+     "ja": "",
+     "chars": "酒酸醒"
+    },
+    {
+     "id": "y",
+     "r": "衤",
+     "full": "衣",
+     "hv": "Y",
+     "name": "衣字旁",
+     "py": "yī zì páng",
+     "pos": "bên trái",
+     "mean": "quần áo",
+     "hint": "Có hai chấm bên phải, nhiều hơn bộ THỊ 礻 một chấm.",
+     "ja": "",
+     "chars": "裤裙衬衫被袋表衣"
+    },
+    {
+     "id": "mịch",
+     "r": "纟",
+     "full": "糸",
+     "hv": "MỊCH",
+     "name": "绞丝旁",
+     "py": "jiǎo sī páng",
+     "pos": "bên trái",
+     "mean": "sợi tơ",
+     "hint": "Sợi chỉ xoắn lại. Vải, dây, giấy và màu nhuộm: đỏ, xanh lá.",
+     "ja": "糸",
+     "chars": "红绿纸线绍累系给经终结练紧绩级继续络细约绝"
+    },
+    {
+     "id": "cân",
+     "r": "巾",
+     "full": "",
+     "hv": "CÂN",
+     "name": "巾字旁",
+     "py": "jīn zì páng",
+     "pos": "bên trái hoặc ở dưới",
+     "mean": "khăn, vải",
+     "hint": "Tấm khăn treo trên que. Mũ, khăn, thắt lưng (带).",
+     "ja": "",
+     "chars": "帽带帮常市师希巾"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Nhà cửa",
+   "short": "Mái nhà, cửa và những thứ bao quanh",
+   "items": [
+    {
+     "id": "miên",
+     "r": "宀",
+     "full": "",
+     "hv": "MIÊN",
+     "name": "宝盖头",
+     "py": "bǎo gài tóu",
+     "pos": "ở trên",
+     "mean": "mái nhà",
+     "hint": "Cái nóc nhà. Nhà, phòng, yên ổn, ký túc xá.",
+     "ja": "",
+     "chars": "家室安客寄完它宜定宾宝实害容密宫寒"
+    },
+    {
+     "id": "nghiễm",
+     "r": "广",
+     "full": "",
+     "hv": "NGHIỄM",
+     "name": "广字旁",
+     "py": "guǎng zì páng",
+     "pos": "ôm bên trái và trên",
+     "mean": "mái hiên, nhà rộng",
+     "hint": "Nhà dựa vách, chỉ có một bên tường. Cửa hàng, giường, quầy.",
+     "ja": "",
+     "chars": "店床座庭度应平康序广"
+    },
+    {
+     "id": "huyệt",
+     "r": "穴",
+     "full": "",
+     "hv": "HUYỆT",
+     "name": "穴宝盖",
+     "py": "xué bǎo gài",
+     "pos": "ở trên",
+     "mean": "hang, lỗ trống",
+     "hint": "Mái nhà thêm hai nét bên dưới. Trống, xuyên qua.",
+     "ja": "",
+     "chars": "空穿突究"
+    },
+    {
+     "id": "hộ",
+     "r": "户",
+     "full": "",
+     "hv": "HỘ",
+     "name": "户字头",
+     "py": "hù zì tóu",
+     "pos": "ôm bên trái và trên",
+     "mean": "cửa một cánh, hộ nhà",
+     "hint": "Một cánh cửa. 房 (phòng, nhà) có bộ này.",
+     "ja": "戸",
+     "chars": "房所户"
+    },
+    {
+     "id": "môn",
+     "r": "门",
+     "full": "",
+     "hv": "MÔN",
+     "name": "门字框",
+     "py": "mén zì kuàng",
+     "pos": "bao ngoài",
+     "mean": "cổng, cửa hai cánh",
+     "hint": "Giản thể chỉ còn khung cửa. Trong khung có gì thì nghĩa xoay quanh đó: 间 là khoảng giữa.",
+     "ja": "門",
+     "chars": "间问闻闹门"
+    },
+    {
+     "id": "vi",
+     "r": "囗",
+     "full": "",
+     "hv": "VI",
+     "name": "国字框",
+     "py": "guó zì kuàng",
+     "pos": "bao kín bên ngoài",
+     "mean": "vây quanh",
+     "hint": "Giống bộ KHẨU nhưng to hơn và luôn có chữ bên trong: nước, vườn, bao vây.",
+     "ja": "",
+     "chars": "国园围困图回四因"
+    },
+    {
+     "id": "thi",
+     "r": "尸",
+     "full": "",
+     "hv": "THI",
+     "name": "尸字头",
+     "py": "shī zì tóu",
+     "pos": "ôm bên trái và trên",
+     "mean": "thân người, mái nhà",
+     "hint": "Nghĩa gốc là người nằm, nhưng trong nhiều chữ nó giống tấm mái che: nhà, tầng, ở.",
+     "ja": "",
+     "chars": "屋层居展尽"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Bộ dễ nhầm",
+   "short": "Hai bộ hình cái tai, bộ thờ cúng và các cặp trông giống nhau",
+   "items": [
+    {
+     "id": "phụ",
+     "r": "阝",
+     "full": "阜",
+     "hv": "PHỤ",
+     "name": "左耳旁",
+     "py": "zuǒ ěr páng",
+     "pos": "luôn bên trái",
+     "mean": "gò đất, bậc thềm",
+     "hint": "Cùng hình cái tai, nhưng đứng bên TRÁI là gò đất: bóng râm, mặt trời, sân.",
+     "ja": "",
+     "chars": "院阳阴除陪附阿际随降队"
+    },
+    {
+     "id": "ấp",
+     "r": "阝",
+     "full": "邑",
+     "hv": "ẤP",
+     "name": "右耳旁",
+     "py": "yòu ěr páng",
+     "pos": "luôn bên phải",
+     "mean": "vùng đất, thành phố",
+     "hint": "Cùng hình cái tai, nhưng đứng bên PHẢI là nơi người ở: kinh đô, hàng xóm, ngoại ô.",
+     "ja": "",
+     "chars": "都邻郊部邮那"
+    },
+    {
+     "id": "thị",
+     "r": "礻",
+     "full": "示",
+     "hv": "THỊ",
+     "name": "示字旁",
+     "py": "shì zì páng",
+     "pos": "bên trái",
+     "mean": "thần, thờ cúng",
+     "hint": "Chỉ có một chấm bên phải, ít hơn bộ Y 衤. Chúc, phúc, lễ nghi.",
+     "ja": "",
+     "chars": "祝福礼社票示"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "a": [
+    "礻",
+    "thờ cúng",
+    "祝"
+   ],
+   "b": [
+    "衤",
+    "quần áo",
+    "裤"
+   ],
+   "tip": "衤 có thêm một chấm: áo thì nhiều nếp hơn."
+  },
+  {
+   "a": [
+    "冫",
+    "lạnh",
+    "冷"
+   ],
+   "b": [
+    "氵",
+    "nước",
+    "河"
+   ],
+   "tip": "Hai chấm là lạnh, ba chấm là nước."
+  },
+  {
+   "a": [
+    "亻",
+    "người",
+    "住"
+   ],
+   "b": [
+    "彳",
+    "bước đi",
+    "往"
+   ],
+   "tip": "彳 có hai nét phẩy ở trên."
+  },
+  {
+   "a": [
+    "日",
+    "mặt trời",
+    "明"
+   ],
+   "b": [
+    "目",
+    "mắt",
+    "眼"
+   ],
+   "tip": "目 cao hơn và có hai vạch bên trong."
+  },
+  {
+   "a": [
+    "口",
+    "miệng",
+    "吃"
+   ],
+   "b": [
+    "囗",
+    "vây quanh",
+    "国"
+   ],
+   "tip": "囗 to, luôn bao lấy phần khác."
+  },
+  {
+   "a": [
+    "饣",
+    "ăn",
+    "饭"
+   ],
+   "b": [
+    "钅",
+    "kim loại",
+    "钱"
+   ],
+   "tip": "钅 có thêm hai nét ngang."
+  },
+  {
+   "a": [
+    "广",
+    "mái nhà",
+    "店"
+   ],
+   "b": [
+    "疒",
+    "bệnh",
+    "病"
+   ],
+   "tip": "疒 có thêm hai nét nhỏ bên trái."
+  },
+  {
+   "a": [
+    "木",
+    "cây",
+    "校"
+   ],
+   "b": [
+    "禾",
+    "lúa",
+    "秋"
+   ],
+   "tip": "禾 có nét phẩy trên đầu."
+  },
+  {
+   "a": [
+    "宀",
+    "mái nhà",
+    "安"
+   ],
+   "b": [
+    "穴",
+    "hang",
+    "空"
+   ],
+   "tip": "穴 có thêm hai nét dưới mái."
+  },
+  {
+   "a": [
+    "月",
+    "cơ thể",
+    "脸"
+   ],
+   "b": [
+    "月",
+    "mặt trăng",
+    "期"
+   ],
+   "tip": "Bên trái thường là cơ thể, bên phải thường là trăng."
+  }
+ ],
+ "also": {
+  "们": [
+   "môn"
+  ],
+  "做": [
+   "khẩu",
+   "phộc"
+  ],
+  "休": [
+   "mộc"
+  ],
+  "住": [
+   "thổ",
+   "ngọc"
+  ],
+  "便": [
+   "khẩu"
+  ],
+  "件": [
+   "ngưu"
+  ],
+  "但": [
+   "khẩu",
+   "nhật"
+  ],
+  "体": [
+   "mộc"
+  ],
+  "像": [
+   "khẩu"
+  ],
+  "信": [
+   "khẩu",
+   "ngôn"
+  ],
+  "使": [
+   "khẩu"
+  ],
+  "借": [
+   "khẩu",
+   "nhật"
+  ],
+  "何": [
+   "khẩu"
+  ],
+  "保": [
+   "khẩu",
+   "mộc"
+  ],
+  "份": [
+   "đao"
+  ],
+  "停": [
+   "khẩu"
+  ],
+  "倒": [
+   "đao",
+   "thổ"
+  ],
+  "偶": [
+   "khẩu",
+   "nhật"
+  ],
+  "值": [
+   "khẩu",
+   "mục"
+  ],
+  "伙": [
+   "hoả"
+  ],
+  "妈": [
+   "mã"
+  ],
+  "姐": [
+   "nhục",
+   "nguyệt"
+  ],
+  "妹": [
+   "mộc"
+  ],
+  "婚": [
+   "khẩu",
+   "nhật"
+  ],
+  "好": [
+   "tử"
+  ],
+  "始": [
+   "khẩu"
+  ],
+  "姓": [
+   "thổ"
+  ],
+  "如": [
+   "khẩu"
+  ],
+  "姨": [
+   "nhân"
+  ],
+  "季": [
+   "mộc",
+   "hoà"
+  ],
+  "字": [
+   "miên"
+  ],
+  "喝": [
+   "nhật"
+  ],
+  "唱": [
+   "nhật"
+  ],
+  "吗": [
+   "mã"
+  ],
+  "呢": [
+   "thi"
+  ],
+  "名": [
+   "tịch"
+  ],
+  "哪": [
+   "phụ",
+   "ấp"
+  ],
+  "喂": [
+   "thổ",
+   "điền"
+  ],
+  "和": [
+   "mộc",
+   "hoà"
+  ],
+  "喜": [
+   "thổ"
+  ],
+  "售": [
+   "nhân"
+  ],
+  "员": [
+   "nhân",
+   "bối"
+  ],
+  "啊": [
+   "phụ",
+   "ấp"
+  ],
+  "咖": [
+   "lực"
+  ],
+  "周": [
+   "thổ"
+  ],
+  "告": [
+   "ngưu"
+  ],
+  "咱": [
+   "mục"
+  ],
+  "哈": [
+   "nhân"
+  ],
+  "哭": [
+   "nhân",
+   "khuyển"
+  ],
+  "合": [
+   "nhân"
+  ],
+  "啤": [
+   "nhật"
+  ],
+  "另": [
+   "lực"
+  ],
+  "嗯": [
+   "nhân",
+   "tâm",
+   "vi"
+  ],
+  "嗽": [
+   "nhân",
+   "khiếm",
+   "mộc"
+  ],
+  "看": [
+   "khẩu",
+   "thủ"
+  ],
+  "眼": [
+   "khẩu"
+  ],
+  "睛": [
+   "khẩu",
+   "nhục",
+   "nguyệt"
+  ],
+  "睡": [
+   "khẩu"
+  ],
+  "直": [
+   "khẩu"
+  ],
+  "省": [
+   "khẩu"
+  ],
+  "真": [
+   "khẩu"
+  ],
+  "着": [
+   "khẩu"
+  ],
+  "相": [
+   "khẩu",
+   "mộc"
+  ],
+  "目": [
+   "khẩu"
+  ],
+  "聪": [
+   "khẩu",
+   "tâm"
+  ],
+  "联": [
+   "nhân"
+  ],
+  "题": [
+   "nhân",
+   "khẩu",
+   "nhật",
+   "bối"
+  ],
+  "颜": [
+   "nhân",
+   "bối"
+  ],
+  "顾": [
+   "nhân",
+   "bối"
+  ],
+  "顺": [
+   "nhân",
+   "bối"
+  ],
+  "项": [
+   "nhân",
+   "bối"
+  ],
+  "频": [
+   "nhân",
+   "bối"
+  ],
+  "页": [
+   "nhân",
+   "bối"
+  ],
+  "说": [
+   "khẩu"
+  ],
+  "话": [
+   "khẩu"
+  ],
+  "语": [
+   "khẩu"
+  ],
+  "请": [
+   "nhục",
+   "nguyệt"
+  ],
+  "课": [
+   "thổ",
+   "điền",
+   "mộc"
+  ],
+  "认": [
+   "nhân"
+  ],
+  "识": [
+   "khẩu"
+  ],
+  "谁": [
+   "nhân"
+  ],
+  "读": [
+   "nhân"
+  ],
+  "词": [
+   "khẩu"
+  ],
+  "调": [
+   "khẩu",
+   "thổ"
+  ],
+  "谈": [
+   "nhân",
+   "hoả"
+  ],
+  "误": [
+   "nhân",
+   "khẩu"
+  ],
+  "言": [
+   "khẩu"
+  ],
+  "歌": [
+   "nhân",
+   "khẩu"
+  ],
+  "欢": [
+   "nhân"
+  ],
+  "次": [
+   "nhân",
+   "băng"
+  ],
+  "快": [
+   "nhân"
+  ],
+  "怕": [
+   "khẩu",
+   "nhật"
+  ],
+  "想": [
+   "khẩu",
+   "mục",
+   "mộc"
+  ],
+  "您": [
+   "nhân"
+  ],
+  "息": [
+   "khẩu",
+   "mục"
+  ],
+  "意": [
+   "khẩu",
+   "nhật"
+  ],
+  "思": [
+   "thổ",
+   "điền"
+  ],
+  "懂": [
+   "thổ",
+   "điền",
+   "thảo"
+  ],
+  "情": [
+   "nhục",
+   "nguyệt"
+  ],
+  "慢": [
+   "khẩu",
+   "nhật"
+  ],
+  "总": [
+   "khẩu"
+  ],
+  "感": [
+   "khẩu"
+  ],
+  "惯": [
+   "nhân",
+   "bối"
+  ],
+  "愿": [
+   "khẩu",
+   "nhật",
+   "thuỷ"
+  ],
+  "怪": [
+   "thổ"
+  ],
+  "悉": [
+   "mộc",
+   "mễ"
+  ],
+  "愉": [
+   "nhân",
+   "đao",
+   "nhục",
+   "nguyệt"
+  ],
+  "性": [
+   "thổ"
+  ],
+  "接": [
+   "nữ"
+  ],
+  "挂": [
+   "thổ"
+  ],
+  "拿": [
+   "nhân",
+   "khẩu"
+  ],
+  "护": [
+   "hộ",
+   "thi"
+  ],
+  "换": [
+   "nhân"
+  ],
+  "拍": [
+   "khẩu",
+   "nhật"
+  ],
+  "担": [
+   "khẩu",
+   "nhật"
+  ],
+  "提": [
+   "khẩu",
+   "nhật"
+  ],
+  "据": [
+   "khẩu",
+   "hộ",
+   "thi"
+  ],
+  "持": [
+   "thổ"
+  ],
+  "拾": [
+   "nhân",
+   "khẩu"
+  ],
+  "指": [
+   "khẩu",
+   "nhật"
+  ],
+  "按": [
+   "nữ",
+   "miên"
+  ],
+  "摄": [
+   "nhĩ"
+  ],
+  "教": [
+   "tử",
+   "thổ"
+  ],
+  "数": [
+   "nữ",
+   "mộc",
+   "mễ"
+  ],
+  "故": [
+   "khẩu"
+  ],
+  "敢": [
+   "nhĩ"
+  ],
+  "整": [
+   "khẩu",
+   "mộc"
+  ],
+  "到": [
+   "thổ"
+  ],
+  "别": [
+   "khẩu",
+   "lực"
+  ],
+  "刷": [
+   "cân",
+   "thi"
+  ],
+  "刮": [
+   "khẩu"
+  ],
+  "前": [
+   "nhục",
+   "nguyệt"
+  ],
+  "初": [
+   "y"
+  ],
+  "利": [
+   "mộc",
+   "hoà"
+  ],
+  "剩": [
+   "mộc",
+   "hoà"
+  ],
+  "则": [
+   "nhân",
+   "bối"
+  ],
+  "助": [
+   "nhục",
+   "nguyệt"
+  ],
+  "加": [
+   "khẩu"
+  ],
+  "努": [
+   "nữ"
+  ],
+  "送": [
+   "nhân"
+  ],
+  "边": [
+   "lực"
+  ],
+  "道": [
+   "khẩu",
+   "mục"
+  ],
+  "选": [
+   "thổ"
+  ],
+  "迟": [
+   "thi"
+  ],
+  "适": [
+   "khẩu"
+  ],
+  "遍": [
+   "hộ",
+   "thi"
+  ],
+  "遇": [
+   "khẩu",
+   "nhật"
+  ],
+  "速": [
+   "khẩu",
+   "mộc"
+  ],
+  "达": [
+   "nhân"
+  ],
+  "往": [
+   "thổ",
+   "ngọc"
+  ],
+  "得": [
+   "khẩu",
+   "nhật"
+  ],
+  "微": [
+   "phộc"
+  ],
+  "跑": [
+   "khẩu"
+  ],
+  "跳": [
+   "khẩu"
+  ],
+  "踢": [
+   "khẩu",
+   "nhật"
+  ],
+  "路": [
+   "khẩu"
+  ],
+  "跟": [
+   "khẩu"
+  ],
+  "距": [
+   "khẩu"
+  ],
+  "足": [
+   "khẩu"
+  ],
+  "起": [
+   "thổ"
+  ],
+  "超": [
+   "khẩu",
+   "đao",
+   "thổ"
+  ],
+  "越": [
+   "thổ"
+  ],
+  "赶": [
+   "thổ"
+  ],
+  "趣": [
+   "nhĩ",
+   "thổ"
+  ],
+  "走": [
+   "thổ"
+  ],
+  "脑": [
+   "nguyệt"
+  ],
+  "腿": [
+   "sước",
+   "nguyệt"
+  ],
+  "脚": [
+   "nguyệt",
+   "thổ"
+  ],
+  "脸": [
+   "nhân",
+   "nguyệt"
+  ],
+  "胖": [
+   "nguyệt",
+   "ngưu"
+  ],
+  "肚": [
+   "nguyệt",
+   "thổ"
+  ],
+  "能": [
+   "nguyệt"
+  ],
+  "育": [
+   "nguyệt"
+  ],
+  "脏": [
+   "nguyệt",
+   "thổ",
+   "nghiễm"
+  ],
+  "肉": [
+   "nhân"
+  ],
+  "病": [
+   "nhân",
+   "băng",
+   "nghiễm"
+  ],
+  "疼": [
+   "băng",
+   "nghiễm"
+  ],
+  "疗": [
+   "băng",
+   "nghiễm"
+  ],
+  "瘦": [
+   "băng",
+   "nghiễm"
+  ],
+  "明": [
+   "khẩu",
+   "nhục",
+   "nguyệt"
+  ],
+  "时": [
+   "khẩu"
+  ],
+  "早": [
+   "khẩu"
+  ],
+  "晚": [
+   "khẩu"
+  ],
+  "昨": [
+   "khẩu"
+  ],
+  "星": [
+   "khẩu",
+   "thổ"
+  ],
+  "是": [
+   "khẩu"
+  ],
+  "晴": [
+   "khẩu",
+   "nhục",
+   "nguyệt"
+  ],
+  "旧": [
+   "khẩu"
+  ],
+  "普": [
+   "khẩu"
+  ],
+  "春": [
+   "khẩu"
+  ],
+  "景": [
+   "khẩu"
+  ],
+  "易": [
+   "khẩu"
+  ],
+  "暂": [
+   "khẩu",
+   "xa"
+  ],
+  "暖": [
+   "khẩu"
+  ],
+  "日": [
+   "khẩu"
+  ],
+  "期": [
+   "nhục"
+  ],
+  "朋": [
+   "nhục"
+  ],
+  "望": [
+   "nhục",
+   "thổ",
+   "ngọc"
+  ],
+  "有": [
+   "nhục"
+  ],
+  "服": [
+   "nhục"
+  ],
+  "月": [
+   "nhục"
+  ],
+  "夜": [
+   "nhân"
+  ],
+  "够": [
+   "khẩu"
+  ],
+  "雪": [
+   "cân"
+  ],
+  "零": [
+   "nhân",
+   "cân"
+  ],
+  "需": [
+   "cân"
+  ],
+  "雨": [
+   "cân"
+  ],
+  "河": [
+   "khẩu"
+  ],
+  "洗": [
+   "thổ"
+  ],
+  "汤": [
+   "khẩu",
+   "nhật"
+  ],
+  "游": [
+   "tử"
+  ],
+  "漂": [
+   "thị"
+  ],
+  "汽": [
+   "nhân"
+  ],
+  "渴": [
+   "khẩu",
+   "nhật"
+  ],
+  "澡": [
+   "khẩu",
+   "mộc"
+  ],
+  "满": [
+   "nhân",
+   "thảo"
+  ],
+  "注": [
+   "thổ",
+   "ngọc"
+  ],
+  "法": [
+   "thổ"
+  ],
+  "清": [
+   "nhục",
+   "nguyệt"
+  ],
+  "活": [
+   "khẩu"
+  ],
+  "演": [
+   "thổ",
+   "điền",
+   "miên"
+  ],
+  "泉": [
+   "khẩu",
+   "nhật"
+  ],
+  "油": [
+   "thổ",
+   "điền"
+  ],
+  "温": [
+   "khẩu",
+   "nhật"
+  ],
+  "治": [
+   "khẩu"
+  ],
+  "漫": [
+   "khẩu",
+   "nhật"
+  ],
+  "深": [
+   "mộc"
+  ],
+  "源": [
+   "khẩu",
+   "nhật"
+  ],
+  "滨": [
+   "miên"
+  ],
+  "冷": [
+   "nhân"
+  ],
+  "冰": [
+   "thuỷ"
+  ],
+  "凉": [
+   "khẩu"
+  ],
+  "准": [
+   "nhân"
+  ],
+  "决": [
+   "nhân"
+  ],
+  "减": [
+   "khẩu"
+  ],
+  "况": [
+   "khẩu"
+  ],
+  "热": [
+   "thủ"
+  ],
+  "煮": [
+   "khẩu",
+   "nhật",
+   "thổ"
+  ],
+  "熟": [
+   "tử",
+   "khẩu"
+  ],
+  "点": [
+   "khẩu"
+  ],
+  "灯": [
+   "nhân"
+  ],
+  "烧": [
+   "nhân"
+  ],
+  "然": [
+   "nhân",
+   "nhục",
+   "nguyệt",
+   "khuyển"
+  ],
+  "照": [
+   "khẩu",
+   "đao",
+   "nhật"
+  ],
+  "炼": [
+   "nhân",
+   "khẩu",
+   "mộc"
+  ],
+  "熊": [
+   "nhục",
+   "nguyệt"
+  ],
+  "熬": [
+   "phộc"
+  ],
+  "火": [
+   "nhân"
+  ],
+  "块": [
+   "nhân"
+  ],
+  "坐": [
+   "nhân"
+  ],
+  "境": [
+   "khẩu",
+   "nhật"
+  ],
+  "在": [
+   "thủ"
+  ],
+  "堂": [
+   "khẩu"
+  ],
+  "碗": [
+   "khẩu",
+   "tịch",
+   "miên"
+  ],
+  "矿": [
+   "khẩu",
+   "nghiễm"
+  ],
+  "码": [
+   "khẩu",
+   "mã"
+  ],
+  "础": [
+   "khẩu"
+  ],
+  "研": [
+   "khẩu"
+  ],
+  "硕": [
+   "nhân",
+   "khẩu",
+   "hiệt",
+   "bối"
+  ],
+  "玩": [
+   "thổ"
+  ],
+  "球": [
+   "thổ"
+  ],
+  "班": [
+   "đao",
+   "thổ"
+  ],
+  "现": [
+   "thổ"
+  ],
+  "理": [
+   "thổ",
+   "điền"
+  ],
+  "环": [
+   "thổ"
+  ],
+  "男": [
+   "lực",
+   "thổ"
+  ],
+  "界": [
+   "nhân",
+   "thổ"
+  ],
+  "留": [
+   "thổ"
+  ],
+  "画": [
+   "thổ"
+  ],
+  "申": [
+   "khẩu",
+   "nhật"
+  ],
+  "由": [
+   "thổ"
+  ],
+  "钟": [
+   "khẩu"
+  ],
+  "铁": [
+   "nhân"
+  ],
+  "镜": [
+   "khẩu",
+   "nhật"
+  ],
+  "错": [
+   "khẩu",
+   "nhật"
+  ],
+  "铅": [
+   "khẩu"
+  ],
+  "金": [
+   "nhân",
+   "thổ",
+   "ngọc"
+  ],
+  "贵": [
+   "nhân",
+   "khẩu"
+  ],
+  "费": [
+   "nhân"
+  ],
+  "账": [
+   "nhân"
+  ],
+  "购": [
+   "nhân"
+  ],
+  "货": [
+   "nhân"
+  ],
+  "资": [
+   "nhân",
+   "khiếm",
+   "băng"
+  ],
+  "赛": [
+   "nhân",
+   "miên"
+  ],
+  "贸": [
+   "nhân"
+  ],
+  "负": [
+   "nhân"
+  ],
+  "责": [
+   "nhân"
+  ],
+  "桌": [
+   "khẩu",
+   "nhật"
+  ],
+  "椅": [
+   "nhân",
+   "khẩu"
+  ],
+  "果": [
+   "thổ",
+   "điền"
+  ],
+  "楼": [
+   "nữ",
+   "mễ"
+  ],
+  "李": [
+   "tử"
+  ],
+  "束": [
+   "khẩu"
+  ],
+  "检": [
+   "nhân"
+  ],
+  "查": [
+   "khẩu",
+   "nhật"
+  ],
+  "标": [
+   "thị"
+  ],
+  "材": [
+   "thủ"
+  ],
+  "格": [
+   "khẩu"
+  ],
+  "植": [
+   "khẩu",
+   "mục"
+  ],
+  "花": [
+   "nhân"
+  ],
+  "草": [
+   "khẩu",
+   "nhật"
+  ],
+  "茶": [
+   "nhân",
+   "mộc"
+  ],
+  "菜": [
+   "mộc"
+  ],
+  "药": [
+   "mịch"
+  ],
+  "蕉": [
+   "nhân",
+   "hoả"
+  ],
+  "获": [
+   "nhân",
+   "khuyển"
+  ],
+  "苦": [
+   "khẩu"
+  ],
+  "营": [
+   "khẩu"
+  ],
+  "筷": [
+   "nhân",
+   "tâm"
+  ],
+  "箱": [
+   "khẩu",
+   "mục",
+   "mộc"
+  ],
+  "笑": [
+   "nhân"
+  ],
+  "答": [
+   "nhân",
+   "khẩu"
+  ],
+  "等": [
+   "thổ"
+  ],
+  "简": [
+   "khẩu",
+   "nhật",
+   "môn"
+  ],
+  "算": [
+   "khẩu",
+   "mục"
+  ],
+  "签": [
+   "nhân"
+  ],
+  "管": [
+   "miên"
+  ],
+  "籍": [
+   "khẩu",
+   "nhật"
+  ],
+  "秋": [
+   "nhân",
+   "hoả",
+   "mộc"
+  ],
+  "种": [
+   "khẩu",
+   "mộc"
+  ],
+  "租": [
+   "nhục",
+   "nguyệt",
+   "mộc"
+  ],
+  "科": [
+   "mộc"
+  ],
+  "程": [
+   "khẩu",
+   "thổ",
+   "ngọc",
+   "mộc"
+  ],
+  "积": [
+   "khẩu",
+   "mộc"
+  ],
+  "糖": [
+   "khẩu",
+   "mộc",
+   "nghiễm"
+  ],
+  "糕": [
+   "hoả",
+   "mộc"
+  ],
+  "精": [
+   "nhục",
+   "nguyệt",
+   "mộc"
+  ],
+  "米": [
+   "mộc"
+  ],
+  "狗": [
+   "khẩu"
+  ],
+  "猫": [
+   "thổ",
+   "điền",
+   "thảo"
+  ],
+  "鲜": [
+   "thổ",
+   "điền"
+  ],
+  "鳜": [
+   "nhân",
+   "khiếm",
+   "thổ",
+   "điền"
+  ],
+  "鱼": [
+   "thổ",
+   "điền"
+  ],
+  "骑": [
+   "nhân",
+   "khẩu"
+  ],
+  "验": [
+   "nhân"
+  ],
+  "特": [
+   "thổ"
+  ],
+  "辆": [
+   "nhân"
+  ],
+  "软": [
+   "nhân",
+   "khiếm"
+  ],
+  "饿": [
+   "thủ"
+  ],
+  "馆": [
+   "miên"
+  ],
+  "饮": [
+   "nhân",
+   "khiếm"
+  ],
+  "餐": [
+   "nhân",
+   "tịch"
+  ],
+  "食": [
+   "nhân"
+  ],
+  "酒": [
+   "khẩu",
+   "nhật",
+   "thuỷ"
+  ],
+  "酸": [
+   "khẩu",
+   "nhật"
+  ],
+  "醒": [
+   "khẩu",
+   "nhật",
+   "thổ"
+  ],
+  "裤": [
+   "xa",
+   "nghiễm"
+  ],
+  "裙": [
+   "khẩu",
+   "thi"
+  ],
+  "被": [
+   "phộc"
+  ],
+  "袋": [
+   "nhân"
+  ],
+  "绍": [
+   "khẩu",
+   "đao"
+  ],
+  "累": [
+   "thổ",
+   "điền"
+  ],
+  "给": [
+   "nhân",
+   "khẩu"
+  ],
+  "结": [
+   "khẩu"
+  ],
+  "练": [
+   "khẩu",
+   "mộc"
+  ],
+  "绩": [
+   "nhân",
+   "bối"
+  ],
+  "继": [
+   "mộc",
+   "mễ"
+  ],
+  "续": [
+   "nhân"
+  ],
+  "络": [
+   "khẩu"
+  ],
+  "细": [
+   "thổ",
+   "điền"
+  ],
+  "帽": [
+   "khẩu",
+   "mục",
+   "nhật"
+  ],
+  "帮": [
+   "phụ",
+   "ấp"
+  ],
+  "常": [
+   "khẩu"
+  ],
+  "师": [
+   "đao"
+  ],
+  "室": [
+   "thổ"
+  ],
+  "安": [
+   "nữ"
+  ],
+  "客": [
+   "khẩu"
+  ],
+  "寄": [
+   "nhân",
+   "khẩu"
+  ],
+  "宜": [
+   "nhục",
+   "nguyệt"
+  ],
+  "宝": [
+   "thổ",
+   "ngọc"
+  ],
+  "实": [
+   "nhân"
+  ],
+  "害": [
+   "khẩu"
+  ],
+  "容": [
+   "nhân",
+   "khẩu"
+  ],
+  "密": [
+   "tâm"
+  ],
+  "宫": [
+   "khẩu"
+  ],
+  "店": [
+   "khẩu"
+  ],
+  "床": [
+   "mộc"
+  ],
+  "座": [
+   "nhân",
+   "thổ"
+  ],
+  "空": [
+   "miên"
+  ],
+  "穿": [
+   "miên"
+  ],
+  "突": [
+   "nhân",
+   "khuyển",
+   "miên"
+  ],
+  "究": [
+   "miên"
+  ],
+  "房": [
+   "thi"
+  ],
+  "所": [
+   "thi"
+  ],
+  "户": [
+   "thi"
+  ],
+  "间": [
+   "khẩu",
+   "nhật"
+  ],
+  "问": [
+   "khẩu"
+  ],
+  "闻": [
+   "nhĩ"
+  ],
+  "闹": [
+   "cân"
+  ],
+  "国": [
+   "thổ",
+   "ngọc"
+  ],
+  "困": [
+   "mộc"
+  ],
+  "回": [
+   "khẩu"
+  ],
+  "因": [
+   "nhân"
+  ],
+  "屋": [
+   "thổ"
+  ],
+  "居": [
+   "khẩu",
+   "hộ"
+  ],
+  "展": [
+   "y"
+  ],
+  "院": [
+   "miên",
+   "ấp"
+  ],
+  "阳": [
+   "khẩu",
+   "nhật",
+   "ấp"
+  ],
+  "阴": [
+   "nhục",
+   "nguyệt",
+   "ấp"
+  ],
+  "除": [
+   "nhân",
+   "ấp"
+  ],
+  "陪": [
+   "khẩu",
+   "ấp"
+  ],
+  "附": [
+   "nhân",
+   "ấp"
+  ],
+  "阿": [
+   "khẩu",
+   "ấp"
+  ],
+  "际": [
+   "ấp",
+   "thị"
+  ],
+  "随": [
+   "sước",
+   "nhục",
+   "nguyệt",
+   "ấp"
+  ],
+  "降": [
+   "ấp"
+  ],
+  "队": [
+   "nhân",
+   "ấp"
+  ],
+  "都": [
+   "khẩu",
+   "nhật",
+   "thổ",
+   "phụ"
+  ],
+  "邻": [
+   "nhân",
+   "phụ"
+  ],
+  "郊": [
+   "phụ"
+  ],
+  "部": [
+   "khẩu",
+   "phụ"
+  ],
+  "邮": [
+   "thổ",
+   "điền",
+   "phụ"
+  ],
+  "那": [
+   "phụ"
+  ],
+  "祝": [
+   "khẩu"
+  ],
+  "福": [
+   "khẩu",
+   "thổ",
+   "điền"
+  ],
+  "社": [
+   "thổ"
+  ]
+ }
+}
