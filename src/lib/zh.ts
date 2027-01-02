@@ -1,4 +1,6 @@
+import { MARKS, toNumeric } from './pinyin'
 import { speak } from './speech'
+import { addZh } from './them'
 import wordsRaw from '../data/zh/words.json'
 import hanziRaw from '../data/zh/hanzi.json'
 import lessonsRaw from '../data/zh/lessons.json'
@@ -151,9 +153,8 @@ export interface ZhLesson {
   chars: string[]
 }
 
-export const zhWords = wordsRaw as ZhWord[]
-export const hanzi = hanziRaw as Record<string, Hanzi>
-export const zhLessons = lessonsRaw as unknown as ZhLesson[]
+// gồm cả bài tự thêm ở bai-tu-them/trung
+export const { words: zhWords, hanzi, lessons: zhLessons } = addZh(wordsRaw as ZhWord[], hanziRaw as Record<string, Hanzi>, lessonsRaw as unknown as ZhLesson[])
 export const syllables = new Set(sylRaw as string[])
 
 const wordById = new Map(zhWords.map((w) => [w.id, w]))
@@ -183,8 +184,6 @@ export function lessonView(l: ZhLesson, showExtra: boolean): ZhLesson {
 
 /* ───────── Pinyin ───────── */
 
-const MARKS: Record<string, string> = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', ü: 'ǖǘǚǜ' }
-
 /** ma3 → mǎ ; lv4 → lǜ ; ma5/ma → ma */
 export function mark(syl: string): string {
   const m = syl.match(/^([a-zü]+?)([1-5])?$/i)
@@ -199,36 +198,6 @@ export function mark(syl: string): string {
   else if (low.includes('ou')) i = low.indexOf('o')
   else i = Math.max(...['i', 'o', 'u', 'ü'].map((v) => low.lastIndexOf(v)))
   return s.slice(0, i) + MARKS[low[i]][t - 1] + s.slice(i + 1)
-}
-
-/** Bỏ dấu, trả về dạng số: nǐhǎo → ni3hao3 (dùng để so đáp án). */
-export function toNumeric(py: string): string {
-  const out: string[] = []
-  for (const raw of py.toLowerCase().replace(/[''·\s]/g, ' ').split(' ')) {
-    if (!raw) continue
-    let tone = 0
-    let s = ''
-    for (const ch of raw.normalize('NFC')) {
-      let found = false
-      for (const [base, marks] of Object.entries(MARKS)) {
-        const k = marks.indexOf(ch)
-        if (k >= 0) {
-          s += base
-          tone = k + 1
-          found = true
-          break
-        }
-      }
-      if (!found) {
-        if (/[1-5]/.test(ch)) {
-          s += ch
-          tone = -1
-        } else s += ch
-      }
-    }
-    out.push(tone > 0 ? s + tone : s)
-  }
-  return out.join('')
 }
 
 /** Chuẩn hoá để so sánh: bỏ khoảng trắng, v→ü, bỏ số 5 (thanh nhẹ). */

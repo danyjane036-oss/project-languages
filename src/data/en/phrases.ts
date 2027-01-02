@@ -1,3 +1,5 @@
+import { themEn } from '../../lib/them'
+
 /**
  * Everyday phrases for the English room, grouped by theme.
  * `id` is the key of the review card ("e:<id>") and must never change once published.
@@ -13,7 +15,7 @@ export interface Phrase {
   after: string
 }
 
-type Row = [id: string, phrase: string, meaning: string, before: string, gap: string, after: string]
+export type Row = [id: string, phrase: string, meaning: string, before: string, gap: string, after: string]
 
 const THEMES: { id: string; name: string; rows: Row[] }[] = [
   {
@@ -151,6 +153,9 @@ const THEMES: { id: string; name: string; rows: Row[] }[] = [
     ],
   },
 ]
+
+// cụm từ tự thêm ở bai-tu-them/anh
+THEMES.push(...themEn(THEMES.flatMap((t) => t.rows.map((r) => r[0]))))
 
 export const phraseThemes = THEMES.map(({ id, name }) => ({ id, name }))
 export const phrases: Phrase[] = THEMES.flatMap((t) =>
