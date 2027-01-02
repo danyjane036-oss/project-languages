@@ -42,6 +42,8 @@ Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, 
 
 HSK 4 (bài số 49–58) theo thứ tự bài, từ và điểm ngữ pháp phần 1 của giáo trình HSK 4 mới (3.0): `hsk4-vi.tsv`, `lessons4.json`, `texts4.json`; từ HSK 4 chưa vào bài nào để ở `hsk4-con-lai.tsv`. Phần Đọc hiểu, Nghe và Viết đoạn nằm trong `skills4.json`, thêm vào `lessons.json` bằng `python3 scripts/build_zh_skills.py` (chạy sau `build_zh_data.py` và `build_zh_reading.py`).
 
+Bộ thủ (Giai đoạn 0, cùng phần phát âm): soạn ở `scripts/zh/radicals.txt`, chạy `python3 scripts/build_zh_radicals.py` để ra `src/data/zh/radicals.json`. Bộ và thành phần của từng chữ lấy từ [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), lưu ở `scripts/zh/radical-parts.json`.
+
 ## Cập nhật ngữ pháp tiếng Nhật (N5, N4)
 
 Mỗi bài là một file trong `scripts/ja/grammar/` (`N5-01.json` … `N5-25.json`, `N4-15.json` … `N4-33.json`): mẫu ngữ pháp, giải thích, ví dụ, câu tự đặt, bài đọc và luyện tập. Sửa xong thì build lại:

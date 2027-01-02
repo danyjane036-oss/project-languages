@@ -145,6 +145,7 @@ Thành phần riêng: `Mascot.tsx` (nhân vật 英花 và `LogoFace`, vẽ bằ
 - **Cấu trúc ngữ pháp có từ 2 cách chia** (`src/lib/grammar-groups.ts`): mỗi nhóm một khung riêng, màu cố định theo nhóm. Nhóm I mint, II sky, III sun; V pink, Aい mint, Aな sun, N sky. Các nhóm chia giống nhau thì gộp một khung.
 - **Ngữ pháp tiếng Trung** (`ZhGrammar.tsx`) trình bày như tiếng Nhật: số thứ tự, tiêu đề chữ Hán → nghĩa, khung cấu trúc, ô Cách dùng, ô Ví dụ. Màu khung: cấu trúc mint, phủ định pink, câu hỏi sky, dạng khác sun. Soạn khung ở `scripts/zh/grammar-forms.txt`.
 - **Sách HSK 1–3** (`BookNote.tsx`) ở đầu mục Ngữ pháp: nút mở file sách trên Drive, số trang, nút Sửa để Elena tự điền (lưu ở bảng settings, đồng bộ). Link và số trang có sẵn ở `src/data/zh/books.json`.
+- **Bộ thủ** (`ZhRadicals.tsx`, `/zh/radicals/:n`) nằm chung Giai đoạn 0 với phát âm (`ZhPinyin.tsx`). Trong chữ ví dụ, nét thuộc bộ thủ tô `#D9455F` như trang từng chữ. Soạn ở `scripts/zh/radicals.txt`.
 - **Tô từ mới** trong bài khóa tiếng Trung: HSK 2.0 `bg-sun/70`, phần chỉ có ở HSK 3.0 `bg-sky/70`. Luôn kèm chú thích màu.
 - **Ô bấm được dạng thẻ (link):** `card` + `hover:-translate-y-0.5 transition-transform`, có `ArrowDot small` bên phải.
 - **Focus khi dùng bàn phím:** viền đen 3px (`:focus-visible` trong `index.css`). Không được tắt.
