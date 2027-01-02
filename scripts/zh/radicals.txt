@@ -1,0 +1,85 @@
+// Bộ thủ ở Giai đoạn 0. Chạy: python3 scripts/build_zh_radicals.py
+// # Tên bài | giới thiệu ngắn
+// bộ | dạng đầy đủ hoặc dạng khác | âm Hán Việt | tên tiếng Trung | pinyin | vị trí | nghĩa | gợi nhớ | dạng trong kanji Nhật (nếu khác) | các bộ gốc dùng để tìm chữ ví dụ | chữ ví dụ xếp đầu
+# Con người và khuôn mặt | Người, phụ nữ, trẻ con và các bộ phận trên mặt
+亻 | 人 | NHÂN | 单人旁 | dān rén páng | bên trái | người | Hình một người đứng nghiêng. Chữ có bộ này thường nói về người hoặc việc người làm. | | 亻人 | 你他们做休住
+女 | | NỮ | 女字旁 | nǚ zì páng | bên trái hoặc ở dưới | phụ nữ | Gặp nhiều ở chữ chỉ người nữ trong nhà: mẹ, chị, em gái. | | 女 | 妈姐妹她奶婚
+子 | | TỬ | 子字旁 | zǐ zì páng | bên trái hoặc ở dưới | con, trẻ nhỏ | Hình đứa bé quấn tã dang hai tay. | | 子 | 孩学季字
+口 | | KHẨU | 口字旁 | kǒu zì páng | thường bên trái | miệng | Việc làm bằng miệng như ăn, uống, hát, và các từ để hỏi, cảm thán cuối câu. | | 口 | 吃喝唱叫吗呢
+目 | | MỤC | 目字旁 | mù zì páng | bên trái hoặc ở dưới | mắt | Hình con mắt dựng đứng, hai vạch giữa là con ngươi. | | 目 | 看眼睛睡直省
+耳 | | NHĨ | 耳字旁 | ěr zì páng | bên trái hoặc ở dưới | tai | Chữ 聪 (thông minh) có bộ này: người sáng dạ là người biết nghe. | | 耳 | 聊聪联聚
+页 | | HIỆT | 页字旁 | yè zì páng | bên phải | đầu, trang giấy | Nghĩa gốc là cái đầu, nên gặp ở chữ chỉ phần đầu, mặt: 题 (trán, rồi thành đề bài), 颜 (vẻ mặt). | 頁 | 页 | 题颜顾顺项频
+# Nói, nghĩ và làm | Lời nói, cảm xúc và những việc làm bằng tay
+讠 | 言 | NGÔN | 言字旁 | yán zì páng | bên trái | lời nói | Nói, hỏi, mời, cảm ơn đều dùng đến lời. | 言 | 讠言 | 说话语请谢课
+欠 | | KHIẾM | 欠字旁 | qiàn zì páng | bên phải | há miệng, thiếu | Hình người há miệng lấy hơi: hát (歌) cần há miệng. | | 欠 | 歌欢次
+忄 | 心 | TÂM | 竖心旁 | shù xīn páng | 忄 bên trái, 心 ở dưới | tim, lòng | Hai dạng của cùng một bộ. Chữ chỉ cảm xúc và suy nghĩ hầu như đều có. | | 忄心 | 忙快怕想忘您
+扌 | 手 | THỦ | 提手旁 | tí shǒu páng | bên trái | tay | Động tác dùng tay: đánh, tìm, đẩy, đưa. | | 扌手 | 打找接把挂拿
+攵 | 攴 | PHỘC | 反文旁 | fǎn wén páng | bên phải | tay cầm roi, tác động | Giống chữ 文 viết hở. Nghĩa gốc là cầm roi gõ, nên thường là tác động để thay đổi: dạy, sửa, thả. | | 攵 | 教放收改数故
+刂 | 刀 | ĐAO | 立刀旁 | lì dāo páng | 刂 bên phải, 刀 ở dưới | dao | Con dao dựng đứng. Gặp ở chữ có ý cắt, chia, cạo. | | 刂刀 | 到别刻刷刮分
+力 | | LỰC | 力字旁 | lì zì páng | bên phải hoặc ở dưới | sức lực | Hình cánh tay gồng. Việc cần ra sức. | | 力 | 动助加努办
+# Đi lại và thân thể | Bước chân và các bộ phận cơ thể
+辶 | 辵 | SƯỚC | 走之底 | zǒu zhī dǐ | ôm bên trái và dưới | đi, đường đi | Nét cuối kéo dài như con đường. Xa, gần, đi qua, tiến vào đều có bộ này. | | 辶 | 这远近进过送
+彳 | | XÍCH | 双人旁 | shuāng rén páng | bên trái | bước chân, đường đi | Tên tiếng Trung là "hai người", nhưng nghĩa gốc là bước chân trái ở ngã tư đường. | | 彳 | 往得很律
+足 | | TÚC | 足字旁 | zú zì páng | bên trái | chân | Đứng bên trái thì hai nét cuối thu gọn lại. Động tác của chân: chạy, nhảy, đá. | | 足 | 跑跳踢路跟
+走 | | TẨU | 走字旁 | zǒu zì páng | ôm bên trái và dưới | đi, chạy | Hình người vung tay bước đi. Đứng dậy, vượt qua, đuổi kịp. | | 走 | 起超越赶趣
+月 | 肉 | NHỤC | 月字旁 | yuè zì páng | bên trái hoặc ở dưới | thịt, cơ thể | Trông như mặt trăng nhưng vốn là chữ 肉 (thịt). Bộ phận cơ thể hầu như đều có: não, chân, mặt. | | ⺼肉 | 脑腿脚脸胖肚
+疒 | | NẠCH | 病字旁 | bìng zì páng | ôm bên trái và trên | bệnh | Hình người nằm trên giường. Thấy bộ này là biết chữ nói về đau ốm. | | 疒 | 病疼疗瘦
+# Trời và nước | Mặt trời, mặt trăng, mưa, nước và lửa
+日 | | NHẬT | 日字旁 | rì zì páng | bên trái hoặc ở trên | mặt trời, ngày | Thời gian và ánh sáng: sáng, tối, hôm qua. | | 日 | 明时早晚昨星
+月 | | NGUYỆT | 月字旁 | yuè zì páng | bên phải | mặt trăng, tháng | Khi đứng bên phải thường là mặt trăng, chỉ thời gian: 期 (kỳ hạn). | | 月 | 期朋望有服
+夕 | | TỊCH | 夕字旁 | xī zì páng | nhiều vị trí | chiều tối | Mặt trăng thiếu một nét: trăng vừa ló khi trời tối. | | 夕 | 夜外多够
+雨 | | VŨ | 雨字头 | yǔ zì tóu | ở trên | mưa | Bốn chấm là hạt mưa. Hiện tượng thời tiết rơi từ trên xuống. | | 雨 | 雪零需
+氵 | 水 | THUỶ | 三点水 | sān diǎn shuǐ | bên trái | nước | Ba giọt nước. Sông, biển, canh, rửa, bơi đều có. | | 氵水 | 河海洗汤游泳
+冫 | | BĂNG | 两点水 | liǎng diǎn shuǐ | bên trái | băng, lạnh | Chỉ có hai chấm, ít hơn bộ nước một chấm. Thường là lạnh, đông cứng. | | 冫 | 冷冰冻凉净
+灬 | 火 | HOẢ | 四点底 | sì diǎn dǐ | 灬 ở dưới, 火 bên trái | lửa | Bốn chấm dưới đáy là ngọn lửa: nóng, nấu, chín. Đứng bên trái thì viết 火. | | 灬火 | 热煮熟点灯烧
+# Đất, đá và của cải | Ruộng đất, vật liệu và tiền bạc
+土 | | THỔ | 提土旁 | tí tǔ páng | bên trái hoặc ở dưới | đất | Đứng bên trái thì nét ngang dưới hất lên. Nơi chốn: sân, thành phố, mặt đất. | | 土 | 地场城块坐境
+石 | | THẠCH | 石字旁 | shí zì páng | bên trái hoặc ở dưới | đá | Vật cứng như đá: bát sứ, khoáng sản, đá mài. | | 石 | 碗矿码础研
+王 | 玉 | NGỌC | 王字旁 | wáng zì páng | bên trái | ngọc | Viết như chữ vua nhưng nghĩa là ngọc 玉, bỏ đi một chấm. | | 王 | 玩球班现理环
+田 | | ĐIỀN | 田字旁 | tián zì páng | ở trên hoặc ở dưới | ruộng | Thửa ruộng chia bốn. 男 (con trai) là người dùng sức 力 ngoài ruộng 田. | | 田 | 男界留画
+钅 | 金 | KIM | 金字旁 | jīn zì páng | bên trái | kim loại, tiền | Đồ bằng kim loại và tiền bạc: tiền, chuông, kim, gương. | 金 | 钅金 | 钱钟铁银镜针
+贝 | | BỐI | 贝字旁 | bèi zì páng | bên trái hoặc ở dưới | vỏ sò, tiền | Ngày xưa dùng vỏ sò làm tiền, nên chữ về mua bán, đắt rẻ có bộ này. | 貝 | 贝 | 贵费账购货资
+# Cây cỏ | Cây, cỏ, tre và lương thực
+木 | | MỘC | 木字旁 | mù zì páng | bên trái hoặc ở dưới | cây, gỗ | Hình cây có cành và rễ. Đồ bằng gỗ: bàn, ghế, cốc. | | 木 | 树桌椅杯校机
+艹 | 艸 | THẢO | 草字头 | cǎo zì tóu | ở trên | cỏ, cây nhỏ | Hai ngọn cỏ. Hoa, trà, rau, thuốc đều từ cây cỏ. | | 艹 | 花草茶菜药苹
+⺮ | 竹 | TRÚC | 竹字头 | zhú zì tóu | ở trên | tre | Đồ xưa làm bằng tre: bút, rổ, đũa, thùng. | | ⺮竹 | 笔篮筷箱笑答
+禾 | | HOÀ | 禾木旁 | hé mù páng | bên trái | lúa | Là chữ 木 thêm nét phẩy trên đầu, giống bông lúa trĩu xuống. | | 禾 | 秋种租科程
+米 | | MỄ | 米字旁 | mǐ zì páng | bên trái | gạo | Hình các hạt gạo toả ra. Đồ ăn làm từ bột, gạo: bánh, đường. | | 米 | 糖糕精
+# Con vật và xe cộ | Con vật quen thuộc và phương tiện đi lại
+犭 | 犬 | KHUYỂN | 反犬旁 | fǎn quǎn páng | bên trái | chó, thú vật | Con thú đứng thẳng cong lưng. Dùng cho thú bốn chân. | | 犭 | 狗猫
+鸟 | | ĐIỂU | 鸟字旁 | niǎo zì páng | bên phải | chim | Chấm ở giữa là mắt chim. Kanji còn đủ bốn chấm, giản thể thay bằng một nét ngang. | 鳥 | 鸟 | 鸡鸟
+鱼 | | NGƯ | 鱼字旁 | yú zì páng | bên trái | cá | Giản thể thay bốn chấm ở đuôi cá bằng một nét ngang. | 魚 | 鱼 | 鲜鳜鱼
+马 | | MÃ | 马字旁 | mǎ zì páng | bên trái hoặc ở dưới | ngựa | Giản thể chỉ còn ba nét. Cưỡi ngựa, rồi đến đi xe đạp đều dùng 骑. | 馬 | 马 | 骑验马
+牛 | 牜 | NGƯU | 牛字旁 | niú zì páng | bên trái | trâu, bò | Đứng bên trái thì nét ngang dưới hất lên. Chữ 物 (đồ vật) có con bò, của cải lớn ngày xưa. | | 牛 | 物特牛
+车 | | XA | 车字旁 | chē zì páng | bên trái hoặc ở dưới | xe | Giản thể rút gọn mạnh so với kanji. Chữ về xe và sự chuyển động. | 車 | 车 | 辆转软轻较
+# Ăn và mặc | Đồ ăn, rượu, quần áo và vải sợi
+饣 | 食 | THỰC | 食字旁 | shí zì páng | bên trái | ăn | Chữ liên quan đến ăn uống, no đói: cơm, sủi cảo, quán ăn. | 食 | 饣食 | 饭饿饱饺馆饮
+酉 | | DẬU | 酉字旁 | yǒu zì páng | bên trái | bình rượu | Hình cái bình có rượu bên trong. Rượu, chua, tỉnh rượu. | | 酉 | 酒酸醒
+衤 | 衣 | Y | 衣字旁 | yī zì páng | bên trái | quần áo | Có hai chấm bên phải, nhiều hơn bộ THỊ 礻 một chấm. | | 衤衣 | 裤裙衬衫被袋
+纟 | 糸 | MỊCH | 绞丝旁 | jiǎo sī páng | bên trái | sợi tơ | Sợi chỉ xoắn lại. Vải, dây, giấy và màu nhuộm: đỏ, xanh lá. | 糸 | 纟糸 | 红绿纸线绍累
+巾 | | CÂN | 巾字旁 | jīn zì páng | bên trái hoặc ở dưới | khăn, vải | Tấm khăn treo trên que. Mũ, khăn, thắt lưng (带). | | 巾 | 帽带帮常市
+# Nhà cửa | Mái nhà, cửa và những thứ bao quanh
+宀 | | MIÊN | 宝盖头 | bǎo gài tóu | ở trên | mái nhà | Cái nóc nhà. Nhà, phòng, yên ổn, ký túc xá. | | 宀 | 家室安客寄完
+广 | | NGHIỄM | 广字旁 | guǎng zì páng | ôm bên trái và trên | mái hiên, nhà rộng | Nhà dựa vách, chỉ có một bên tường. Cửa hàng, giường, quầy. | | 广 | 店床座庭度
+穴 | | HUYỆT | 穴宝盖 | xué bǎo gài | ở trên | hang, lỗ trống | Mái nhà thêm hai nét bên dưới. Trống, xuyên qua. | | 穴 | 空穿突究
+户 | | HỘ | 户字头 | hù zì tóu | ôm bên trái và trên | cửa một cánh, hộ nhà | Một cánh cửa. 房 (phòng, nhà) có bộ này. | 戸 | 户 | 房所户
+门 | | MÔN | 门字框 | mén zì kuàng | bao ngoài | cổng, cửa hai cánh | Giản thể chỉ còn khung cửa. Trong khung có gì thì nghĩa xoay quanh đó: 间 là khoảng giữa. | 門 | 门 | 间问闻闹
+囗 | | VI | 国字框 | guó zì kuàng | bao kín bên ngoài | vây quanh | Giống bộ KHẨU nhưng to hơn và luôn có chữ bên trong: nước, vườn, bao vây. | | 囗 | 国园围困图回
+尸 | | THI | 尸字头 | shī zì tóu | ôm bên trái và trên | thân người, mái nhà | Nghĩa gốc là người nằm, nhưng trong nhiều chữ nó giống tấm mái che: nhà, tầng, ở. | | 尸 | 屋层居展尽
+# Bộ dễ nhầm | Hai bộ hình cái tai, bộ thờ cúng và các cặp trông giống nhau
+阝 | 阜 | PHỤ | 左耳旁 | zuǒ ěr páng | luôn bên trái | gò đất, bậc thềm | Cùng hình cái tai, nhưng đứng bên TRÁI là gò đất: bóng râm, mặt trời, sân. | | | 院阳阴除陪附阿际随降队
+阝 | 邑 | ẤP | 右耳旁 | yòu ěr páng | luôn bên phải | vùng đất, thành phố | Cùng hình cái tai, nhưng đứng bên PHẢI là nơi người ở: kinh đô, hàng xóm, ngoại ô. | | | 都邻郊部邮那
+礻 | 示 | THỊ | 示字旁 | shì zì páng | bên trái | thần, thờ cúng | Chỉ có một chấm bên phải, ít hơn bộ Y 衤. Chúc, phúc, lễ nghi. | | 礻示 | 祝福礼社票
+
+== Cặp dễ nhầm
+// bộ 1 | nghĩa 1 | chữ 1 | bộ 2 | nghĩa 2 | chữ 2 | cách phân biệt
+礻 | thờ cúng | 祝 | 衤 | quần áo | 裤 | 衤 có thêm một chấm: áo thì nhiều nếp hơn.
+冫 | lạnh | 冷 | 氵 | nước | 河 | Hai chấm là lạnh, ba chấm là nước.
+亻 | người | 住 | 彳 | bước đi | 往 | 彳 có hai nét phẩy ở trên.
+日 | mặt trời | 明 | 目 | mắt | 眼 | 目 cao hơn và có hai vạch bên trong.
+口 | miệng | 吃 | 囗 | vây quanh | 国 | 囗 to, luôn bao lấy phần khác.
+饣 | ăn | 饭 | 钅 | kim loại | 钱 | 钅 có thêm hai nét ngang.
+广 | mái nhà | 店 | 疒 | bệnh | 病 | 疒 có thêm hai nét nhỏ bên trái.
+木 | cây | 校 | 禾 | lúa | 秋 | 禾 có nét phẩy trên đầu.
+宀 | mái nhà | 安 | 穴 | hang | 空 | 穴 có thêm hai nét dưới mái.
+月 | cơ thể | 脸 | 月 | mặt trăng | 期 | Bên trái thường là cơ thể, bên phải thường là trăng.

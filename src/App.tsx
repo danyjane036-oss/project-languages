@@ -22,6 +22,7 @@ import EnGrammar from './pages/en/EnGrammar'
 import Placeholder from './pages/Placeholder'
 import ZhOverview from './pages/zh/ZhOverview'
 import ZhPinyin, { ZhPractice } from './pages/zh/ZhPinyin'
+import ZhRadicals from './pages/zh/ZhRadicals'
 import ZhLesson from './pages/zh/ZhLesson'
 import HanziPage from './pages/zh/HanziPage'
 
@@ -53,6 +54,7 @@ const router = createBrowserRouter([
       { path: 'zh', element: <ZhOverview /> },
       { path: 'zh/pinyin', element: <ZhPinyin /> },
       { path: 'zh/pinyin/:n', element: <ZhPinyin /> },
+      { path: 'zh/radicals/:n', element: <ZhRadicals /> },
       { path: 'zh/practice', element: <ZhPractice /> },
       { path: 'zh/lesson/:n', element: <ZhLesson /> },
       { path: 'zh/hanzi/:char', element: <HanziPage /> },

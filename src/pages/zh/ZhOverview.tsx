@@ -10,6 +10,7 @@ import {
 } from "../../lib/db";
 import { useLessonFlags } from "../../lib/progress";
 import { PINYIN_LESSONS } from "../../lib/pinyin-lessons";
+import { RADICAL_LESSONS, RADICALS, radicalFlag } from "../../lib/radicals";
 import {
   hanzi,
   lessonName,
@@ -60,6 +61,9 @@ export default function ZhOverview() {
   const pinyinDone = PINYIN_LESSONS.filter(
     (l) => flags?.get(`zhp:${l.n}`)?.grammarDone,
   ).length;
+  const radicalDone = RADICAL_LESSONS.filter(
+    (l) => flags?.get(radicalFlag(l.n))?.grammarDone,
+  ).length;
   const learnedChars = cards
     ? [...cards.values()].filter(
         (c) => c.lang === "zh" && c.kind === "kanji" && c.reps > 0,
@@ -78,8 +82,8 @@ export default function ZhOverview() {
   const tabs: { id: Tab; name: string; note: string }[] = [
     {
       id: "pinyin",
-      name: "Phát âm",
-      note: `${PINYIN_LESSONS.length} bài`,
+      name: "Giai đoạn 0",
+      note: "Phát âm, bộ thủ",
     },
     ...ZH_LEVELS.map((lv) => ({
       id: lv,
@@ -105,7 +109,7 @@ export default function ZhOverview() {
             </div>
           </div>
           <p className="m-0 max-w-[640px] leading-relaxed text-[#3E3A36]">
-            Bắt đầu từ con số 0: <b>Phát âm → HSK 1 → HSK 2 → HSK 3 → HSK 4</b>. Số bài, từ mới và
+            Bắt đầu từ con số 0: <b>Phát âm, bộ thủ → HSK 1 → HSK 2 → HSK 3 → HSK 4</b>. Số bài, từ mới và
             điểm ngữ pháp khớp với <b>giáo trình HSK mới (3.0)</b>, nên bạn học song song với sách được. Từ
             không có trong danh sách từ mới của sách gắn nhãn{" "}
             <b className="rounded-full bg-sky px-1.5 text-xs">thêm</b>. Mỗi bài
@@ -215,36 +219,54 @@ export default function ZhOverview() {
       <Corner lang="zh" />
 
       {tab === "pinyin" && (
-        <Card className="flex flex-col gap-4 px-5 py-6 sm:px-8 sm:py-7">
+        <Card className="flex flex-col gap-6 px-5 py-6 sm:px-8 sm:py-7">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div className="flex flex-col gap-1">
-              <span className="lbl">Giai đoạn 0 · Phát âm</span>
+              <span className="lbl">Giai đoạn 0 · Phát âm và bộ thủ</span>
               <span className="text-xl font-extrabold">
-                {pinyinDone}/{PINYIN_LESSONS.length} bài
+                {pinyinDone + radicalDone}/{PINYIN_LESSONS.length + RADICAL_LESSONS.length} bài
               </span>
             </div>
             <Link
               to="/zh/pinyin"
               className="inline-flex items-center gap-2 text-sm font-bold no-underline"
             >
-              Mở phần phát âm <ArrowDot small />
+              Mở Giai đoạn 0 <ArrowDot small />
             </Link>
           </div>
-          <div className="flex flex-wrap gap-2">
-            {PINYIN_LESSONS.map((l) => {
-              const d = flags?.get(`zhp:${l.n}`)?.grammarDone;
-              return (
-                <Link
-                  key={l.n}
-                  to={`/zh/pinyin/${l.n}`}
-                  className={`rounded-full border-2 px-4 py-2 text-sm font-bold no-underline ${d ? "border-transparent bg-mint" : "border-line bg-white hover:border-ink"}`}
-                >
-                  {d ? "✓ " : ""}
-                  {l.n}. {l.title}
-                </Link>
-              );
-            })}
-          </div>
+          {[
+            {
+              name: `Phát âm · ${pinyinDone}/${PINYIN_LESSONS.length}`,
+              path: "/zh/pinyin",
+              flag: (n: number) => `zhp:${n}`,
+              list: PINYIN_LESSONS as { n: number; title: string }[],
+            },
+            {
+              name: `${RADICALS.length} bộ thủ · ${radicalDone}/${RADICAL_LESSONS.length}`,
+              path: "/zh/radicals",
+              flag: radicalFlag,
+              list: RADICAL_LESSONS as { n: number; title: string }[],
+            },
+          ].map((g) => (
+            <div key={g.path} className="flex flex-col gap-2">
+              <span className="font-extrabold">{g.name}</span>
+              <div className="flex flex-wrap gap-2">
+                {g.list.map((l) => {
+                  const d = flags?.get(g.flag(l.n))?.grammarDone;
+                  return (
+                    <Link
+                      key={l.n}
+                      to={`${g.path}/${l.n}`}
+                      className={`rounded-full border-2 px-4 py-2 text-sm font-bold no-underline ${d ? "border-transparent bg-mint" : "border-line bg-white hover:border-ink"}`}
+                    >
+                      {d ? "✓ " : ""}
+                      {l.n}. {l.title}
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </Card>
       )}
 
