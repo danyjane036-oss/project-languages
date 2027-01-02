@@ -2,7 +2,7 @@
 
 | Phần | Sách chuẩn | Bổ sung | Kết quả |
 |---|---|---|---|
-| Ngữ pháp | Soumatome N3 (6 tuần × 6 ngày, 131 mẫu) | Shinkanzen Master N3: 32 ghi chú trong mẫu Soumatome + 19 mẫu thêm (N3:41–43) | `data/grammar.json` |
+| Ngữ pháp | Soumatome N3 (6 tuần × 6 ngày, 131 mẫu) | Shinkanzen Master N3: 32 ghi chú trong mẫu Soumatome + 23 mẫu thêm (N3:37–39) | `data/grammar.json` |
 | Kanji | Soumatome N3 Kanji (sheet "Từ vựng + Kanji" của Elena) → 256 chữ, nhóm `n3-sou-1…6` | Kanji 700 (Minato Dorimu, `kanji-700.json`, Elena gửi): 470 chữ chưa có, nhóm `n3-k700-<bài>`, từ của sách gộp vào mọi chữ N3; 4 chữ N3 khác ở `n3-them-1`. Từ Kanji 700 chỉ dùng chữ N5/N4: `data/kanji-n5n4-them-tu.json` (gộp vào chữ N5/N4 khi đưa lên web) | `data/kanji.json`, `data/kanji-groups.json` |
 | Từ vựng | Mimikara N3 (sheet của Elena, bài 1–12) | — | `data/vocab.json` |
 
@@ -20,3 +20,8 @@ Trên web: 39 bài N3 = 36 ngày Soumatome (ngữ pháp + kanji của ngày đó
 880 từ Mimikara chia đều theo thứ tự (id giữ theo phần Mimikara: n3-1A-…). Nhóm Kanji 700 học ở trang /ja (N3).
 Sau khi sửa dữ liệu N3: chạy 2 lệnh trên rồi `python3 scripts/merge_ja_n3.py` và `python3 scripts/build_ja_pos.py`.
 build_ja_data.py và build_ja_grammar.py tự gộp lại N3 khi dựng lại N5/N4.
+
+## Bài đọc N3
+
+`readings.json`: bài đọc tự soạn theo khoá bài (`N3:6` = ngày cuối tuần 1). Chỉ bài có `"duyet": true` mới lên web.
+Xem thử bài chưa duyệt trên máy: `python3 scripts/build_ja_n3_grammar.py --nhap`, rồi `python3 scripts/build_ja_grammar.py`; xem xong chạy lại không có `--nhap`.

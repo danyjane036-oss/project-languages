@@ -1,0 +1,19 @@
+{
+  "N3:6": {
+    "duyet": false,
+    "title": "一人暮らしを始めて",
+    "paragraphs": [
+      "{三月|さんがつ}に大学を卒業して、{四月|しがつ}から一人暮らしを始めた。引っ越す前、母に「毎日ちゃんと野菜を食べるように」と言われた。最初は自分で料理を作ろうと思っていたが、仕事で疲れて、外で食べてしまう日が多かった。",
+      "ある日、鏡を見たら、顔が病気の人みたいだった。「このままじゃだめだ。自分で作らなくちゃ」と思って、週末に野菜を買っておくことにした。それから、夜はできるだけ家で食べるようにしている。",
+      "初めは、卵を焼こうとしても、すぐに焦がしちゃった。でも、母が電話で簡単な作り方を教えてくれたので、今では失敗しないで作れるようになった。昨日作ったスープは少し水っぽかったが、なかなかおいしかった。",
+      "来月、母が遊びに来る。母が安心するように、おいしい料理を作ろうと思う。前の日に材料を買っとかないと。その日は、母に「今日は私に作らせて」と言うつもりだ。"
+    ],
+    "vi": "Tháng 3 tôi tốt nghiệp đại học và từ tháng 4 bắt đầu sống một mình. Trước khi chuyển nhà, mẹ dặn tôi: “Ngày nào cũng phải ăn rau đàng hoàng nhé.” Lúc đầu tôi định tự nấu ăn, nhưng đi làm mệt nên nhiều hôm lại ăn ngoài. Một hôm soi gương, tôi thấy mặt mình trông như người ốm. “Cứ thế này thì không được. Phải tự nấu thôi”, tôi nghĩ vậy và quyết định cuối tuần mua sẵn rau. Từ đó, buổi tối tôi cố gắng ăn ở nhà. Lúc đầu, cứ định chiên trứng là lại làm cháy ngay. Nhưng nhờ mẹ chỉ cách nấu đơn giản qua điện thoại, giờ tôi đã nấu được mà không hỏng. Món súp hôm qua hơi loãng nhưng khá ngon. Tháng sau mẹ sẽ đến chơi. Để mẹ yên tâm, tôi định nấu món thật ngon. Hôm trước phải mua sẵn nguyên liệu mới được. Hôm đó, tôi định nói với mẹ: “Hôm nay để con nấu nhé.”",
+    "questions": [
+      { "q": "どうして外で食べる日が多かったですか。", "options": ["料理が嫌いだったから", "仕事で疲れていたから", "野菜が高かったから"], "answer": 1 },
+      { "q": "この人は今、何をするようにしていますか。", "options": ["夜、できるだけ家で食べる", "毎日、母に電話をする", "週末に外で食べる"], "answer": 0 },
+      { "q": "どうして上手に作れるようになりましたか。", "options": ["料理の学校に通ったから", "友達と練習したから", "母が作り方を教えてくれたから"], "answer": 2 },
+      { "q": "来月、母が来たら、この人はどうするつもりですか。", "options": ["母に料理を作ってもらう", "自分で料理を作る", "母と外で食べる"], "answer": 1 }
+    ]
+  }
+}

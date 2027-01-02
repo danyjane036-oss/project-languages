@@ -11,6 +11,7 @@ import { FuriToggle, useFuri } from '../components/topics'
 import { UseWords } from '../components/UseWords'
 import { kanjiTarget, type UseTarget } from '../lib/use-targets'
 import { jitaOf } from '../lib/topics'
+import { grammarOf } from '../lib/grammar'
 import { toVerb } from '../lib/conjugate'
 
 const TABS = [
@@ -99,7 +100,7 @@ export default function JaLesson() {
             >
               <span className="text-sm font-extrabold">
                 <span className="sm:hidden">{t.short}</span>
-                <span className="max-sm:hidden">{t.name}</span>
+                <span className="max-sm:hidden">{t.id === 'grammar' && !grammarOf(key)?.reading ? '3 · Ngữ pháp' : t.name}</span>
               </span>
               <Bar pct={pctOf(t.id)} color={t.color} />
               <span className="text-2xs font-bold text-muted">{Math.round(pctOf(t.id))}%</span>

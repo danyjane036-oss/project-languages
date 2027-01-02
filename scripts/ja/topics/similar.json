@@ -304,8 +304,8 @@
       ] },
     { "id": "hazu-wake", "level": "N3", "title": "はずだ, わけだ, わけではない",
       "items": [
-        { "id": "n4-hazu-c", "level": "N4", "pattern": "〜はずだ", "meaning": "chắc chắn là",
-          "use": "Dự đoán có căn cứ.", "ex": { "ja": "鍵はかばんの中にあるはずだ。", "vi": "Chìa khóa chắc chắn ở trong cặp." } },
+        { "id": "n4-hazu-c", "level": "N4", "pattern": "〜はずだ", "meaning": "chắc là (có căn cứ)",
+          "use": "Dự đoán có căn cứ.", "ex": { "ja": "鍵はかばんの中にあるはずだ。", "vi": "Chìa khóa chắc là ở trong cặp." } },
         { "id": "n3-hazuganai", "level": "N3", "pattern": "〜はずがない", "meaning": "không thể nào",
           "use": "Phủ định mạnh khả năng.", "ex": { "ja": "あの真面目な人がうそをつくはずがない。", "vi": "Người nghiêm túc như thế không thể nói dối." } },
         { "id": "n3-wakeda", "level": "N3", "pattern": "〜わけだ", "meaning": "thảo nào, hóa ra",
@@ -345,6 +345,227 @@
       "diff": ["ことにする: quyết một lần. ようにする: cố gắng duy trì, có thể chưa làm được hoàn toàn."],
       "quiz": [
         { "q": "健康のために、夜11時までに寝る＿＿。", "options": ["ようにしています", "ことになっています"], "answer": 0, "why": "Tự cố gắng duy trì → ようにしている." }
-      ] }
+      ] },
+    {
+      "id": "wake-ganai",
+      "level": "N3",
+      "title": "わけがない, わけにはいかない, わけではない",
+      "items": [
+        {
+          "id": "n3-wakeganai",
+          "level": "N3",
+          "pattern": "〜わけがない",
+          "meaning": "làm gì có chuyện, không thể nào",
+          "use": "Phủ định mạnh khả năng, nói về sự việc. Giống はずがない.",
+          "ex": {
+            "ja": "こんなに難しい問題、子供に分かるわけがない。",
+            "vi": "Bài khó thế này, trẻ con làm sao hiểu được."
+          }
+        },
+        {
+          "id": "n3-wakeniwaikanai",
+          "level": "N3",
+          "pattern": "Vる ＋ わけにはいかない",
+          "meaning": "không thể (vì không được phép, không nên)",
+          "use": "Muốn cũng không làm được vì trách nhiệm, đạo lý. Vない ＋ わけにはいかない: buộc phải làm.",
+          "ex": {
+            "ja": "明日は試験だから、今日は遊ぶわけにはいかない。",
+            "vi": "Mai thi nên hôm nay không thể đi chơi."
+          }
+        },
+        {
+          "id": "n3-wakedewanai-c",
+          "level": "N3",
+          "pattern": "〜わけではない",
+          "meaning": "không hẳn là",
+          "use": "Phủ định một phần, tránh để người nghe hiểu lầm.",
+          "ex": {
+            "ja": "料理ができないわけではないが、あまりしない。",
+            "vi": "Không hẳn là không biết nấu ăn, chỉ là ít nấu."
+          }
+        }
+      ],
+      "diff": [
+        "わけがない: nói khả năng, hoàn toàn không có. わけではない: chỉ không đúng hoàn toàn.",
+        "わけにはいかない: nói về hành động của mình, bị ràng buộc nên không thể làm."
+      ],
+      "quiz": [
+        {
+          "q": "大事な会議があるから、休む＿＿。",
+          "options": [
+            "わけにはいかない",
+            "わけではない",
+            "わけがない"
+          ],
+          "answer": 0,
+          "why": "Có trách nhiệm nên không thể nghỉ → わけにはいかない."
+        },
+        {
+          "q": "毎日遊んでいる彼が、試験に合格できる＿＿。",
+          "options": [
+            "わけがない",
+            "わけにはいかない"
+          ],
+          "answer": 0,
+          "why": "Khẳng định không có khả năng đỗ → わけがない."
+        },
+        {
+          "q": "甘い物が嫌いな＿＿が、今は食べたくない。",
+          "options": [
+            "わけではない",
+            "わけがない",
+            "わけにはいかない"
+          ],
+          "answer": 0,
+          "why": "Không phải là ghét, chỉ là lúc này không muốn → わけではない."
+        }
+      ]
+    },
+    {
+      "id": "wari-nishitewa",
+      "level": "N3",
+      "title": "わりに, にしては, くせに",
+      "items": [
+        {
+          "id": "n3-warini",
+          "level": "N3",
+          "pattern": "〜わりに（は）",
+          "meaning": "so với … thì (không tương xứng)",
+          "use": "Đi với thứ có mức độ: tuổi, giá, độ khó… Dùng được với tính từ.",
+          "ex": {
+            "ja": "このレストランは値段のわりにおいしい。",
+            "vi": "Nhà hàng này so với giá thì ngon."
+          }
+        },
+        {
+          "id": "n3-nishitewa",
+          "level": "N3",
+          "pattern": "〜にしては",
+          "meaning": "là … mà (khác với mức thường nghĩ)",
+          "use": "Đi với một điều cụ thể: 10歳, 外国人, 初めて… Ít dùng với tính từ.",
+          "ex": {
+            "ja": "弟は10歳にしては背が高い。",
+            "vi": "Em trai tôi mới 10 tuổi mà cao."
+          }
+        },
+        {
+          "id": "n3-kuseni",
+          "level": "N3",
+          "pattern": "〜くせに",
+          "meaning": "đã … lại còn, vậy mà",
+          "use": "Chê trách, bực bội. Chủ ngữ hai vế là một người.",
+          "ex": {
+            "ja": "彼は何も知らないくせに、いつも文句を言う。",
+            "vi": "Anh ta chẳng biết gì mà lúc nào cũng phàn nàn."
+          }
+        }
+      ],
+      "diff": [
+        "わりに và にしては đều là đánh giá không như mức thường, khen hay chê đều được. Khác ở từ đứng trước: 年のわりに (tuổi nói chung), 10歳にしては (con số cụ thể).",
+        "くせに: không phải so sánh mà là trách móc."
+      ],
+      "quiz": [
+        {
+          "q": "彼女は{年|とし}＿＿若く見える。",
+          "options": [
+            "のわりに",
+            "くせに"
+          ],
+          "answer": 0,
+          "why": "Trông trẻ so với tuổi, không phải chê trách; 年 là thước đo chung → のわりに."
+        },
+        {
+          "q": "初めて＿＿、よくできました。",
+          "options": [
+            "にしては",
+            "のくせに"
+          ],
+          "answer": 0,
+          "why": "Khen, khác với mức thường nghĩ của lần đầu → にしては."
+        },
+        {
+          "q": "自分もできない＿＿、人の失敗を笑うな。",
+          "options": [
+            "くせに",
+            "にしては"
+          ],
+          "answer": 0,
+          "why": "Trách móc → くせに."
+        }
+      ]
+    },
+    {
+      "id": "mama-ppanashi",
+      "level": "N3",
+      "title": "まま, っぱなし, ておく",
+      "items": [
+        {
+          "id": "n3-mama",
+          "level": "N3",
+          "pattern": "Vた／Nの ＋ まま",
+          "meaning": "để nguyên, cứ thế mà",
+          "use": "Giữ nguyên trạng thái rồi làm việc khác. Trung tính.",
+          "ex": {
+            "ja": "眼鏡をかけたまま寝てしまった。",
+            "vi": "Tôi ngủ quên mà vẫn đeo kính."
+          }
+        },
+        {
+          "id": "n3-ppanashi",
+          "level": "N3",
+          "pattern": "Vます ＋ っぱなし",
+          "meaning": "để mặc; … suốt",
+          "use": "Bỏ mặc việc đáng ra phải làm tiếp (chê), hoặc một việc kéo dài mãi.",
+          "ex": {
+            "ja": "窓を開けっぱなしで出かけてしまった。",
+            "vi": "Tôi đi ra ngoài mà để cửa sổ mở toang."
+          }
+        },
+        {
+          "id": "n4-teoku-c",
+          "level": "N4",
+          "pattern": "Vて ＋ おく",
+          "meaning": "làm sẵn; cứ để vậy",
+          "use": "Có chủ ý, để chuẩn bị hoặc vì còn cần.",
+          "ex": {
+            "ja": "暑いから、窓を開けておいてください。",
+            "vi": "Trời nóng nên cứ để cửa sổ mở nhé."
+          }
+        }
+      ],
+      "diff": [
+        "Cùng là cửa sổ mở: 開けたまま chỉ tả trạng thái, 開けっぱなし có ý chê quên đóng, 開けておく là cố ý để mở.",
+        "Một việc kéo dài mệt mỏi (đứng suốt, nói suốt) thì dùng っぱなし: 立ちっぱなし."
+      ],
+      "quiz": [
+        {
+          "q": "電車が混んでいて、2時間{立|た}ち＿＿だった。",
+          "options": [
+            "っぱなし",
+            "まま"
+          ],
+          "answer": 0,
+          "why": "Vます (立ち) và ý đứng suốt → っぱなし."
+        },
+        {
+          "q": "この魚は{生|なま}の＿＿食べられます。",
+          "options": [
+            "まま",
+            "っぱなし"
+          ],
+          "answer": 0,
+          "why": "N ＋ の, giữ nguyên trạng thái sống → まま."
+        },
+        {
+          "q": "友達が来るので、飲み物を冷やして＿＿。",
+          "options": [
+            "おきます",
+            "しまいます"
+          ],
+          "answer": 0,
+          "why": "Chuẩn bị sẵn → ておく."
+        }
+      ]
+    }
   ]
 }

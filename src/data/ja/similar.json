@@ -1268,11 +1268,11 @@
      "id": "n4-hazu-c",
      "level": "N4",
      "pattern": "〜はずだ",
-     "meaning": "chắc chắn là",
+     "meaning": "chắc là (có căn cứ)",
      "use": "Dự đoán có căn cứ.",
      "ex": {
       "ja": "{鍵|かぎ}はかばんの{中|なか}にあるはずだ。",
-      "vi": "Chìa khóa chắc chắn ở trong cặp."
+      "vi": "Chìa khóa chắc là ở trong cặp."
      }
     },
     {
@@ -1449,6 +1449,227 @@
      ],
      "answer": 0,
      "why": "Tự cố gắng duy trì → ようにしている."
+    }
+   ]
+  },
+  {
+   "id": "wake-ganai",
+   "level": "N3",
+   "title": "わけがない, わけにはいかない, わけではない",
+   "items": [
+    {
+     "id": "n3-wakeganai",
+     "level": "N3",
+     "pattern": "〜わけがない",
+     "meaning": "làm gì có chuyện, không thể nào",
+     "use": "Phủ định mạnh khả năng, nói về sự việc. Giống はずがない.",
+     "ex": {
+      "ja": "こんなに{難|むずか}しい{問題|もんだい}、{子供|こども}に{分|わ}かるわけがない。",
+      "vi": "Bài khó thế này, trẻ con làm sao hiểu được."
+     }
+    },
+    {
+     "id": "n3-wakeniwaikanai",
+     "level": "N3",
+     "pattern": "Vる ＋ わけにはいかない",
+     "meaning": "không thể (vì không được phép, không nên)",
+     "use": "Muốn cũng không làm được vì trách nhiệm, đạo lý. Vない ＋ わけにはいかない: buộc phải làm.",
+     "ex": {
+      "ja": "{明日|あした}は{試験|しけん}だから、{今日|きょう}は{遊|あそ}ぶわけにはいかない。",
+      "vi": "Mai thi nên hôm nay không thể đi chơi."
+     }
+    },
+    {
+     "id": "n3-wakedewanai-c",
+     "level": "N3",
+     "pattern": "〜わけではない",
+     "meaning": "không hẳn là",
+     "use": "Phủ định một phần, tránh để người nghe hiểu lầm.",
+     "ex": {
+      "ja": "{料理|りょうり}ができないわけではないが、あまりしない。",
+      "vi": "Không hẳn là không biết nấu ăn, chỉ là ít nấu."
+     }
+    }
+   ],
+   "diff": [
+    "わけがない: nói khả năng, hoàn toàn không có. わけではない: chỉ không đúng hoàn toàn.",
+    "わけにはいかない: nói về hành động của mình, bị ràng buộc nên không thể làm."
+   ],
+   "quiz": [
+    {
+     "q": "{大事|だいじ}な{会議|かいぎ}があるから、{休|やす}む＿＿。",
+     "options": [
+      "わけにはいかない",
+      "わけではない",
+      "わけがない"
+     ],
+     "answer": 0,
+     "why": "Có trách nhiệm nên không thể nghỉ → わけにはいかない."
+    },
+    {
+     "q": "{毎日|まいにち}{遊|あそ}んでいる{彼|かれ}が、{試験|しけん}に{合格|ごうかく}できる＿＿。",
+     "options": [
+      "わけがない",
+      "わけにはいかない"
+     ],
+     "answer": 0,
+     "why": "Khẳng định không có khả năng đỗ → わけがない."
+    },
+    {
+     "q": "{甘|あま}い{物|もの}が{嫌|きら}いな＿＿が、{今|いま}は{食|た}べたくない。",
+     "options": [
+      "わけではない",
+      "わけがない",
+      "わけにはいかない"
+     ],
+     "answer": 0,
+     "why": "Không phải là ghét, chỉ là lúc này không muốn → わけではない."
+    }
+   ]
+  },
+  {
+   "id": "wari-nishitewa",
+   "level": "N3",
+   "title": "わりに, にしては, くせに",
+   "items": [
+    {
+     "id": "n3-warini",
+     "level": "N3",
+     "pattern": "〜わりに（は）",
+     "meaning": "so với … thì (không tương xứng)",
+     "use": "Đi với thứ có mức độ: tuổi, giá, độ khó… Dùng được với tính từ.",
+     "ex": {
+      "ja": "このレストランは{値段|ねだん}のわりにおいしい。",
+      "vi": "Nhà hàng này so với giá thì ngon."
+     }
+    },
+    {
+     "id": "n3-nishitewa",
+     "level": "N3",
+     "pattern": "〜にしては",
+     "meaning": "là … mà (khác với mức thường nghĩ)",
+     "use": "Đi với một điều cụ thể: 10歳, 外国人, 初めて… Ít dùng với tính từ.",
+     "ex": {
+      "ja": "{弟|おとうと}は10{歳|さい}にしては{背|せ}が{高|たか}い。",
+      "vi": "Em trai tôi mới 10 tuổi mà cao."
+     }
+    },
+    {
+     "id": "n3-kuseni",
+     "level": "N3",
+     "pattern": "〜くせに",
+     "meaning": "đã … lại còn, vậy mà",
+     "use": "Chê trách, bực bội. Chủ ngữ hai vế là một người.",
+     "ex": {
+      "ja": "{彼|かれ}は{何|なに}も{知|し}らないくせに、いつも{文句|もんく}を{言|い}う。",
+      "vi": "Anh ta chẳng biết gì mà lúc nào cũng phàn nàn."
+     }
+    }
+   ],
+   "diff": [
+    "わりに và にしては đều là đánh giá không như mức thường, khen hay chê đều được. Khác ở từ đứng trước: 年のわりに (tuổi nói chung), 10歳にしては (con số cụ thể).",
+    "くせに: không phải so sánh mà là trách móc."
+   ],
+   "quiz": [
+    {
+     "q": "{彼女|かのじょ}は{年|とし}＿＿{若|わか}く{見|み}える。",
+     "options": [
+      "のわりに",
+      "くせに"
+     ],
+     "answer": 0,
+     "why": "Trông trẻ so với tuổi, không phải chê trách; 年 là thước đo chung → のわりに."
+    },
+    {
+     "q": "{初|はじ}めて＿＿、よくできました。",
+     "options": [
+      "にしては",
+      "のくせに"
+     ],
+     "answer": 0,
+     "why": "Khen, khác với mức thường nghĩ của lần đầu → にしては."
+    },
+    {
+     "q": "{自分|じぶん}もできない＿＿、{人|ひと}の{失敗|しっぱい}を{笑|わら}うな。",
+     "options": [
+      "くせに",
+      "にしては"
+     ],
+     "answer": 0,
+     "why": "Trách móc → くせに."
+    }
+   ]
+  },
+  {
+   "id": "mama-ppanashi",
+   "level": "N3",
+   "title": "まま, っぱなし, ておく",
+   "items": [
+    {
+     "id": "n3-mama",
+     "level": "N3",
+     "pattern": "Vた／Nの ＋ まま",
+     "meaning": "để nguyên, cứ thế mà",
+     "use": "Giữ nguyên trạng thái rồi làm việc khác. Trung tính.",
+     "ex": {
+      "ja": "{眼鏡|めがね}をかけたまま{寝|ね}てしまった。",
+      "vi": "Tôi ngủ quên mà vẫn đeo kính."
+     }
+    },
+    {
+     "id": "n3-ppanashi",
+     "level": "N3",
+     "pattern": "Vます ＋ っぱなし",
+     "meaning": "để mặc; … suốt",
+     "use": "Bỏ mặc việc đáng ra phải làm tiếp (chê), hoặc một việc kéo dài mãi.",
+     "ex": {
+      "ja": "{窓|まど}を{開|あ}けっぱなしで{出|で}かけてしまった。",
+      "vi": "Tôi đi ra ngoài mà để cửa sổ mở toang."
+     }
+    },
+    {
+     "id": "n4-teoku-c",
+     "level": "N4",
+     "pattern": "Vて ＋ おく",
+     "meaning": "làm sẵn; cứ để vậy",
+     "use": "Có chủ ý, để chuẩn bị hoặc vì còn cần.",
+     "ex": {
+      "ja": "{暑|あつ}いから、{窓|まど}を{開|あ}けておいてください。",
+      "vi": "Trời nóng nên cứ để cửa sổ mở nhé."
+     }
+    }
+   ],
+   "diff": [
+    "Cùng là cửa sổ mở: 開けたまま chỉ tả trạng thái, 開けっぱなし có ý chê quên đóng, 開けておく là cố ý để mở.",
+    "Một việc kéo dài mệt mỏi (đứng suốt, nói suốt) thì dùng っぱなし: 立ちっぱなし."
+   ],
+   "quiz": [
+    {
+     "q": "{電車|でんしゃ}が{混|こ}んでいて、2{時間|じかん}{立|た}ち＿＿だった。",
+     "options": [
+      "っぱなし",
+      "まま"
+     ],
+     "answer": 0,
+     "why": "Vます (立ち) và ý đứng suốt → っぱなし."
+    },
+    {
+     "q": "この{魚|さかな}は{生|なま}の＿＿{食|た}べられます。",
+     "options": [
+      "まま",
+      "っぱなし"
+     ],
+     "answer": 0,
+     "why": "N ＋ の, giữ nguyên trạng thái sống → まま."
+    },
+    {
+     "q": "{友達|ともだち}が{来|く}るので、{飲|の}み{物|もの}を{冷|ひ}やして＿＿。",
+     "options": [
+      "おきます",
+      "しまいます"
+     ],
+     "answer": 0,
+     "why": "Chuẩn bị sẵn → ておく."
     }
    ]
   }

@@ -26,10 +26,20 @@ OUT = HERE / "ja" / "n3" / "data" / "grammar.json"
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dic")
+    ap.add_argument("--nhap", action="store_true", help="lấy cả bài đọc chưa duyệt, chỉ để xem thử trên máy")
     a = ap.parse_args()
     furi = Furi(a.dic)
 
     lessons = []
+    # bài đọc: chỉ đưa lên web bài có "duyet": true
+    readings = {k: r for k, r in json.loads((SRC.parent / "readings.json").read_text(encoding="utf-8")).items() if r["duyet"] or a.nhap}
+
+    def reading(key):
+        r = readings.get(key)
+        return r and {
+            "title": furi.ruby(r["title"]), "paragraphs": [furi.ruby(p) for p in r["paragraphs"]], "vi": r["vi"],
+            "questions": [{"q": furi.ruby(q["q"]), "options": [furi.ruby(o) for o in q["options"]], "answer": q["answer"], "vi": ""} for q in r["questions"]],
+        }
 
     def build(L, key, title, label):
         pts = []
@@ -41,7 +51,7 @@ def main():
                 "examples": [{"ja": furi.ruby(ja), "vi": vi} for ja, vi in p.get("e", [])],
                 "make": [],
             })
-        lessons.append({"key": key, "title": title, "intro": L.get("intro", ""), "points": pts, "reading": None, "drills": []})
+        lessons.append({"key": key, "title": title, "intro": L.get("intro", ""), "points": pts, "reading": reading(key), "drills": []})
 
     for wk in range(1, 7):
         days = json.loads((SRC / f"week{wk}.json").read_text(encoding="utf-8"))

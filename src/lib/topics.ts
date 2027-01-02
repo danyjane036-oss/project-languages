@@ -68,6 +68,21 @@ export interface SimilarGroup {
 }
 export const similarGroups = (similarRaw as { groups: SimilarGroup[] }).groups
 
+/** Nhóm so sánh chứa từng mẫu N3, để mở thẳng từ bài ngữ pháp: id nhóm → id các mẫu trong grammar.json. */
+const SIMILAR_POINTS: Record<string, string[]> = {
+  suiryou: ['n3-3-g1', 'n3-3-g2'],
+  'dake-shika': ['n3-7-g1', 'n3-7-g2'],
+  'ni-yotte': ['n3-8-g2', 'n3-8-g3', 'n3-8-g4', 'n3-25-g4'],
+  younisuru: ['n3-4-g1', 'n3-32-g2'],
+  uchini: ['n3-33-g4', 'n3-37-g1'],
+  'hazu-wake': ['n3-15-g2', 'n3-34-g1'],
+  'wake-ganai': ['n3-34-g2', 'n3-34-g3', 'n3-34-g4'],
+  'wari-nishitewa': ['n3-14-g2', 'n3-19-g2', 'n3-19-g3'],
+  'mama-ppanashi': ['n3-17-g2', 'n3-17-g3'],
+}
+const similarByPoint = new Map(Object.entries(SIMILAR_POINTS).flatMap(([g, ids]) => ids.map((id) => [id, g] as const)))
+export const similarOf = (pointId: string) => similarGroups.find((g) => g.id === similarByPoint.get(pointId))
+
 /** Tự động từ / tha động từ của một từ (chữ gốc), để ghi thêm trong cột Loại từ. */
 const jitaMap = new Map<string, JiTa>()
 for (const g of jitadou.groups)

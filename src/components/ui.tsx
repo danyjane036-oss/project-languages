@@ -116,7 +116,9 @@ function markRanges(plain: string, words: WordMark[]): (Pos | null)[] {
   for (const w of [...words].sort((a, b) => b.form.length - a.form.length)) {
     let i = plain.indexOf(w.form)
     while (i >= 0) {
-      const free = m.slice(i, i + w.form.length).every((x) => !x)
+      // một chữ kanji đứng sát kanji khác là từ khác (上 của 上る không phải 上手)
+      const inOther = w.form.length === 1 && /[一-鿿々]/.test(plain[i + 1] ?? '')
+      const free = !inOther && m.slice(i, i + w.form.length).every((x) => !x)
       if (free) for (let k = i; k < i + w.form.length; k++) m[k] = w.pos
       i = plain.indexOf(w.form, i + w.form.length)
     }

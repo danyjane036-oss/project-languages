@@ -295,7 +295,8 @@
 "meaning": "trở nên (có thể) …",
 "form": "V-る／thể khả năng + ようになる ・ V-なく + なる",
 "explain": [
-"Biểu thị sự thay đổi năng lực hay thói quen theo thời gian."
+"Biểu thị sự thay đổi năng lực hay thói quen theo thời gian.",
+"V-るようになっている: được thiết kế để tự … (máy móc, đồ vật)."
 ],
 "notes": [],
 "dm": "Soumatome N3 · Tuần 1 Ngày 4",
@@ -336,7 +337,7 @@
 "vi": "Như mọi người đã biết, từ năm sau nội dung thi sẽ thay đổi."
 },
 {
-"ja": "ここに{書|か}いてあるように、{木曜|もくよう}{日|ひ}は{午前|ごぜん}{中|ちゅう}だけです。",
+"ja": "ここに{書|か}いてあるように、{木曜日|もくようび}は{午前|ごぜん}{中|ちゅう}だけです。",
 "vi": "Như ghi ở đây, thứ năm chỉ học buổi sáng."
 }
 ],
@@ -459,7 +460,7 @@
 "vi": "Con chó không chịu ăn chút nào."
 },
 {
-"ja": "{彼|かれ}は{自分|じぶん}のことを{何|なん}も{話|はな}そうとしない。",
+"ja": "{彼|かれ}は{自分|じぶん}のことを{何|なに}も{話|はな}そうとしない。",
 "vi": "Anh ấy không chịu kể gì về bản thân."
 }
 ],
@@ -758,7 +759,7 @@
 "vi": "Tôi quên béng việc gọi điện cho anh Tanaka."
 },
 {
-"ja": "{日曜|にちよう}{日|ひ}に{混|こ}んだところへ{行|い}くのはあまり{好|す}きじゃない。",
+"ja": "{日曜日|にちようび}に{混|こ}んだところへ{行|い}くのはあまり{好|す}きじゃない。",
 "vi": "Tôi không thích đi chỗ đông vào chủ nhật lắm."
 }
 ],
@@ -863,7 +864,7 @@
 "examples": [
 {
 "ja": "{今日|きょう}は{涼|すず}しいというより{寒|さむ}いくらいだ。",
-"vi": "Hôm nay nói mát thì đúng hơn là lạnh."
+"vi": "Hôm nay phải nói là lạnh thì đúng hơn là mát."
 },
 {
 "ja": "{前|まえ}の{車|くるま}は{遅|おそ}すぎて、{走|はし}るというより{歩|ある}いているようだ。",
@@ -1103,11 +1104,13 @@
 "id": "n3-14-g2",
 "pattern": "～にしては",
 "meaning": "so với (là) … thì (bất ngờ)",
-"form": "V／A (thường) ・ N + にしては",
+"form": "V／Aい (thường) ・ Aな／N (bỏ だ) + にしては",
 "explain": [
 "Kết quả khác với điều thường nghĩ về N (ngạc nhiên)."
 ],
-"notes": [],
+"notes": [
+"Hay đi với N, V; với tính từ thì thường dùng わりに."
+],
 "dm": "Soumatome N3 · Tuần 3 Ngày 2",
 "examples": [
 {
@@ -1125,7 +1128,7 @@
 "id": "n3-14-g3",
 "pattern": "～にしても",
 "meaning": "dù là … đi nữa thì cũng",
-"form": "V／A (thường) ・ N + にしても ・ それにしても",
+"form": "V／Aい (thường) ・ Aな／N (bỏ だ) + にしても ・ それにしても",
 "explain": [
 "Thừa nhận vế trước nhưng vẫn có ý kiến khác.",
 "それにしても: dù vậy đi nữa thì…"
@@ -1202,10 +1205,10 @@
 {
 "id": "n3-15-g2",
 "pattern": "～はずだ／～はずがない",
-"meaning": "chắc chắn là … / không thể nào …",
+"meaning": "chắc là …, đáng lẽ phải … / không thể nào …",
 "form": "V／Aい (thường) ・ Aな + な ・ N + の + はずだ／はずがない",
 "explain": [
-"Suy luận có căn cứ.",
+"はずだ: suy luận có căn cứ nên khá tin, nhưng chưa kiểm chứng.",
 "はずがない = phủ định mạnh (＝わけがない)."
 ],
 "notes": [
@@ -1215,7 +1218,7 @@
 "examples": [
 {
 "ja": "{田中|たなか}さんは{今|いま}{旅行|りょこう}{中|ちゅう}だから、{家|いえ}にいないはずだ。",
-"vi": "Anh Tanaka đang đi du lịch nên chắc chắn không ở nhà."
+"vi": "Anh Tanaka đang đi du lịch nên chắc là không ở nhà."
 },
 {
 "ja": "まじめな{彼|かれ}が{無断|むだん}で{休|やす}むはずがない。",
@@ -1464,7 +1467,7 @@
 "vi": "Có chuyện muốn nói riêng hai người."
 },
 {
-"ja": "{彼|かれ}に{会|あ}ったのは{一|いち}{回|かい}きりです。",
+"ja": "{彼|かれ}に{会|あ}ったのは{一回|いっかい}きりです。",
 "vi": "Tôi mới gặp anh ấy đúng một lần."
 }
 ],
@@ -1483,7 +1486,7 @@
 "id": "n3-18-g1",
 "pattern": "Aい／Aな／V-たい + がる",
 "meaning": "(người khác) tỏ ra …, muốn …",
-"form": "Aい (bỏ い)／Aな + がる ・ V-た (bỏ い) + がる",
+"form": "Aい (bỏ い)／Aな + がる ・ V-たい (bỏ い) + がる",
 "explain": [
 "Diễn tả cảm xúc, mong muốn của ngôi 2, 3 qua biểu hiện bên ngoài."
 ],
@@ -1590,7 +1593,7 @@
 "dm": "Soumatome N3 · Tuần 4 Ngày 1",
 "examples": [
 {
-"ja": "{彼|かれ}は{年|ねん}のわりに{若|わか}く{見|み}える。",
+"ja": "{彼|かれ}は{年|とし}のわりに{若|わか}く{見|み}える。",
 "vi": "Anh ấy trông trẻ so với tuổi."
 },
 {
@@ -1701,7 +1704,7 @@
 "id": "n3-20-g3",
 "pattern": "～かわりに",
 "meaning": "thay cho …; đổi lại …",
-"form": "V／A (thường) ・ N + の + かわりに ・ そのかわり",
+"form": "V／Aい (thường) ・ Aな + な ・ N + の + かわりに ・ そのかわり",
 "explain": [
 "Thay thế một thứ bằng thứ khác, hoặc trao đổi ngang nhau."
 ],
@@ -1927,7 +1930,7 @@
 "id": "n3-22-g4",
 "pattern": "どんなに／何度 ～ことか",
 "meaning": "… biết bao!",
-"form": "どんなに／どれだけ／何度 + V／A (thường) + ことか",
+"form": "どんなに／どれだけ／何度 + V／Aい (thường) ・ Aな + な + ことか",
 "explain": [
 "Câu cảm thán, nhấn mạnh cảm xúc."
 ],
@@ -1958,7 +1961,7 @@
 "id": "n3-23-g1",
 "pattern": "～っけ",
 "meaning": "… nhỉ? (hỏi lại điều đã quên)",
-"form": "V-た ・ Aかった ・ Aな／N + だった + っけ",
+"form": "V-た ・ Aかった ・ Aな／N + だ／だった + っけ",
 "explain": [
 "Văn nói, tự hỏi hoặc hỏi lại người nghe."
 ],
@@ -2026,7 +2029,7 @@
 "id": "n3-23-g4",
 "pattern": "～んだもん／もの",
 "meaning": "vì … mà (biện minh, nũng nịu)",
-"form": "(thể thường) + んだもん",
+"form": "V／Aい (thường) ・ Aな／N + な + んだもん",
 "explain": [
 "Văn nói thân mật, đưa lý do kiểu bào chữa."
 ],
@@ -2220,7 +2223,7 @@
 "id": "n3-25-g4",
 "pattern": "N に対して／に対する N",
 "meaning": "đối với …; trái ngược với …",
-"form": "N + に対して ・ (thể thường) + のに対して",
+"form": "N + に対して ・ V／Aい (thường) ・ Aな／N + な + のに対して",
 "explain": [
 "Đối tượng của thái độ, hành động.",
 "Hoặc đối lập hai sự việc."
@@ -2288,7 +2291,7 @@
 "vi": "Nhiều quá, ăn không hết."
 },
 {
-"ja": "{長|なが}い{小説|しょうせつ}を2{日|か}で{読|よ}みきった。",
+"ja": "{長|なが}い{小説|しょうせつ}を{2日|ふつか}で{読|よ}みきった。",
 "vi": "Đọc xong cuốn tiểu thuyết dài trong 2 ngày."
 }
 ],
@@ -2419,7 +2422,7 @@
 "id": "n3-27-g4",
 "pattern": "～かな（あ）",
 "meaning": "… không biết nhỉ?",
-"form": "(thể thường) + かな ・ V-ないかな = mong …",
+"form": "V／Aい (thường) ・ Aな／N (bỏ だ) + かな ・ V-ないかな = mong …",
 "explain": [
 "Tự hỏi; ～ないかな thể hiện mong đợi."
 ],
@@ -2431,7 +2434,7 @@
 "vi": "Xe buýt mau đến đi chứ."
 },
 {
-"ja": "{今日|きょう}は{富士|ふじ}{山|やま}が{見|み}えるかなあ。",
+"ja": "{今日|きょう}は{富士山|ふじさん}が{見|み}えるかなあ。",
 "vi": "Hôm nay có thấy núi Phú Sĩ không nhỉ."
 }
 ],
@@ -2458,7 +2461,7 @@
 "dm": "Soumatome N3 · Tuần 5 Ngày 4",
 "examples": [
 {
-"ja": "{映画|えいが}が{始|はじ}まるまで30{分|ぶん}ある。",
+"ja": "{映画|えいが}が{始|はじ}まるまで30{分|ぷん}ある。",
 "vi": "Còn 30 phút nữa phim mới bắt đầu."
 },
 {
@@ -2571,7 +2574,7 @@
 "id": "n3-29-g2",
 "pattern": "もしかすると／もしかしたら ～かもしれない",
 "meaning": "biết đâu …, có thể …",
-"form": "もしかすると + (thể thường) + かもしれない",
+"form": "もしかすると + V／Aい (thường) ・ Aな／N (bỏ だ) + かもしれない",
 "explain": [
 "Khả năng thấp."
 ],
@@ -2722,7 +2725,7 @@
 "dm": "Soumatome N3 · Tuần 5 Ngày 6",
 "examples": [
 {
-"ja": "{明日|あした}は{試験|しけん}でしょう？{頑張|がんば}ってね。ところで、{来週|らいしゅう}の{月曜|げつよう}{日|ひ}は{空|あ}いてる？",
+"ja": "{明日|あした}は{試験|しけん}でしょう？{頑張|がんば}ってね。ところで、{来週|らいしゅう}の{月曜日|げつようび}は{空|あ}いてる？",
 "vi": "Mai thi phải không? Cố lên nhé. À mà thứ hai tuần sau rảnh không?"
 },
 {
@@ -2759,7 +2762,7 @@
 "vi": "Nếu anh ấy không phải giám đốc, công ty có lẽ đã phá sản."
 },
 {
-"ja": "もし{留学|りゅうがく}しなかったなら、{今|いま}ごろ{国|こく}で{働|はたら}いているだろう。",
+"ja": "もし{留学|りゅうがく}しなかったなら、{今|いま}ごろ{国|くに}で{働|はたら}いているだろう。",
 "vi": "Nếu không du học, giờ này chắc tôi đang làm việc ở nước nhà."
 }
 ],
@@ -2860,7 +2863,7 @@
 "vi": "Tôi quyết định mai đi mua sắm."
 },
 {
-"ja": "{毎朝|まいあさ}30{分|ふん}ジョギングすることにしている。",
+"ja": "{毎朝|まいあさ}30{分|ぷん}ジョギングすることにしている。",
 "vi": "Tôi giữ lệ chạy bộ 30 phút mỗi sáng."
 }
 ],
@@ -2880,7 +2883,7 @@
 "dm": "Soumatome N3 · Tuần 6 Ngày 2",
 "examples": [
 {
-"ja": "ピアノは{弾|ひ}けることは{弾|はじ}けますが、{上手|じょうず}ではありません。",
+"ja": "ピアノは{弾|ひ}けることは{弾|ひ}けますが、{上手|じょうず}ではありません。",
 "vi": "Piano thì biết đánh, nhưng không giỏi."
 },
 {
@@ -2904,7 +2907,7 @@
 "dm": "Soumatome N3 · Tuần 6 Ngày 2",
 "examples": [
 {
-"ja": "{鶏肉|けいにく}は{食|た}べないことはないですが、あまり{好|す}きではありません。",
+"ja": "{鶏肉|とりにく}は{食|た}べないことはないですが、あまり{好|す}きではありません。",
 "vi": "Thịt gà không phải không ăn, nhưng không thích lắm."
 },
 {
@@ -2953,7 +2956,7 @@
 "meaning": "suýt nữa thì …",
 "form": "もう少しで + V-る + ところだった",
 "explain": [
-"Việc xấu gần xảy ra nhưng đã không xảy ra."
+"Việc suýt xảy ra nhưng cuối cùng không xảy ra (thường là việc xấu, cũng có khi là việc mong muốn)."
 ],
 "notes": [],
 "dm": "Soumatome N3 · Tuần 6 Ngày 3",
@@ -3233,7 +3236,7 @@
 "dm": "Soumatome N3 · Tuần 6 Ngày 6",
 "examples": [
 {
-"ja": "レタスを{一つ|ひとつ}とトマトを{三つ|みっつ}ください。それと、ピーマンも{一|ひと}{袋|ふくろ}。",
+"ja": "レタスを{一|ひと}つとトマトを{三|みっ}つください。それと、ピーマンも{一|ひと}{袋|ふくろ}。",
 "vi": "Cho tôi một cây xà lách và ba quả cà chua. Với lại một túi ớt chuông."
 },
 {
@@ -3294,7 +3297,7 @@
 {
 "key": "N3:37",
 "title": "Shinkanzen bổ sung · Thời gian, điều kiện",
-"intro": "Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば.",
+"intro": "Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば, ところに／ところへ.",
 "points": [
 {
 "id": "n3-37-g1",
@@ -3303,7 +3306,7 @@
 "form": "V-る・V-ている・V-ない ・ N の + 間（に）",
 "explain": [
 "間: vế sau kéo dài suốt cùng khoảng thời gian, kết thúc cùng lúc.",
-"間に: vế sau xảy ra một lần trong khoảng đó, thường là việc của người khác."
+"間に: vế sau xảy ra một lần trong khoảng đó, có thể là việc của mình hoặc của người khác."
 ],
 "notes": [
 "Shinkanzen bài 1: so sánh với うちに (tranh thủ trước khi trạng thái hết)."
@@ -3422,12 +3425,36 @@
 "dm": "Shinkanzen N3",
 "examples": [
 {
-"ja": "{君|きみ}さえそばにいれば、ほかには{何|なん}もいらない。",
+"ja": "{君|きみ}さえそばにいれば、ほかには{何|なに}もいらない。",
 "vi": "Chỉ cần em ở bên, anh không cần gì khác."
 },
 {
 "ja": "この{薬|くすり}を{飲|の}みさえすれば、すぐ{治|なお}りますよ。",
 "vi": "Chỉ cần uống thuốc này là khỏi ngay."
+}
+],
+"make": []
+},
+{
+"id": "n3-37-g7",
+"pattern": "～ところに／ところへ",
+"meaning": "đúng lúc … thì (có việc khác xảy đến)",
+"form": "V-る／V-ている／V-た + ところに／ところへ",
+"explain": [
+"Đang ở đúng thời điểm đó thì người khác đến hoặc việc khác xảy ra, làm thay đổi tình hình."
+],
+"notes": [
+"ところを + 見られる／見つかる: bị bắt gặp đúng lúc (xem mẫu ところだ ở trên)."
+],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "{出|で}かけようとしているところに、{友達|ともだち}が{来|き}た。",
+"vi": "Đúng lúc tôi định ra ngoài thì bạn đến."
+},
+{
+"ja": "{電話|でんわ}をかけようと{思|おも}っていたところへ、{彼|かれ}から{電話|でんわ}が{来|き}た。",
+"vi": "Đúng lúc tôi đang định gọi thì anh ấy gọi đến."
 }
 ],
 "make": []
@@ -3438,8 +3465,8 @@
 },
 {
 "key": "N3:38",
-"title": "Shinkanzen bổ sung · So sánh, nguyên nhân",
-"intro": "くらいなら, に限る, 反面, 一方で, ため(に) (nguyên nhân).",
+"title": "Shinkanzen bổ sung · So sánh, nguyên nhân, cảm xúc",
+"intro": "くらいなら, に限る, 反面, 一方で, ため(に) (nguyên nhân), ことから, ものだから, ずにはいられない.",
 "points": [
 {
 "id": "n3-38-g1",
@@ -3549,6 +3576,77 @@
 {
 "ja": "{大雪|おおゆき}のため、{電車|でんしゃ}が{止|と}まっている。",
 "vi": "Do tuyết lớn, tàu đang ngừng chạy."
+}
+],
+"make": []
+},
+{
+"id": "n3-38-g6",
+"pattern": "～ことから",
+"meaning": "vì (có dấu hiệu, đặc điểm) … nên …",
+"form": "V／Aい (thường) ・ Aな + な／である ・ N + である + ことから",
+"explain": [
+"Nêu căn cứ để suy đoán, hoặc lý do đặt tên. Văn viết."
+],
+"notes": [],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "{道|みち}がぬれていることから、{昨夜|さくや}{雨|あめ}が{降|ふ}ったことが{分|わ}かる。",
+"vi": "Vì đường ướt nên biết là đêm qua trời mưa."
+},
+{
+"ja": "{形|かたち}が{眼鏡|めがね}に{似|に}ていることから、この{橋|はし}は「{眼鏡|めがね}{橋|ばし}」と{呼|よ}ばれている。",
+"vi": "Vì hình dáng giống cái kính nên cây cầu này được gọi là 'cầu mắt kính'."
+}
+],
+"make": []
+},
+{
+"id": "n3-38-g7",
+"pattern": "～ものだから",
+"meaning": "(tại) vì … nên",
+"form": "V／Aい (thường) ・ Aな／N + な + ものだから",
+"explain": [
+"Giải thích lý do của mình như lời phân trần, xin thông cảm.",
+"Vế sau không dùng mệnh lệnh, nhờ vả, rủ rê."
+],
+"notes": [
+"Nói thân mật: もんだから. So với んだもん (tuần 4): ものだから lịch sự hơn, không nũng nịu."
+],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "{道|みち}が{混|こ}んでいたものだから、{遅|おく}れてしまいました。",
+"vi": "Tại đường đông nên tôi đến muộn mất."
+},
+{
+"ja": "{日本|にほん}は{初|はじ}めてなものだから、まだ{何|なに}も{分|わ}かりません。",
+"vi": "Vì lần đầu đến Nhật nên tôi chưa biết gì cả."
+}
+],
+"make": []
+},
+{
+"id": "n3-38-g8",
+"pattern": "V-ずにはいられない／V-ないではいられない",
+"meaning": "không thể không …, không nhịn được mà …",
+"form": "V-ない (bỏ ない) + ずにはいられない ・ V-ない + ではいられない ・ する → せずにはいられない",
+"explain": [
+"Cảm xúc hoặc phản xạ tự nhiên, muốn kìm cũng không được."
+],
+"notes": [
+"Chủ ngữ là người nói; nói về người khác thì thêm ようだ, らしい… ở cuối."
+],
+"dm": "Shinkanzen N3",
+"examples": [
+{
+"ja": "この{曲|きょく}を{聞|き}くと、{踊|おど}らずにはいられない。",
+"vi": "Nghe bài này là tôi không thể không nhảy."
+},
+{
+"ja": "{彼|かれ}の{話|はなし}がおかしくて、{笑|わら}わないではいられなかった。",
+"vi": "Chuyện anh ấy kể buồn cười quá, tôi không nhịn được cười."
 }
 ],
 "make": []
