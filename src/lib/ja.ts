@@ -8,6 +8,7 @@ import flagsRaw from '../data/ja/flags.json'
 import posRaw from '../data/ja/pos.json'
 import { toVerb, type Verb } from './conjugate'
 import type { WordEdit } from './db'
+import { themJa } from './them'
 
 export type Level = 'N5' | 'N4' | 'N3'
 
@@ -72,7 +73,8 @@ export interface Flag {
   note: string
 }
 
-export const vocab = vocabRaw as Word[]
+// gồm cả bài tự thêm ở bai-tu-them/nhat
+export const vocab = [...(vocabRaw as Word[]), ...themJa.words]
 export const topics = topicsRaw as { id: string; name: string; words: Omit<Word, 'level' | 'lesson' | 'type' | 'group'>[] }[]
 export const kanji = kanjiRaw as Record<string, KanjiInfo>
 export const kanjiGroups = groupsRaw as KanjiGroup[]
@@ -194,7 +196,7 @@ export const KANJI_RE = /[一-鿿々]/g
 export type Pos = 'n' | 'v' | 'a' | 'd'
 const posMap = posRaw as Record<string, string>
 export const posOf = (id: string): Pos => {
-  const p = posMap[id]
+  const p = posMap[id] ?? themJa.pos[id]
   return p === 'n' || p === 'v' || p === 'a' ? p : 'd'
 }
 export const POS_TEXT: Record<Pos, string> = { n: 'text-pos-n', v: 'text-pos-v', a: 'text-pos-a', d: 'text-pos-d' }
