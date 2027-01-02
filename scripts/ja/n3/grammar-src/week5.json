@@ -10,7 +10,7 @@
 {"p":"N に比べて／V の に比べて","m":"so với …","f":"N + に比べて ・ V-る + のに比べて",
 "x":["So sánh hai sự vật."],
 "e":[["今年の試験は去年に比べて易しくなった。","Đề năm nay dễ hơn so với năm ngoái."],["店で買うのに比べて、ネットは便利だ。","So với mua ở cửa hàng thì mua mạng tiện hơn."]]},
-{"p":"N に対して／に対する N","m":"đối với …; trái ngược với …","f":"N + に対して ・ (thể thường) + のに対して",
+{"p":"N に対して／に対する N","m":"đối với …; trái ngược với …","f":"N + に対して ・ V／Aい (thường) ・ Aな／N + な + のに対して",
 "x":["Đối tượng của thái độ, hành động.","Hoặc đối lập hai sự việc."],
 "n":["Shinkanzen: に対して so sánh hai vấn đề khác nhau; 反面 là hai mặt của CÙNG một vấn đề (xem phần bổ sung)."],
 "e":[["田中先生は学生に対して厳しい。","Thầy Tanaka nghiêm khắc với học sinh."],["兄がまじめなのに対して、弟は遊んでばかりいる。","Trái với anh trai chăm chỉ, em trai toàn chơi."]]}
@@ -42,7 +42,7 @@
 {"p":"～ば／たら ～のに","m":"giá mà … thì đã … (tiếc)","f":"V-ば／V-たら ～ + のに",
 "x":["Tiếc vì thực tế ngược lại."],
 "e":[["君も来ればよかったのに。","Giá mà cậu cũng đến thì hay."],["安かったら、買うのに。","Rẻ thì tôi đã mua rồi."]]},
-{"p":"～かな（あ）","m":"… không biết nhỉ?","f":"(thể thường) + かな ・ V-ないかな = mong …",
+{"p":"～かな（あ）","m":"… không biết nhỉ?","f":"V／Aい (thường) ・ Aな／N (bỏ だ) + かな ・ V-ないかな = mong …",
 "x":["Tự hỏi; ～ないかな thể hiện mong đợi."],
 "e":[["バス、早く来ないかな。","Xe buýt mau đến đi chứ."],["今日は富士山が見えるかなあ。","Hôm nay có thấy núi Phú Sĩ không nhỉ."]]}
 ]},
@@ -67,7 +67,7 @@
 "x":["Nhấn mạnh giả định, kết quả không đổi."],
 "n":["Shinkanzen: dù giả định đó thành thật thì cũng không liên quan."],
 "e":[["たとえ反対されても、留学します。","Cho dù bị phản đối, tôi vẫn đi du học."],["たとえ元気じゃなくても、家族には元気だと書く。","Dù không khỏe, tôi vẫn viết cho gia đình là khỏe."]]},
-{"p":"もしかすると／もしかしたら ～かもしれない","m":"biết đâu …, có thể …","f":"もしかすると + (thể thường) + かもしれない",
+{"p":"もしかすると／もしかしたら ～かもしれない","m":"biết đâu …, có thể …","f":"もしかすると + V／Aい (thường) ・ Aな／N (bỏ だ) + かもしれない",
 "x":["Khả năng thấp."],
 "e":[["もしかすると、彼の話はうそかもしれない。","Biết đâu chuyện anh ấy nói là bịa."],["もしかしたら、明日は行けないかもしれません。","Có thể mai tôi không đi được."]]},
 {"p":"必ずしも ～とは限らない","m":"không hẳn …, chưa chắc …","f":"必ずしも + (thể thường) + とは限らない",

@@ -14879,7 +14879,8 @@
 "meaning": "trở nên (có thể) …",
 "form": "V-る／thể khả năng + ようになる ・ V-なく + なる",
 "explain": [
-"Biểu thị sự thay đổi năng lực hay thói quen theo thời gian."
+"Biểu thị sự thay đổi năng lực hay thói quen theo thời gian.",
+"V-るようになっている: được thiết kế để tự … (máy móc, đồ vật)."
 ],
 "notes": [],
 "dm": "Soumatome N3 · Tuần 1 Ngày 4",
@@ -15447,7 +15448,7 @@
 "examples": [
 {
 "ja": "{今日|きょう}は{涼|すず}しいというより{寒|さむ}いくらいだ。",
-"vi": "Hôm nay nói mát thì đúng hơn là lạnh."
+"vi": "Hôm nay phải nói là lạnh thì đúng hơn là mát."
 },
 {
 "ja": "{前|まえ}の{車|くるま}は{遅|おそ}すぎて、{走|はし}るというより{歩|ある}いているようだ。",
@@ -15687,7 +15688,7 @@
 "id": "n3-14-g2",
 "pattern": "～にしては",
 "meaning": "so với (là) … thì (bất ngờ)",
-"form": "V／A (thường) ・ N + にしては",
+"form": "V／Aい (thường) ・ Aな／N (bỏ だ) + にしては",
 "explain": [
 "Kết quả khác với điều thường nghĩ về N (ngạc nhiên)."
 ],
@@ -15709,7 +15710,7 @@
 "id": "n3-14-g3",
 "pattern": "～にしても",
 "meaning": "dù là … đi nữa thì cũng",
-"form": "V／A (thường) ・ N + にしても ・ それにしても",
+"form": "V／Aい (thường) ・ Aな／N (bỏ だ) + にしても ・ それにしても",
 "explain": [
 "Thừa nhận vế trước nhưng vẫn có ý kiến khác.",
 "それにしても: dù vậy đi nữa thì…"
@@ -15786,10 +15787,10 @@
 {
 "id": "n3-15-g2",
 "pattern": "～はずだ／～はずがない",
-"meaning": "chắc chắn là … / không thể nào …",
+"meaning": "chắc là …, đáng lẽ phải … / không thể nào …",
 "form": "V／Aい (thường) ・ Aな + な ・ N + の + はずだ／はずがない",
 "explain": [
-"Suy luận có căn cứ.",
+"はずだ: suy luận có căn cứ nên khá tin, nhưng chưa kiểm chứng.",
 "はずがない = phủ định mạnh (＝わけがない)."
 ],
 "notes": [
@@ -15799,7 +15800,7 @@
 "examples": [
 {
 "ja": "{田中|たなか}さんは{今|いま}{旅行|りょこう}{中|ちゅう}だから、{家|いえ}にいないはずだ。",
-"vi": "Anh Tanaka đang đi du lịch nên chắc chắn không ở nhà."
+"vi": "Anh Tanaka đang đi du lịch nên chắc là không ở nhà."
 },
 {
 "ja": "まじめな{彼|かれ}が{無断|むだん}で{休|やす}むはずがない。",
@@ -16067,7 +16068,7 @@
 "id": "n3-18-g1",
 "pattern": "Aい／Aな／V-たい + がる",
 "meaning": "(người khác) tỏ ra …, muốn …",
-"form": "Aい (bỏ い)／Aな + がる ・ V-た (bỏ い) + がる",
+"form": "Aい (bỏ い)／Aな + がる ・ V-たい (bỏ い) + がる",
 "explain": [
 "Diễn tả cảm xúc, mong muốn của ngôi 2, 3 qua biểu hiện bên ngoài."
 ],
@@ -16285,7 +16286,7 @@
 "id": "n3-20-g3",
 "pattern": "～かわりに",
 "meaning": "thay cho …; đổi lại …",
-"form": "V／A (thường) ・ N + の + かわりに ・ そのかわり",
+"form": "V／Aい (thường) ・ Aな + な ・ N + の + かわりに ・ そのかわり",
 "explain": [
 "Thay thế một thứ bằng thứ khác, hoặc trao đổi ngang nhau."
 ],
@@ -16511,7 +16512,7 @@
 "id": "n3-22-g4",
 "pattern": "どんなに／何度 ～ことか",
 "meaning": "… biết bao!",
-"form": "どんなに／どれだけ／何度 + V／A (thường) + ことか",
+"form": "どんなに／どれだけ／何度 + V／Aい (thường) ・ Aな + な + ことか",
 "explain": [
 "Câu cảm thán, nhấn mạnh cảm xúc."
 ],
@@ -16542,7 +16543,7 @@
 "id": "n3-23-g1",
 "pattern": "～っけ",
 "meaning": "… nhỉ? (hỏi lại điều đã quên)",
-"form": "V-た ・ Aかった ・ Aな／N + だった + っけ",
+"form": "V-た ・ Aかった ・ Aな／N + だ／だった + っけ",
 "explain": [
 "Văn nói, tự hỏi hoặc hỏi lại người nghe."
 ],
@@ -16610,7 +16611,7 @@
 "id": "n3-23-g4",
 "pattern": "～んだもん／もの",
 "meaning": "vì … mà (biện minh, nũng nịu)",
-"form": "(thể thường) + んだもん",
+"form": "V／Aい (thường) ・ Aな／N + な + んだもん",
 "explain": [
 "Văn nói thân mật, đưa lý do kiểu bào chữa."
 ],
@@ -16804,7 +16805,7 @@
 "id": "n3-25-g4",
 "pattern": "N に対して／に対する N",
 "meaning": "đối với …; trái ngược với …",
-"form": "N + に対して ・ (thể thường) + のに対して",
+"form": "N + に対して ・ V／Aい (thường) ・ Aな／N + な + のに対して",
 "explain": [
 "Đối tượng của thái độ, hành động.",
 "Hoặc đối lập hai sự việc."
@@ -17003,7 +17004,7 @@
 "id": "n3-27-g4",
 "pattern": "～かな（あ）",
 "meaning": "… không biết nhỉ?",
-"form": "(thể thường) + かな ・ V-ないかな = mong …",
+"form": "V／Aい (thường) ・ Aな／N (bỏ だ) + かな ・ V-ないかな = mong …",
 "explain": [
 "Tự hỏi; ～ないかな thể hiện mong đợi."
 ],
@@ -17155,7 +17156,7 @@
 "id": "n3-29-g2",
 "pattern": "もしかすると／もしかしたら ～かもしれない",
 "meaning": "biết đâu …, có thể …",
-"form": "もしかすると + (thể thường) + かもしれない",
+"form": "もしかすると + V／Aい (thường) ・ Aな／N (bỏ だ) + かもしれない",
 "explain": [
 "Khả năng thấp."
 ],
@@ -17537,7 +17538,7 @@
 "meaning": "suýt nữa thì …",
 "form": "もう少しで + V-る + ところだった",
 "explain": [
-"Việc xấu gần xảy ra nhưng đã không xảy ra."
+"Việc suýt xảy ra nhưng cuối cùng không xảy ra (thường là việc xấu, cũng có khi là việc mong muốn)."
 ],
 "notes": [],
 "dm": "Soumatome N3 · Tuần 6 Ngày 3",
@@ -17887,7 +17888,7 @@
 "form": "V-る・V-ている・V-ない ・ N の + 間（に）",
 "explain": [
 "間: vế sau kéo dài suốt cùng khoảng thời gian, kết thúc cùng lúc.",
-"間に: vế sau xảy ra một lần trong khoảng đó, thường là việc của người khác."
+"間に: vế sau xảy ra một lần trong khoảng đó, có thể là việc của mình hoặc của người khác."
 ],
 "notes": [
 "Shinkanzen bài 1: so sánh với うちに (tranh thủ trước khi trạng thái hết)."

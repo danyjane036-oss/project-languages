@@ -2,7 +2,7 @@
 {"title":"Shinkanzen bổ sung · Thời gian, điều kiện","intro":"Những mẫu Shinkanzen có mà Soumatome không dạy riêng: あいだ／あいだに, てからでないと, るところ／ているところ, (の)なら, ては, さえ～ば.",
 "points":[
 {"p":"～あいだ／～あいだに","m":"trong suốt lúc … / trong lúc … thì","f":"V-る・V-ている・V-ない ・ N の + 間（に）",
-"x":["間: vế sau kéo dài suốt cùng khoảng thời gian, kết thúc cùng lúc.","間に: vế sau xảy ra một lần trong khoảng đó, thường là việc của người khác."],
+"x":["間: vế sau kéo dài suốt cùng khoảng thời gian, kết thúc cùng lúc.","間に: vế sau xảy ra một lần trong khoảng đó, có thể là việc của mình hoặc của người khác."],
 "n":["Shinkanzen bài 1: so sánh với うちに (tranh thủ trước khi trạng thái hết)."],
 "e":[["旅行で留守の間、犬の世話をお願いできる？","Trong lúc tôi đi du lịch, nhờ bạn trông chó được không?"],["寝ている間に、泥棒が入った。","Trong lúc tôi ngủ, trộm đã vào nhà."]]},
 {"p":"V-て + からでないと／からでなければ","m":"nếu chưa … thì không thể …","f":"V-て + からでないと + (phủ định／khó)",
