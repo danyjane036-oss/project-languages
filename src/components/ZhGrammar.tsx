@@ -1,4 +1,5 @@
 import { type ReactNode } from 'react'
+import { BookNote, usePointPages } from './BookNote'
 import { Card } from './ui'
 import { ExtraTag, PinyinOptions, PlayButton, ZhSentence, useKnownHanzi, useZhPrefs } from './zh'
 import { POS_LABEL, POS_TEXT, type Pos } from '../lib/ja'
@@ -7,12 +8,14 @@ import type { ZhFormGroup, ZhGrammarPoint } from '../lib/zh'
 const GROUP_BG: Record<ZhFormGroup['tone'], string> = { mint: 'bg-mint', sky: 'bg-sky', sun: 'bg-sun', pink: 'bg-pink' }
 
 /** Ngữ pháp của một bài tiếng Trung, trình bày như bên tiếng Nhật (JaGrammar.tsx). */
-export function ZhGrammarList({ points }: { points: ZhGrammarPoint[] }) {
+export function ZhGrammarList({ points, n, level }: { points: ZhGrammarPoint[]; n: number; level: number }) {
+  const pages = usePointPages(n)
   const known = useKnownHanzi()
   const { pinyin, toneColor } = useZhPrefs()
   const hasExamples = points.some((g) => g.examples.length > 0)
   return (
     <Card className="text-grammar flex flex-col px-6 py-3 sm:px-8">
+      <BookNote key={n} n={n} level={level} />
       {!points.length && (
         <div className="my-4 rounded-[20px] border-2 border-dashed border-line px-5 py-8 text-center text-sm text-muted">Sách không có điểm ngữ pháp ở bài này.</div>
       )}
@@ -28,6 +31,7 @@ export function ZhGrammarList({ points }: { points: ZhGrammarPoint[] }) {
           {g.book && (
             <span className="text-xs font-bold text-muted">
               Trong sách: <span className="font-zh">{g.book}</span>
+              {pages[i] && `, trang ${pages[i]}`}
             </span>
           )}
           {g.forms && <FormGroups groups={g.forms} />}

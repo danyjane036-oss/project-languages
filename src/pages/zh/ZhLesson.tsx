@@ -486,7 +486,7 @@ function ReadingCard({ reading, showExtra }: { reading: ZhReading; showExtra: bo
 function GrammarTab({ lesson, done, onToggle }: { lesson: Lesson; done: boolean; onToggle: (v: boolean) => void }) {
   return (
     <>
-      <ZhGrammarList points={lesson.grammar} />
+      <ZhGrammarList points={lesson.grammar} n={lesson.n} level={lesson.level} />
       <Card className="flex px-8 py-5">
         <Done done={done} onToggle={onToggle} label={done ? 'Đã xong ngữ pháp' : 'Đánh dấu đã xong ngữ pháp (+10)'} />
       </Card>
