@@ -1,0 +1,191 @@
+# Tiêu đề, nghĩa ngắn và khung cấu trúc của từng điểm ngữ pháp, theo đúng thứ tự trong lessons*.json.
+# số bài|tiêu đề|nghĩa|khung ;; khung …   Khung: + khẳng định, - phủ định, ? câu hỏi, = nhóm khác (=Nhãn: …)
+# Chỗ trống viết trong [ ]: [N] [V] [A] hoặc [n:người] [v:…] [a:…] [d:…]
+2|汉语的基本语序|trật tự câu cơ bản|+[n:Chủ ngữ] [V] [n:tân ngữ];;-[n:Chủ ngữ] 不 [V] [n:tân ngữ];;?[n:Chủ ngữ] [V] 什么？
+3|是|là|+[N1] 是 [N2];;-[N1] 不是 [N2]
+3|的|của|+[N1] 的 [N2]
+3|吗|… phải không? … à?|?[d:Câu kể] 吗？
+4|有|có|+[N1] 有 [N2];;-[N1] 没有 [N2]
+4|一、二、三…|cách đọc số|+=Dưới 100: [d:số] 十 [d:số];;=Từ 100: [d:số] 千 [d:số] 百 [d:số] 十 [d:số]
+4|呢（1）|còn … thì sao?|?[d:Câu kể]，[N] 呢？
+4|个、口…|lượng từ|+[d:Số] [d:lượng từ] [N]
+5|月、号、星期|nói ngày tháng, thứ|+… 月 … 号，星期 …
+5|今天星期天|danh từ làm vị ngữ|+[N1] [N2];;-[N1] 不是 [N2]
+5|会|biết (làm gì)|+会 [V];;-不会 [V];;?会 [V] 吗？
+6|想|muốn, định|+想 [V];;-不想 [V]
+6|去…买…|đi … để …, đi bằng …|+=Để làm gì: 去 [n:nơi chốn] [V];;=Bằng gì: 坐 [n:xe] 去 [n:nơi chốn]
+6|怎么|làm thế nào|?怎么 [V]？
+7|点、分、半|nói giờ|+[d:buổi] … 点 … 分;;=Rưỡi: … 点半
+7|吧（1）|… nhé, … đi|+[d:Câu] 吧。
+7|时间 + 动词|từ chỉ thời gian đứng trước động từ|+[n:Chủ ngữ] [d:thời gian] [V];;=Phó từ: [n:Chủ ngữ] 也 / 还 / 都 [V]
+7|呢（2）|nhấn mạnh việc đang có|+(还) [V] … 呢。
+8|上、下、里、外|trên, dưới, trong, ngoài|+[N] 上 / 下 / 里 / 外
+8|在|ở, tại|+在 [n:nơi chốn] [V]
+8|能|có thể|+能 [V];;-不能 [V];;?能 [V] 吗？
+9|有（存现句）|ở … có …|+[n:Nơi chốn] 有 [N];;-[n:Nơi chốn] 没有 [N]
+9|时间 + 在… + 动词|lúc nào, ở đâu, làm gì|+[n:Chủ ngữ] [d:thời gian] 在 [n:nơi chốn] [V]
+9|第|thứ (số thứ tự)|+第 [d:số] [d:lượng từ] [N]
+10|块、元|nói giá tiền|+[d:số] 块 (元);;?多少钱？
+10|很 + 形容词|tính từ làm vị ngữ|+[N] 很 / 真 / 非常 [A];;-[N] 不 [A]
+10|怎么样|thế nào?|?[N] 怎么样？
+11|A 不 A|… hay không?|?[V] 不 [V]？;;?[A] 不 [A]？;;?有没有 [N]？
+11|在 / 正在|đang|+在 / 正在 [V] (呢);;-没在 [V]
+11|要|muốn, cần, định|+要 [V];;-不想 [V]
+12|下雨了|câu không có chủ ngữ|+下雨 / 下雪 了
+12|了（1）|… rồi|+[d:Câu] 了。;;-没 [V]
+12|太……了|… quá, … lắm|+太 [A] 了
+13|可以|có thể, được phép|+可以 [V];;-不可以 [V];;?可以 [V] 吗？
+13|一下|một chút, thử|+[V] 一下
+13|给|đưa cho (ai cái gì)|+给 [n:người] [n:vật]
+14|了（2）|đã làm xong|+[V] 了 [d:số lượng] [N];;-没 [V] [N]
+14|离合词|động từ ly hợp|+=Bình thường: [V][n:tân ngữ];;=Tách ra: [V] 了 [d:số lượng] [n:tân ngữ]
+14|都|đều|+[n:Chủ ngữ] 都 [V] / [A]
+15|……，还 / 也……|… và còn / cũng …|+[d:Vế 1]，还 / 也 [d:vế 2]
+16|吧（2）|chắc là … nhỉ?|?[d:Câu kể] 吧？
+16|是……的|nhấn mạnh lúc nào, ở đâu, cách nào|+是 [d:lúc nào / ở đâu / cách nào] [V] 的;;-不是 … [V] 的
+16|请 / 让 / 叫|mời, bảo, để (ai làm gì)|+请 / 让 / 叫 [n:người] [V]
+17|还是……吧|hay là … đi|+还是 [V] 吧
+17|多|hơn (con số)|+=Số tròn: [d:二十] 多 [d:lượng từ] [N];;=Số lẻ: [d:三] [d:lượng từ] 多 ([N])
+17|……的 + 名词|cụm dài bổ nghĩa cho danh từ|+[V] 的 [N];;=Có chủ ngữ: [n:chủ ngữ] [V] 的 [N]
+18|完、懂、到、好…|bổ ngữ kết quả|+[V] [d:kết quả] (了);;-没 [V] [d:kết quả];;?[V] [d:kết quả] 了吗？
+18|看看、休息休息|lặp động từ: làm một chút|+=1 âm tiết: 看看 / 看一看;;=2 âm tiết: 休息休息;;=Ly hợp: 说说话
+18|看了看|lặp động từ: việc đã làm|+=1 âm tiết: 看了看;;=2 âm tiết: 介绍了一下;;=Ly hợp: 说了说话
+19|过|đã từng|+[V] 过 [N];;-没 [V] 过 [N];;?[V] 过 [N] 吗？
+19|因为……，所以……|vì … nên …|+因为 [d:lý do]，所以 [d:kết quả]
+19|红色的|cái màu đỏ (bỏ danh từ)|+[A] 的;;+[N] 的;;+[V] 的
+20|来 / 去|về phía này / phía kia|+=Lại gần: 上 / 下 / 进 / 出 / 回 来;;=Ra xa: 上 / 下 / 进 / 出 / 回 去
+20|回家去|đặt tân ngữ với 来 / 去|+=Nơi chốn: [V] [n:nơi chốn] 来 / 去;;=Đồ vật: [V] 来 [n:vật] / [V] [n:vật] 来
+20|都……了|đã … rồi|+都 [d:thời gian / số lượng] 了
+21|大大的、高高兴兴|lặp tính từ|+=1 âm tiết: 大大的;;=2 âm tiết: 高高兴兴的
+21|什么的|… v.v., đại loại thế|+[N1]、[N2] 什么的
+21|地|một cách …|+[A] 地 [V]
+22|一……就……|vừa … là …, hễ … là …|+一 [V1] 就 [V2]
+22|得（1）|làm … thế nào|+[V] 得 (很) [A];;-[V] 得不 [A];;?[V] 得怎么样？
+22|得（2）|có thêm tân ngữ|+=Lặp động từ: [V] [N] [V] 得 [A];;=Đưa lên trước: [N] [V] 得 [A]
+23|比（1）|hơn|+[N1] 比 [N2] [A]
+23|比（2）更 / 还|còn … hơn|+[N1] 比 [N2] 更 / 还 [A]
+23|虽然……，但是……|tuy … nhưng …|+虽然 [d:vế 1]，但是 [d:vế 2]
+24|没有（比较）|không … bằng|-[N1] 没有 [N2] (这么 / 那么) [A];;?[N1] 有 [N2] [A] 吗？
+24|离|cách|+[N1] 离 [N2] 远 / 近;;=Con số: [N1] 离 [N2] 有 [d:khoảng cách]
+24|时量补语（1）|làm trong bao lâu|+[V] (了) [d:khoảng thời gian]
+25|主谓谓语句|A thì có phần B thế nào|+[n:Chủ ngữ lớn] [n:chủ ngữ nhỏ] [A] / [V]
+25|还是|hay (là)?|?(是) [d:A] 还是 [d:B]？
+25|要 / 快要 / 就要……了|sắp … rồi|+要 / 快 / 快要 [V] 了;;=Có mốc giờ: [d:thời gian] 就要 [V] 了
+26|着（1）|đang (kéo dài)|+[V] 着;;-没 [V] 着
+26|着（2）|đang (có tân ngữ)|+[V] 着 [N];;-没 [V] 着 [N];;?[V] 着 [N] 吗？
+26|最|nhất|+最 [A];;+最 喜欢 / 想 …
+27|比（4）多了 / 得多|hơn nhiều|+[N1] 比 [N2] [A] 多了 / 得多
+27|比（5）|so sánh cách làm|+[N1] 比 [N2] [V] 得 [A];;=Cách khác: [N1] [V] 得比 [N2] [A]
+27|比（6）|so sánh, động từ có tân ngữ|+=Đưa lên trước: [N1] [n:tân ngữ] [V] 得比 [N2] [A];;=Lặp động từ: [N1] [V] [n:tân ngữ] [V] 得比 [N2] [A]
+28|送给、拿给、卖给|tặng, đưa, bán cho|+[n:Chủ ngữ] 送 / 拿 / 卖 给 [n:người] [n:vật]
+28|比（7）|hơn bao nhiêu|+[N1] 比 [N2] [A] [d:số lượng]
+28|比（8）一点儿 / 一些|hơn một chút|+[N1] 比 [N2] [A] 一点儿 / 一些
+29|着（存现句）|ở … đang có …|+[n:Nơi chốn] [V] 着 [d:số lượng] [N]
+29|多……啊|… biết bao!|+多 [A] 啊！
+29|上来、进去、起来…|bổ ngữ xu hướng kép|+[V] 上 / 下 / 进 / 出 / 回 / 过 来 / 去;;=Có nơi chốn: [V] 进 [n:nơi chốn] 来 / 去
+30|次（1）|làm mấy lần|+[V] (过) [d:số] 次;;=Tên người, nơi: [V] 过 [d:số] 次 [N] / [V] 过 [N] [d:số] 次
+30|次（2）|vị trí của tân ngữ|+=Đồ vật: [V] [d:số] 次 [n:vật];;=Đại từ: [V] [n:đại từ] [d:số] 次
+30|有（2）|chừng, được, tới|+有 [d:số lượng];;-没有 [d:số lượng];;?有 [d:số lượng] 吗？
+31|看上去 / 看起来|trông có vẻ|+[N] 看上去 / 看起来 [A]
+31|哪儿、什么、谁（1）|đâu đó, gì đó, ai đó|+[V] (点儿) 什么;;+在哪儿 [V] 过
+31|多项定语|nhiều phần bổ nghĩa|+[n:của ai / ở đâu] [d:số lượng] [a:thế nào] 的 [N]
+32|又……又……|vừa … vừa …|+又 [A1] 又 [A2]
+32|哪儿、什么、谁（2）|bất cứ … cũng|+谁 / 什么 / 哪儿 都 [V];;-谁 / 什么 / 哪儿 都不 / 也不 [V]
+32|想吃什么就点什么|… nào thì … nấy|+[V1] 什么 就 [V2] 什么
+33|挺……的|khá, rất|+挺 [A] 的;;+挺 喜欢 / 想 … 的
+33|坏了|… chết đi được|+[A] 坏了
+33|就 / 才|sớm, nhanh / mãi mới|+=Sớm, nhanh: [d:thời gian] 就 [V] 了;;=Muộn, chậm: [d:thời gian] 才 [V]
+34|一……也 / 都不……|một … cũng không|-一 [d:lượng từ] [N] 也 / 都 不 / 没 [V];;-一点儿 也 / 都 不 [A]
+34|跟……一样|giống như|+[N1] 跟 [N2] 一样 ([A]);;-[N1] 跟 [N2] 不一样
+34|除了……（以外）|ngoài … ra|+=Loại trừ: 除了 [N] (以外)，… 都 …;;=Bổ sung: 除了 [N] (以外)，… 还 / 也 …
+35|得很|rất, lắm|+[A] 得很
+35|张张、天天、个个|mọi …, … nào cũng|+[d:lượng từ] [d:lượng từ] 都 [A] / [V]
+35|走过来一个人|có … xuất hiện / rời đi|+[n:Nơi chốn] [V] [d:xu hướng / kết quả] (了) [d:số lượng] [N]
+35|……了……就……|xong … là … ngay|+[V1] 了 [N] 就 [V2]
+36|该……了|đến lúc … rồi|+该 [V] 了
+36|如果……，就……|nếu … thì …|+如果 [d:điều kiện]，[n:chủ ngữ] 就 [V]
+36|越来越|càng ngày càng|+越来越 [A];;+越来越 喜欢 / 想 …
+37|V 着 V|làm … trong tư thế …|+[V1] 着 ([N]) [V2]
+37|不比|chẳng … hơn là mấy|-[N1] 不比 [N2] [A]
+37|极了|cực kỳ|+[A] 极了
+37|不但……，而且……|không những … mà còn …|+不但 [d:vế 1]，而且 [d:vế 2]
+38|下去|tiếp tục …|+[V] 下去;;+[A] 下去
+38|离合词（2）|bổ ngữ chen vào giữa|+[V] [d:bổ ngữ] [n:tân ngữ];;=Làm với ai: 跟 [n:người] 见面 / 结婚
+38|时量补语（2）|đã được bao lâu|+[V] ([N]) [d:khoảng thời gian] 了
+38|以前 / 以后|trước khi / sau khi|+=Trước: [V] 以前 / 前;;=Sau: [V] 以后 / 后
+39|为了|để, vì (mục đích)|+为了 [d:mục đích]，[d:việc làm]
+39|得 / 不（可能补语）|làm được / không được|+[V] 得 [d:kết quả];;-[V] 不 [d:kết quả];;?[V] 得 [d:kết quả] 吗？
+39|越……越……|càng … càng …|+越 [V] 越 [A];;+越 [A] 越 [A]
+40|把（1）|chuyển … đến đâu|+把 [n:vật] [V] 在 / 到 [n:nơi chốn];;-没 / 不 把 [n:vật] [V] 在 / 到 [n:nơi chốn]
+40|在……上 / 中 / 下|về mặt, trong, dưới|+=Về mặt: 在 [N] 上;;=Trong khi: 在 [N] 中;;=Nhờ, dưới: 在 [N] 下
+40|把（2）|chuyển … cho ai|+把 [n:vật] [V] 给 [n:người]
+41|还是 / 或者|hay / hoặc|?[d:A] 还是 [d:B]？;;+[d:A] 或者 [d:B]
+41|看来|xem ra|+看来，[d:nhận định]
+41|把（3）|làm cho … thế nào|+把 [n:vật] [V] [d:kết quả];;-没把 [n:vật] [V] [d:kết quả]
+41|对……来说|đối với … thì|+对 [n:người] 来说，[d:ý kiến]
+42|或者……，或者……|hoặc … hoặc …|+或者 [d:A]，或者 [d:B]
+42|起来|bắt đầu …, … lên|+[V] 起来;;+[A] 起来;;=Có tân ngữ: [V] 起 [N] 来
+42|就|chỉ, riêng|+=Số ít: 就 [V] [d:số lượng];;=Riêng ai: 就 [n:chủ ngữ] …
+42|下来|làm được đến cùng|+[V] 下来
+43|……的话，就……|nếu … thì …|+[d:điều kiện] 的话，就 [V]
+43|把（4）|bổ ngữ xu hướng, trạng thái|+=Xu hướng: 把 [n:vật] [V] 进来 / 上去;;=Trạng thái: 把 [n:vật] [V] 得 [A]
+43|一边……，一边……|vừa … vừa …|+一边 [V1]，一边 [V2]
+44|被|bị, được|+[n:Chủ ngữ] 被 ([n:người]) [V] [d:kết quả];;-[n:Chủ ngữ] 没被 ([n:người]) [V] [d:kết quả]
+44|先……，再 / 然后……|trước … rồi …|+先 [V1]，再 / 然后 [V2]
+44|……什么（啊）|… gì mà …|-[A] / [V] 什么 (啊)！
+45|根据|theo, dựa vào|+根据 [N]，…
+45|一个一个|từng … một|+一 [d:lượng từ] 一 [d:lượng từ] (地) [V]
+45|在……看来|theo cách nhìn của|+在 [n:người] 看来，…
+45|不一会儿|chẳng mấy chốc|+不一会儿，… 就 [V] 了
+46|一会儿……，一会儿……|lúc thì … lúc thì …|+一会儿 [V1]，一会儿 [V2]
+46|关于|về (chủ đề)|+关于 [N]，…;;=Bổ nghĩa: 关于 [N1] 的 [N2]
+46|一般来说|nói chung|+一般来说，…
+46|比（11）|làm nhiều hơn, sớm hơn…|+[N1] 比 [N2] 多 / 少 / 早 / 晚 [V] [d:số lượng]
+47|向|hướng về, từ (ai)|+向 [n:hướng / người] [V]
+47|不是……吗|chẳng phải … sao?|?不是 … 吗？
+47|……，更……|…, càng …|+[d:vế 1]，更 [d:vế 2];;-不 / 没 …，更不 / 更没 …
+47|只有……，才……|chỉ có … mới …|+只有 [d:điều kiện]，才 [V]
+48|七八、三四…|vài, khoảng|+[d:hai số liền nhau] [d:lượng từ] [N]
+48|刚才 / 刚刚|lúc nãy / vừa mới|+=Lúc nãy: 刚才 [n:chủ ngữ] [V];;=Vừa mới: [n:chủ ngữ] 刚刚 / 刚 [V]
+48|只要……，就……|chỉ cần … là …|+只要 [d:điều kiện]，就 [V]
+48|从……起|kể từ … trở đi|+从 [d:thời điểm] 起，…
+49|任何|bất kỳ|+任何 [N] 都 / 也 …
+49|要是……，就……|nếu … thì …|+要是 [d:điều kiện]，[n:chủ ngữ] 就 [V]
+49|随着|cùng với, theo đà|+随着 [n:sự thay đổi]，…
+49|一方面……，另一方面……|một mặt … mặt khác …|+一方面 [d:vế 1]，另一方面 [d:vế 2]
+50|就是了|… là được|+[V] 就是了
+50|不过|nhưng, có điều|+[d:vế 1]，不过 [d:vế 2]
+50|并|và; nhấn mạnh phủ định|+=Nối: [V1] 并 [V2];;=Nhấn mạnh: 并 不 / 没 [V]
+50|由于|do, bởi vì|+由于 [d:lý do]，(所以 / 因此) [d:kết quả]
+51|……是……，就是 / 不过……|… thì … đấy, nhưng …|+[A] 是 [A]，就是 / 不过 …
+51|不仅 / 不光……，还 / 而且……|không chỉ … mà còn …|+不仅 / 不光 [d:vế 1]，还 / 而且 [d:vế 2]
+51|甚至|thậm chí|+…，甚至 …
+51|于是|thế là|+[d:việc 1]，于是 [d:việc 2]
+52|得了 / 不了|làm nổi / không nổi|+[V] 得了;;-[V] 不了
+52|再说|hơn nữa|+[d:lý do 1]，再说 [d:lý do 2]
+52|既……，又 / 也……|vừa … vừa …|+既 [d:vế 1]，又 / 也 [d:vế 2]
+52|来得及 / 来不及|kịp / không kịp|+来得及 [V];;-来不及 [V]
+53|至少|ít nhất|+至少 [d:số lượng];;+至少 [V]
+53|够|đủ|+够 [V] / [N];;+够 [A] 的;;-不够 [A]
+53|各……各的|ai … việc nấy|+各 [V] 各的
+53|等|đợi đến khi|+等 [d:thời điểm / việc]，再 / 就 [V]
+54|厉害|dữ, ghê gớm|+[V] / [A] 得 (很) 厉害
+54|有什么（好）……的|có gì mà … đâu|-(没)有什么 (好) [V] / [A] 的
+54|偶尔|thỉnh thoảng|+偶尔 [V]
+54|好|để cho dễ …|+[d:việc 1]，好 [V]
+55|在……方面|về mặt|+在 [N] 方面
+55|既然……，就……|đã … thì …|+既然 [d:sự thật]，就 [V]
+55|拿……来说|lấy … mà nói|+拿 [N] 来说，…
+55|使|làm cho, khiến|+[N1] 使 [N2] [V] / [A]
+56|不管……，都 / 也……|dù … cũng …|+不管 [d:từ để hỏi / A 不 A]，都 / 也 …
+56|否则|nếu không thì|+[d:vế 1]，否则 [d:hậu quả]
+56|跟……相比|so với|+跟 [N] 相比，…
+56|有……有……|có … có …|+有 [N1] 有 [N2]
+57|不……也……|không … cũng …|+不 [V1] 也 [V2]
+57|尽管……，但是 / 可是……|mặc dù … nhưng …|+尽管 [d:vế 1]，但是 / 可是 [d:vế 2]
+57|此|này (văn viết)|+此 [N];;+此 [d:lượng từ]
+57|从来|từ trước đến nay|-从来 不 [V];;-从来 没 [V] 过
+58|说什么也得、怎么（着）也得|thế nào cũng phải|+说什么 / 怎么(着) 也得 [V]
+58|有的是|có khối, thiếu gì|+有的是 [N]
+58|而|mà, còn|+[A1] 而 [A2];;+[d:vế 1]，而 [d:vế 2]
+58|再次|lần nữa|+再次 [V]

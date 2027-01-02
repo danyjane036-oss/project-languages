@@ -36,7 +36,7 @@ python3 scripts/build_zh_data.py --hsk-repo <complete-hsk-vocabulary> --hanviet 
   --strokes <hanzi-writer-data> --audio <audio-cmn>/24k-abr --out src/data/zh --public public/zh
 ```
 
-HSK 1–3 chia bài theo giáo trình HSK mới (新HSK教程, chuẩn 3.0): 15, 15 và 18 bài (số toàn cục 1–48); chỉ lấy thứ tự bài, từ mới và tên điểm ngữ pháp, còn ví dụ, bài khoá, bài tập là tự soạn. Trên web, bài khoá, câu ví dụ, bài luyện và đoạn đọc của HSK 1–3 đang để trống (`BLANK_LEVELS` trong `build_zh_data.py`). Từ không có trong danh sách từ mới của sách có cột bản = T (nhãn "thêm"). Từ đổi cấp giữ id cũ trong `scripts/zh/word-ids.json` để không mất thẻ ôn.
+HSK 1–3 chia bài theo giáo trình HSK mới (新HSK教程, chuẩn 3.0): 15, 15 và 18 bài (số toàn cục 1–48). Điểm ngữ pháp khớp mục lục sách (40, 45 và 63 điểm), tên trong sách ở trường `book`; chỉ lấy thứ tự bài, từ mới và tên điểm ngữ pháp, còn ví dụ, bài khoá, bài tập là tự soạn. Trên web, bài khoá, câu ví dụ, bài luyện và đoạn đọc của HSK 1–3 đang để trống (`BLANK_LEVELS` trong `build_zh_data.py`). Từ không có trong danh sách từ mới của sách có cột bản = T (nhãn "thêm"). Từ đổi cấp giữ id cũ trong `scripts/zh/word-ids.json` để không mất thẻ ôn.
 
 Nghĩa tiếng Việt và cách chia bài nằm trong `scripts/zh/hsk1-vi.tsv`, `scripts/zh/hsk2-vi.tsv`, `scripts/zh/hsk3-vi.tsv`; ngữ pháp + bài luyện trong `scripts/zh/lessons.json` (HSK 1), `scripts/zh/lessons2.json` (HSK 2, bài số 16–30), `scripts/zh/lessons3.json` (HSK 3, bài số 31–48); bài khoá trong `scripts/zh/texts1.json`, `texts2.json`, `texts3.json`. Script tự tô màu từ mới của bài trong bài khoá và báo từ chưa học (thêm `--check`).
 

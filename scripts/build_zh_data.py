@@ -181,6 +181,28 @@ def sentence(zh: str) -> list[list[str]]:
 
 BLANK_LEVELS = {1, 2, 3}
 
+
+def grammar_forms():
+    """zh/grammar-forms.txt → {số bài: [{head, mean, forms}]}, theo thứ tự điểm ngữ pháp của bài."""
+    out = {}
+    for line in (HERE / "zh/grammar-forms.txt").read_text(encoding="utf-8").splitlines():
+        if not line or line[0] == "#":
+            continue
+        n, head, mean, body = line.split("|")
+        groups = []
+        for part in body.split(" ;; ") if " ;; " in body else body.split(";;"):
+            sign, rest = part[0], part[1:]
+            label, tone = {"+": ("Cấu trúc", "mint"), "-": ("Phủ định", "pink"), "?": ("Câu hỏi", "sky"), "=": ("", "sun")}[sign]
+            if sign == "=" or rest[0] == "=":
+                label, rest = rest.lstrip("=").split(": ", 1)
+            if groups and groups[-1]["label"] == label:
+                groups[-1]["lines"].append(rest)
+            else:
+                groups.append({"label": label, "tone": tone, "lines": [rest]})
+        out.setdefault(int(n), []).append({"head": head, "mean": mean, "forms": groups})
+    return out
+
+
 LEVELS = [
     # cấp, file nghĩa, file bài, file bài khoá, bài bắt đầu (số toàn cục), tiền tố id
     (1, "hsk1-vi.tsv", "lessons.json", "texts1.json", 0, "zh1-"),
@@ -319,10 +341,15 @@ def main():
             )
 
         # bài học
+        forms = grammar_forms()
         texts = json.loads((HERE / "zh" / tfile).read_text(encoding="utf-8"))
         for L in json.loads((HERE / "zh" / lfile).read_text(encoding="utf-8")):
             L["level"] = lv
             L["local"] = L["n"] - off
+            fs = forms.get(L["n"], [])
+            assert len(fs) == len(L["grammar"]), f"bài {L['n']}: grammar-forms.txt có {len(fs)} điểm, bài có {len(L['grammar'])}"
+            for g, f in zip(L["grammar"], fs):
+                g.update(f)
             for g in L["grammar"]:
                 g["examples"] = [{"zh": zh, "vi": vi, "py": sentence(zh)} for zh, vi in g["examples"]]
             for i, e in enumerate(L["exercises"]):

@@ -4,23 +4,7 @@
 "zh": "AI小语，你好！",
 "title": "Chào Tiểu Ngữ AI!",
 "topic": "Chào hỏi, cảm ơn, tạm biệt",
-"grammar": [
-{
-"pattern": "你好 / 您好",
-"explain": "Câu chào dùng mọi lúc. 您 là dạng lịch sự của 你, dùng với người lớn tuổi, khách, thầy cô. Đáp lại bằng chính câu đó.",
-"examples": []
-},
-{
-"pattern": "Người + 们 (số nhiều)",
-"explain": "Thêm 们 sau từ chỉ người để chỉ số nhiều: 你们 các bạn, 同学们 các bạn học. 大家 đã có nghĩa là mọi người nên không thêm 们.",
-"examples": []
-},
-{
-"pattern": "谢谢 — 不客气",
-"explain": "谢谢 = cảm ơn, có thể thêm người được cảm ơn ở sau: 谢谢您. Đáp lại bằng 不客气 = không có gì.",
-"examples": []
-}
-],
+"grammar": [],
 "exercises": [],
 "level": 1,
 "local": 1,
@@ -66,19 +50,35 @@
 "topic": "Hỏi tên, xin lỗi, làm quen",
 "grammar": [
 {
-"pattern": "A 是 B / A 不是 B",
-"explain": "是 = là, nối hai danh từ. Phủ định thêm 不 trước 是.",
-"examples": []
+"book": "汉语的基本语序",
+"pattern": "Chủ ngữ + động từ + tân ngữ",
+"explain": "Trật tự câu cơ bản giống tiếng Việt: ai, làm gì, cái gì: 我叫李文 (tôi tên là Lý Văn). Câu hỏi giữ nguyên trật tự, từ để hỏi đứng đúng chỗ của câu trả lời: 你叫什么名字. Các từ như 不, 也, 很 đứng trước động từ, tính từ.",
+"examples": [],
+"head": "汉语的基本语序",
+"mean": "trật tự câu cơ bản",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Chủ ngữ] [V] [n:tân ngữ]"
+]
 },
 {
-"pattern": "你叫什么名字？",
-"explain": "叫 = tên là. 什么 = gì, đứng đúng chỗ của câu trả lời, không đảo lên đầu câu.",
-"examples": []
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[n:Chủ ngữ] 不 [V] [n:tân ngữ]"
+]
 },
 {
-"pattern": "Chủ ngữ + 很 + tính từ; 也",
-"explain": "Câu có tính từ làm vị ngữ thường cần 很 đứng trước (không nhất thiết dịch là \"rất\"), không dùng 是. 也 = cũng, đứng trước 很, 是 và động từ.",
-"examples": []
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[n:Chủ ngữ] [V] 什么？"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -136,19 +136,62 @@
 "topic": "Quốc tịch, bạn bè, hỏi thăm qua điện thoại",
 "grammar": [
 {
-"pattern": "Câu + 吗？",
-"explain": "Thêm 吗 vào cuối câu kể là thành câu hỏi có/không, trật tự từ giữ nguyên.",
-"examples": []
+"book": "“是”字句",
+"pattern": "A 是 B / A 不是 B",
+"explain": "是 = là, nói người hoặc vật là ai, là gì, thuộc nhóm nào. Phủ định thêm 不 trước 是.",
+"examples": [],
+"head": "是",
+"mean": "là",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 是 [N2]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[N1] 不是 [N2]"
+]
+}
+]
+},
+{
+"book": "结构助词“的”",
 "pattern": "A 的 B",
 "explain": "A 的 B = B của A. Với người thân và bạn bè thường bỏ 的: 我姐姐, 我们老师.",
-"examples": []
+"examples": [],
+"head": "的",
+"mean": "của",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 的 [N2]"
+]
+}
+]
 },
 {
-"pattern": "谁 / 哪",
-"explain": "谁 = ai, 哪 = nào. Đặt đúng chỗ của câu trả lời. Hỏi quốc tịch: 哪国人.",
-"examples": []
+"book": "用“吗”的是非问句",
+"pattern": "Câu + 吗？",
+"explain": "Thêm 吗 vào cuối câu kể là thành câu hỏi có/không, trật tự từ giữ nguyên.",
+"examples": [],
+"head": "吗",
+"mean": "… phải không? … à?",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[d:Câu kể] 吗？"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -208,24 +251,86 @@
 "topic": "Gia đình, tuổi, số đếm",
 "grammar": [
 {
+"book": "“有”字句（1）",
 "pattern": "有 / 没有",
 "explain": "有 = có. Phủ định luôn là 没有, không nói 不有.",
-"examples": []
+"examples": [],
+"head": "有",
+"mean": "có",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 有 [N2]"
+]
 },
 {
-"pattern": "Số + lượng từ + danh từ",
-"explain": "Giữa số và danh từ phải có lượng từ. 个 dùng chung nhất, 口 dùng cho số người trong nhà. Trước lượng từ dùng 两, không dùng 二.",
-"examples": []
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[N1] 没有 [N2]"
+]
+}
+]
 },
 {
-"pattern": "几 / 多少 / 多大",
-"explain": "几 hỏi số nhỏ (thường dưới 10) và cần lượng từ; 多少 hỏi số bất kỳ. Hỏi tuổi trẻ con: 几岁; hỏi tuổi người lớn: 多大.",
-"examples": []
+"book": "数字的表达",
+"pattern": "Cách đọc số",
+"explain": "Số từ 11 đến 99 ghép như tiếng Việt: 十二 (12), 二十 (20), 三十五 (35). 百 = trăm, 千 = nghìn; số 0 ở giữa đọc 零: 二百零八 (208). Số 2 khi đếm và trong số thứ tự là 二, trước lượng từ là 两: 两个.",
+"examples": [],
+"head": "一、二、三…",
+"mean": "cách đọc số",
+"forms": [
+{
+"label": "Dưới 100",
+"tone": "mint",
+"lines": [
+"[d:số] 十 [d:số]"
+]
 },
 {
+"label": "Từ 100",
+"tone": "sun",
+"lines": [
+"[d:số] 千 [d:số] 百 [d:số] 十 [d:số]"
+]
+}
+]
+},
+{
+"book": "语气助词“呢”（1）",
 "pattern": "…呢？",
 "explain": "Hỏi lại đúng câu vừa nói cho người khác: còn … thì sao?",
-"examples": []
+"examples": [],
+"head": "呢（1）",
+"mean": "còn … thì sao?",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[d:Câu kể]，[N] 呢？"
+]
+}
+]
+},
+{
+"book": "名量词和名量结构",
+"pattern": "Số + lượng từ + danh từ",
+"explain": "Giữa số và danh từ phải có lượng từ. 个 dùng chung nhất, 口 dùng cho số người trong nhà. Trước lượng từ dùng 两, không dùng 二.",
+"examples": [],
+"head": "个、口…",
+"mean": "lượng từ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:Số] [d:lượng từ] [N]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -308,19 +413,76 @@
 "topic": "Ngày tháng, việc nhà, đồ ăn",
 "grammar": [
 {
+"book": "时间的表达（1）",
 "pattern": "… 月 … 号，星期 …",
 "explain": "Trật tự ngày tháng từ lớn đến bé: tháng, ngày, thứ. 号 dùng khi nói, 日 dùng khi viết. Thứ Hai là 星期一, Chủ nhật là 星期日 hoặc 星期天.",
-"examples": []
+"examples": [],
+"head": "月、号、星期",
+"mean": "nói ngày tháng, thứ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"… 月 … 号，星期 …"
+]
+}
+]
 },
 {
+"book": "名词谓语句",
 "pattern": "Danh từ làm vị ngữ",
 "explain": "Nói ngày, tuổi, giá tiền thì không cần 是: 今天星期天. Phủ định thì phải thêm 是: 今天不是星期天.",
-"examples": []
+"examples": [],
+"head": "今天星期天",
+"mean": "danh từ làm vị ngữ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] [N2]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[N1] 不是 [N2]"
+]
+}
+]
+},
+{
+"book": "能愿动词“会”",
 "pattern": "会 + động từ",
 "explain": "会 = biết làm (nhờ học mà có). Phủ định: 不会.",
-"examples": []
+"examples": [],
+"head": "会",
+"mean": "biết (làm gì)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"会 [V]"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不会 [V]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"会 [V] 吗？"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -387,24 +549,69 @@
 "topic": "Số điện thoại, đi siêu thị, ăn uống",
 "grammar": [
 {
+"book": "能愿动词“想”",
 "pattern": "想 + động từ",
 "explain": "想 = muốn, định (làm gì). Phủ định: 不想.",
-"examples": []
+"examples": [],
+"head": "想",
+"mean": "muốn, định",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"想 [V]"
+]
 },
 {
-"pattern": "去 + nơi chốn + động từ",
-"explain": "Hai động từ nói theo thứ tự xảy ra: đi đâu trước, làm gì sau.",
-"examples": []
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不想 [V]"
+]
+}
+]
 },
 {
+"book": "连动句（1）",
+"pattern": "Động từ 1 + (tân ngữ) + động từ 2",
+"explain": "Hai động từ cùng một chủ ngữ nói liền nhau theo thứ tự xảy ra. Thường là đi đâu để làm gì: 去超市买东西; hoặc đi bằng gì: 坐出租车去.",
+"examples": [],
+"head": "去…买…",
+"mean": "đi … để …, đi bằng …",
+"forms": [
+{
+"label": "Để làm gì",
+"tone": "mint",
+"lines": [
+"去 [n:nơi chốn] [V]"
+]
+},
+{
+"label": "Bằng gì",
+"tone": "sun",
+"lines": [
+"坐 [n:xe] 去 [n:nơi chốn]"
+]
+}
+]
+},
+{
+"book": "疑问代词“怎么”",
 "pattern": "怎么 + động từ",
 "explain": "Hỏi cách làm: làm thế nào.",
-"examples": []
-},
+"examples": [],
+"head": "怎么",
+"mean": "làm thế nào",
+"forms": [
 {
-"pattern": "Số điện thoại",
-"explain": "Đọc từng chữ số. Số 1 trong dãy số thường đọc là yāo. Hỏi bằng 多少.",
-"examples": []
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"怎么 [V]？"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -471,19 +678,86 @@
 "topic": "Giờ giấc, hẹn gặp",
 "grammar": [
 {
-"pattern": "… 点 … 分 / 半",
-"explain": "Nói giờ: 点 = giờ, 分 = phút, 半 = rưỡi. Buổi nói trước giờ: 下午三点.",
-"examples": []
+"book": "时间的表达（2）",
+"pattern": "… 点 … 分 / 半; 上午, 下午, 晚上",
+"explain": "点 = giờ, 分 = phút, 半 = rưỡi. Có thể bỏ 分, trừ khi đúng 10 phút (十分); dưới 10 phút thì đọc thêm 零. Buổi nói trước giờ: 下午三点.",
+"examples": [],
+"head": "点、分、半",
+"mean": "nói giờ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:buổi] … 点 … 分"
+]
 },
 {
-"pattern": "Thời gian đứng trước động từ",
-"explain": "Từ chỉ thời gian đặt trước hoặc sau chủ ngữ, nhưng luôn trước động từ; không để cuối câu như tiếng Việt.",
-"examples": []
+"label": "Rưỡi",
+"tone": "sun",
+"lines": [
+"… 点半"
+]
+}
+]
 },
 {
-"pattern": "… 吧 / … 呢",
-"explain": "吧 cuối câu để rủ hoặc đề nghị: … nhé, … đi. 呢 cuối câu cho biết việc đang diễn ra hoặc nhấn mạnh tình trạng hiện tại.",
-"examples": []
+"book": "语气助词“吧”（1）",
+"pattern": "… 吧",
+"explain": "吧 cuối câu để rủ, đề nghị, khuyên hoặc nhờ nhẹ nhàng: … nhé, … đi.",
+"examples": [],
+"head": "吧（1）",
+"mean": "… nhé, … đi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:Câu] 吧。"
+]
+}
+]
+},
+{
+"book": "副词、时间词语作状语的位置",
+"pattern": "Phó từ, thời gian + động từ",
+"explain": "Phó từ (也, 还, 都…) và từ chỉ thời gian đứng trước động từ hoặc tính từ, không để cuối câu như tiếng Việt. Từ chỉ thời gian có thể đặt trước hoặc sau chủ ngữ.",
+"examples": [],
+"head": "时间 + 动词",
+"mean": "từ chỉ thời gian đứng trước động từ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Chủ ngữ] [d:thời gian] [V]"
+]
+},
+{
+"label": "Phó từ",
+"tone": "sun",
+"lines": [
+"[n:Chủ ngữ] 也 / 还 / 都 [V]"
+]
+}
+]
+},
+{
+"book": "语气助词“呢”（2）",
+"pattern": "… 呢 (câu kể)",
+"explain": "呢 cuối câu kể để khẳng định, nhấn mạnh tình trạng đang có hoặc việc đang diễn ra; hay đi với 还.",
+"examples": [],
+"head": "呢（2）",
+"mean": "nhấn mạnh việc đang có",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"(还) [V] … 呢。"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -543,19 +817,69 @@
 "topic": "Vị trí, nơi làm việc",
 "grammar": [
 {
-"pattern": "A 在 + nơi chốn",
-"explain": "A ở đâu. Từ chỉ vị trí đứng sau danh từ: 桌子下 dưới bàn, 房间里 trong phòng, 学校外 ngoài trường.",
-"examples": []
+"book": "方位词",
+"pattern": "Danh từ + 上 / 下 / 里 / 外",
+"explain": "Từ chỉ vị trí đứng sau danh từ, ngược với tiếng Việt: 桌子下 dưới bàn, 房间里 trong phòng, 学校外 ngoài trường.",
+"examples": [],
+"head": "上、下、里、外",
+"mean": "trên, dưới, trong, ngoài",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N] 上 / 下 / 里 / 外"
+]
+}
+]
 },
 {
+"book": "介词“在”",
 "pattern": "在 + nơi chốn + động từ",
 "explain": "Nơi xảy ra hành động đứng trước động từ, khác với tiếng Việt.",
-"examples": []
+"examples": [],
+"head": "在",
+"mean": "ở, tại",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"在 [n:nơi chốn] [V]"
+]
+}
+]
 },
 {
+"book": "能愿动词“能”",
 "pattern": "能 + động từ",
 "explain": "能 = có thể (có khả năng, điều kiện cho phép). Phủ định: 不能.",
-"examples": []
+"examples": [],
+"head": "能",
+"mean": "có thể",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"能 [V]"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不能 [V]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"能 [V] 吗？"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -607,19 +931,62 @@
 "topic": "Đồ đạc trong nhà, học và chơi",
 "grammar": [
 {
+"book": "存现句（1）",
 "pattern": "Nơi chốn + 有 + vật",
 "explain": "Ở đâu có cái gì (vật chưa xác định). So sánh: 书在桌子上 = quyển sách (đã biết) ở trên bàn.",
-"examples": []
+"examples": [],
+"head": "有（存现句）",
+"mean": "ở … có …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Nơi chốn] 有 [N]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[n:Nơi chốn] 没有 [N]"
+]
+}
+]
+},
+{
+"book": "时间词语和处所词语同时作状语的顺序",
 "pattern": "Thời gian + 在 nơi chốn + động từ",
 "explain": "Thứ tự: ai, lúc nào, ở đâu, làm gì.",
-"examples": []
+"examples": [],
+"head": "时间 + 在… + 动词",
+"mean": "lúc nào, ở đâu, làm gì",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Chủ ngữ] [d:thời gian] 在 [n:nơi chốn] [V]"
+]
+}
+]
 },
 {
+"book": "表示序数的“第”",
 "pattern": "第 + số",
 "explain": "第 đứng trước số đếm để chỉ thứ tự: 第一 thứ nhất, 第二 thứ hai. Vẫn cần lượng từ trước danh từ.",
-"examples": []
+"examples": [],
+"head": "第",
+"mean": "thứ (số thứ tự)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"第 [d:số] [d:lượng từ] [N]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -670,19 +1037,69 @@
 "topic": "Mua sắm, giá tiền",
 "grammar": [
 {
+"book": "钱数的表达",
 "pattern": "Nói giá tiền",
 "explain": "Khi nói dùng 块, khi viết dùng 元. Hỏi giá: 多少钱. Giá theo đơn vị: 一斤五块 = năm đồng một cân (nửa kilô).",
-"examples": []
+"examples": [],
+"head": "块、元",
+"mean": "nói giá tiền",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:số] 块 (元)"
+]
 },
 {
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"多少钱？"
+]
+}
+]
+},
+{
+"book": "形容词谓语句",
 "pattern": "Tính từ làm vị ngữ",
 "explain": "Tính từ đi thẳng sau chủ ngữ, có 很, 真, 太, 不… ở trước, không dùng 是.",
-"examples": []
+"examples": [],
+"head": "很 + 形容词",
+"mean": "tính từ làm vị ngữ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N] 很 / 真 / 非常 [A]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[N] 不 [A]"
+]
+}
+]
+},
+{
+"book": "疑问代词“怎么样”",
 "pattern": "… 怎么样？",
 "explain": "Hỏi ý kiến hoặc tình trạng: thế nào?",
-"examples": []
+"examples": [],
+"head": "怎么样",
+"mean": "thế nào?",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[N] 怎么样？"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -749,19 +1166,71 @@
 "topic": "Đang làm gì, trường học",
 "grammar": [
 {
+"book": "正反问",
 "pattern": "A 不 A (câu hỏi chính phản)",
 "explain": "Lặp lại động từ hoặc tính từ với 不 ở giữa để hỏi có hay không; cuối câu không thêm 吗. Với 有 thì hỏi 有没有.",
-"examples": []
+"examples": [],
+"head": "A 不 A",
+"mean": "… hay không?",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[V] 不 [V]？",
+"[A] 不 [A]？",
+"有没有 [N]？"
+]
+}
+]
 },
 {
+"book": "时间副词“在 / 正在”",
 "pattern": "在 / 正在 + động từ (+ 呢)",
 "explain": "Việc đang diễn ra. 正在 nhấn mạnh đúng lúc này. Phủ định dùng 没在.",
-"examples": []
+"examples": [],
+"head": "在 / 正在",
+"mean": "đang",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"在 / 正在 [V] (呢)"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没在 [V]"
+]
+}
+]
+},
+{
+"book": "能愿动词“要”",
 "pattern": "要 + động từ",
 "explain": "要 = muốn, cần, định làm. Muốn nói \"không muốn\" thì dùng 不想.",
-"examples": []
+"examples": [],
+"head": "要",
+"mean": "muốn, cần, định",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"要 [V]"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不想 [V]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -820,19 +1289,62 @@
 "topic": "Thời tiết, ốm đau",
 "grammar": [
 {
-"pattern": "了 cuối câu",
-"explain": "了 cuối câu cho biết việc đã xảy ra hoặc tình hình đã thay đổi: … rồi.",
-"examples": []
-},
-{
+"book": "非主谓句",
 "pattern": "Câu không có chủ ngữ",
 "explain": "Nói về thời tiết thì không cần chủ ngữ: 下雨了 (mưa rồi), 下雪了 (tuyết rơi rồi).",
-"examples": []
+"examples": [],
+"head": "下雨了",
+"mean": "câu không có chủ ngữ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"下雨 / 下雪 了"
+]
+}
+]
 },
 {
-"pattern": "太 + tính từ + 了; 有点儿 + tính từ",
-"explain": "太 … 了 = … quá. 有点儿 = hơi, thường dùng cho điều không vừa ý.",
-"examples": []
+"book": "语气助词“了（1）”",
+"pattern": "了 cuối câu",
+"explain": "了 cuối câu cho biết việc đã xảy ra hoặc tình hình đã thay đổi: … rồi.",
+"examples": [],
+"head": "了（1）",
+"mean": "… rồi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:Câu] 了。"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没 [V]"
+]
+}
+]
+},
+{
+"book": "“太……了”格式",
+"pattern": "太 + tính từ + 了",
+"explain": "… quá, … lắm: nói mức độ cao, khi khen hoặc khi chê. Phủ định 不太 … (không … lắm) thì không có 了.",
+"examples": [],
+"head": "太……了",
+"mean": "… quá, … lắm",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"太 [A] 了"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -885,19 +1397,69 @@
 "topic": "Gọi đồ ăn, nhờ vả",
 "grammar": [
 {
+"book": "能愿动词“可以”",
 "pattern": "可以 + động từ",
 "explain": "可以 = có thể, được phép. Xin phép: 可以 … 吗？ Từ chối thường nói 不行 hoặc 不可以.",
-"examples": []
+"examples": [],
+"head": "可以",
+"mean": "có thể, được phép",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"可以 [V]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不可以 [V]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"可以 [V] 吗？"
+]
+}
+]
+},
+{
+"book": "“动词 + 一下”结构",
 "pattern": "Động từ + 一下",
 "explain": "Làm một chút, làm thử; nói nhẹ nhàng, lịch sự hơn.",
-"examples": []
+"examples": [],
+"head": "一下",
+"mean": "một chút, thử",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 一下"
+]
+}
+]
 },
 {
+"book": "双宾语句（1）",
 "pattern": "给 + người + vật",
 "explain": "Câu có hai tân ngữ: đưa cho ai cái gì, người đứng trước vật.",
-"examples": []
+"examples": [],
+"head": "给",
+"mean": "đưa cho (ai cái gì)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"给 [n:người] [n:vật]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -945,19 +1507,69 @@
 "topic": "Việc đã làm, trường học",
 "grammar": [
 {
+"book": "动态助词“了（2）”",
 "pattern": "Động từ + 了 + số lượng + danh từ",
 "explain": "了 ngay sau động từ cho biết hành động đã hoàn thành. Phủ định: 没 + động từ, bỏ 了.",
-"examples": []
+"examples": [],
+"head": "了（2）",
+"mean": "đã làm xong",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 了 [d:số lượng] [N]"
+]
 },
 {
-"pattern": "都",
-"explain": "都 = đều, đứng sau nhóm người hoặc vật được nhắc đến và trước động từ.",
-"examples": []
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没 [V] [N]"
+]
+}
+]
 },
 {
+"book": "离合词（1）",
 "pattern": "Động từ ly hợp",
 "explain": "说话, 睡觉, 上课, 看病… vốn gồm động từ + tân ngữ, nên 了 và số lượng chen vào giữa, và phía sau không thêm tân ngữ nữa.",
-"examples": []
+"examples": [],
+"head": "离合词",
+"mean": "động từ ly hợp",
+"forms": [
+{
+"label": "Bình thường",
+"tone": "mint",
+"lines": [
+"[V][n:tân ngữ]"
+]
+},
+{
+"label": "Tách ra",
+"tone": "sun",
+"lines": [
+"[V] 了 [d:số lượng] [n:tân ngữ]"
+]
+}
+]
+},
+{
+"book": "范围副词“都”",
+"pattern": "都",
+"explain": "都 = đều, đứng sau nhóm người hoặc vật được nhắc đến và trước động từ.",
+"examples": [],
+"head": "都",
+"mean": "đều",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Chủ ngữ] 都 [V] / [A]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1004,19 +1616,21 @@
 "topic": "Đi lại, đón người, gia đình",
 "grammar": [
 {
+"book": "并列复句“……，还 / 也……”",
 "pattern": "…，还 / 也 …",
 "explain": "Nối hai ý ngang nhau, không cần từ \"và\": vế sau thêm 还 (còn, ngoài ra) hoặc 也 (cũng).",
-"examples": []
-},
+"examples": [],
+"head": "……，还 / 也……",
+"mean": "… và còn / cũng …",
+"forms": [
 {
-"pattern": "几 (số ước chừng)",
-"explain": "Trong câu kể, 几 = vài, mấy.",
-"examples": []
-},
-{
-"pattern": "小时 / 点 / 时间",
-"explain": "小时 là khoảng thời gian (tiếng), dùng với 个: 两个小时. 点 là thời điểm (giờ): 两点. 时间 là thời gian nói chung.",
-"examples": []
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:Vế 1]，还 / 也 [d:vế 2]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1054,19 +1668,62 @@
 "topic": "Đón bạn, mời và giới thiệu",
 "grammar": [
 {
-"pattern": "是 … 的",
-"explain": "Việc đã xảy ra rồi, muốn nhấn mạnh lúc nào, ở đâu, ai làm hoặc bằng cách nào thì đặt phần đó giữa 是 và 的. Phủ định: 不是 … 的.",
-"examples": []
-},
-{
-"pattern": "请 / 让 / 叫 + người + động từ",
-"explain": "Bảo, để, mời ai làm gì. Người đứng giữa vừa là đối tượng của động từ trước, vừa là người làm việc sau.",
-"examples": []
-},
-{
+"book": "语气助词“吧”（2）",
 "pattern": "… 吧？ (phỏng đoán)",
 "explain": "吧 cuối câu hỏi khi người nói đã đoán được phần nào: chắc là … nhỉ?",
-"examples": []
+"examples": [],
+"head": "吧（2）",
+"mean": "chắc là … nhỉ?",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[d:Câu kể] 吧？"
+]
+}
+]
+},
+{
+"book": "“是……的”句",
+"pattern": "是 … 的",
+"explain": "Việc đã xảy ra rồi, muốn nhấn mạnh lúc nào, ở đâu, ai làm hoặc bằng cách nào thì đặt phần đó giữa 是 và 的. Phủ định: 不是 … 的.",
+"examples": [],
+"head": "是……的",
+"mean": "nhấn mạnh lúc nào, ở đâu, cách nào",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"是 [d:lúc nào / ở đâu / cách nào] [V] 的"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不是 … [V] 的"
+]
+}
+]
+},
+{
+"book": "兼语句",
+"pattern": "请 / 让 / 叫 + người + động từ",
+"explain": "Bảo, để, mời ai làm gì. Người đứng giữa vừa là đối tượng của động từ trước, vừa là người làm việc sau.",
+"examples": [],
+"head": "请 / 让 / 叫",
+"mean": "mời, bảo, để (ai làm gì)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"请 / 让 / 叫 [n:người] [V]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1109,19 +1766,69 @@
 "topic": "Đi lại, trường lớp",
 "grammar": [
 {
+"book": "固定格式“还是……吧”",
 "pattern": "还是 … 吧",
 "explain": "Sau khi cân nhắc, khuyên chọn cách này: hay là … đi.",
-"examples": []
+"examples": [],
+"head": "还是……吧",
+"mean": "hay là … đi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"还是 [V] 吧"
+]
+}
+]
 },
 {
+"book": "用“多”表达概数",
 "pattern": "Số + 多 (hơn …)",
 "explain": "多 sau số tròn = hơn: 二十多 hơn hai mươi. Với số lẻ có đơn vị đo thì 多 đứng sau lượng từ: 三个多小时 hơn ba tiếng.",
-"examples": []
+"examples": [],
+"head": "多",
+"mean": "hơn (con số)",
+"forms": [
+{
+"label": "Số tròn",
+"tone": "mint",
+"lines": [
+"[d:二十] 多 [d:lượng từ] [N]"
+]
 },
 {
+"label": "Số lẻ",
+"tone": "sun",
+"lines": [
+"[d:三] [d:lượng từ] 多 ([N])"
+]
+}
+]
+},
+{
+"book": "动词或动词性短语、主谓短语作定语",
 "pattern": "Động từ / cụm chủ vị + 的 + danh từ",
 "explain": "Phần bổ nghĩa dài mấy cũng đứng trước danh từ và nối bằng 的, ngược với tiếng Việt.",
-"examples": []
+"examples": [],
+"head": "……的 + 名词",
+"mean": "cụm dài bổ nghĩa cho danh từ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 的 [N]"
+]
+},
+{
+"label": "Có chủ ngữ",
+"tone": "sun",
+"lines": [
+"[n:chủ ngữ] [V] 的 [N]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1170,19 +1877,97 @@
 "topic": "Kế hoạch đi chơi, việc hằng ngày",
 "grammar": [
 {
+"book": "结果补语",
 "pattern": "Động từ + kết quả (bổ ngữ kết quả)",
 "explain": "Thêm 完 (xong), 懂 (hiểu), 到 (được), 好 (xong xuôi)… ngay sau động từ để nói kết quả. Phủ định: 没 + động từ + kết quả.",
-"examples": []
+"examples": [],
+"head": "完、懂、到、好…",
+"mean": "bổ ngữ kết quả",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] [d:kết quả] (了)"
+]
 },
 {
-"pattern": "Lặp động từ một âm tiết: AA / A一A",
-"explain": "Làm một chút, làm thử; giọng nhẹ nhàng: 看看, 想一想.",
-"examples": []
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没 [V] [d:kết quả]"
+]
 },
 {
-"pattern": "Lặp động từ hai âm tiết: ABAB",
-"explain": "休息休息, 介绍介绍. Động từ ly hợp chỉ lặp phần đầu: 说说话, 洗洗手.",
-"examples": []
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[V] [d:kết quả] 了吗？"
+]
+}
+]
+},
+{
+"book": "动词重叠（1）",
+"pattern": "Lặp động từ: A(一)A / ABAB / AAB",
+"explain": "Làm một chút, làm thử; giọng nhẹ nhàng, hay dùng khi nói. Một âm tiết: 看看, 想一想. Hai âm tiết: 休息休息. Động từ ly hợp chỉ lặp phần đầu: 说说话.",
+"examples": [],
+"head": "看看、休息休息",
+"mean": "lặp động từ: làm một chút",
+"forms": [
+{
+"label": "1 âm tiết",
+"tone": "mint",
+"lines": [
+"看看 / 看一看"
+]
+},
+{
+"label": "2 âm tiết",
+"tone": "sun",
+"lines": [
+"休息休息"
+]
+},
+{
+"label": "Ly hợp",
+"tone": "sun",
+"lines": [
+"说说话"
+]
+}
+]
+},
+{
+"book": "动词重叠（2）",
+"pattern": "Lặp động từ cho việc đã xảy ra: A 了 A",
+"explain": "Việc đã làm rồi thì chen 了 vào giữa: 看了看; động từ ly hợp: 说了说话. Động từ hai âm tiết thường không lặp mà dùng … 了一下: 介绍了一下.",
+"examples": [],
+"head": "看了看",
+"mean": "lặp động từ: việc đã làm",
+"forms": [
+{
+"label": "1 âm tiết",
+"tone": "mint",
+"lines": [
+"看了看"
+]
+},
+{
+"label": "2 âm tiết",
+"tone": "sun",
+"lines": [
+"介绍了一下"
+]
+},
+{
+"label": "Ly hợp",
+"tone": "sun",
+"lines": [
+"说了说话"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1226,19 +2011,71 @@
 "topic": "Mua quần áo, màu sắc",
 "grammar": [
 {
+"book": "动态助词“过”",
 "pattern": "Động từ + 过",
 "explain": "Đã từng làm. Phủ định: 没 + động từ + 过, không dùng 了 cùng.",
-"examples": []
+"examples": [],
+"head": "过",
+"mean": "đã từng",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 过 [N]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没 [V] 过 [N]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[V] 过 [N] 吗？"
+]
+}
+]
+},
+{
+"book": "因果复句“因为……，所以……”",
 "pattern": "因为 …，所以 …",
 "explain": "Bởi vì … nên …. Có thể bỏ một trong hai từ.",
-"examples": []
+"examples": [],
+"head": "因为……，所以……",
+"mean": "vì … nên …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"因为 [d:lý do]，所以 [d:kết quả]"
+]
+}
+]
 },
 {
+"book": "“的”字短语",
 "pattern": "Cụm 的 thay cho danh từ",
 "explain": "Khi đã biết đang nói vật gì thì bỏ danh từ, giữ 的: 红色的 = cái màu đỏ, 我的 = cái của tôi.",
-"examples": []
+"examples": [],
+"head": "红色的",
+"mean": "cái màu đỏ (bỏ danh từ)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[A] 的",
+"[N] 的",
+"[V] 的"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1287,19 +2124,69 @@
 "topic": "Thăm nhà, lên xuống ra vào",
 "grammar": [
 {
+"book": "简单趋向补语（1）",
 "pattern": "Động từ + 来 / 去",
 "explain": "来: hướng về phía người nói; 去: hướng ra xa người nói. 上来 lên đây, 上去 lên đó, 进来 vào đây.",
-"examples": []
+"examples": [],
+"head": "来 / 去",
+"mean": "về phía này / phía kia",
+"forms": [
+{
+"label": "Lại gần",
+"tone": "mint",
+"lines": [
+"上 / 下 / 进 / 出 / 回 来"
+]
 },
 {
-"pattern": "Động từ + nơi chốn + 来 / 去",
-"explain": "Nơi chốn chen giữa động từ và 来 / 去: 回家去, 进房间来. Không nói 回去家.",
-"examples": []
+"label": "Ra xa",
+"tone": "sun",
+"lines": [
+"上 / 下 / 进 / 出 / 回 去"
+]
+}
+]
 },
 {
+"book": "简单趋向补语（2）",
+"pattern": "Động từ + tân ngữ + 来 / 去",
+"explain": "Tân ngữ là nơi chốn thì chen trước 来 / 去: 回家去, 进房间来; không nói 回去家. Tân ngữ là đồ vật thì đứng trước hay sau 来 / 去 đều được.",
+"examples": [],
+"head": "回家去",
+"mean": "đặt tân ngữ với 来 / 去",
+"forms": [
+{
+"label": "Nơi chốn",
+"tone": "mint",
+"lines": [
+"[V] [n:nơi chốn] 来 / 去"
+]
+},
+{
+"label": "Đồ vật",
+"tone": "sun",
+"lines": [
+"[V] 来 [n:vật] / [V] [n:vật] 来"
+]
+}
+]
+},
+{
+"book": "固定格式“都……了”",
 "pattern": "都 … 了",
 "explain": "Nhấn mạnh đã muộn, đã nhiều: đã … rồi.",
-"examples": []
+"examples": [],
+"head": "都……了",
+"mean": "đã … rồi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"都 [d:thời gian / số lượng] 了"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1349,19 +2236,62 @@
 "topic": "Sinh nhật, quà tặng",
 "grammar": [
 {
+"book": "形容词重叠",
 "pattern": "Lặp tính từ: AA 的 / AABB 的",
 "explain": "Tính từ lặp lại tả sinh động hơn: 长长的 dài dài, 高高兴兴的 vui vui vẻ vẻ. Phía trước không thêm 很.",
-"examples": []
+"examples": [],
+"head": "大大的、高高兴兴",
+"mean": "lặp tính từ",
+"forms": [
+{
+"label": "1 âm tiết",
+"tone": "mint",
+"lines": [
+"大大的"
+]
 },
 {
+"label": "2 âm tiết",
+"tone": "sun",
+"lines": [
+"高高兴兴的"
+]
+}
+]
+},
+{
+"book": "固定短语“什么的”",
 "pattern": "… 什么的",
 "explain": "… v.v., đại loại thế; đứng sau các ví dụ được liệt kê.",
-"examples": []
+"examples": [],
+"head": "什么的",
+"mean": "… v.v., đại loại thế",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1]、[N2] 什么的"
+]
+}
+]
 },
 {
+"book": "结构助词“地”",
 "pattern": "Tính từ + 地 + động từ",
 "explain": "地 (đọc de) nối phần tả cách làm với động từ phía sau.",
-"examples": []
+"examples": [],
+"head": "地",
+"mean": "một cách …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[A] 地 [V]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1408,19 +2338,76 @@
 "topic": "Thể thao, sở thích",
 "grammar": [
 {
-"pattern": "Động từ + 得 + tính từ",
-"explain": "Nhận xét hành động làm thế nào. Phủ định đặt ở tính từ: 跑得不快. Hỏi: 跑得快不快？",
-"examples": []
-},
-{
-"pattern": "(Động từ) + tân ngữ + động từ + 得 …",
-"explain": "Có tân ngữ thì phải lặp động từ, hoặc đưa tân ngữ lên trước: 他打篮球打得很好 = 他篮球打得很好.",
-"examples": []
-},
-{
+"book": "紧缩复句“一……就……”",
 "pattern": "一 … 就 …",
 "explain": "Vừa … là … ngay; hoặc hễ … là ….",
-"examples": []
+"examples": [],
+"head": "一……就……",
+"mean": "vừa … là …, hễ … là …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"一 [V1] 就 [V2]"
+]
+}
+]
+},
+{
+"book": "状态补语（1）",
+"pattern": "Động từ + 得 + tính từ",
+"explain": "Nhận xét hành động làm thế nào. Phủ định đặt ở tính từ: 跑得不快. Hỏi: 跑得快不快？",
+"examples": [],
+"head": "得（1）",
+"mean": "làm … thế nào",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 得 (很) [A]"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[V] 得不 [A]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[V] 得怎么样？"
+]
+}
+]
+},
+{
+"book": "状态补语（2）",
+"pattern": "(Động từ) + tân ngữ + động từ + 得 …",
+"explain": "Có tân ngữ thì phải lặp động từ, hoặc đưa tân ngữ lên trước: 他打篮球打得很好 = 他篮球打得很好.",
+"examples": [],
+"head": "得（2）",
+"mean": "có thêm tân ngữ",
+"forms": [
+{
+"label": "Lặp động từ",
+"tone": "mint",
+"lines": [
+"[V] [N] [V] 得 [A]"
+]
+},
+{
+"label": "Đưa lên trước",
+"tone": "sun",
+"lines": [
+"[N] [V] 得 [A]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1467,19 +2454,55 @@
 "topic": "So sánh, chuyện vợ chồng, phim ảnh",
 "grammar": [
 {
+"book": "比较句（1）",
 "pattern": "A 比 B + tính từ",
-"explain": "A hơn B. Không thêm 很 hay 非常 trước tính từ.",
-"examples": []
+"explain": "A … hơn B. Chỗ của A và B giống như trong tiếng Việt, nhưng tính từ đứng cuối.",
+"examples": [],
+"head": "比（1）",
+"mean": "hơn",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 比 [N2] [A]"
+]
+}
+]
 },
 {
-"pattern": "A 没有 B + (这么 / 那么) + tính từ",
-"explain": "Phủ định của câu 比: A không … bằng B.",
-"examples": []
+"book": "比较句（2）",
+"pattern": "A 比 B + 更 / 还 + tính từ",
+"explain": "Cả hai đều …, nhưng A còn … hơn. Trong câu 比 không dùng 很, 非常 trước tính từ, chỉ dùng 更 hoặc 还.",
+"examples": [],
+"head": "比（2）更 / 还",
+"mean": "còn … hơn",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 比 [N2] 更 / 还 [A]"
+]
+}
+]
 },
 {
+"book": "转折复句“虽然……，但是……”",
 "pattern": "虽然 …，但是 …",
 "explain": "Tuy … nhưng …. Khác tiếng Việt nói gọn, 但是 ở vế sau thường phải có.",
-"examples": []
+"examples": [],
+"head": "虽然……，但是……",
+"mean": "tuy … nhưng …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"虽然 [d:vế 1]，但是 [d:vế 2]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1527,19 +2550,69 @@
 "topic": "Khoảng cách, thời lượng",
 "grammar": [
 {
-"pattern": "A 比 B + tính từ + số lượng / 一点儿 / 多了",
-"explain": "Nói rõ hơn kém bao nhiêu: đặt con số, 一点儿 hoặc 多了 sau tính từ.",
-"examples": []
+"book": "比较句（3）",
+"pattern": "A 没有 B + (这么 / 那么) + tính từ",
+"explain": "A không … bằng B. 这么 / 那么 nhấn mạnh mức độ của B. Dạng khẳng định 有 hay dùng trong câu hỏi: A 有 B 高吗？ (A có cao bằng B không?)",
+"examples": [],
+"head": "没有（比较）",
+"mean": "không … bằng",
+"forms": [
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[N1] 没有 [N2] (这么 / 那么) [A]"
+]
 },
 {
-"pattern": "A 离 B + 远 / 近 / khoảng cách",
-"explain": "A cách B. Có thể kèm con số cụ thể.",
-"examples": []
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[N1] 有 [N2] [A] 吗？"
+]
+}
+]
 },
 {
+"book": "动词“离”",
+"pattern": "A 离 B …",
+"explain": "A cách B: dùng cho cả khoảng cách nơi chốn lẫn thời gian. Phía sau là 远, 近 hoặc con số cụ thể.",
+"examples": [],
+"head": "离",
+"mean": "cách",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 离 [N2] 远 / 近"
+]
+},
+{
+"label": "Con số",
+"tone": "sun",
+"lines": [
+"[N1] 离 [N2] 有 [d:khoảng cách]"
+]
+}
+]
+},
+{
+"book": "时量补语（1）",
 "pattern": "Động từ + khoảng thời gian",
 "explain": "Làm trong bao lâu: khoảng thời gian đứng sau động từ. Thời điểm thì ngược lại, đứng trước động từ.",
-"examples": []
+"examples": [],
+"head": "时量补语（1）",
+"mean": "làm trong bao lâu",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] (了) [d:khoảng thời gian]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1582,19 +2655,62 @@
 "topic": "Thi cử, học tập",
 "grammar": [
 {
-"pattern": "要 / 快要 / 就要 … 了",
-"explain": "Sắp … rồi. Có mốc thời gian cụ thể thì dùng 就要, không dùng 快要: 明天就要考试了.",
-"examples": []
-},
-{
-"pattern": "A 还是 B？",
-"explain": "Câu hỏi lựa chọn: A hay B? Cuối câu không thêm 吗.",
-"examples": []
-},
-{
+"book": "主谓谓语句",
 "pattern": "Chủ ngữ lớn + (chủ ngữ nhỏ + vị ngữ)",
 "explain": "Nói về một người hay vật, rồi nhận xét một phần của nó: 他个子很高 = anh ấy (thì) dáng người cao.",
-"examples": []
+"examples": [],
+"head": "主谓谓语句",
+"mean": "A thì có phần B thế nào",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Chủ ngữ lớn] [n:chủ ngữ nhỏ] [A] / [V]"
+]
+}
+]
+},
+{
+"book": "选择问句",
+"pattern": "A 还是 B？",
+"explain": "Câu hỏi lựa chọn: A hay B? Cuối câu không thêm 吗.",
+"examples": [],
+"head": "还是",
+"mean": "hay (là)?",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"(是) [d:A] 还是 [d:B]？"
+]
+}
+]
+},
+{
+"book": "固定格式“要 / 快 / 快要 / 就要……了”",
+"pattern": "要 / 快 / 快要 / 就要 … 了",
+"explain": "Sắp … rồi. Có mốc thời gian cụ thể thì thường dùng 就要: 明天就要考试了.",
+"examples": [],
+"head": "要 / 快要 / 就要……了",
+"mean": "sắp … rồi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"要 / 快 / 快要 [V] 了"
+]
+},
+{
+"label": "Có mốc giờ",
+"tone": "sun",
+"lines": [
+"[d:thời gian] 就要 [V] 了"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1630,19 +2746,77 @@
 "topic": "Sức khoẻ, thói quen",
 "grammar": [
 {
+"book": "动态助词“着”（1）",
 "pattern": "Động từ + 着",
 "explain": "着 cho biết trạng thái đang kéo dài: 门开着 cửa đang mở. Phủ định: 没 + động từ + 着.",
-"examples": []
+"examples": [],
+"head": "着（1）",
+"mean": "đang (kéo dài)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 着"
+]
 },
 {
-"pattern": "V1 着 + V2",
-"explain": "Làm V2 trong lúc hoặc trong tư thế V1.",
-"examples": []
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没 [V] 着"
+]
+}
+]
 },
 {
+"book": "动态助词“着”（2）",
+"pattern": "Động từ + 着 + tân ngữ",
+"explain": "Tân ngữ đứng sau 着: 穿着红衣服 đang mặc áo đỏ. Hỏi: thêm 吗 hoặc 没有 ở cuối câu, hoặc động từ + 没 + động từ + 着.",
+"examples": [],
+"head": "着（2）",
+"mean": "đang (có tân ngữ)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 着 [N]"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没 [V] 着 [N]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[V] 着 [N] 吗？"
+]
+}
+]
+},
+{
+"book": "程度副词“最”",
 "pattern": "最 + tính từ / động từ cảm xúc",
 "explain": "最 = nhất.",
-"examples": []
+"examples": [],
+"head": "最",
+"mean": "nhất",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"最 [A]",
+"最 喜欢 / 想 …"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1680,19 +2854,69 @@
 "topic": "Thời tiết, so sánh mức độ",
 "grammar": [
 {
-"pattern": "A 比 B + 更 / 还 + tính từ",
-"explain": "Cả hai đều …, nhưng A còn … hơn. Không dùng 很, 非常.",
-"examples": []
-},
-{
+"book": "比较句（4）",
 "pattern": "A 比 B + tính từ + 多了 / 得多",
 "explain": "Hơn hẳn, hơn nhiều.",
-"examples": []
+"examples": [],
+"head": "比（4）多了 / 得多",
+"mean": "hơn nhiều",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 比 [N2] [A] 多了 / 得多"
+]
+}
+]
 },
 {
-"pattern": "A 有 B + (这么 / 那么) + tính từ",
-"explain": "A đạt tới mức như B: … bằng B. Hay dùng trong câu hỏi; phủ định là 没有.",
-"examples": []
+"book": "比较句（5）",
+"pattern": "A 比 B + động từ + 得 + tính từ",
+"explain": "So sánh cách làm. 比 đứng trước hay sau động từ đều được: 他比我跑得快 = 他跑得比我快.",
+"examples": [],
+"head": "比（5）",
+"mean": "so sánh cách làm",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 比 [N2] [V] 得 [A]"
+]
+},
+{
+"label": "Cách khác",
+"tone": "sun",
+"lines": [
+"[N1] [V] 得比 [N2] [A]"
+]
+}
+]
+},
+{
+"book": "比较句（6）",
+"pattern": "So sánh khi động từ có tân ngữ",
+"explain": "Đưa tân ngữ lên trước hoặc lặp lại động từ: 他汉字写得比我好 = 他写汉字写得比我好. Động từ ly hợp thì lặp phần đầu: 跑步跑得比我快.",
+"examples": [],
+"head": "比（6）",
+"mean": "so sánh, động từ có tân ngữ",
+"forms": [
+{
+"label": "Đưa lên trước",
+"tone": "mint",
+"lines": [
+"[N1] [n:tân ngữ] [V] 得比 [N2] [A]"
+]
+},
+{
+"label": "Lặp động từ",
+"tone": "sun",
+"lines": [
+"[N1] [V] [n:tân ngữ] [V] 得比 [N2] [A]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1725,19 +2949,55 @@
 "topic": "Lớp học, năm mới",
 "grammar": [
 {
-"pattern": "教 / 告诉 / 送 / 问 + người + việc",
-"explain": "Hai tân ngữ đi liền, người trước việc sau, không cần 给.",
-"examples": []
+"book": "双宾语句（2）",
+"pattern": "Động từ + 给 + người + vật",
+"explain": "拿, 送, 卖 + 给: đưa, tặng, bán cho ai cái gì. Người đứng trước, vật đứng sau: 送给她一本书.",
+"examples": [],
+"head": "送给、拿给、卖给",
+"mean": "tặng, đưa, bán cho",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Chủ ngữ] 送 / 拿 / 卖 给 [n:người] [n:vật]"
+]
+}
+]
 },
 {
-"pattern": "A 比 B + động từ + 得 + tính từ",
-"explain": "So sánh cách làm: 他比我跑得快 = 他跑得比我快.",
-"examples": []
+"book": "比较句（7）",
+"pattern": "A 比 B + tính từ + số lượng",
+"explain": "Hơn kém cụ thể bao nhiêu thì đặt con số sau tính từ: 大三岁 lớn hơn ba tuổi.",
+"examples": [],
+"head": "比（7）",
+"mean": "hơn bao nhiêu",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 比 [N2] [A] [d:số lượng]"
+]
+}
+]
 },
 {
-"pattern": "A 没有 B + động từ + 得 + tính từ",
-"explain": "Dạng phủ định của mẫu trên: làm không … bằng.",
-"examples": []
+"book": "比较句（8）",
+"pattern": "A 比 B + tính từ + 一点儿 / 一些",
+"explain": "Hơn một chút. Chênh nhiều thì dùng 多了 / 得多.",
+"examples": [],
+"head": "比（8）一点儿 / 一些",
+"mean": "hơn một chút",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 比 [N2] [A] 一点儿 / 一些"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1771,19 +3031,62 @@
 "topic": "Tết, tả người",
 "grammar": [
 {
-"pattern": "Nơi chốn + động từ + 着 / 了 + người, vật",
-"explain": "Ở đâu có ai hoặc cái gì trong trạng thái nào. Người, vật đứng sau và chưa xác định.",
-"examples": []
+"book": "存现句（2）",
+"pattern": "Nơi chốn + động từ + 着 + người, vật",
+"explain": "Ở đâu đang có ai hoặc cái gì trong trạng thái nào. Người, vật đứng sau và chưa xác định.",
+"examples": [],
+"head": "着（存现句）",
+"mean": "ở … đang có …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Nơi chốn] [V] 着 [d:số lượng] [N]"
+]
+}
+]
 },
 {
-"pattern": "多 (么) + tính từ + 啊！",
-"explain": "Cảm thán: … biết bao!, … thật đấy!",
-"examples": []
+"book": "程度副词“多”",
+"pattern": "多 + tính từ + 啊！",
+"explain": "Câu cảm thán: … biết bao!, … thật đấy!",
+"examples": [],
+"head": "多……啊",
+"mean": "… biết bao!",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"多 [A] 啊！"
+]
+}
+]
 },
 {
-"pattern": "Động từ + 上/下/进/出/回/过/起 + 来 / 去",
-"explain": "Bổ ngữ xu hướng kép: vừa nói hướng, vừa nói về phía hay ra xa người nói. Nơi chốn đứng trước 来 / 去.",
-"examples": []
+"book": "复合趋向补语",
+"pattern": "Động từ + 上 / 下 / 进 / 出 / 回 / 过 + 来 / 去; 起来",
+"explain": "Bổ ngữ xu hướng kép: vừa nói hướng, vừa nói về phía hay ra xa người nói. Tân ngữ nơi chốn đứng trước 来 / 去: 走出教室去; đồ vật thì đứng trước hay sau đều được.",
+"examples": [],
+"head": "上来、进去、起来…",
+"mean": "bổ ngữ xu hướng kép",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 上 / 下 / 进 / 出 / 回 / 过 来 / 去"
+]
+},
+{
+"label": "Có nơi chốn",
+"tone": "sun",
+"lines": [
+"[V] 进 [n:nơi chốn] 来 / 去"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1820,19 +3123,83 @@
 "topic": "Đi nước ngoài, số lần",
 "grammar": [
 {
+"book": "动量补语（1）",
 "pattern": "Động từ + số lần (次)",
-"explain": "Số lần đứng sau động từ, trước danh từ: 看过两次电影.",
-"examples": []
+"explain": "Số lần đứng sau động từ. Có tân ngữ là tên người hoặc tên nơi chốn thì đặt trước hay sau số lần đều được: 去过一次北京 = 去过北京一次.",
+"examples": [],
+"head": "次（1）",
+"mean": "làm mấy lần",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] (过) [d:số] 次"
+]
 },
 {
-"pattern": "Tân ngữ chỉ người / nơi chốn và số lần",
-"explain": "Tân ngữ là đại từ thì đứng trước số lần: 我找过他两次. Tên nơi chốn đứng trước hay sau đều được.",
-"examples": []
+"label": "Tên người, nơi",
+"tone": "sun",
+"lines": [
+"[V] 过 [d:số] 次 [N] / [V] 过 [N] [d:số] 次"
+]
+}
+]
 },
 {
-"pattern": "有 + con số / … 那么 + tính từ",
-"explain": "有 dùng để ước lượng hoặc so bằng: chừng, bằng.",
-"examples": []
+"book": "动量补语（2）",
+"pattern": "Số lần với tân ngữ là vật / đại từ",
+"explain": "Tân ngữ là vật thì đứng sau số lần: 看过两次电影. Tân ngữ là đại từ thì đứng trước: 我找过他两次.",
+"examples": [],
+"head": "次（2）",
+"mean": "vị trí của tân ngữ",
+"forms": [
+{
+"label": "Đồ vật",
+"tone": "mint",
+"lines": [
+"[V] [d:số] 次 [n:vật]"
+]
+},
+{
+"label": "Đại từ",
+"tone": "sun",
+"lines": [
+"[V] [n:đại từ] [d:số] 次"
+]
+}
+]
+},
+{
+"book": "“有”字句（2）",
+"pattern": "有 + số lượng",
+"explain": "Đạt tới một mức nào đó: chừng, được, tới. Dùng cho thời gian, tuổi, giá tiền: 有十岁, 有一年.",
+"examples": [],
+"head": "有（2）",
+"mean": "chừng, được, tới",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"有 [d:số lượng]"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没有 [d:số lượng]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"有 [d:số lượng] 吗？"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1863,19 +3230,56 @@
 "topic": "Đón người, tìm hành lý",
 "grammar": [
 {
+"book": "固定短语“看上去 / 看起来”",
 "pattern": "看上去 / 看起来 + tính từ",
 "explain": "Trông có vẻ …, nhận xét qua những gì nhìn thấy.",
-"examples": []
+"examples": [],
+"head": "看上去 / 看起来",
+"mean": "trông có vẻ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N] 看上去 / 看起来 [A]"
+]
+}
+]
 },
 {
+"book": "疑问代词的非疑问用法（1）",
 "pattern": "Từ để hỏi chỉ điều không xác định",
 "explain": "哪儿, 什么, 谁 trong câu kể = đâu đó, cái gì đó, ai đó.",
-"examples": []
+"examples": [],
+"head": "哪儿、什么、谁（1）",
+"mean": "đâu đó, gì đó, ai đó",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] (点儿) 什么",
+"在哪儿 [V] 过"
+]
+}
+]
 },
 {
+"book": "多项定语",
 "pattern": "Nhiều phần bổ nghĩa trước danh từ",
 "explain": "Tất cả đứng trước danh từ, thường theo thứ tự: của ai / ở đâu, số lượng, tả thế nào.",
-"examples": []
+"examples": [],
+"head": "多项定语",
+"mean": "nhiều phần bổ nghĩa",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:của ai / ở đâu] [d:số lượng] [a:thế nào] 的 [N]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -1943,24 +3347,62 @@
 "topic": "Ở nhà hàng, gọi đồ ăn",
 "grammar": [
 {
+"book": "并列复句“又……又……”",
 "pattern": "又 + A + 又 + B",
 "explain": "Vừa A vừa B, hai tính chất cùng có.",
-"examples": []
+"examples": [],
+"head": "又……又……",
+"mean": "vừa … vừa …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"又 [A1] 又 [A2]"
+]
+}
+]
 },
 {
+"book": "疑问代词的非疑问用法（2）",
 "pattern": "Từ để hỏi + 都 / 也",
 "explain": "Bất cứ ai, bất cứ cái gì, ở đâu cũng …",
-"examples": []
+"examples": [],
+"head": "哪儿、什么、谁（2）",
+"mean": "bất cứ … cũng",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"谁 / 什么 / 哪儿 都 [V]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"谁 / 什么 / 哪儿 都不 / 也不 [V]"
+]
+}
+]
+},
+{
+"book": "疑问代词的非疑问用法（3）",
 "pattern": "Từ để hỏi …, (chủ ngữ) 就 + từ để hỏi đó",
 "explain": "… nào thì … nấy. Hai từ để hỏi giống nhau chỉ cùng một thứ.",
-"examples": []
-},
+"examples": [],
+"head": "想吃什么就点什么",
+"mean": "… nào thì … nấy",
+"forms": [
 {
-"pattern": "上 / 下 + 次, 个月, 个星期",
-"explain": "上 = trước, 下 = sau: 上次 lần trước, 下个月 tháng sau.",
-"examples": []
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V1] 什么 就 [V2] 什么"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2031,19 +3473,63 @@
 "topic": "Thuê nhà, chuyển nhà",
 "grammar": [
 {
+"book": "程度副词“挺”",
 "pattern": "挺 + tính từ + 的",
 "explain": "Khá, tương đối; dùng nhiều khi nói. Cuối câu thường có 的.",
-"examples": []
+"examples": [],
+"head": "挺……的",
+"mean": "khá, rất",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"挺 [A] 的",
+"挺 喜欢 / 想 … 的"
+]
+}
+]
 },
 {
+"book": "程度补语（1）",
 "pattern": "Tính từ + 坏了",
 "explain": "… chết đi được, … lắm rồi.",
-"examples": []
+"examples": [],
+"head": "坏了",
+"mean": "… chết đi được",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[A] 坏了"
+]
+}
+]
 },
 {
+"book": "“就”和“才”",
 "pattern": "就 / 才",
 "explain": "就: sớm, nhanh, dễ hơn mong đợi. 才: muộn, chậm, khó hơn mong đợi. Câu có 才 thường không thêm 了.",
-"examples": []
+"examples": [],
+"head": "就 / 才",
+"mean": "sớm, nhanh / mãi mới",
+"forms": [
+{
+"label": "Sớm, nhanh",
+"tone": "mint",
+"lines": [
+"[d:thời gian] 就 [V] 了"
+]
+},
+{
+"label": "Muộn, chậm",
+"tone": "sun",
+"lines": [
+"[d:thời gian] 才 [V]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2117,19 +3603,70 @@
 "topic": "Du lịch, khách sạn",
 "grammar": [
 {
+"book": "固定格式“一……也 / 都 + 不 / 没……”",
 "pattern": "一 + lượng từ + danh từ + 也 / 都 + 不 / 没",
-"explain": "Một … cũng không: phủ định hoàn toàn.",
-"examples": []
+"explain": "Một … cũng không: phủ định hoàn toàn. Có thể thay bằng 一点儿; trước tính từ thì dùng 一点儿也不 …: chẳng … chút nào.",
+"examples": [],
+"head": "一……也 / 都不……",
+"mean": "một … cũng không",
+"forms": [
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"一 [d:lượng từ] [N] 也 / 都 不 / 没 [V]",
+"一点儿 也 / 都 不 [A]"
+]
+}
+]
 },
 {
+"book": "比较句（9）",
 "pattern": "A 跟 B (不)一样 (+ tính từ)",
 "explain": "A giống / không giống B; A … như B.",
-"examples": []
+"examples": [],
+"head": "跟……一样",
+"mean": "giống như",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 跟 [N2] 一样 ([A])"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[N1] 跟 [N2] 不一样"
+]
+}
+]
+},
+{
+"book": "固定格式“除了……（以外），……都 / 还 / 也……”",
 "pattern": "除了 …(以外)，都 / 还 / 也 …",
 "explain": "Có 都: ngoài … ra thì tất cả đều (loại trừ). Có 还 / 也: ngoài … ra còn (bổ sung).",
-"examples": []
+"examples": [],
+"head": "除了……（以外）",
+"mean": "ngoài … ra",
+"forms": [
+{
+"label": "Loại trừ",
+"tone": "mint",
+"lines": [
+"除了 [N] (以外)，… 都 …"
+]
+},
+{
+"label": "Bổ sung",
+"tone": "sun",
+"lines": [
+"除了 [N] (以外)，… 还 / 也 …"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2198,24 +3735,72 @@
 "topic": "Leo núi, chụp ảnh, sở thích",
 "grammar": [
 {
+"book": "程度补语（2）",
 "pattern": "Tính từ + 得很",
 "explain": "Rất …, dùng nhiều khi nói.",
-"examples": []
+"examples": [],
+"head": "得很",
+"mean": "rất, lắm",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[A] 得很"
+]
+}
+]
 },
 {
+"book": "量词重叠",
 "pattern": "Lặp lượng từ: 张张, 天天, 个个",
 "explain": "Mọi …, … nào cũng. Phía sau thường có 都.",
-"examples": []
+"examples": [],
+"head": "张张、天天、个个",
+"mean": "mọi …, … nào cũng",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:lượng từ] [d:lượng từ] 都 [A] / [V]"
+]
+}
+]
 },
 {
+"book": "存现句（3）",
 "pattern": "Nơi chốn + động từ + xu hướng / kết quả + 了 + người, vật",
 "explain": "Nói có người hoặc vật xuất hiện hay rời đi ở một nơi.",
-"examples": []
+"examples": [],
+"head": "走过来一个人",
+"mean": "có … xuất hiện / rời đi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Nơi chốn] [V] [d:xu hướng / kết quả] (了) [d:số lượng] [N]"
+]
+}
+]
 },
 {
+"book": "紧缩复句“……了……就……”",
 "pattern": "V1 + 了 + (tân ngữ) + 就 + V2",
 "explain": "Làm xong V1 là làm V2 ngay.",
-"examples": []
+"examples": [],
+"head": "……了……就……",
+"mean": "xong … là … ngay",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V1] 了 [N] 就 [V2]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2288,24 +3873,56 @@
 "topic": "Đi tàu, chuẩn bị ra ngoài",
 "grammar": [
 {
+"book": "固定格式“该……了”",
 "pattern": "该 + động từ + 了",
 "explain": "Đến lúc phải … rồi.",
-"examples": []
+"examples": [],
+"head": "该……了",
+"mean": "đến lúc … rồi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"该 [V] 了"
+]
+}
+]
 },
 {
+"book": "假设复句“如果……，就……”",
 "pattern": "如果 …，就 …",
 "explain": "Nếu … thì …. Chủ ngữ của vế sau đứng trước 就.",
-"examples": []
+"examples": [],
+"head": "如果……，就……",
+"mean": "nếu … thì …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"如果 [d:điều kiện]，[n:chủ ngữ] 就 [V]"
+]
+}
+]
 },
 {
+"book": "固定短语“越来越”",
 "pattern": "越来越 + tính từ / động từ cảm xúc",
 "explain": "Càng ngày càng …. Không thêm 很.",
-"examples": []
-},
+"examples": [],
+"head": "越来越",
+"mean": "càng ngày càng",
+"forms": [
 {
-"pattern": "Động từ + 上 (đạt được)",
-"explain": "上 sau động từ cho biết đã đạt được điều mong hoặc đã gắn vào, mặc vào.",
-"examples": []
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"越来越 [A]",
+"越来越 喜欢 / 想 …"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2372,29 +3989,72 @@
 "topic": "Mua sắm, chọn đồ",
 "grammar": [
 {
+"book": "连动句（2）",
 "pattern": "V1 + 着 + V2",
 "explain": "V1 cho biết tư thế hoặc cách làm khi thực hiện V2.",
-"examples": []
+"examples": [],
+"head": "V 着 V",
+"mean": "làm … trong tư thế …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V1] 着 ([N]) [V2]"
+]
+}
+]
 },
 {
-"pattern": "A 比 B + 还 / 更 + tính từ",
-"explain": "A còn … hơn B (B cũng đã …).",
-"examples": []
-},
-{
+"book": "比较句（10）",
 "pattern": "A 不比 B + tính từ",
-"explain": "A không … hơn B, tức là ngang hoặc kém. Khác với A 没有 B (A kém B).",
-"examples": []
+"explain": "A chẳng … hơn B là mấy, hai bên gần như nhau. Hay dùng để bác lại ý người khác. Khác với A 没有 B (A kém B).",
+"examples": [],
+"head": "不比",
+"mean": "chẳng … hơn là mấy",
+"forms": [
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[N1] 不比 [N2] [A]"
+]
+}
+]
 },
 {
+"book": "程度补语（3）",
 "pattern": "Tính từ + 极了",
 "explain": "Cực kỳ …; đứng sau tính từ, không thêm 很.",
-"examples": []
+"examples": [],
+"head": "极了",
+"mean": "cực kỳ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[A] 极了"
+]
+}
+]
 },
 {
+"book": "递进复句“不但……，而且……”",
 "pattern": "不但 …，而且 …",
 "explain": "Không những … mà còn …. Hai vế khác chủ ngữ thì chủ ngữ đứng sau 不但 và 而且.",
-"examples": []
+"examples": [],
+"head": "不但……，而且……",
+"mean": "không những … mà còn …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"不但 [d:vế 1]，而且 [d:vế 2]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2467,24 +4127,87 @@
 "topic": "Sức khoẻ, thói quen tốt",
 "grammar": [
 {
+"book": "趋向补语的引申用法（1）",
 "pattern": "Động từ / tính từ + 下去",
 "explain": "Tiếp tục làm, tiếp tục kéo dài: … tiếp.",
-"examples": []
+"examples": [],
+"head": "下去",
+"mean": "tiếp tục …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 下去",
+"[A] 下去"
+]
+}
+]
 },
 {
+"book": "离合词（2）",
 "pattern": "Bổ ngữ chen giữa động từ ly hợp",
 "explain": "考试, 住院, 睡觉, 生病…: kết quả, số lần, thời lượng chen vào giữa. Muốn nói với ai thì dùng 跟 + người đứng trước.",
-"examples": []
+"examples": [],
+"head": "离合词（2）",
+"mean": "bổ ngữ chen vào giữa",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] [d:bổ ngữ] [n:tân ngữ]"
+]
 },
 {
+"label": "Làm với ai",
+"tone": "sun",
+"lines": [
+"跟 [n:người] 见面 / 结婚"
+]
+}
+]
+},
+{
+"book": "时量补语（2）",
 "pattern": "Động từ + (tân ngữ) + thời gian + 了",
 "explain": "Tính từ lúc việc xảy ra đến nay đã bao lâu.",
-"examples": []
+"examples": [],
+"head": "时量补语（2）",
+"mean": "đã được bao lâu",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] ([N]) [d:khoảng thời gian] 了"
+]
+}
+]
 },
 {
-"pattern": "… 以前 / … 以后",
-"explain": "Trước khi … / sau khi …. Đứng sau mốc thời gian, ngược với tiếng Việt.",
-"examples": []
+"book": "固定格式“……以前 / 以后 / 前 / 后”",
+"pattern": "… 以前 / 以后 / 前 / 后",
+"explain": "Trước khi … / sau khi …. Đứng sau mốc thời gian hoặc sự việc, ngược với tiếng Việt: 睡前 trước khi ngủ, 下班后 sau khi tan làm.",
+"examples": [],
+"head": "以前 / 以后",
+"mean": "trước khi / sau khi",
+"forms": [
+{
+"label": "Trước",
+"tone": "mint",
+"lines": [
+"[V] 以前 / 前"
+]
+},
+{
+"label": "Sau",
+"tone": "sun",
+"lines": [
+"[V] 以后 / 后"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2552,19 +4275,70 @@
 "topic": "Thi đấu thể thao",
 "grammar": [
 {
+"book": "目的复句“为了……，……”",
 "pattern": "为了 + mục đích，…",
 "explain": "Để …, vì …; nêu mục đích trước, việc làm sau.",
-"examples": []
+"examples": [],
+"head": "为了",
+"mean": "để, vì (mục đích)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"为了 [d:mục đích]，[d:việc làm]"
+]
+}
+]
 },
 {
+"book": "可能补语",
 "pattern": "Động từ + 得 / 不 + kết quả, xu hướng",
 "explain": "Có thể / không thể đạt kết quả: 听得懂 nghe hiểu được, 听不懂 nghe không hiểu.",
-"examples": []
+"examples": [],
+"head": "得 / 不（可能补语）",
+"mean": "làm được / không được",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 得 [d:kết quả]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[V] 不 [d:kết quả]"
+]
+},
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[V] 得 [d:kết quả] 吗？"
+]
+}
+]
+},
+{
+"book": "固定格式“越 A 越 B”",
 "pattern": "越 A 越 B",
 "explain": "Càng A càng B.",
-"examples": []
+"examples": [],
+"head": "越……越……",
+"mean": "càng … càng …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"越 [V] 越 [A]",
+"越 [A] 越 [A]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2626,19 +4400,76 @@
 "topic": "Học tập, ghi bài",
 "grammar": [
 {
+"book": "“把”字句（1）",
 "pattern": "把 + vật + động từ + 在 / 到 + nơi chốn",
 "explain": "Tác động làm vật chuyển đến hoặc nằm ở đâu.",
-"examples": []
+"examples": [],
+"head": "把（1）",
+"mean": "chuyển … đến đâu",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"把 [n:vật] [V] 在 / 到 [n:nơi chốn]"
+]
 },
 {
-"pattern": "把 + vật + động từ + 给 + người",
-"explain": "Đưa, trả, gửi vật cho ai.",
-"examples": []
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没 / 不 把 [n:vật] [V] 在 / 到 [n:nơi chốn]"
+]
+}
+]
 },
 {
+"book": "固定格式“在……上 / 中 / 下”",
 "pattern": "在 … 上 / 中 / 下",
 "explain": "上: về mặt; 中: trong quá trình; 下: dưới điều kiện, nhờ ….",
-"examples": []
+"examples": [],
+"head": "在……上 / 中 / 下",
+"mean": "về mặt, trong, dưới",
+"forms": [
+{
+"label": "Về mặt",
+"tone": "mint",
+"lines": [
+"在 [N] 上"
+]
+},
+{
+"label": "Trong khi",
+"tone": "sun",
+"lines": [
+"在 [N] 中"
+]
+},
+{
+"label": "Nhờ, dưới",
+"tone": "sun",
+"lines": [
+"在 [N] 下"
+]
+}
+]
+},
+{
+"book": "“把”字句（2）",
+"pattern": "把 + vật + động từ + 给 + người",
+"explain": "Đưa, trả, gửi vật cho ai.",
+"examples": [],
+"head": "把（2）",
+"mean": "chuyển … cho ai",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"把 [n:vật] [V] 给 [n:người]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2718,24 +4549,86 @@
 "topic": "Họp hành, công việc",
 "grammar": [
 {
+"book": "“还是”和“或者”",
 "pattern": "还是 và 或者",
 "explain": "还是 dùng trong câu hỏi lựa chọn; 或者 dùng trong câu kể.",
-"examples": []
+"examples": [],
+"head": "还是 / 或者",
+"mean": "hay / hoặc",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"[d:A] 还是 [d:B]？"
+]
 },
 {
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:A] 或者 [d:B]"
+]
+}
+]
+},
+{
+"book": "固定短语“看来”",
 "pattern": "看来，…",
 "explain": "Xem ra …, suy ra từ dấu hiệu nào đó; vẫn có thể sai.",
-"examples": []
+"examples": [],
+"head": "看来",
+"mean": "xem ra",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"看来，[d:nhận định]"
+]
+}
+]
 },
 {
+"book": "“把”字句（3）",
 "pattern": "把 + vật + động từ + kết quả",
 "explain": "Làm cho vật có kết quả nào đó. 没 và động từ năng nguyện đứng trước 把.",
-"examples": []
+"examples": [],
+"head": "把（3）",
+"mean": "làm cho … thế nào",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"把 [n:vật] [V] [d:kết quả]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"没把 [n:vật] [V] [d:kết quả]"
+]
+}
+]
+},
+{
+"book": "固定格式“对……来说”",
 "pattern": "对 + người + 来说",
 "explain": "Đối với …, xét từ phía ….",
-"examples": []
+"examples": [],
+"head": "对……来说",
+"mean": "đối với … thì",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"对 [n:người] 来说，[d:ý kiến]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2797,29 +4690,87 @@
 "topic": "Bốn mùa, thời tiết",
 "grammar": [
 {
+"book": "选择复句“或者……，或者……”",
 "pattern": "或者 …，或者 …",
 "explain": "Hoặc là …, hoặc là …; nêu các lựa chọn.",
-"examples": []
+"examples": [],
+"head": "或者……，或者……",
+"mean": "hoặc … hoặc …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"或者 [d:A]，或者 [d:B]"
+]
+}
+]
 },
 {
+"book": "趋向补语的引申用法（2）",
 "pattern": "Động từ / tính từ + 起来",
 "explain": "Bắt đầu và tiếp diễn: … lên. Tân ngữ chen trước 来: 下起雨来.",
-"examples": []
+"examples": [],
+"head": "起来",
+"mean": "bắt đầu …, … lên",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 起来",
+"[A] 起来"
+]
 },
 {
+"label": "Có tân ngữ",
+"tone": "sun",
+"lines": [
+"[V] 起 [N] 来"
+]
+}
+]
+},
+{
+"book": "范围副词“就”",
 "pattern": "就 (chỉ)",
-"explain": "就 đứng trước chủ ngữ hoặc động từ để nhấn mạnh ít hoặc chỉ riêng: chỉ ….",
-"examples": []
+"explain": "Trước động từ có kèm số lượng: chỉ, ý là ít: 就看了十分钟. Trước chủ ngữ: chỉ riêng … là khác: 就我没去.",
+"examples": [],
+"head": "就",
+"mean": "chỉ, riêng",
+"forms": [
+{
+"label": "Số ít",
+"tone": "mint",
+"lines": [
+"就 [V] [d:số lượng]"
+]
 },
 {
+"label": "Riêng ai",
+"tone": "sun",
+"lines": [
+"就 [n:chủ ngữ] …"
+]
+}
+]
+},
+{
+"book": "趋向补语的引申用法（3）",
 "pattern": "Động từ + 下来",
-"explain": "Từ trước đến nay, làm được đến cùng: 坚持下来, 学下来.",
-"examples": []
-},
+"explain": "Làm được đến cùng một việc tốn thời gian, công sức hoặc khó khăn: 坚持下来, 学下来.",
+"examples": [],
+"head": "下来",
+"mean": "làm được đến cùng",
+"forms": [
 {
-"pattern": "不 A 不 B",
-"explain": "Hai tính từ trái nghĩa: vừa phải; hai từ gần nghĩa: không … cũng không ….",
-"examples": []
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 下来"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2888,19 +4839,62 @@
 "topic": "Hàng xóm, làm khách",
 "grammar": [
 {
+"book": "假设复句“……的话，就……”",
 "pattern": "… 的话，就 …",
 "explain": "Nếu … thì …. Có thể đi cùng 如果 ở đầu câu.",
-"examples": []
+"examples": [],
+"head": "……的话，就……",
+"mean": "nếu … thì …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:điều kiện] 的话，就 [V]"
+]
+}
+]
 },
 {
+"book": "“把”字句（4）",
 "pattern": "把 + vật + động từ + xu hướng / 得 …",
 "explain": "Bổ ngữ sau động từ có thể là hướng (进来, 上去) hoặc cụm 得 tả kết quả.",
-"examples": []
+"examples": [],
+"head": "把（4）",
+"mean": "bổ ngữ xu hướng, trạng thái",
+"forms": [
+{
+"label": "Xu hướng",
+"tone": "mint",
+"lines": [
+"把 [n:vật] [V] 进来 / 上去"
+]
 },
 {
+"label": "Trạng thái",
+"tone": "sun",
+"lines": [
+"把 [n:vật] [V] 得 [A]"
+]
+}
+]
+},
+{
+"book": "并列复句“一边……，一边……”",
 "pattern": "一边 …，一边 …",
 "explain": "Vừa … vừa …, hai hành động cùng lúc. (又 … 又 … dùng cho tính chất.)",
-"examples": []
+"examples": [],
+"head": "一边……，一边……",
+"mean": "vừa … vừa …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"一边 [V1]，一边 [V2]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -2957,19 +4951,62 @@
 "topic": "Thư viện, biểu diễn ở trường",
 "grammar": [
 {
+"book": "被动句（1）",
 "pattern": "Chủ ngữ + 被 + (người) + động từ + kết quả",
 "explain": "Bị / được. Sau động từ phải có thành phần khác (了, kết quả). 没, 已经 đứng trước 被.",
-"examples": []
+"examples": [],
+"head": "被",
+"mean": "bị, được",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[n:Chủ ngữ] 被 ([n:người]) [V] [d:kết quả]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[n:Chủ ngữ] 没被 ([n:người]) [V] [d:kết quả]"
+]
+}
+]
+},
+{
+"book": "承接复句“先……，再 / 然后……”",
 "pattern": "先 …，再 / 然后 …",
 "explain": "Trước tiên … rồi ….",
-"examples": []
+"examples": [],
+"head": "先……，再 / 然后……",
+"mean": "trước … rồi …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"先 [V1]，再 / 然后 [V2]"
+]
+}
+]
 },
 {
+"book": "固定格式“×什么（啊）”",
 "pattern": "X 什么 (啊)！",
 "explain": "Lặp lại lời lo lắng hoặc nhận xét + 什么 để bác đi: … gì mà …",
-"examples": []
+"examples": [],
+"head": "……什么（啊）",
+"mean": "… gì mà …",
+"forms": [
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[A] / [V] 什么 (啊)！"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -3025,24 +5062,72 @@
 "topic": "Thành phố, tham quan",
 "grammar": [
 {
+"book": "介词“根据”",
 "pattern": "根据 + căn cứ，…",
 "explain": "Theo, dựa vào ….",
-"examples": []
+"examples": [],
+"head": "根据",
+"mean": "theo, dựa vào",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"根据 [N]，…"
+]
+}
+]
 },
 {
+"book": "数量重叠“数词 + 量词 + 数词 + 量词”",
 "pattern": "Lặp số lượng: 一 A 一 A, 两个两个",
 "explain": "Từng … một, từng nhóm một. Trước động từ có thể thêm 地.",
-"examples": []
+"examples": [],
+"head": "一个一个",
+"mean": "từng … một",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"一 [d:lượng từ] 一 [d:lượng từ] (地) [V]"
+]
+}
+]
 },
 {
+"book": "固定短语“在……看来”",
 "pattern": "在 + người + 看来",
 "explain": "Theo cách nhìn của ….",
-"examples": []
+"examples": [],
+"head": "在……看来",
+"mean": "theo cách nhìn của",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"在 [n:người] 看来，…"
+]
+}
+]
 },
 {
+"book": "固定短语“不一会儿”",
 "pattern": "不一会儿，… 就 …",
 "explain": "Chẳng mấy chốc, một lát sau đã ….",
-"examples": []
+"examples": [],
+"head": "不一会儿",
+"mean": "chẳng mấy chốc",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"不一会儿，… 就 [V] 了"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -3099,29 +5184,79 @@
 "topic": "Động vật, gấu trúc",
 "grammar": [
 {
+"book": "并列复句“一会儿……，一会儿……”",
 "pattern": "一会儿 …，一会儿 …",
 "explain": "Lúc thì …, lúc thì ….",
-"examples": []
+"examples": [],
+"head": "一会儿……，一会儿……",
+"mean": "lúc thì … lúc thì …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"一会儿 [V1]，一会儿 [V2]"
+]
+}
+]
 },
 {
+"book": "介词“关于”",
 "pattern": "关于 + chủ đề",
 "explain": "Về …. Đứng đầu câu, hoặc bổ nghĩa cho danh từ: 关于 … 的 + danh từ.",
-"examples": []
+"examples": [],
+"head": "关于",
+"mean": "về (chủ đề)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"关于 [N]，…"
+]
 },
 {
+"label": "Bổ nghĩa",
+"tone": "sun",
+"lines": [
+"关于 [N1] 的 [N2]"
+]
+}
+]
+},
+{
+"book": "固定短语“一般来说”",
 "pattern": "一般来说，…",
 "explain": "Nói chung thì …, thường thì ….",
-"examples": []
+"examples": [],
+"head": "一般来说",
+"mean": "nói chung",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"一般来说，…"
+]
+}
+]
 },
 {
+"book": "比较句（11）",
 "pattern": "A 比 B + 多 / 少 / 早 / 晚 + động từ + số lượng",
 "explain": "So sánh số lượng, thời gian: 多吃 ăn nhiều hơn, 早来 đến sớm hơn.",
-"examples": []
-},
+"examples": [],
+"head": "比（11）",
+"mean": "làm nhiều hơn, sớm hơn…",
+"forms": [
 {
-"pattern": "又 (lặp lại, đã xảy ra)",
-"explain": "又 = lại, việc lặp lại đã xảy ra. Việc chưa xảy ra dùng 再.",
-"examples": []
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 比 [N2] 多 / 少 / 早 / 晚 [V] [d:số lượng]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -3178,24 +5313,79 @@
 "topic": "Cảm xúc, khích lệ, dự định",
 "grammar": [
 {
+"book": "介词“向”",
 "pattern": "向 + người / hướng + động từ",
 "explain": "向 = hướng về, từ (ai): 向他学习 học hỏi anh ấy.",
-"examples": []
+"examples": [],
+"head": "向",
+"mean": "hướng về, từ (ai)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"向 [n:hướng / người] [V]"
+]
+}
+]
 },
 {
+"book": "反问句“不是……吗？”",
 "pattern": "不是 … 吗？",
 "explain": "Chẳng phải … sao? Hỏi để xác nhận hoặc tỏ ý ngạc nhiên.",
-"examples": []
+"examples": [],
+"head": "不是……吗",
+"mean": "chẳng phải … sao?",
+"forms": [
+{
+"label": "Câu hỏi",
+"tone": "sky",
+"lines": [
+"不是 … 吗？"
+]
+}
+]
 },
 {
+"book": "递进复句“……，更……”",
 "pattern": "… (không) …，更 …",
 "explain": "Vế sau tiến thêm một bậc: càng ….",
-"examples": []
+"examples": [],
+"head": "……，更……",
+"mean": "…, càng …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:vế 1]，更 [d:vế 2]"
+]
 },
 {
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不 / 没 …，更不 / 更没 …"
+]
+}
+]
+},
+{
+"book": "条件复句“只有……，才……”",
 "pattern": "只有 …，才 …",
 "explain": "Chỉ có … mới …: điều kiện bắt buộc.",
-"examples": []
+"examples": [],
+"head": "只有……，才……",
+"mean": "chỉ có … mới …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"只有 [d:điều kiện]，才 [V]"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -3250,24 +5440,79 @@
 "topic": "Ngày lễ, trưởng thành, mục tiêu",
 "grammar": [
 {
+"book": "概数表达法",
 "pattern": "Hai số liền nhau (ước chừng)",
 "explain": "七八天 = bảy tám ngày, 两三个 = hai ba cái.",
-"examples": []
+"examples": [],
+"head": "七八、三四…",
+"mean": "vài, khoảng",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:hai số liền nhau] [d:lượng từ] [N]"
+]
+}
+]
 },
 {
+"book": "“刚才”和“刚刚”",
 "pattern": "刚才 và 刚刚 / 刚",
 "explain": "刚才 là danh từ chỉ thời gian (lúc nãy), đứng được đầu câu. 刚刚 / 刚 là phó từ, đứng ngay trước động từ, có thể chỉ việc xa hơn.",
-"examples": []
+"examples": [],
+"head": "刚才 / 刚刚",
+"mean": "lúc nãy / vừa mới",
+"forms": [
+{
+"label": "Lúc nãy",
+"tone": "mint",
+"lines": [
+"刚才 [n:chủ ngữ] [V]"
+]
 },
 {
+"label": "Vừa mới",
+"tone": "sun",
+"lines": [
+"[n:chủ ngữ] 刚刚 / 刚 [V]"
+]
+}
+]
+},
+{
+"book": "条件复句“只要……，就……”",
 "pattern": "只要 …，就 …",
 "explain": "Chỉ cần … là …: điều kiện đủ. So với 只有 … 才 … (điều kiện bắt buộc).",
-"examples": []
+"examples": [],
+"head": "只要……，就……",
+"mean": "chỉ cần … là …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"只要 [d:điều kiện]，就 [V]"
+]
+}
+]
 },
 {
+"book": "固定格式“从……起”",
 "pattern": "从 … 起",
 "explain": "Kể từ … trở đi.",
-"examples": []
+"examples": [],
+"head": "从……起",
+"mean": "kể từ … trở đi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"从 [d:thời điểm] 起，…"
+]
+}
+]
 }
 ],
 "exercises": [],
@@ -3428,6 +5673,17 @@
 ]
 ]
 }
+],
+"head": "任何",
+"mean": "bất kỳ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"任何 [N] 都 / 也 …"
+]
+}
 ]
 },
 {
@@ -3556,6 +5812,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "要是……，就……",
+"mean": "nếu … thì …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"要是 [d:điều kiện]，[n:chủ ngữ] 就 [V]"
 ]
 }
 ]
@@ -3728,6 +5995,17 @@
 ]
 ]
 }
+],
+"head": "随着",
+"mean": "cùng với, theo đà",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"随着 [n:sự thay đổi]，…"
+]
+}
 ]
 },
 {
@@ -3834,6 +6112,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "一方面……，另一方面……",
+"mean": "một mặt … mặt khác …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"一方面 [d:vế 1]，另一方面 [d:vế 2]"
 ]
 }
 ]
@@ -8698,6 +10987,17 @@
 ]
 ]
 }
+],
+"head": "就是了",
+"mean": "… là được",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 就是了"
+]
+}
 ]
 },
 {
@@ -8816,6 +11116,17 @@
 ]
 ]
 }
+],
+"head": "不过",
+"mean": "nhưng, có điều",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:vế 1]，不过 [d:vế 2]"
+]
+}
 ]
 },
 {
@@ -8920,6 +11231,24 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "并",
+"mean": "và; nhấn mạnh phủ định",
+"forms": [
+{
+"label": "Nối",
+"tone": "mint",
+"lines": [
+"[V1] 并 [V2]"
+]
+},
+{
+"label": "Nhấn mạnh",
+"tone": "sun",
+"lines": [
+"并 不 / 没 [V]"
 ]
 }
 ]
@@ -9046,6 +11375,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "由于",
+"mean": "do, bởi vì",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"由于 [d:lý do]，(所以 / 因此) [d:kết quả]"
 ]
 }
 ]
@@ -13818,6 +16158,17 @@
 ]
 ]
 }
+],
+"head": "……是……，就是 / 不过……",
+"mean": "… thì … đấy, nhưng …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[A] 是 [A]，就是 / 不过 …"
+]
+}
 ]
 },
 {
@@ -13960,6 +16311,17 @@
 ]
 ]
 }
+],
+"head": "不仅 / 不光……，还 / 而且……",
+"mean": "không chỉ … mà còn …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"不仅 / 不光 [d:vế 1]，还 / 而且 [d:vế 2]"
+]
+}
 ]
 },
 {
@@ -14098,6 +16460,17 @@
 ]
 ]
 }
+],
+"head": "甚至",
+"mean": "thậm chí",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"…，甚至 …"
+]
+}
 ]
 },
 {
@@ -14172,6 +16545,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "于是",
+"mean": "thế là",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:việc 1]，于是 [d:việc 2]"
 ]
 }
 ]
@@ -18738,6 +21122,24 @@
 ]
 ]
 }
+],
+"head": "得了 / 不了",
+"mean": "làm nổi / không nổi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] 得了"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"[V] 不了"
+]
+}
 ]
 },
 {
@@ -18816,6 +21218,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "再说",
+"mean": "hơn nữa",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:lý do 1]，再说 [d:lý do 2]"
 ]
 }
 ]
@@ -18924,6 +21337,17 @@
 ]
 ]
 }
+],
+"head": "既……，又 / 也……",
+"mean": "vừa … vừa …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"既 [d:vế 1]，又 / 也 [d:vế 2]"
+]
+}
 ]
 },
 {
@@ -19024,6 +21448,24 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "来得及 / 来不及",
+"mean": "kịp / không kịp",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"来得及 [V]"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"来不及 [V]"
 ]
 }
 ]
@@ -23410,6 +25852,18 @@
 ]
 ]
 }
+],
+"head": "至少",
+"mean": "ít nhất",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"至少 [d:số lượng]",
+"至少 [V]"
+]
+}
 ]
 },
 {
@@ -23482,6 +25936,25 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "够",
+"mean": "đủ",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"够 [V] / [N]",
+"够 [A] 的"
+]
+},
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"不够 [A]"
 ]
 }
 ]
@@ -23614,6 +26087,17 @@
 ]
 ]
 }
+],
+"head": "各……各的",
+"mean": "ai … việc nấy",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"各 [V] 各的"
+]
+}
 ]
 },
 {
@@ -23718,6 +26202,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "等",
+"mean": "đợi đến khi",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"等 [d:thời điểm / việc]，再 / 就 [V]"
 ]
 }
 ]
@@ -28057,6 +30552,17 @@
 ]
 ]
 }
+],
+"head": "厉害",
+"mean": "dữ, ghê gớm",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[V] / [A] 得 (很) 厉害"
+]
+}
 ]
 },
 {
@@ -28159,6 +30665,17 @@
 ]
 ]
 }
+],
+"head": "有什么（好）……的",
+"mean": "có gì mà … đâu",
+"forms": [
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"(没)有什么 (好) [V] / [A] 的"
+]
+}
 ]
 },
 {
@@ -28229,6 +30746,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "偶尔",
+"mean": "thỉnh thoảng",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"偶尔 [V]"
 ]
 }
 ]
@@ -28347,6 +30875,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "好",
+"mean": "để cho dễ …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:việc 1]，好 [V]"
 ]
 }
 ]
@@ -32717,6 +35256,17 @@
 ]
 ]
 }
+],
+"head": "在……方面",
+"mean": "về mặt",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"在 [N] 方面"
+]
+}
 ]
 },
 {
@@ -32783,6 +35333,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "既然……，就……",
+"mean": "đã … thì …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"既然 [d:sự thật]，就 [V]"
 ]
 }
 ]
@@ -32889,6 +35450,17 @@
 ]
 ]
 }
+],
+"head": "拿……来说",
+"mean": "lấy … mà nói",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"拿 [N] 来说，…"
+]
+}
 ]
 },
 {
@@ -32993,6 +35565,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "使",
+"mean": "làm cho, khiến",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[N1] 使 [N2] [V] / [A]"
 ]
 }
 ]
@@ -37673,6 +40256,17 @@
 ]
 ]
 }
+],
+"head": "不管……，都 / 也……",
+"mean": "dù … cũng …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"不管 [d:từ để hỏi / A 不 A]，都 / 也 …"
+]
+}
 ]
 },
 {
@@ -37735,6 +40329,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "否则",
+"mean": "nếu không thì",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[d:vế 1]，否则 [d:hậu quả]"
 ]
 }
 ]
@@ -37851,6 +40456,17 @@
 ]
 ]
 }
+],
+"head": "跟……相比",
+"mean": "so với",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"跟 [N] 相比，…"
+]
+}
 ]
 },
 {
@@ -37959,6 +40575,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "有……有……",
+"mean": "có … có …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"有 [N1] 有 [N2]"
 ]
 }
 ]
@@ -42477,6 +45104,17 @@
 ]
 ]
 }
+],
+"head": "不……也……",
+"mean": "không … cũng …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"不 [V1] 也 [V2]"
+]
+}
 ]
 },
 {
@@ -42607,6 +45245,17 @@
 ]
 ]
 }
+],
+"head": "尽管……，但是 / 可是……",
+"mean": "mặc dù … nhưng …",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"尽管 [d:vế 1]，但是 / 可是 [d:vế 2]"
+]
+}
 ]
 },
 {
@@ -42689,6 +45338,18 @@
 ]
 ]
 }
+],
+"head": "此",
+"mean": "này (văn viết)",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"此 [N]",
+"此 [d:lượng từ]"
+]
+}
 ]
 },
 {
@@ -42769,6 +45430,18 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "从来",
+"mean": "từ trước đến nay",
+"forms": [
+{
+"label": "Phủ định",
+"tone": "pink",
+"lines": [
+"从来 不 [V]",
+"从来 没 [V] 过"
 ]
 }
 ]
@@ -47388,6 +50061,17 @@
 ]
 ]
 }
+],
+"head": "说什么也得、怎么（着）也得",
+"mean": "thế nào cũng phải",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"说什么 / 怎么(着) 也得 [V]"
+]
+}
 ]
 },
 {
@@ -47446,6 +50130,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "有的是",
+"mean": "có khối, thiếu gì",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"有的是 [N]"
 ]
 }
 ]
@@ -47570,6 +50265,18 @@
 ]
 ]
 }
+],
+"head": "而",
+"mean": "mà, còn",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"[A1] 而 [A2]",
+"[d:vế 1]，而 [d:vế 2]"
+]
+}
 ]
 },
 {
@@ -47620,6 +50327,17 @@
 "。",
 ""
 ]
+]
+}
+],
+"head": "再次",
+"mean": "lần nữa",
+"forms": [
+{
+"label": "Cấu trúc",
+"tone": "mint",
+"lines": [
+"再次 [V]"
 ]
 }
 ]

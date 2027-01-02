@@ -137,6 +137,24 @@ export interface ZhSkills {
   essay: ZhEssay
 }
 
+/** Khung cấu trúc: mint = cấu trúc, pink = phủ định, sky = câu hỏi, sun = dạng khác. Soạn ở scripts/zh/grammar-forms.txt. */
+export interface ZhFormGroup {
+  label: string
+  tone: 'mint' | 'pink' | 'sky' | 'sun'
+  lines: string[]
+}
+
+export interface ZhGrammarPoint {
+  pattern: string
+  book?: string // tên trong mục lục sách
+  head?: string // tiêu đề hiển thị
+  mean?: string // nghĩa ngắn
+  forms?: ZhFormGroup[]
+  explain: string
+  examples: ZhExample[]
+  extra?: boolean
+}
+
 export interface ZhLesson {
   n: number
   level: number
@@ -147,7 +165,7 @@ export interface ZhLesson {
   zh: string
   title: string
   topic: string
-  grammar: { pattern: string; explain: string; examples: ZhExample[]; extra?: boolean }[]
+  grammar: ZhGrammarPoint[]
   exercises: ZhExercise[]
   words: string[]
   chars: string[]
