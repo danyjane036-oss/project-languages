@@ -20,3 +20,8 @@ Trên web: 39 bài N3 = 36 ngày Soumatome (ngữ pháp + kanji của ngày đó
 880 từ Mimikara chia đều theo thứ tự (id giữ theo phần Mimikara: n3-1A-…). Nhóm Kanji 700 học ở trang /ja (N3).
 Sau khi sửa dữ liệu N3: chạy 2 lệnh trên rồi `python3 scripts/merge_ja_n3.py` và `python3 scripts/build_ja_pos.py`.
 build_ja_data.py và build_ja_grammar.py tự gộp lại N3 khi dựng lại N5/N4.
+
+## Bài đọc N3
+
+`readings.json`: bài đọc tự soạn theo khoá bài (`N3:6` = ngày cuối tuần 1). Chỉ bài có `"duyet": true` mới lên web.
+Xem thử bài chưa duyệt trên máy: `python3 scripts/build_ja_n3_grammar.py --nhap`, rồi `python3 scripts/build_ja_grammar.py`; xem xong chạy lại không có `--nhap`.
